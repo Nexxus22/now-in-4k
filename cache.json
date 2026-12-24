@@ -12,13 +12,10 @@
   "first": "2026-12-10"
  },
  "wildwood|2026": {
-  "first": "2026-12-10"
+  "first": "2026-12-08"
  },
  "how to rob a bank|2026": {
   "first": "2026-12-08"
- },
- "the man with the bag|2026": {
-  "first": "2026-12-02"
  },
  "la bola negra|2026": {
   "first": "2026-12-02"
@@ -32,8 +29,8 @@
  "fjord|2026": {
   "first": "2026-11-26"
  },
- "hope|2026": {
-  "first": "2026-11-12"
+ "you can see everything|2026": {
+  "first": "2026-11-24"
  },
  "other mommy|2026": {
   "first": "2026-11-10"
@@ -43,6 +40,9 @@
  },
  "heart of the beast|2026": {
   "first": "2026-11-05"
+ },
+ "avatar aang the last airbender|2026": {
+  "first": "2026-11-04"
  },
  "resident evil|2026": {
   "first": "2026-11-02"
@@ -58,10 +58,6 @@
  },
  "imax": [
   [
-   "mission impossible the final reckoning",
-   2025
-  ],
-  [
    "interstellar",
    2014
   ],
@@ -72,18 +68,6 @@
   [
    "oppenheimer",
    2023
-  ],
-  [
-   "spider man brand new day",
-   2026
-  ],
-  [
-   "project hail mary",
-   2026
-  ],
-  [
-   "sinners",
-   2025
   ],
   [
    "the odyssey",
@@ -102,16 +86,24 @@
    2014
   ],
   [
-   "guardians of the galaxy vol 3",
-   2023
-  ],
-  [
    "how to train your dragon",
    2025
   ],
   [
+   "project hail mary",
+   2026
+  ],
+  [
    "the dark knight",
    2008
+  ],
+  [
+   "spider man brand new day",
+   2026
+  ],
+  [
+   "avengers infinity war",
+   2018
   ],
   [
    "star wars the mandalorian and grogu",
@@ -142,6 +134,10 @@
    2025
   ],
   [
+   "guardians of the galaxy vol 3",
+   2023
+  ],
+  [
    "black widow",
    2021
   ],
@@ -152,10 +148,6 @@
   [
    "ant man and the wasp quantumania",
    2023
-  ],
-  [
-   "shang chi and the legend of the ten rings",
-   2021
   ],
   [
    "aquaman",
@@ -178,8 +170,8 @@
    2012
   ],
   [
-   "avengers infinity war",
-   2018
+   "mission impossible the final reckoning",
+   2025
   ],
   [
    "iron man",
@@ -192,6 +184,10 @@
   [
    "doctor strange in the multiverse of madness",
    2022
+  ],
+  [
+   "tron ares",
+   2025
   ],
   [
    "spider man no way home",
@@ -208,10 +204,6 @@
   [
    "the hunger games catching fire",
    2013
-  ],
-  [
-   "tron ares",
-   2025
   ],
   [
    "the marvels",
@@ -250,6 +242,10 @@
    2022
   ],
   [
+   "shang chi and the legend of the ten rings",
+   2021
+  ],
+  [
    "nope",
    2022
   ],
@@ -264,6 +260,10 @@
   [
    "spider man far from home",
    2019
+  ],
+  [
+   "sinners",
+   2025
   ]
  ]
 }
