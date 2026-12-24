@@ -19,7 +19,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -28,17 +28,35 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
-      - name: Build the list
+      # Each row stands alone: if one source is down, the others still update.
+      - name: Now in 4K and IMAX
+        id: new
         run: python build.py
+        continue-on-error: true
+      - name: Shows Off Your TV
+        id: tv
+        run: python showcase.py
+        continue-on-error: true
+      - name: Tonight's Picks
+        id: tonight
+        run: python tonight.py
+        continue-on-error: true
+      - name: Ready to Binge
+        id: binge
+        run: python binge.py
+        continue-on-error: true
       - name: Save it
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs cache.json
-          git diff --cached --quiet || { git commit -m "Update list" && git push; }
+          git add docs cache*.json
+          git diff --cached --quiet || { git commit -m "Update rows" && git push; }
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
       - id: deploy
         uses: actions/deploy-pages@v5
+      - name: Report a row that could not update
+        if: contains(steps.*.outcome, 'failure')
+        run: echo "At least one row kept its old list. See the steps above." && exit 1
