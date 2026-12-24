@@ -137,23 +137,6 @@
    "description": "In 4K since Nov 26 · Dolby Vision · 4K Blu-ray out.\nAn immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system."
   },
   {
-   "id": "tt45368240",
-   "name": "You Can See Everything",
-   "poster": "https://images.metahub.space/poster/small/tt45368240/img",
-   "background": "https://images.metahub.space/background/medium/tt45368240/img",
-   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
-   "releaseInfo": "2026",
-   "runtime": "175 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Documentary",
-    "Biography"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Nov 24 · Dolby Vision · Atmos.\nThirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey."
-  },
-  {
    "id": "tt33764258",
    "name": "The Odyssey",
    "poster": "https://images.metahub.space/poster/small/tt33764258/img",
@@ -293,6 +276,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Dec 21 · Dolby Vision.\nMeet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme."
+  },
+  {
+   "id": "tt18270542",
+   "name": "Ray Gunn",
+   "poster": "https://images.metahub.space/poster/small/tt18270542/img",
+   "background": "https://images.metahub.space/background/medium/tt18270542/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
+   "releaseInfo": "2026",
+   "runtime": "120 min",
+   "genres": [
+    "Animation",
+    "Family",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 19 · Dolby Vision · Atmos.\nThe film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future wor..."
   }
  ]
 }

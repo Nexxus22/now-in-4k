@@ -23,9 +23,6 @@
  "fjord|2026": {
   "first": "2026-11-26"
  },
- "you can see everything|2026": {
-  "first": "2026-11-24"
- },
  "the odyssey|2026": {
   "first": "2026-11-07"
  },
@@ -50,14 +47,17 @@
  "the cat in the hat|2026": {
   "first": "2026-12-21"
  },
+ "ray gunn|2026": {
+  "first": "2026-12-19"
+ },
  "imax": [
+  [
+   "mission impossible the final reckoning",
+   2025
+  ],
   [
    "oppenheimer",
    2023
-  ],
-  [
-   "captain america civil war",
-   2016
   ],
   [
    "the odyssey",
@@ -128,6 +128,10 @@
    2018
   ],
   [
+   "captain america civil war",
+   2016
+  ],
+  [
    "transformers age of extinction",
    2014
   ],
@@ -160,20 +164,16 @@
    2022
   ],
   [
-   "black panther",
-   2018
-  ],
-  [
    "the hunger games catching fire",
    2013
   ],
   [
-   "the dark knight rises",
-   2012
+   "black panther",
+   2018
   ],
   [
-   "mission impossible the final reckoning",
-   2025
+   "the dark knight rises",
+   2012
   ],
   [
    "eternals",
