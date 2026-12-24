@@ -56,7 +56,22 @@ KNOWN_IMAX = {
     "sinners", "tron legacy", "black widow", "the marvels", "thor ragnarok", "black panther wakanda forever",
     "spider man far from home", "how to train your dragon",
 }
+# Marvel and DC would fill half the row, so they are left out.
+COMICS = re.compile(
+    r"\b(avengers|spider man|iron man|captain america|thor|black panther|black widow|doctor strange|ant man|eternals|"
+    r"guardians of the galaxy|shang chi|the marvels|captain marvel|deadpool|wolverine|x men|fantastic four|"
+    r"thunderbolts|venom|hulk|morbius|kraven|logan|batman|superman|dark knight|wonder woman|aquaman|justice league|"
+    r"joker|the flash|shazam|black adam|suicide squad|birds of prey|supergirl|clayface|green lantern|blue beetle|"
+    r"man of steel|watchmen)\b")
+MIN_RATING = 6.0  # movies too new to have a rating are kept
 IMAX_ITEMS = 100
+
+
+def rating(m):
+    try:
+        return float(m.get("imdbRating") or 0)
+    except ValueError:
+        return 0.0
 
 
 def request(url, body=None, tries=3):
@@ -217,11 +232,16 @@ def build_imax(cache):
 
     with ThreadPoolExecutor(4) as pool:
         found = list(pool.map(look, names))
-    movies = {m["id"]: m for _, m in found if m and "Documentary" not in (m.get("genres") or [])}
-    ordered = sorted(movies.values(), key=lambda m: m.get("popularity") or 0, reverse=True)[:IMAX_ITEMS]
+    movies = {
+        m["id"]: m for _, m in found
+        if m and "Documentary" not in (m.get("genres") or []) and not COMICS.search(norm(m["name"]))
+        and (not rating(m) or rating(m) >= MIN_RATING)
+    }
+    # Best rated first.
+    ordered = sorted(movies.values(), key=lambda m: (rating(m), m.get("popularity") or 0), reverse=True)[:IMAX_ITEMS]
     print(f"IMAX: {len(proof)} titles seen, {len(names)} proven, {len(ordered)} made the row")
     print("IMAX not matched:", [k for k, m in found if not m])
-    if len(ordered) < 20:
+    if len(ordered) < 15:
         sys.exit("Too few IMAX movies found, so the published list was left alone.")
     write_row("imax", [to_row(m, "IMAX version: taller picture, smaller black bars\n" + (m.get("description") or "")) for m in ordered])
     cache["imax"] = [list(k) for k, m in found if m]

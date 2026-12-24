@@ -208,6 +208,23 @@
    "description": "In 4K since Nov 26 · Dolby Vision · 4K Blu-ray out\nAn immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system."
   },
   {
+   "id": "tt45368240",
+   "name": "You Can See Everything",
+   "poster": "https://images.metahub.space/poster/small/tt45368240/img",
+   "background": "https://images.metahub.space/background/medium/tt45368240/img",
+   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
+   "releaseInfo": "2026",
+   "runtime": "175 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Nov 24 · Dolby Vision · Atmos\nThirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey."
+  },
+  {
    "id": "tt27369017",
    "name": "Hope",
    "poster": "https://images.metahub.space/poster/small/tt27369017/img",
@@ -291,7 +308,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Nov 2 · Dolby Vision\nFollows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive."
+   "description": "In 4K since Nov 2 · Dolby Vision · Atmos · 4K Blu-ray out\nFollows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive."
   },
   {
    "id": "tt32261958",

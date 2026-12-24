@@ -1,21 +1,21 @@
 {
  "metas": [
   {
-   "id": "tt22084616",
-   "name": "Spider-Man: Brand New Day",
-   "poster": "https://images.metahub.space/poster/small/tt22084616/img",
-   "background": "https://images.metahub.space/background/medium/tt22084616/img",
-   "logo": "https://images.metahub.space/logo/medium/tt22084616/img",
-   "releaseInfo": "2026",
-   "runtime": "145 min",
-   "imdbRating": "8.0",
+   "id": "tt0816692",
+   "name": "Interstellar",
+   "poster": "https://images.metahub.space/poster/small/tt0816692/img",
+   "background": "https://images.metahub.space/background/medium/tt0816692/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0816692/img",
+   "releaseInfo": "2014",
+   "runtime": "169 min",
+   "imdbRating": "8.7",
    "genres": [
-    "Action",
-    "Adventure"
+    "Adventure",
+    "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nA forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges."
+   "description": "IMAX version: taller picture, smaller black bars\nIn a dystopian future where Earth has become near-uninhabitable, a team of astronauts embark on a mission to find a new home for humanity."
   },
   {
    "id": "tt33764258",
@@ -36,41 +36,6 @@
    "description": "IMAX version: taller picture, smaller black bars\nAfter the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way."
   },
   {
-   "id": "tt4154756",
-   "name": "Avengers: Infinity War",
-   "poster": "https://images.metahub.space/poster/small/tt4154756/img",
-   "background": "https://images.metahub.space/background/medium/tt4154756/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4154756/img",
-   "releaseInfo": "2018",
-   "runtime": "149 min",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nThe Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe."
-  },
-  {
-   "id": "tt0816692",
-   "name": "Interstellar",
-   "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-   "background": "https://images.metahub.space/background/medium/tt0816692/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0816692/img",
-   "releaseInfo": "2014",
-   "runtime": "169 min",
-   "imdbRating": "8.7",
-   "genres": [
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nIn a dystopian future where Earth has become near-uninhabitable, a team of astronauts embark on a mission to find a new home for humanity."
-  },
-  {
    "id": "tt15398776",
    "name": "Oppenheimer",
    "poster": "https://images.metahub.space/poster/small/tt15398776/img",
@@ -87,24 +52,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "IMAX version: taller picture, smaller black bars\nA dramatization of the life story of J. Robert Oppenheimer, the physicist who had a large hand in the development of the atomic bombs that brought an end to World War II."
-  },
-  {
-   "id": "tt4154796",
-   "name": "Avengers: Endgame",
-   "poster": "https://images.metahub.space/poster/small/tt4154796/img",
-   "background": "https://images.metahub.space/background/medium/tt4154796/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4154796/img",
-   "releaseInfo": "2019",
-   "runtime": "181 min",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nAfter the devastating events of Avengers: Infinity War (2018), the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe."
   },
   {
    "id": "tt12042730",
@@ -125,200 +72,6 @@
    "description": "IMAX version: taller picture, smaller black bars\nA science teacher wakes up alone on a spaceship. As his memory returns, he uncovers a mission to stop a mysterious substance killing Earth's sun, and realizes that an unexpected friendship may be the key."
   },
   {
-   "id": "tt0468569",
-   "name": "The Dark Knight",
-   "poster": "https://images.metahub.space/poster/small/tt0468569/img",
-   "background": "https://images.metahub.space/background/medium/tt0468569/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0468569/img",
-   "releaseInfo": "2008",
-   "runtime": "152 min",
-   "imdbRating": "9.1",
-   "genres": [
-    "Crime",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nWhen a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness."
-  },
-  {
-   "id": "tt10872600",
-   "name": "Spider-Man: No Way Home",
-   "poster": "https://images.metahub.space/poster/small/tt10872600/img",
-   "background": "https://images.metahub.space/background/medium/tt10872600/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10872600/img",
-   "releaseInfo": "2021",
-   "runtime": "148 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nPeter Parker turns to Doctor Strange after his identity destroys the life he knows, but a magical mistake draws powerful outsiders into his world and forces him to confront what being Spider Man really means."
-  },
-  {
-   "id": "tt0371746",
-   "name": "Iron Man",
-   "poster": "https://images.metahub.space/poster/small/tt0371746/img",
-   "background": "https://images.metahub.space/background/medium/tt0371746/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0371746/img",
-   "releaseInfo": "2008",
-   "runtime": "126 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nAfter being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil."
-  },
-  {
-   "id": "tt9376612",
-   "name": "Shang-Chi and the Legend of the Ten Rings",
-   "poster": "https://images.metahub.space/poster/small/tt9376612/img",
-   "background": "https://images.metahub.space/background/medium/tt9376612/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9376612/img",
-   "releaseInfo": "2021",
-   "runtime": "132 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nShang-Chi, the master of weaponry-based Kung Fu, is forced to confront his past after being drawn into the Ten Rings organization."
-  },
-  {
-   "id": "tt27419420",
-   "name": "Street Fighter",
-   "poster": "https://images.metahub.space/poster/small/tt27419420/img",
-   "background": "https://images.metahub.space/background/medium/tt27419420/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27419420/img",
-   "releaseInfo": "2026",
-   "runtime": "120 min",
-   "imdbRating": "6.2",
-   "genres": [
-    "Action"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nStreet Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction."
-  },
-  {
-   "id": "tt9419884",
-   "name": "Doctor Strange in the Multiverse of Madness",
-   "poster": "https://images.metahub.space/poster/small/tt9419884/img",
-   "background": "https://images.metahub.space/background/medium/tt9419884/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9419884/img",
-   "releaseInfo": "2022",
-   "runtime": "126 min",
-   "imdbRating": "6.8",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nDoctor Strange teams up with a mysterious teenage girl who can travel across multiverses, to battle other-universe versions of himself which threaten to wipe out the multiverse. They seek help from the Scarlet Witch, Wong and others."
-  },
-  {
-   "id": "tt3498820",
-   "name": "Captain America: Civil War",
-   "poster": "https://images.metahub.space/poster/small/tt3498820/img",
-   "background": "https://images.metahub.space/background/medium/tt3498820/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3498820/img",
-   "releaseInfo": "2016",
-   "runtime": "147 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nPolitical involvement in the Avengers' affairs causes a rift between Captain America and Iron Man."
-  },
-  {
-   "id": "tt6320628",
-   "name": "Spider-Man: Far from Home",
-   "poster": "https://images.metahub.space/poster/small/tt6320628/img",
-   "background": "https://images.metahub.space/background/medium/tt6320628/img",
-   "logo": "https://images.metahub.space/logo/medium/tt6320628/img",
-   "releaseInfo": "2019",
-   "runtime": "129 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nPeter Parker heads to Europe hoping for a normal summer, but elemental attacks and a mysterious new hero pull him back into a dangerous fight he isn't ready to embrace."
-  },
-  {
-   "id": "tt6791350",
-   "name": "Guardians of the Galaxy Vol. 3",
-   "poster": "https://images.metahub.space/poster/small/tt6791350/img",
-   "background": "https://images.metahub.space/background/medium/tt6791350/img",
-   "logo": "https://images.metahub.space/logo/medium/tt6791350/img",
-   "releaseInfo": "2023",
-   "runtime": "150 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nStill reeling from the loss of Gamora, Peter Quill rallies his team to defend the universe and one of their own - a mission that could mean the end of the Guardians if not successful."
-  },
-  {
-   "id": "tt1630029",
-   "name": "Avatar: The Way of Water",
-   "poster": "https://images.metahub.space/poster/small/tt1630029/img",
-   "background": "https://images.metahub.space/background/medium/tt1630029/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1630029/img",
-   "releaseInfo": "2022",
-   "runtime": "192 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nJake Sully lives with his newfound family formed on the extrasolar moon Pandora. Once a familiar threat returns to finish what was previously started, Jake must work with Neytiri and the army of the Na'vi race to protect their home."
-  },
-  {
-   "id": "tt3501632",
-   "name": "Thor: Ragnarok",
-   "poster": "https://images.metahub.space/poster/small/tt3501632/img",
-   "background": "https://images.metahub.space/background/medium/tt3501632/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3501632/img",
-   "releaseInfo": "2017",
-   "runtime": "131 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nImprisoned on the planet Sakaar, Thor must race against time to return to Asgard and stop Ragnarök, the destruction of his world, at the hands of the powerful and ruthless villain Hela."
-  },
-  {
    "id": "tt1745960",
    "name": "Top Gun: Maverick",
    "poster": "https://images.metahub.space/poster/small/tt1745960/img",
@@ -334,343 +87,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "IMAX version: taller picture, smaller black bars\nThe story involves Maverick confronting his past while training a group of younger Top Gun graduates, including the son of his deceased best friend, for a dangerous mission."
-  },
-  {
-   "id": "tt14513804",
-   "name": "Captain America: Brave New World",
-   "poster": "https://images.metahub.space/poster/small/tt14513804/img",
-   "background": "https://images.metahub.space/background/medium/tt14513804/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14513804/img",
-   "releaseInfo": "2025",
-   "runtime": "119 min",
-   "imdbRating": "5.6",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nSam Wilson, the new Captain America, finds himself in the middle of an international incident and must discover the motive behind a nefarious global plan."
-  },
-  {
-   "id": "tt1825683",
-   "name": "Black Panther",
-   "poster": "https://images.metahub.space/poster/small/tt1825683/img",
-   "background": "https://images.metahub.space/background/medium/tt1825683/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1825683/img",
-   "releaseInfo": "2018",
-   "runtime": "135 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nT'Challa, heir to the hidden but advanced kingdom of Wakanda, must step forward to lead his people into a new future and must confront a challenger from his country's past."
-  },
-  {
-   "id": "tt31193180",
-   "name": "Sinners",
-   "poster": "https://images.metahub.space/poster/small/tt31193180/img",
-   "background": "https://images.metahub.space/background/medium/tt31193180/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31193180/img",
-   "releaseInfo": "2025",
-   "runtime": "138 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nTrying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back."
-  },
-  {
-   "id": "tt9603208",
-   "name": "Mission: Impossible - The Final Reckoning",
-   "poster": "https://images.metahub.space/poster/small/tt9603208/img",
-   "background": "https://images.metahub.space/background/medium/tt9603208/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9603208/img",
-   "releaseInfo": "2025",
-   "runtime": "170 min",
-   "imdbRating": "7.1",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nHunt and the IMF pursue a dangerous AI called the Entity that's infiltrated global intelligence. With governments and a figure from his past in pursuit, Hunt races to stop it from forever changing the world."
-  },
-  {
-   "id": "tt9114286",
-   "name": "Black Panther: Wakanda Forever",
-   "poster": "https://images.metahub.space/poster/small/tt9114286/img",
-   "background": "https://images.metahub.space/background/medium/tt9114286/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9114286/img",
-   "releaseInfo": "2022",
-   "runtime": "162 min",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nThe people of Wakanda fight to protect their home from intervening world powers as they mourn the death of King T'Challa."
-  },
-  {
-   "id": "tt30825738",
-   "name": "Star Wars: The Mandalorian and Grogu",
-   "poster": "https://images.metahub.space/poster/small/tt30825738/img",
-   "background": "https://images.metahub.space/background/medium/tt30825738/img",
-   "logo": "https://images.metahub.space/logo/medium/tt30825738/img",
-   "releaseInfo": "2026",
-   "runtime": "132 min",
-   "imdbRating": "6.7",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Family"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nOnce a lone bounty hunter, Mandalorian Din Djarin and his apprentice Grogu embark on an exciting new Star Wars adventure."
-  },
-  {
-   "id": "tt10954600",
-   "name": "Ant-Man and the Wasp: Quantumania",
-   "poster": "https://images.metahub.space/poster/small/tt10954600/img",
-   "background": "https://images.metahub.space/background/medium/tt10954600/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10954600/img",
-   "releaseInfo": "2023",
-   "runtime": "125 min",
-   "imdbRating": "6.0",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nScott Lang and Hope Van Dyne are dragged into the Quantum Realm, along with Hope's parents and Scott's daughter Cassie. Together they must find a way to escape, but what secrets is Hope's mother hiding? And who is the mysterious K..."
-  },
-  {
-   "id": "tt10648342",
-   "name": "Thor: Love and Thunder",
-   "poster": "https://images.metahub.space/poster/small/tt10648342/img",
-   "background": "https://images.metahub.space/background/medium/tt10648342/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10648342/img",
-   "releaseInfo": "2022",
-   "runtime": "119 min",
-   "imdbRating": "6.1",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nThor enlists the help of Valkyrie, Korg and ex-girlfriend Jane Foster to fight Gorr the God Butcher, who intends to make the gods extinct."
-  },
-  {
-   "id": "tt1951264",
-   "name": "The Hunger Games: Catching Fire",
-   "poster": "https://images.metahub.space/poster/small/tt1951264/img",
-   "background": "https://images.metahub.space/background/medium/tt1951264/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1951264/img",
-   "releaseInfo": "2013",
-   "runtime": "146 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nKatniss Everdeen and Peeta Mellark become targets of the Capitol after their victory in the 74th Hunger Games sparks a rebellion in the Districts of Panem."
-  },
-  {
-   "id": "tt3480822",
-   "name": "Black Widow",
-   "poster": "https://images.metahub.space/poster/small/tt3480822/img",
-   "background": "https://images.metahub.space/background/medium/tt3480822/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3480822/img",
-   "releaseInfo": "2021",
-   "runtime": "134 min",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nNatasha Romanoff confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises."
-  },
-  {
-   "id": "tt3896198",
-   "name": "Guardians of the Galaxy: Vol. 2",
-   "poster": "https://images.metahub.space/poster/small/tt3896198/img",
-   "background": "https://images.metahub.space/background/medium/tt3896198/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3896198/img",
-   "releaseInfo": "2017",
-   "runtime": "137 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nThe Guardians struggle to keep together as a team while dealing with their personal family issues, notably Star-Lord's encounter with his father, the ambitious celestial being Ego."
-  },
-  {
-   "id": "tt1211837",
-   "name": "Doctor Strange",
-   "poster": "https://images.metahub.space/poster/small/tt1211837/img",
-   "background": "https://images.metahub.space/background/medium/tt1211837/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1211837/img",
-   "releaseInfo": "2016",
-   "runtime": "115 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nWhile on a journey of physical and spiritual healing, a brilliant neurosurgeon is drawn into the world of the mystic arts."
-  },
-  {
-   "id": "tt1345836",
-   "name": "The Dark Knight Rises",
-   "poster": "https://images.metahub.space/poster/small/tt1345836/img",
-   "background": "https://images.metahub.space/background/medium/tt1345836/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1345836/img",
-   "releaseInfo": "2012",
-   "runtime": "165 min",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nBane, an imposing terrorist, attacks Gotham City and disrupts its eight-year-long period of peace. This forces Bruce Wayne to come out of hiding and don the cape and cowl of Batman again."
-  },
-  {
-   "id": "tt26743210",
-   "name": "How to Train Your Dragon",
-   "poster": "https://images.metahub.space/poster/small/tt26743210/img",
-   "background": "https://images.metahub.space/background/medium/tt26743210/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26743210/img",
-   "releaseInfo": "2025",
-   "runtime": "125 min",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nAs an ancient threat endangers both Vikings and dragons alike on the isle of Berk, the friendship between Hiccup, an inventive Viking, and Toothless, a Night Fury dragon, becomes the key to both species forging a new future together."
-  },
-  {
-   "id": "tt9032400",
-   "name": "Eternals",
-   "poster": "https://images.metahub.space/poster/small/tt9032400/img",
-   "background": "https://images.metahub.space/background/medium/tt9032400/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9032400/img",
-   "releaseInfo": "2021",
-   "runtime": "156 min",
-   "imdbRating": "6.2",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nThe saga of the Eternals, a race of immortal beings who lived on Earth and shaped its history and civilizations."
-  },
-  {
-   "id": "tt10676048",
-   "name": "The Marvels",
-   "poster": "https://images.metahub.space/poster/small/tt10676048/img",
-   "background": "https://images.metahub.space/background/medium/tt10676048/img",
-   "logo": "https://images.metahub.space/logo/medium/tt10676048/img",
-   "releaseInfo": "2023",
-   "runtime": "105 min",
-   "imdbRating": "5.4",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nCarol Danvers gets her powers entangled with those of Kamala Khan and Monica Rambeau, forcing them to work together to save the universe."
-  },
-  {
-   "id": "tt6723592",
-   "name": "Tenet",
-   "poster": "https://images.metahub.space/poster/small/tt6723592/img",
-   "background": "https://images.metahub.space/background/medium/tt6723592/img",
-   "logo": "https://images.metahub.space/logo/medium/tt6723592/img",
-   "releaseInfo": "2020",
-   "runtime": "150 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Action",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nArmed with only the word \"Tenet,\" and fighting for the survival of the entire world, CIA operative, The Protagonist, journeys through a twilight world of international espionage on a global mission that unfolds beyond real time."
-  },
-  {
-   "id": "tt2015381",
-   "name": "Guardians of the Galaxy",
-   "poster": "https://images.metahub.space/poster/small/tt2015381/img",
-   "background": "https://images.metahub.space/background/medium/tt2015381/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2015381/img",
-   "releaseInfo": "2014",
-   "runtime": "121 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nA group of intergalactic criminals must pull together to stop a fanatical warrior with plans to purge the universe."
-  },
-  {
-   "id": "tt2975590",
-   "name": "Batman v Superman: Dawn of Justice",
-   "poster": "https://images.metahub.space/poster/small/tt2975590/img",
-   "background": "https://images.metahub.space/background/medium/tt2975590/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2975590/img",
-   "releaseInfo": "2016",
-   "runtime": "152 min",
-   "imdbRating": "6.4",
-   "genres": [
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nBatman is manipulated by Lex Luthor to fear Superman. Superman´s existence is meanwhile dividing the world and he is framed for murder during an international crisis. The heroes clash and force the neutral Wonder Woman to reemerge."
   },
   {
    "id": "tt5013056",
@@ -691,14 +107,14 @@
    "description": "IMAX version: taller picture, smaller black bars\nAllied soldiers from Belgium, the British Commonwealth and Empire, and France are surrounded by the German Army and evacuated during a fierce battle in World War II."
   },
   {
-   "id": "tt2109248",
-   "name": "Transformers: Age of Extinction",
-   "poster": "https://images.metahub.space/poster/small/tt2109248/img",
-   "background": "https://images.metahub.space/background/medium/tt2109248/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2109248/img",
-   "releaseInfo": "2014",
-   "runtime": "165 min",
-   "imdbRating": "5.6",
+   "id": "tt26743210",
+   "name": "How to Train Your Dragon",
+   "poster": "https://images.metahub.space/poster/small/tt26743210/img",
+   "background": "https://images.metahub.space/background/medium/tt26743210/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26743210/img",
+   "releaseInfo": "2025",
+   "runtime": "125 min",
+   "imdbRating": "7.7",
    "genres": [
     "Action",
     "Adventure",
@@ -706,7 +122,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nWhen humanity allies with a bounty hunter in pursuit of Optimus Prime, the Autobots turn to a mechanic and his family for help."
+   "description": "IMAX version: taller picture, smaller black bars\nAs an ancient threat endangers both Vikings and dragons alike on the isle of Berk, the friendship between Hiccup, an inventive Viking, and Toothless, a Night Fury dragon, becomes the key to both species forging a new future together."
   },
   {
    "id": "tt4912910",
@@ -727,32 +143,32 @@
    "description": "IMAX version: taller picture, smaller black bars\nA group of terrorists plans to detonate three plutonium cores for a simultaneous nuclear attack on different cities. Ethan Hunt, along with his IMF team, sets out to stop the carnage."
   },
   {
-   "id": "tt22898462",
-   "name": "The Conjuring: Last Rites",
-   "poster": "https://images.metahub.space/poster/small/tt22898462/img",
-   "background": "https://images.metahub.space/background/medium/tt22898462/img",
-   "logo": "https://images.metahub.space/logo/medium/tt22898462/img",
-   "releaseInfo": "2025",
-   "runtime": "136 min",
-   "imdbRating": "6.2",
+   "id": "tt1408101",
+   "name": "Star Trek Into Darkness",
+   "poster": "https://images.metahub.space/poster/small/tt1408101/img",
+   "background": "https://images.metahub.space/background/medium/tt1408101/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1408101/img",
+   "releaseInfo": "2013",
+   "runtime": "132 min",
+   "imdbRating": "7.7",
    "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
+    "Action",
+    "Adventure",
+    "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nParanormal investigators Ed and Lorraine Warren take on one last terrifying case involving mysterious entities they must confront."
+   "description": "IMAX version: taller picture, smaller black bars\nAfter the crew of the Enterprise find an unstoppable force of terror from within their own organization, Captain Kirk leads a manhunt to a war-zone world to capture a one-man weapon of mass destruction."
   },
   {
-   "id": "tt1477834",
-   "name": "Aquaman",
-   "poster": "https://images.metahub.space/poster/small/tt1477834/img",
-   "background": "https://images.metahub.space/background/medium/tt1477834/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1477834/img",
-   "releaseInfo": "2018",
-   "runtime": "143 min",
-   "imdbRating": "6.8",
+   "id": "tt1630029",
+   "name": "Avatar: The Way of Water",
+   "poster": "https://images.metahub.space/poster/small/tt1630029/img",
+   "background": "https://images.metahub.space/background/medium/tt1630029/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1630029/img",
+   "releaseInfo": "2022",
+   "runtime": "192 min",
+   "imdbRating": "7.5",
    "genres": [
     "Action",
     "Adventure",
@@ -760,7 +176,95 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nArthur Curry, the human-born heir to the underwater kingdom of Atlantis, goes on a quest to prevent a war between the worlds of ocean and land."
+   "description": "IMAX version: taller picture, smaller black bars\nJake Sully lives with his newfound family formed on the extrasolar moon Pandora. Once a familiar threat returns to finish what was previously started, Jake must work with Neytiri and the army of the Na'vi race to protect their home."
+  },
+  {
+   "id": "tt31193180",
+   "name": "Sinners",
+   "poster": "https://images.metahub.space/poster/small/tt31193180/img",
+   "background": "https://images.metahub.space/background/medium/tt31193180/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31193180/img",
+   "releaseInfo": "2025",
+   "runtime": "138 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "IMAX version: taller picture, smaller black bars\nTrying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back."
+  },
+  {
+   "id": "tt1951264",
+   "name": "The Hunger Games: Catching Fire",
+   "poster": "https://images.metahub.space/poster/small/tt1951264/img",
+   "background": "https://images.metahub.space/background/medium/tt1951264/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1951264/img",
+   "releaseInfo": "2013",
+   "runtime": "146 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "IMAX version: taller picture, smaller black bars\nKatniss Everdeen and Peeta Mellark become targets of the Capitol after their victory in the 74th Hunger Games sparks a rebellion in the Districts of Panem."
+  },
+  {
+   "id": "tt6723592",
+   "name": "Tenet",
+   "poster": "https://images.metahub.space/poster/small/tt6723592/img",
+   "background": "https://images.metahub.space/background/medium/tt6723592/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6723592/img",
+   "releaseInfo": "2020",
+   "runtime": "150 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "IMAX version: taller picture, smaller black bars\nArmed with only the word \"Tenet,\" and fighting for the survival of the entire world, CIA operative, The Protagonist, journeys through a twilight world of international espionage on a global mission that unfolds beyond real time."
+  },
+  {
+   "id": "tt1213641",
+   "name": "First Man",
+   "poster": "https://images.metahub.space/poster/small/tt1213641/img",
+   "background": "https://images.metahub.space/background/medium/tt1213641/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1213641/img",
+   "releaseInfo": "2018",
+   "runtime": "141 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "IMAX version: taller picture, smaller black bars\nA look back at the life of astronaut Neil Armstrong and the legendary space mission that led him to become the first man to walk on the Moon on July 20, 1969."
+  },
+  {
+   "id": "tt9603208",
+   "name": "Mission: Impossible - The Final Reckoning",
+   "poster": "https://images.metahub.space/poster/small/tt9603208/img",
+   "background": "https://images.metahub.space/background/medium/tt9603208/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9603208/img",
+   "releaseInfo": "2025",
+   "runtime": "170 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "IMAX version: taller picture, smaller black bars\nHunt and the IMF pursue a dangerous AI called the Entity that's infiltrated global intelligence. With governments and a figure from his past in pursuit, Hunt races to stop it from forever changing the world."
   },
   {
    "id": "tt10954984",
@@ -799,40 +303,56 @@
    "description": "IMAX version: taller picture, smaller black bars\nThe son of a computer programmer goes looking for his father and ends up inside the digital world that his father designed. He meets his father's corrupted creation and a unique ally who was born inside the digital world."
   },
   {
-   "id": "tt7126948",
-   "name": "Wonder Woman 1984",
-   "poster": "https://images.metahub.space/poster/small/tt7126948/img",
-   "background": "https://images.metahub.space/background/medium/tt7126948/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7126948/img",
-   "releaseInfo": "2020",
-   "runtime": "151 min",
-   "imdbRating": "5.3",
+   "id": "tt30825738",
+   "name": "Star Wars: The Mandalorian and Grogu",
+   "poster": "https://images.metahub.space/poster/small/tt30825738/img",
+   "background": "https://images.metahub.space/background/medium/tt30825738/img",
+   "logo": "https://images.metahub.space/logo/medium/tt30825738/img",
+   "releaseInfo": "2026",
+   "runtime": "132 min",
+   "imdbRating": "6.7",
    "genres": [
     "Action",
     "Adventure",
-    "Fantasy"
+    "Family"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nWonder Woman finds herself battling two opponents, Maxwell Lord, a shrewd entrepreneur, and Barbara Minerva, a friend-turned-foe. Meanwhile, she also ends up crossing paths with her love interest."
+   "description": "IMAX version: taller picture, smaller black bars\nOnce a lone bounty hunter, Mandalorian Din Djarin and his apprentice Grogu embark on an exciting new Star Wars adventure."
   },
   {
-   "id": "tt3371366",
-   "name": "Transformers: The Last Knight",
-   "poster": "https://images.metahub.space/poster/small/tt3371366/img",
-   "background": "https://images.metahub.space/background/medium/tt3371366/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3371366/img",
-   "releaseInfo": "2017",
-   "runtime": "154 min",
-   "imdbRating": "5.2",
+   "id": "tt27419420",
+   "name": "Street Fighter",
+   "poster": "https://images.metahub.space/poster/small/tt27419420/img",
+   "background": "https://images.metahub.space/background/medium/tt27419420/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27419420/img",
+   "releaseInfo": "2026",
+   "runtime": "120 min",
+   "imdbRating": "6.2",
    "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
+    "Action"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nA deadly threat from Earth's history reappears and a hunt for a lost artifact takes place between Autobots and Decepticons, while Optimus Prime encounters his creator in space."
+   "description": "IMAX version: taller picture, smaller black bars\nStreet Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction."
+  },
+  {
+   "id": "tt22898462",
+   "name": "The Conjuring: Last Rites",
+   "poster": "https://images.metahub.space/poster/small/tt22898462/img",
+   "background": "https://images.metahub.space/background/medium/tt22898462/img",
+   "logo": "https://images.metahub.space/logo/medium/tt22898462/img",
+   "releaseInfo": "2025",
+   "runtime": "136 min",
+   "imdbRating": "6.2",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "IMAX version: taller picture, smaller black bars\nParanormal investigators Ed and Lorraine Warren take on one last terrifying case involving mysterious entities they must confront."
   },
   {
    "id": "tt6604188",
@@ -853,24 +373,6 @@
    "description": "IMAX version: taller picture, smaller black bars\nA highly sophisticated program, Ares, is sent from the digital world into the real world on a dangerous mission."
   },
   {
-   "id": "tt1408101",
-   "name": "Star Trek Into Darkness",
-   "poster": "https://images.metahub.space/poster/small/tt1408101/img",
-   "background": "https://images.metahub.space/background/medium/tt1408101/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1408101/img",
-   "releaseInfo": "2013",
-   "runtime": "132 min",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nAfter the crew of the Enterprise find an unstoppable force of terror from within their own organization, Captain Kirk leads a manhunt to a war-zone world to capture a one-man weapon of mass destruction."
-  },
-  {
    "id": "tt10298810",
    "name": "Lightyear",
    "poster": "https://images.metahub.space/poster/small/tt10298810/img",
@@ -887,24 +389,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "IMAX version: taller picture, smaller black bars\nWhile spending years attempting to return home, marooned Space Ranger Buzz Lightyear encounters an army of ruthless robots commanded by Zurg who are attempting to steal the fuel source of his ship."
-  },
-  {
-   "id": "tt1213641",
-   "name": "First Man",
-   "poster": "https://images.metahub.space/poster/small/tt1213641/img",
-   "background": "https://images.metahub.space/background/medium/tt1213641/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1213641/img",
-   "releaseInfo": "2018",
-   "runtime": "141 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Biography",
-    "Drama",
-    "History"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars\nA look back at the life of astronaut Neil Armstrong and the legendary space mission that led him to become the first man to walk on the Moon on July 20, 1969."
   },
   {
    "id": "tt1055369",
