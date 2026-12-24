@@ -3,7 +3,9 @@ name: Update the list
 on:
   schedule:
     - cron: "17 */6 * * *"
-    - cron: "35 10 * * *"  # right after the daily lists turn over
+    # The daily lists turn over at 10:00 UTC. GitHub often runs timers late or skips them, so try a few times.
+    # A list that is already made for today is left alone.
+    - cron: "17,47 10-12 * * *"
   workflow_dispatch:
   push:
     branches: [main]
