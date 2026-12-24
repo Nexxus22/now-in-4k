@@ -31,7 +31,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 16 · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
+   "description": "In 4K since Dec 15 · Dolby Vision · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
   },
   {
    "id": "tt38807532",
@@ -84,24 +84,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Dec 5 · Dolby Vision.\nRising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity."
-  },
-  {
-   "id": "tt16995302",
-   "name": "The Man with the Bag",
-   "poster": "https://images.metahub.space/poster/small/tt16995302/img",
-   "background": "https://images.metahub.space/background/medium/tt16995302/img",
-   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
-   "releaseInfo": "2026",
-   "runtime": "114 min",
-   "imdbRating": "5.8",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Dec 2 · Atmos.\nWhen Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back."
   },
   {
    "id": "tt35511966",
@@ -273,7 +255,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Oct 13 · HDR · Atmos · 4K Blu-ray out.\nA former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl."
+   "description": "In 4K since Oct 13 · HDR · 4K Blu-ray out.\nA former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl."
   },
   {
    "id": "tt2321555",

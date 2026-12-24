@@ -3,7 +3,7 @@
   "first": "2026-12-23"
  },
  "i play rocky|2026": {
-  "first": "2026-12-16"
+  "first": "2026-12-15"
  },
  "batman knightfall part 2 knightquest|2026": {
   "first": "2026-12-10"
@@ -13,9 +13,6 @@
  },
  "clayface|2026": {
   "first": "2026-12-05"
- },
- "the man with the bag|2026": {
-  "first": "2026-12-02"
  },
  "la bola negra|2026": {
   "first": "2026-12-02"
@@ -52,6 +49,10 @@
  },
  "imax": [
   [
+   "the odyssey",
+   2026
+  ],
+  [
    "interstellar",
    2014
   ],
@@ -64,7 +65,7 @@
    2023
   ],
   [
-   "the odyssey",
+   "project hail mary",
    2026
   ],
   [
@@ -72,20 +73,16 @@
    2020
   ],
   [
-   "guardians of the galaxy",
-   2014
-  ],
-  [
-   "project hail mary",
-   2026
-  ],
-  [
    "the dark knight",
    2008
   ],
   [
-   "avengers infinity war",
-   2018
+   "spider man brand new day",
+   2026
+  ],
+  [
+   "star wars the mandalorian and grogu",
+   2026
   ],
   [
    "star trek into darkness",
@@ -100,16 +97,12 @@
    2010
   ],
   [
-   "star wars the mandalorian and grogu",
-   2026
-  ],
-  [
    "black widow",
    2021
   ],
   [
-   "aquaman",
-   2018
+   "batman v superman dawn of justice",
+   2016
   ],
   [
    "dunkirk",
@@ -120,24 +113,24 @@
    2016
   ],
   [
+   "aquaman",
+   2018
+  ],
+  [
    "the dark knight rises",
    2012
   ],
   [
-   "mission impossible the final reckoning",
-   2025
-  ],
-  [
-   "top gun maverick",
-   2022
-  ],
-  [
-   "iron man",
-   2008
+   "guardians of the galaxy",
+   2014
   ],
   [
    "avengers endgame",
    2019
+  ],
+  [
+   "iron man",
+   2008
   ],
   [
    "doctor strange in the multiverse of madness",
@@ -152,8 +145,24 @@
    2017
   ],
   [
+   "avengers infinity war",
+   2018
+  ],
+  [
+   "top gun maverick",
+   2022
+  ],
+  [
    "black panther",
    2018
+  ],
+  [
+   "the hunger games catching fire",
+   2013
+  ],
+  [
+   "mission impossible the final reckoning",
+   2025
   ],
   [
    "wonder woman 1984",
@@ -188,12 +197,12 @@
    2022
   ],
   [
-   "shang chi and the legend of the ten rings",
-   2021
-  ],
-  [
    "ant man and the wasp quantumania",
    2023
+  ],
+  [
+   "shang chi and the legend of the ten rings",
+   2021
   ],
   [
    "nope",
@@ -204,20 +213,12 @@
    2022
   ],
   [
-   "the hunger games catching fire",
-   2013
-  ],
-  [
-   "spider man far from home",
-   2019
-  ],
-  [
    "spider man no way home",
    2021
   ],
   [
-   "spider man brand new day",
-   2026
+   "spider man far from home",
+   2019
   ],
   [
    "how to train your dragon",
@@ -238,10 +239,6 @@
   [
    "guardians of the galaxy vol 3",
    2023
-  ],
-  [
-   "batman v superman dawn of justice",
-   2016
   ],
   [
    "transformers age of extinction",
