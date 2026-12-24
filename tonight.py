@@ -107,7 +107,7 @@ def main():
         if not m.get("description"):
             m = {**m, **{k: v for k, v in (request(f"{CINEMETA}/meta/movie/{m['id']}.json").get("meta") or {}).items() if v}}
         t = minutes(m)
-        rows.append(to_row(m, f"{mood} · {t // 60}h {t % 60:02d}m\n{m.get('description') or ''}"))
+        rows.append(to_row(m, f"{mood} · {t // 60}h {t % 60:02d}m.\n{m.get('description') or ''}"))
         print(f"  {mood}: {m['name']} ({year(m)}) {m.get('imdbRating')} {t} min")
     write_row("tonight", rows)
     cache[today.isoformat()] = [m["id"] for _, m in picks]

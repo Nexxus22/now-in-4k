@@ -180,7 +180,7 @@ def describe(item, meta):
     bits = [f"In 4K since {when:%b} {when.day}"] + item["tags"]
     if item["disc"]:
         bits.append("4K Blu-ray out")
-    return " · ".join(bits) + "\n" + (meta.get("description") or "")
+    return " · ".join(bits) + ".\n" + (meta.get("description") or "")
 
 
 def write_row(name, metas):
@@ -247,7 +247,7 @@ def build_imax(cache):
     print("IMAX not matched:", [k for k, m in found if not m])
     if len(ordered) < 15:
         sys.exit("Too few IMAX movies found, so the published list was left alone.")
-    write_row("imax", [to_row(m, "IMAX version: taller picture, smaller black bars\n" + (m.get("description") or "")) for m in ordered])
+    write_row("imax", [to_row(m, "IMAX version: taller picture, smaller black bars.\n" + (m.get("description") or "")) for m in ordered])
     cache["imax"] = [list(k) for k, m in found if m]
     return ordered
 

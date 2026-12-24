@@ -31,7 +31,7 @@ def main():
     rows = []
     for p, m in full:
         why = f"One of the best looking 4K movies · named by {p['sites']} review sites" if p["sites"] > 1 else "Reference quality picture in 4K"
-        rows.append(to_row(m, why + "\n" + (m.get("description") or "")))
+        rows.append(to_row(m, why + ".\n" + (m.get("description") or "")))
     write_row("showcase", rows)
 
 

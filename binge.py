@@ -126,7 +126,7 @@ def main():
         text = f"{whole} is complete · {count} episodes · finished {when:%b} {when.day}"
         keep = ("name", "poster", "background", "logo", "releaseInfo", "runtime", "imdbRating", "genres")
         metas.append({"id": imdb, "type": "series", "posterShape": "poster", **{k: m[k] for k in keep if m.get(k)},
-                      "description": text + "\n" + (m.get("description") or "")})
+                      "description": text + ".\n" + (m.get("description") or "")})
         print(last, imdb, m["name"], m.get("imdbRating"), show["weight"], "|", text)
     (OUT / "catalog/series").mkdir(parents=True, exist_ok=True)
     (OUT / "catalog/series/binge.json").write_text(json.dumps({"metas": metas}, ensure_ascii=False, indent=1), "utf8")
