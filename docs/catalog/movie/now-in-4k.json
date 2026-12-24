@@ -18,24 +18,6 @@
    "description": "In 4K since Dec 23 · Dolby Vision · Atmos.\nShowcases more of Cliff Booth's backstory in his new role as a Hollywood fixer."
   },
   {
-   "id": "tt2321555",
-   "name": "The Cat in the Hat",
-   "poster": "https://images.metahub.space/poster/small/tt2321555/img",
-   "background": "https://images.metahub.space/background/medium/tt2321555/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2321555/img",
-   "releaseInfo": "2026",
-   "runtime": "108 min",
-   "imdbRating": "6.5",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Dec 21 · Dolby Vision.\nMeet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme."
-  },
-  {
    "id": "tt11995650",
    "name": "I Play Rocky",
    "poster": "https://images.metahub.space/poster/small/tt11995650/img",
@@ -85,24 +67,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Dec 10 · Dolby Vision · 4K Blu-ray out.\nArkham Asylum's destruction releases Gotham's most dangerous criminals onto the streets. Batman must recapture them while being pushed to his breaking point, leading to an ultimate showdown with the formidable Bane."
-  },
-  {
-   "id": "tt2056785",
-   "name": "Wildwood",
-   "poster": "https://images.metahub.space/poster/small/tt2056785/img",
-   "background": "https://images.metahub.space/background/medium/tt2056785/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
-   "releaseInfo": "2026",
-   "runtime": "132 min",
-   "imdbRating": "8.7",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Dec 8 · Dolby Vision · Atmos.\nThe adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother."
   },
   {
    "id": "tt35866986",
@@ -343,6 +307,42 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Oct 13 · HDR · Atmos · 4K Blu-ray out.\nA former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl."
+  },
+  {
+   "id": "tt2321555",
+   "name": "The Cat in the Hat",
+   "poster": "https://images.metahub.space/poster/small/tt2321555/img",
+   "background": "https://images.metahub.space/background/medium/tt2321555/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2321555/img",
+   "releaseInfo": "2026",
+   "runtime": "108 min",
+   "imdbRating": "6.5",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 21 · Dolby Vision.\nMeet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme."
+  },
+  {
+   "id": "tt2056785",
+   "name": "Wildwood",
+   "poster": "https://images.metahub.space/poster/small/tt2056785/img",
+   "background": "https://images.metahub.space/background/medium/tt2056785/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
+   "releaseInfo": "2026",
+   "runtime": "132 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 8 · Dolby Vision · Atmos.\nThe adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother."
   }
  ]
 }

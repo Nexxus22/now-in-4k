@@ -90,6 +90,11 @@ def daily_shuffle(items, weight, salt):
     return sorted(items, key=lambda i: rnd.random() ** (1 / max(weight(i), 0.01)), reverse=True)
 
 
+def for_kids(m):
+    genres = set(m.get("genres") or [])
+    return "Family" in genres or ("Animation" in genres and not genres & {"Action", "Crime", "Drama", "Horror", "Sci-Fi", "Thriller", "War"})
+
+
 def request(url, body=None, tries=3):
     headers = {"User-Agent": "Mozilla/5.0 (now-in-4k)", "Accept": "application/json"}
     data = None
@@ -309,6 +314,7 @@ def main():
         if not old or i["first"] < old["first"]:
             unique[i["meta"]["id"]] = i
     items = sorted(unique.values(), key=lambda i: (i["first"], i["meta"].get("popularity") or 0), reverse=True)[:MAX_ITEMS]
+    items.sort(key=lambda i: for_kids(i["meta"]))  # newest first still, with kids movies after the rest
     print(f"{len(found)} new 4K titles checked, {len(items)} made the row")
     if len(items) < MIN_ITEMS:
         sys.exit("Too few movies found, so the published list was left alone.")
