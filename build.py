@@ -1,4 +1,7 @@
-"""Builds the "Now in 4K" Stremio row: popular new movies that have a real 4K release.
+"""Builds two Stremio rows.
+
+Now in 4K: popular new movies that have a real 4K release.
+IMAX: movies whose IMAX version, with the taller picture, is out.
 
 Only titles, dates and formats are read from the release index. No download
 links are stored or published. Standard library only.
@@ -41,6 +44,19 @@ COPY = re.compile(
 SOURCE = re.compile(r"\b(web[ .-]?dl|webrip|brrip|bdrip|web|blu-?ray|remux|uhd)\b", re.I)
 DISC = re.compile(r"\b(blu-?ray|remux|uhd)\b", re.I)
 YEAR = re.compile(r"[ (\[]((?:19|20)\d\d)(?=[ )\]]|$)")
+
+
+# IMAX row
+NOT_IMAX = re.compile(
+    r"\b(ai|60 ?fps|upscaled?|cam|hdcam|ts|hdts|telesync|documentary|collection|trilogy|duology|pack|season|"
+    r"s\d\d(e\d\d)?|rifftrax)\b", re.I)
+IMAX_WORDS = re.compile(r"\b(imax|enhanced|edition|extended|proper|the imax experience|v2|1080p|2160p)\b")
+# Known to have an IMAX picture, so one release is enough proof.
+KNOWN_IMAX = {
+    "sinners", "tron legacy", "black widow", "the marvels", "thor ragnarok", "black panther wakanda forever",
+    "spider man far from home", "how to train your dragon",
+}
+IMAX_ITEMS = 100
 
 
 def request(url, body=None, tries=3):
@@ -148,6 +164,70 @@ def describe(item, meta):
     return " · ".join(bits) + "\n" + (meta.get("description") or "")
 
 
+def write_row(name, metas):
+    (OUT / "catalog/movie").mkdir(parents=True, exist_ok=True)
+    (OUT / f"catalog/movie/{name}.json").write_text(json.dumps({"metas": metas}, ensure_ascii=False, indent=1), "utf8")
+
+
+def to_row(m, description):
+    keep = ("id", "name", "poster", "background", "logo", "releaseInfo", "runtime", "imdbRating", "genres")
+    return {**{k: m[k] for k in keep if m.get(k)}, "type": "movie", "posterShape": "poster", "description": description}
+
+
+def imax_title(name):
+    """Return (title, year) if a release name is a proper IMAX version, else None."""
+    text = re.sub(r"[._]+", " ", name)
+    if not re.search(r"\bimax\b", text, re.I) or NOT_IMAX.search(text) or not re.search(r"\b(2160p|1080p|4k)\b", text, re.I):
+        return None
+    years = [m for m in YEAR.finditer(text) if m.start() > 0]
+    if not years:
+        return None
+    # A year can be part of the name ("Wonder Woman 1984 2020"), so take the last one before the resolution.
+    cut = re.search(r"\b(2160p|1080p|4k)\b", text, re.I).start()
+    years = [m for m in years if m.start() < cut][-1:] or years[:1]
+    title = " ".join(IMAX_WORDS.sub(" ", norm(text[:years[0].start()])).split())
+    return (title, int(years[0].group(1))) if title else None
+
+
+def build_imax(cache):
+    def page(start):
+        return request(INDEX, {
+            "search_type": "100%", "search_field": "title", "query": "IMAX", "order_by": "seeders",
+            "order_direction": "desc", "categories": [3000000], "size": 300, "from": start,
+            "hide_unsafe": True, "hide_xxx": True})["hits"]
+
+    with ThreadPoolExecutor(3) as pool:
+        hits = [h for p in pool.map(page, range(0, 1500, 300)) for h in p]
+    proof = {}
+    for h in hits:
+        key = imax_title(h["title"])
+        if key:
+            group = h["title"].rsplit("-", 1)[-1][:14].lower()
+            proof.setdefault(key, set()).add((group, round((h.get("bytes") or 0) / 1e9)))
+    names = [k for k, v in proof.items() if len(v) >= 2 or k[0] in KNOWN_IMAX]
+    # A movie that was proven once stays, even if its releases drop out of the search later.
+    names += [tuple(k) for k in cache.get("imax", []) if tuple(k) not in names]
+
+    def look(key):
+        try:
+            return key, find_movie(*key)
+        except Exception as e:
+            print("skipped", key, type(e).__name__, file=sys.stderr)
+            return key, None
+
+    with ThreadPoolExecutor(4) as pool:
+        found = list(pool.map(look, names))
+    movies = {m["id"]: m for _, m in found if m and "Documentary" not in (m.get("genres") or [])}
+    ordered = sorted(movies.values(), key=lambda m: m.get("popularity") or 0, reverse=True)[:IMAX_ITEMS]
+    print(f"IMAX: {len(proof)} titles seen, {len(names)} proven, {len(ordered)} made the row")
+    print("IMAX not matched:", [k for k, m in found if not m])
+    if len(ordered) < 20:
+        sys.exit("Too few IMAX movies found, so the published list was left alone.")
+    write_row("imax", [to_row(m, "IMAX version: taller picture, smaller black bars\n" + (m.get("description") or "")) for m in ordered])
+    cache["imax"] = [list(k) for k, m in found if m]
+    return ordered
+
+
 def main():
     today = dt.date.today()
     cutoff = (today - dt.timedelta(days=DAYS)).isoformat()
@@ -200,12 +280,13 @@ def main():
     metas = []
     for i in items:
         m = i["meta"]
-        row = {k: m[k] for k in ("id", "name", "poster", "background", "logo", "releaseInfo", "runtime", "imdbRating", "genres") if m.get(k)}
-        metas.append({**row, "type": "movie", "posterShape": "poster", "description": describe(i, m)})
+        metas.append(to_row(m, describe(i, m)))
         print(i["first"], m["id"], m["name"], round(m.get("popularity") or 0, 2), ", ".join(i["tags"]), "| disc" if i["disc"] else "")
-    (OUT / "catalog/movie").mkdir(parents=True, exist_ok=True)
-    (OUT / "catalog/movie/now-in-4k.json").write_text(json.dumps({"metas": metas}, ensure_ascii=False, indent=1), "utf8")
-    CACHE.write_text(json.dumps({i["key"]: {"first": i["first"]} for i in items}, indent=1), "utf8")
+    write_row("now-in-4k", metas)
+    new_cache = {i["key"]: {"first": i["first"]} for i in items}
+    new_cache["imax"] = cache.get("imax", [])
+    build_imax(new_cache)
+    CACHE.write_text(json.dumps(new_cache, indent=1), "utf8")
 
 
 if __name__ == "__main__":

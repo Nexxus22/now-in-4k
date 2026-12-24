@@ -1,10 +1,27 @@
 {
   "id": "community.now-in-4k",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Now in 4K",
-  "description": "Popular new movies that just got a real 4K version, newest first. Updates by itself every 6 hours.",
-  "resources": ["catalog"],
-  "types": ["movie"],
-  "idPrefixes": ["tt"],
-  "catalogs": [{ "type": "movie", "id": "now-in-4k", "name": "Now in 4K" }]
+  "description": "Two rows: popular new movies that just got a real 4K version, and movies with an IMAX version. Updates by itself every 6 hours.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "now-in-4k",
+      "name": "Now in 4K"
+    },
+    {
+      "type": "movie",
+      "id": "imax",
+      "name": "IMAX"
+    }
+  ]
 }
