@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Movie night</title>
+<meta name="description" content="Ten movies for tonight, one per mood. Pick one and open it in Stremio.">
+<meta name="theme-color" content="#3b0f1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%233b0f1a'/%3E%3Crect x='4' y='9' width='24' height='14' rx='1.5' fill='%23ffedc2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=League+Gothic&display=swap">
+<style>
+:root {
+  --wall: #3b0f1a;
+  --wall-low: #290810;
+  --lamp: #ffedc2;
+  --letter: #1a0d0b;
+  --letter-red: #c8102e;
+  --chalk: #f6ded5;
+  --dust: #cf9f9b;
+  --page: min(100%, 1040px);
+  --edge: clamp(16px, 4vw, 40px);
+}
+* { box-sizing: border-box; margin: 0; }
+html { background: var(--wall-low); color-scheme: dark; }
+body {
+  font: 400 17px/1.5 "Instrument Sans", system-ui, sans-serif;
+  color: var(--chalk);
+  background: linear-gradient(var(--wall) 0 60vh, var(--wall-low));
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+button, a { font: inherit; color: inherit; }
+button { cursor: pointer; border: 0; background: none; padding: 0; }
+:focus-visible { outline: 3px solid var(--lamp); outline-offset: 3px; }
+
+main { overflow: clip; }
+
+/* The screen, and the light it throws on the wall */
+.stage { position: relative; width: var(--page); margin: 0 auto; padding: max(14px, env(safe-area-inset-top)) var(--edge) 0; }
+.glow {
+  position: absolute; inset: -6% -14% 18%; z-index: 0; pointer-events: none;
+  background-size: cover; background-position: center;
+  filter: blur(70px) saturate(1.7); opacity: .72; transition: opacity .5s;
+}
+.screen {
+  position: relative; z-index: 1; aspect-ratio: 16 / 9; overflow: hidden; background: #000;
+  border-radius: 5px; box-shadow: 0 0 0 5px #0a0506, 0 26px 50px -18px rgb(20 0 5 / .8);
+  touch-action: pan-y;
+}
+.screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.screen .still { opacity: 0; transition: opacity .45s; }
+.screen .still.on { opacity: 1; }
+.screen .surf { object-position: 50% 22%; filter: contrast(1.15) brightness(1.1); }
+.screen h1 {
+  position: absolute; left: 5%; right: 5%; bottom: 11%;
+  font: 400 clamp(38px, 8.6vw, 92px)/.92 "League Gothic", Impact, sans-serif;
+  text-shadow: 0 2px 18px rgb(0 0 0 / .75); text-wrap: balance;
+}
+.screen .shade { position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgb(0 0 0 / .72)); }
+
+/* The sign */
+.sign {
+  --line: clamp(46px, 11.5vw, 84px);
+  position: relative; z-index: 2; width: 88%; margin: -10px auto 0; padding: 0 clamp(12px, 3vw, 26px);
+  background:
+    linear-gradient(rgb(26 13 11 / .32), rgb(26 13 11 / .32)) 0 var(--rail-a, calc(var(--line) - 1px)) / 100% 2px no-repeat,
+    linear-gradient(rgb(26 13 11 / .32), rgb(26 13 11 / .32)) 0 var(--rail-b, calc(var(--line) * 2 - 3px)) / 100% 2px no-repeat,
+    radial-gradient(120% 140% at 50% 45%, #fff8e2, var(--lamp) 55%, #efc98a);
+  border-radius: 3px; border: solid #6d1626; border-width: 7px 7px 9px;
+  box-shadow: 0 0 60px -8px rgb(255 226 160 / .5), 0 14px 26px -10px rgb(20 0 5 / .7);
+  color: var(--letter); text-align: center; overflow: hidden;
+  height: calc(var(--line) * 2 + 16px);
+}
+.sign p {
+  font: 400 calc(var(--line) * .93)/var(--line) "League Gothic", Impact, sans-serif;
+  text-transform: uppercase; letter-spacing: .035em; display: flex; flex-wrap: wrap; justify-content: center; align-content: center;
+  column-gap: .28em; height: calc(var(--line) * 2);
+}
+.sign.small p { font-size: calc(var(--line) * .74); }
+/* One line of bigger letters, standing on its own rail */
+.sign.one { --rail-a: calc(var(--line) * .36); --rail-b: calc(var(--line) * 1.6); }
+.sign.one p { font-size: calc(var(--line) * 1.24); line-height: calc(var(--line) * 1.24); }
+.sign .word { display: inline-flex; }
+.sign .word span { display: inline-block; }
+.sign .red { color: var(--letter-red); }
+.sign .cut { flex-basis: 100%; height: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .sign.change .word span { animation: hang .34s cubic-bezier(.2, 1.3, .5, 1) backwards; animation-delay: calc(var(--i) * 16ms); }
+  @keyframes hang { from { transform: translateY(-115%) rotate(var(--r)); } }
+}
+
+/* What it is, and what to do */
+.about { position: relative; z-index: 2; width: var(--page); margin: 0 auto; padding: 22px var(--edge) 0; }
+.facts { display: flex; flex-wrap: wrap; gap: 4px 20px; font-weight: 600; }
+.plot { margin-top: 10px; max-width: 62ch; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.moves { display: grid; grid-template-columns: 56px 1fr 56px; gap: 10px; margin-top: 20px; }
+.moves > * { min-height: 56px; border-radius: 4px; display: grid; place-items: center; text-decoration: none; text-align: center; }
+.play { background: var(--lamp); color: var(--wall); font-weight: 600; font-size: 19px; grid-column: 2; }
+.step, .soft { background: rgb(246 222 213 / .13); }
+.step svg { width: 22px; }
+.soft { font-weight: 600; }
+.more { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+.more .soft { min-height: 52px; border-radius: 4px; }
+@media (hover: hover) {
+  .play:hover { background: #fff8e2; }
+  .step:hover, .soft:hover { background: rgb(246 222 213 / .22); }
+}
+.soft[aria-pressed="true"] { background: var(--chalk); color: var(--wall); }
+
+/* Shelves */
+.shelf { width: var(--page); margin: 44px auto 0; }
+.shelf h2 { font: 400 34px/1 "League Gothic", Impact, sans-serif; letter-spacing: .01em; padding: 0 var(--edge); }
+.shelf p { color: var(--dust); padding: 4px var(--edge) 0; }
+.strip {
+  display: flex; gap: 10px; margin-top: 12px; padding: 5px var(--edge) 12px;
+  overflow-x: auto; scrollbar-width: none; scroll-padding: 0 var(--edge); scroll-snap-type: x proximity;
+}
+.strip::-webkit-scrollbar { display: none; }
+.strip button { flex: 0 0 clamp(96px, 27vw, 140px); aspect-ratio: 2 / 3; border-radius: 3px; overflow: hidden; background: var(--wall); scroll-snap-align: start; position: relative; }
+.strip img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.strip [aria-current="true"] { box-shadow: 0 0 0 3px var(--lamp); }
+.strip .seen img { opacity: .32; filter: grayscale(1); }
+
+footer { width: var(--page); margin: 52px auto 0; padding: 0 var(--edge) max(40px, env(safe-area-inset-bottom)); color: var(--dust); font-size: 15px; }
+footer a { color: var(--chalk); text-underline-offset: 3px; }
+footer p + p { margin-top: 8px; }
+.trouble { padding: 24vh var(--edge); text-align: center; }
+[hidden] { display: none !important; }
+
+@media (min-width: 860px) {
+  .about { display: grid; grid-template-columns: 1fr 340px; gap: 0 44px; padding-top: 30px; }
+  .controls { grid-column: 2; grid-row: 1 / span 2; }
+  .facts, .plot { grid-column: 1; }
+  .facts { grid-row: 1; } .plot { grid-row: 2; -webkit-line-clamp: 6; align-self: start; }
+  .about { grid-template-rows: auto 1fr; }
+  .moves { margin-top: 0; }
+  .stage, .about { width: min(100%, 1040px, max(840px, calc((100vh - 350px) * 16 / 9 + 80px))); }
+  .sign { width: 78%; --line: clamp(50px, 7vh, 72px); }
+}
+@media (prefers-reduced-motion: reduce) { .screen .still, .glow { transition: none; } }
+</style>
+</head>
+<body>
+<main id="show" hidden>
+  <section class="stage" aria-live="polite">
+    <div class="glow" id="glow"></div>
+    <div class="screen" id="screen">
+      <img class="surf" id="surf" alt="" hidden>
+      <img class="still" id="still" alt="">
+      <div class="shade"></div>
+      <h1 id="title"></h1>
+    </div>
+    <div class="sign" id="sign"><p id="why"></p></div>
+  </section>
+  <section class="about">
+    <div class="facts" id="facts"></div>
+    <p class="plot" id="plot"></p>
+    <div class="controls">
+    <div class="moves">
+      <button class="step" id="back" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M15 4 7 12l8 8"/></svg></button>
+      <a class="play" id="play" href="#">Open in Stremio</a>
+      <button class="step" id="next" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m9 4 8 8-8 8"/></svg></button>
+    </div>
+    <div class="more">
+      <button class="soft" id="surprise">Surprise me</button>
+      <button class="soft" id="seen" aria-pressed="false">Seen it</button>
+    </div>
+    </div>
+  </section>
+  <div id="shelves"></div>
+  <footer>
+    <p><a href="stremio://nexxus22.github.io/now-in-4k/manifest.json">Add these rows to Stremio</a></p>
+    <p>Tonight's list changes every morning. "Seen it" is only remembered on this device.</p>
+    <p>TV schedules from <a href="https://www.tvmaze.com">TVmaze</a>. Movie details from Cinemeta. <a href="https://github.com/Nexxus22/now-in-4k">How it works</a></p>
+  </footer>
+</main>
+<p class="trouble" id="trouble" hidden>The lists did not load. Check your connection, then reload the page.</p>
+
+<script>
+const ROWS = [
+  ["movie/tonight", "Tonight", "Ten movies, one per mood"],
+  ["series/binge", "Ready to binge", "The whole season is out, so there is no waiting"],
+  ["all/crime", "Crime and thrillers", "New order every day"],
+  ["movie/now-in-4k", "Now in 4K", "New movies with a real 4K version"],
+  ["movie/showcase", "Shows off your TV", "The best looking 4K movies"],
+  ["movie/imax", "IMAX", "Taller picture, smaller black bars"],
+];
+const $ = id => document.getElementById(id);
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let rows = [], row = 0, at = 0, busy = false;
+
+let seen = new Set();
+try { seen = new Set(JSON.parse(localStorage.getItem("seen") || "[]")); } catch {}
+const keepSeen = () => { try { localStorage.setItem("seen", JSON.stringify([...seen])); } catch {} };
+
+/* Split the note ("Big and loud · 1h 45m · in 4K.") from the plot. */
+function read(m, name) {
+  const [first, ...rest] = (m.description || "").split("\n");
+  const bits = rest.length ? first.replace(/\.$/, "").split(" · ") : [];
+  const plot = rest.length ? rest.join(" ") : first;
+  let why = bits[0] || name, extra = bits.slice(1);
+  if (name === "Crime and thrillers") {
+    const g = m.genres || [], kind = g.includes("Crime") ? "crime" : g.includes("Mystery") ? "mystery" : "thriller";
+    why = m.type === "series" ? `A ${kind} series` : kind === "crime" ? "A crime movie" : `A ${kind}`;
+  }
+  if (name === "Shows off your TV") why = "Shows off your TV";
+  if (name === "IMAX") why = "Fills more of your screen";
+  if (name === "Now in 4K") extra = bits.slice(1);
+  if (name === "Shows off your TV" || name === "IMAX") extra = [];
+  return { why, extra, plot };
+}
+
+function facts(m, extra) {
+  const out = [String(m.releaseInfo || "").replace(/–$/, "")];
+  const len = parseInt(m.runtime, 10);
+  if (len && m.type === "movie") out.push(len >= 60 ? `${Math.floor(len / 60)}h ${String(len % 60).padStart(2, "0")}m` : `${len} min`);
+  if (m.imdbRating) out.push(`${m.imdbRating} on IMDb`);
+  for (const e of extra) if (!/^\d+h \d+m$/.test(e)) out.push(e[0].toUpperCase() + e.slice(1));
+  return out.filter(Boolean);
+}
+
+function hangLetters(text) {
+  const p = $("why"), sign = $("sign"), words = text.split(" ");
+  const put = cut => {
+    p.replaceChildren();
+    let i = 0;
+    words.forEach((w, n) => {
+      if (n === cut) p.append(Object.assign(document.createElement("i"), { className: "cut" }));
+      const word = Object.assign(document.createElement("span"), { className: "word" });
+      for (const c of w) {
+        const s = Object.assign(document.createElement("span"), { textContent: c });
+        s.style.setProperty("--i", i);
+        s.style.setProperty("--r", `${(i * 37) % 17 - 8}deg`);
+        if ((i * 7 + text.length) % 11 === 3) s.className = "red"; // signs always run out of black letters
+        word.append(s);
+        i++;
+      }
+      p.append(word);
+    });
+  };
+  const lines = () => new Set([...p.querySelectorAll(".word")].map(w => w.offsetTop)).size;
+  const tooWide = () => p.scrollWidth > p.clientWidth + 1;
+  sign.className = "sign one";
+  put(-1);
+  if (lines() > 1 || tooWide()) {
+    // Two lines, split where they come out most even.
+    const len = (a, b) => words.slice(a, b).join(" ").length;
+    const cuts = words.map((_, n) => n).slice(1);
+    const cut = cuts.sort((x, y) => Math.abs(len(0, x) - len(x)) - Math.abs(len(0, y) - len(y)))[0];
+    sign.className = "sign";
+    put(cut);
+    if (lines() > 2 || tooWide()) sign.className = "sign small";
+  }
+  p.setAttribute("aria-label", text);
+  void sign.offsetWidth;
+  sign.classList.add("change");
+}
+
+function show(r, i) {
+  row = r; at = (i + rows[r].items.length) % rows[r].items.length;
+  const m = rows[row].items[at], { why, extra, plot } = read(m, rows[row].name);
+  const still = $("still");
+  still.classList.remove("on");
+  still.onload = () => { still.classList.add("on"); $("surf").hidden = true; $("glow").style.backgroundImage = `url("${m.background}")`; };
+  still.src = m.background || m.poster;
+  $("title").textContent = m.name;
+  hangLetters(why);
+  $("facts").replaceChildren(...facts(m, extra).map(f => Object.assign(document.createElement("span"), { textContent: f })));
+  $("plot").textContent = plot;
+  $("play").href = m.type === "series" ? `stremio:///detail/series/${m.id}` : `stremio:///detail/movie/${m.id}/${m.id}`;
+  $("seen").setAttribute("aria-pressed", seen.has(m.id));
+  document.querySelectorAll(".strip [aria-current]").forEach(b => b.removeAttribute("aria-current"));
+  const b = document.querySelector(`[data-at="${row}-${at}"]`);
+  if (b) { b.setAttribute("aria-current", "true"); const s = b.parentElement; s.scrollTo({ left: b.offsetLeft - s.offsetLeft - 60, behavior: calm ? "auto" : "smooth" }); }
+  const after = rows[row].items[(at + 1) % rows[row].items.length];
+  new Image().src = after.background;
+}
+
+async function surprise() {
+  if (busy) return;
+  busy = true;
+  const pool = rows.flatMap((r, ri) => r.items.map((m, i) => [ri, i, m])).filter(([, , m]) => !seen.has(m.id));
+  const pick = pool[Math.floor(Math.random() * pool.length)] || [0, 0];
+  scrollTo({ top: 0, behavior: calm ? "auto" : "smooth" });
+  if (!calm && pool.length > 8) {
+    const surf = $("surf");
+    $("still").classList.remove("on");
+    $("title").textContent = "";
+    surf.hidden = false;
+    for (let k = 0; k < 9; k++) {
+      surf.src = pool[Math.floor(Math.random() * pool.length)][2].poster;
+      await new Promise(r => setTimeout(r, 70 + k * k * 3));
+    }
+  }
+  show(pick[0], pick[1]);
+  busy = false;
+}
+
+function shelves() {
+  $("shelves").replaceChildren(...rows.map((r, ri) => {
+    const s = document.createElement("section");
+    s.className = "shelf";
+    const h = Object.assign(document.createElement("h2"), { textContent: r.name });
+    const p = Object.assign(document.createElement("p"), { textContent: r.about });
+    const strip = document.createElement("div");
+    strip.className = "strip";
+    r.items.forEach((m, i) => {
+      const b = document.createElement("button");
+      b.dataset.at = `${ri}-${i}`;
+      b.dataset.id = m.id;
+      b.classList.toggle("seen", seen.has(m.id));
+      b.setAttribute("aria-label", m.name);
+      const img = Object.assign(new Image(), { loading: "lazy", alt: "", src: m.poster });
+      img.onerror = () => { b.textContent = m.name; };
+      b.append(img);
+      b.onclick = () => { show(ri, i); scrollTo({ top: 0, behavior: calm ? "auto" : "smooth" }); };
+      strip.append(b);
+    });
+    s.append(h, p, strip);
+    return s;
+  }));
+}
+
+$("next").onclick = () => show(row, at + 1);
+$("back").onclick = () => show(row, at - 1);
+$("surprise").onclick = surprise;
+$("seen").onclick = () => {
+  const id = rows[row].items[at].id, on = !seen.has(id);
+  on ? seen.add(id) : seen.delete(id);
+  keepSeen();
+  $("seen").setAttribute("aria-pressed", on);
+  document.querySelectorAll(`.strip [data-id="${id}"]`).forEach(b => b.classList.toggle("seen", on));
+};
+addEventListener("keydown", e => {
+  if (e.target.closest?.("button, a") && (e.key === "Enter" || e.key === " ")) return;
+  if (e.key === "ArrowRight") show(row, at + 1);
+  if (e.key === "ArrowLeft") show(row, at - 1);
+});
+let fit;
+addEventListener("resize", () => { clearTimeout(fit); fit = setTimeout(() => { hangLetters($("why").getAttribute("aria-label")); $("sign").classList.remove("change"); }, 150); });
+let from = null;
+$("screen").addEventListener("pointerdown", e => { from = e.clientX; });
+addEventListener("pointerup", e => {
+  if (from === null) return;
+  const d = e.clientX - from;
+  from = null;
+  if (Math.abs(d) > 45) show(row, at + (d < 0 ? 1 : -1));
+});
+
+(async () => {
+  const got = await Promise.allSettled(ROWS.map(([f]) => fetch(`catalog/${f}.json`).then(r => r.ok ? r.json() : Promise.reject())));
+  rows = got.flatMap((g, i) => g.status === "fulfilled" && g.value.metas.length ? [{ name: ROWS[i][1], about: ROWS[i][2], items: g.value.metas.filter(m => m.background) }] : []);
+  if (!rows.length) { $("trouble").hidden = false; return; }
+  $("show").hidden = false;
+  shelves();
+  await Promise.race([document.fonts.load('40px "League Gothic"'), new Promise(r => setTimeout(r, 1500))]).catch(() => {});
+  show(0, 0);
+})();
+</script>
+</body>
+</html>

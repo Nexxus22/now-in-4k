@@ -9,6 +9,8 @@ Six Stremio rows that keep themselves fresh:
 - **Crime & Thrillers:** well rated crime shows and movies taking turns, in a new order every day.
 - **IMAX:** movies whose IMAX version, with the taller picture, is out.
 
+**[Movie night](https://nexxus22.github.io/now-in-4k/)** shows the same rows as a web page for your phone or tablet. Pick something, or let it surprise you, and open it in Stremio.
+
 How it works:
 
 - It updates by itself every 6 hours. No server, keys or accounts are used.
