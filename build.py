@@ -56,13 +56,17 @@ KNOWN_IMAX = {
     "sinners", "tron legacy", "black widow", "the marvels", "thor ragnarok", "black panther wakanda forever",
     "spider man far from home", "how to train your dragon",
 }
-# Marvel and DC would fill half the row, so they are left out. The Dark Knight movies are the exception.
-COMICS = re.compile(
+# Marvel would fill half the row, and it has rows of its own.
+MARVEL = re.compile(
     r"\b(avengers|spider man|iron man|captain america|thor|black panther|black widow|doctor strange|ant man|eternals|"
     r"guardians of the galaxy|shang chi|the marvels|captain marvel|deadpool|wolverine|x men|fantastic four|"
-    r"thunderbolts|venom|hulk|morbius|kraven|logan|batman|superman|wonder woman|aquaman|justice league|"
-    r"joker|the flash|shazam|black adam|suicide squad|birds of prey|supergirl|clayface|green lantern|blue beetle|"
-    r"man of steel|watchmen)\b")
+    r"thunderbolts|venom|hulk|morbius|kraven|logan)\b")
+# The famously bad DC movies. The good ones, like The Dark Knight, are welcome.
+BAD_DC = {
+    "man of steel", "batman v superman dawn of justice", "justice league", "zack snyders justice league",
+    "suicide squad", "aquaman", "aquaman and the lost kingdom", "wonder woman 1984", "black adam", "the flash",
+    "shazam fury of the gods", "green lantern", "joker folie a deux", "catwoman",
+}
 MIN_RATING = 6.0  # movies too new to have a rating are kept
 IMAX_ITEMS = 100
 
@@ -234,7 +238,7 @@ def build_imax(cache):
         found = list(pool.map(look, names))
     movies = {
         m["id"]: m for _, m in found
-        if m and "Documentary" not in (m.get("genres") or []) and not COMICS.search(norm(m["name"]))
+        if m and "Documentary" not in (m.get("genres") or []) and not MARVEL.search(norm(m["name"])) and norm(m["name"]) not in BAD_DC
         and (not rating(m) or rating(m) >= MIN_RATING)
     }
     # Best rated first.
