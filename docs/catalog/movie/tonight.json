@@ -1,50 +1,118 @@
 {
  "metas": [
   {
-   "id": "tt1318514",
-   "name": "Rise of the Planet of the Apes",
-   "poster": "https://images.metahub.space/poster/small/tt1318514/img",
-   "background": "https://images.metahub.space/background/medium/tt1318514/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1318514/img",
-   "releaseInfo": "2011",
-   "runtime": "105 min",
-   "imdbRating": "7.6",
+   "id": "tt5040012",
+   "name": "Nosferatu",
+   "poster": "https://images.metahub.space/poster/small/tt5040012/img",
+   "background": "https://images.metahub.space/background/medium/tt5040012/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5040012/img",
+   "releaseInfo": "2024",
+   "runtime": "133 min",
+   "imdbRating": "7.1",
    "genres": [
-    "Action",
-    "Drama",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Big and loud · 1h 45m · in 4K.\nA substance designed to help the brain repair itself gives advanced intelligence to a chimpanzee who leads an ape uprising."
-  },
-  {
-   "id": "tt6644200",
-   "name": "A Quiet Place",
-   "poster": "https://images.metahub.space/poster/small/tt6644200/img",
-   "background": "https://images.metahub.space/background/medium/tt6644200/img",
-   "logo": "https://images.metahub.space/logo/medium/tt6644200/img",
-   "releaseInfo": "2018",
-   "runtime": "91 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Drama",
+    "Fantasy",
     "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Bends your brain · 2h 13m · in 4K.\nA gothic tale of obsession between a haunted young woman and the terrifying vampire infatuated with her, causing untold horror in its wake."
+  },
+  {
+   "id": "tt0071562",
+   "name": "The Godfather Part II",
+   "poster": "https://images.metahub.space/poster/small/tt0071562/img",
+   "background": "https://images.metahub.space/background/medium/tt0071562/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0071562/img",
+   "releaseInfo": "1974",
+   "runtime": "202 min",
+   "imdbRating": "9.0",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Older classic · 3h 22m · in 4K.\nThe early life and career of Vito Corleone in 1920s New York City is portrayed, while his son, Michael, expands and tightens his grip on the family crime syndicate."
+  },
+  {
+   "id": "tt0097576",
+   "name": "Indiana Jones and the Last Crusade",
+   "poster": "https://images.metahub.space/poster/small/tt0097576/img",
+   "background": "https://images.metahub.space/background/medium/tt0097576/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0097576/img",
+   "releaseInfo": "1989",
+   "runtime": "127 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Oscar winner · 2h 07m · in 4K.\nIn 1938, after his father goes missing while pursuing the Holy Grail, Indiana Jones finds himself up against the Nazis again to stop them from obtaining its powers."
+  },
+  {
+   "id": "tt0099685",
+   "name": "GoodFellas",
+   "poster": "https://images.metahub.space/poster/small/tt0099685/img",
+   "background": "https://images.metahub.space/background/medium/tt0099685/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099685/img",
+   "releaseInfo": "1990",
+   "runtime": "145 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "True story · 2h 25m · in 4K.\nThe story of Henry Hill and his life in the mafia, covering his relationship with his wife Karen and his mob partners Jimmy Conway and Tommy DeVito."
+  },
+  {
+   "id": "tt0096874",
+   "name": "Back to the Future Part II",
+   "poster": "https://images.metahub.space/poster/small/tt0096874/img",
+   "background": "https://images.metahub.space/background/medium/tt0096874/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096874/img",
+   "releaseInfo": "1989",
+   "runtime": "108 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Adventure",
+    "Comedy",
     "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Bends your brain · 1h 31m · in 4K.\nA family struggles for survival in a world invaded by blind alien creatures with ultra-sensitive hearing."
+   "description": "Something funny · 1h 48m.\nAfter visiting 2015, Marty McFly must repeat his visit to 1955 to prevent disastrous changes to 1985, without interfering with his first trip."
   },
   {
-   "id": "tt5198068",
-   "name": "Wolfwalkers",
-   "poster": "https://images.metahub.space/poster/small/tt5198068/img",
-   "background": "https://images.metahub.space/background/medium/tt5198068/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5198068/img",
-   "releaseInfo": "2020",
-   "runtime": "102 min",
-   "imdbRating": "8.0",
+   "id": "tt0092005",
+   "name": "Stand by Me",
+   "poster": "https://images.metahub.space/poster/small/tt0092005/img",
+   "background": "https://images.metahub.space/background/medium/tt0092005/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0092005/img",
+   "releaseInfo": "1986",
+   "runtime": "89 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Short one, under 100 minutes · 1h 29m · in 4K.\nA writer recounts a childhood journey with his friends to view the body of a boy who went missing in the woods."
+  },
+  {
+   "id": "tt0892769",
+   "name": "How to Train Your Dragon",
+   "poster": "https://images.metahub.space/poster/small/tt0892769/img",
+   "background": "https://images.metahub.space/background/medium/tt0892769/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0892769/img",
+   "releaseInfo": "2010",
+   "runtime": "98 min",
+   "imdbRating": "8.1",
    "genres": [
     "Animation",
     "Action",
@@ -52,130 +120,61 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Animated · 1h 42m · in 4K.\nA young apprentice hunter and her father journey to Ireland to help wipe out the last wolf pack. But everything changes when she befriends a free-spirited girl from a mysterious tribe rumored to transform into wolves by night."
+   "description": "Animated · 1h 38m · in 4K.\nA hapless young Viking who aspires to hunt dragons becomes the unlikely friend of a young dragon himself, and learns there may be more to the creatures than he assumed."
   },
   {
-   "id": "tt0425112",
-   "name": "Hot Fuzz",
-   "poster": "https://images.metahub.space/poster/small/tt0425112/img",
-   "background": "https://images.metahub.space/background/medium/tt0425112/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0425112/img",
-   "releaseInfo": "2007",
+   "id": "tt1392190",
+   "name": "Mad Max: Fury Road",
+   "poster": "https://images.metahub.space/poster/small/tt1392190/img",
+   "background": "https://images.metahub.space/background/medium/tt1392190/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1392190/img",
+   "releaseInfo": "2015",
    "runtime": "121 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Something funny · 2h 01m · in 4K.\nAn overachieving London police sergeant is transferred to a village where the easygoing officers object to his fervor for regulations, all while a string of grisly murders strikes the town."
-  },
-  {
-   "id": "tt0067185",
-   "name": "Harold and Maude",
-   "poster": "https://images.metahub.space/poster/small/tt0067185/img",
-   "background": "https://images.metahub.space/background/medium/tt0067185/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0067185/img",
-   "releaseInfo": "1971",
-   "runtime": "92 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Short one, under 100 minutes · 1h 32m · in 4K.\nYoung, rich, and obsessed with death, Harold finds himself changed forever when he meets lively septuagenarian Maude at a funeral."
-  },
-  {
-   "id": "tt0093058",
-   "name": "Full Metal Jacket",
-   "poster": "https://images.metahub.space/poster/small/tt0093058/img",
-   "background": "https://images.metahub.space/background/medium/tt0093058/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0093058/img",
-   "releaseInfo": "1987",
-   "runtime": "117 min",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Older classic · 1h 57m · in 4K.\nA pragmatic U.S. Marine observes the dehumanizing effects the Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue."
-  },
-  {
-   "id": "tt3783958",
-   "name": "La La Land",
-   "poster": "https://images.metahub.space/poster/small/tt3783958/img",
-   "background": "https://images.metahub.space/background/medium/tt3783958/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3783958/img",
-   "releaseInfo": "2016",
-   "runtime": "129 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Music"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Oscar winner · 2h 09m · in 4K.\nWhen Sebastian, a pianist, and Mia, an actress, follow their passion and achieve success in their respective fields, they find themselves torn between their love for each other and their careers."
-  },
-  {
-   "id": "tt1979320",
-   "name": "Rush",
-   "poster": "https://images.metahub.space/poster/small/tt1979320/img",
-   "background": "https://images.metahub.space/background/medium/tt1979320/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1979320/img",
-   "releaseInfo": "2013",
-   "runtime": "123 min",
    "imdbRating": "8.1",
-   "genres": [
-    "Biography",
-    "Drama",
-    "Sport"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "True story · 2h 03m · in 4K.\nJames Hunt and Niki Lauda, two extremely skilled Formula One racers, have an intense rivalry with each other. However, it is their enmity that pushes them to their limits."
-  },
-  {
-   "id": "tt0089175",
-   "name": "Fright Night",
-   "poster": "https://images.metahub.space/poster/small/tt0089175/img",
-   "background": "https://images.metahub.space/background/medium/tt0089175/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0089175/img",
-   "releaseInfo": "1985",
-   "runtime": "107 min",
-   "imdbRating": "7.1",
-   "genres": [
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Lights off · 1h 47m · in 4K.\nCharlie Brewster, a teenager believing that the newcomer in his neighborhood is a vampire. He turns to an actor in a television hosted horror movie show for help to deal with the undead."
-  },
-  {
-   "id": "tt4912910",
-   "name": "Mission: Impossible - Fallout",
-   "poster": "https://images.metahub.space/poster/small/tt4912910/img",
-   "background": "https://images.metahub.space/background/medium/tt4912910/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4912910/img",
-   "releaseInfo": "2018",
-   "runtime": "147 min",
-   "imdbRating": "7.7",
    "genres": [
     "Action",
     "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Big and loud · 2h 01m · in 4K.\nIn a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler in search for her homeland with the aid of a group of female prisoners, a psychotic worshipper and a drifter named Max."
+  },
+  {
+   "id": "tt0066999",
+   "name": "Dirty Harry",
+   "poster": "https://images.metahub.space/poster/small/tt0066999/img",
+   "background": "https://images.metahub.space/background/medium/tt0066999/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0066999/img",
+   "releaseInfo": "1971",
+   "runtime": "102 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Crime",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "On the edge of your seat · 2h 27m · in 4K.\nA group of terrorists plans to detonate three plutonium cores for a simultaneous nuclear attack on different cities. Ethan Hunt, along with his IMF team, sets out to stop the carnage."
+   "description": "On the edge of your seat · 1h 42m · in 4K.\nWhen a killer calling himself \"Scorpio\" menaces San Francisco, tough-as-nails Police Inspector \"Dirty\" Harry Callahan is assigned to track down the crazed psychopath."
+  },
+  {
+   "id": "tt0134847",
+   "name": "Pitch Black",
+   "poster": "https://images.metahub.space/poster/small/tt0134847/img",
+   "background": "https://images.metahub.space/background/medium/tt0134847/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0134847/img",
+   "releaseInfo": "2000",
+   "runtime": "108 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Lights off · 1h 48m · in 4K.\nA transport ship crashes and leaves its crew stranded on a desert planet inhabited by bloodthirsty creatures that come out during an eclipse."
   }
  ]
 }
