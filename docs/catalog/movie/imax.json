@@ -1,6 +1,23 @@
 {
  "metas": [
   {
+   "id": "tt0468569",
+   "name": "The Dark Knight",
+   "poster": "https://images.metahub.space/poster/small/tt0468569/img",
+   "background": "https://images.metahub.space/background/medium/tt0468569/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0468569/img",
+   "releaseInfo": "2008",
+   "runtime": "152 min",
+   "imdbRating": "9.1",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "IMAX version: taller picture, smaller black bars\nWhen a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness."
+  },
+  {
    "id": "tt0816692",
    "name": "Interstellar",
    "poster": "https://images.metahub.space/poster/small/tt0816692/img",
@@ -34,6 +51,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "IMAX version: taller picture, smaller black bars\nAfter the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way."
+  },
+  {
+   "id": "tt1345836",
+   "name": "The Dark Knight Rises",
+   "poster": "https://images.metahub.space/poster/small/tt1345836/img",
+   "background": "https://images.metahub.space/background/medium/tt1345836/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1345836/img",
+   "releaseInfo": "2012",
+   "runtime": "165 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "IMAX version: taller picture, smaller black bars\nBane, an imposing terrorist, attacks Gotham City and disrupts its eight-year-long period of peace. This forces Bruce Wayne to come out of hiding and don the cape and cowl of Batman again."
   },
   {
    "id": "tt15398776",

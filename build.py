@@ -56,11 +56,11 @@ KNOWN_IMAX = {
     "sinners", "tron legacy", "black widow", "the marvels", "thor ragnarok", "black panther wakanda forever",
     "spider man far from home", "how to train your dragon",
 }
-# Marvel and DC would fill half the row, so they are left out.
+# Marvel and DC would fill half the row, so they are left out. The Dark Knight movies are the exception.
 COMICS = re.compile(
     r"\b(avengers|spider man|iron man|captain america|thor|black panther|black widow|doctor strange|ant man|eternals|"
     r"guardians of the galaxy|shang chi|the marvels|captain marvel|deadpool|wolverine|x men|fantastic four|"
-    r"thunderbolts|venom|hulk|morbius|kraven|logan|batman|superman|dark knight|wonder woman|aquaman|justice league|"
+    r"thunderbolts|venom|hulk|morbius|kraven|logan|batman|superman|wonder woman|aquaman|justice league|"
     r"joker|the flash|shazam|black adam|suicide squad|birds of prey|supergirl|clayface|green lantern|blue beetle|"
     r"man of steel|watchmen)\b")
 MIN_RATING = 6.0  # movies too new to have a rating are kept

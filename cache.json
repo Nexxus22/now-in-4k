@@ -17,9 +17,6 @@
  "how to rob a bank|2026": {
   "first": "2026-12-08"
  },
- "clayface|2026": {
-  "first": "2026-12-05"
- },
  "the man with the bag|2026": {
   "first": "2026-12-02"
  },
@@ -34,9 +31,6 @@
  },
  "fjord|2026": {
   "first": "2026-11-26"
- },
- "you can see everything|2026": {
-  "first": "2026-11-24"
  },
  "hope|2026": {
   "first": "2026-11-12"
@@ -84,6 +78,10 @@
    2026
   ],
   [
+   "project hail mary",
+   2026
+  ],
+  [
    "sinners",
    2025
   ],
@@ -110,10 +108,6 @@
   [
    "how to train your dragon",
    2025
-  ],
-  [
-   "project hail mary",
-   2026
   ],
   [
    "the dark knight",
@@ -176,12 +170,12 @@
    2017
   ],
   [
-   "the dark knight rises",
-   2012
-  ],
-  [
    "transformers age of extinction",
    2014
+  ],
+  [
+   "the dark knight rises",
+   2012
   ],
   [
    "avengers infinity war",
