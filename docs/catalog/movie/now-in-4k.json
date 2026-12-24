@@ -52,6 +52,22 @@
    "description": "In 4K since Dec 15 · Dolby Vision.\nTwo brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible."
   },
   {
+   "id": "tt37593192",
+   "name": "Bad Day",
+   "poster": "https://images.metahub.space/poster/small/tt37593192/img",
+   "background": "https://images.metahub.space/background/medium/tt37593192/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
+   "releaseInfo": "2026",
+   "runtime": "103 min",
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 11 · Dolby Vision · Atmos.\nA single mother struggles to fulfill a small promise to her daughter during the most devastating day she's ever faced."
+  },
+  {
    "id": "tt38807532",
    "name": "Batman Knightfall Part 2: Knightquest",
    "poster": "https://images.metahub.space/poster/small/tt38807532/img",
