@@ -52,10 +52,6 @@ jobs:
         id: binge
         run: python binge.py
         continue-on-error: true
-      - name: Movie Marathons
-        id: marathon
-        run: python marathon.py
-        continue-on-error: true
       - name: Save it
         run: |
           git config user.name "github-actions[bot]"

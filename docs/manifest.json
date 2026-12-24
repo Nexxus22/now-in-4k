@@ -1,19 +1,10 @@
 {
   "id": "community.now-in-4k",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "name": "Now in 4K",
-  "description": "Seven rows that keep themselves fresh: new movies in real 4K, ten picks for tonight, shows with a finished season, movies that show off your TV, crime and thrillers, movies with an IMAX version, and movie series that play one after another.",
+  "description": "Six rows that keep themselves fresh: new movies in real 4K, ten picks for tonight, shows with a finished season, movies that show off your TV, crime and thrillers, and movies with an IMAX version.",
   "resources": [
-    "catalog",
-    {
-      "name": "meta",
-      "types": [
-        "movie"
-      ],
-      "idPrefixes": [
-        "n4k-"
-      ]
-    }
+    "catalog"
   ],
   "types": [
     "movie",
@@ -21,8 +12,7 @@
     "all"
   ],
   "idPrefixes": [
-    "tt",
-    "n4k-"
+    "tt"
   ],
   "catalogs": [
     {
@@ -54,11 +44,6 @@
       "type": "all",
       "id": "crime",
       "name": "Crime & Thrillers"
-    },
-    {
-      "type": "movie",
-      "id": "marathon",
-      "name": "Movie Marathons"
     }
   ]
 }

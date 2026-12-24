@@ -1,6 +1,6 @@
 # Now in 4K
 
-Seven Stremio rows that keep themselves fresh:
+Six Stremio rows that keep themselves fresh:
 
 - **Now in 4K:** popular new movies that just got a real 4K version, newest first.
 - **Tonight's Picks:** ten well-liked movies, one per mood, swapped every morning. Movies with a real 4K version go first.
@@ -8,7 +8,6 @@ Seven Stremio rows that keep themselves fresh:
 - **Shows Off Your TV:** the movies named most often on "best looking 4K disc" lists.
 - **Crime & Thrillers:** well rated crime shows and movies taking turns, in a new order every day.
 - **IMAX:** movies whose IMAX version, with the taller picture, is out.
-- **Movie Marathons:** whole movie series on one page. When one movie ends, Stremio starts the next one.
 
 **[Movie night](https://nexxus22.github.io/now-in-4k/)** shows the same rows as a web page for your phone or tablet. Pick something, or let it surprise you, and open it in Stremio.
 
@@ -17,7 +16,6 @@ How it works:
 - It updates by itself every 6 hours. No server, keys or accounts are used.
 - It only publishes names, posters, dates and short notes. It has no streams and no download links.
 - A movie leaves Now in 4K 75 days after its 4K version came out.
-- A brand-new sequel joins its marathon 100 days after release, or once it has a real 4K version.
 - A show leaves Ready to Binge 100 days after its season ended.
 
 | File | Makes |
@@ -27,7 +25,6 @@ How it works:
 | `binge.py` | Ready to Binge |
 | `crime.py` | Crime & Thrillers |
 | `showcase.py` | Shows Off Your TV, from the counts in `showcase.json` |
-| `marathon.py` | Movie Marathons, from the series in `marathons.json` |
 
 The settings are at the top of each file.
 
