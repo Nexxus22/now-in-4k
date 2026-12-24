@@ -29,6 +29,9 @@
  "fjord|2026": {
   "first": "2026-11-26"
  },
+ "you can see everything|2026": {
+  "first": "2026-11-24"
+ },
  "other mommy|2026": {
   "first": "2026-11-10"
  },
@@ -37,9 +40,6 @@
  },
  "heart of the beast|2026": {
   "first": "2026-11-05"
- },
- "avatar aang the last airbender|2026": {
-  "first": "2026-11-04"
  },
  "resident evil|2026": {
   "first": "2026-11-02"
@@ -69,6 +69,10 @@
    2023
   ],
   [
+   "project hail mary",
+   2026
+  ],
+  [
    "the odyssey",
    2026
   ],
@@ -91,10 +95,6 @@
   [
    "how to train your dragon",
    2025
-  ],
-  [
-   "project hail mary",
-   2026
   ],
   [
    "the dark knight",
