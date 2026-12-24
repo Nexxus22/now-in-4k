@@ -1,0 +1,1072 @@
+{
+ "metas": [
+  {
+   "id": "tt12197698",
+   "type": "series",
+   "name": "Leverage: Redemption",
+   "poster": "https://images.metahub.space/poster/small/tt12197698/img",
+   "background": "https://images.metahub.space/background/medium/tt12197698/img",
+   "logo": "https://images.metahub.space/logo/medium/tt12197698/img",
+   "releaseInfo": "2021–2025",
+   "runtime": "46 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "The Hitter, the Hacker, the Grifter and the Thief are back, this time with help from a new tech genius and corporate fixer, to take on a new kind of villain. When someone needs help, they provide...Leverage.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1375666",
+   "type": "movie",
+   "name": "Inception",
+   "poster": "https://images.metahub.space/poster/small/tt1375666/img",
+   "background": "https://images.metahub.space/background/medium/tt1375666/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1375666/img",
+   "releaseInfo": "2010",
+   "runtime": "148 min",
+   "imdbRating": "8.8",
+   "genres": [
+    "Adventure",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO, but his tragic past may doom the project and his team to disaster.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1124373",
+   "type": "series",
+   "name": "Sons of Anarchy",
+   "poster": "https://images.metahub.space/poster/small/tt1124373/img",
+   "background": "https://images.metahub.space/background/medium/tt1124373/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1124373/img",
+   "releaseInfo": "2008–2014",
+   "runtime": "52 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "A biker struggles to balance being a father and being involved in an outlaw motorcycle club.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0289879",
+   "type": "movie",
+   "name": "The Butterfly Effect",
+   "poster": "https://images.metahub.space/poster/small/tt0289879/img",
+   "background": "https://images.metahub.space/background/medium/tt0289879/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0289879/img",
+   "releaseInfo": "2004",
+   "runtime": "113 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "description": "A boy suffers blackouts during traumatic events, but in college he finds a way to travel back in time to those moments and alter the course of his life.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2802850",
+   "type": "series",
+   "name": "Fargo",
+   "poster": "https://images.metahub.space/poster/small/tt2802850/img",
+   "background": "https://images.metahub.space/background/medium/tt2802850/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2802850/img",
+   "releaseInfo": "2014–2024",
+   "runtime": "52 min",
+   "imdbRating": "8.8",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Various chronicles of deception, intrigue, and murder in and around frozen Minnesota. All of these tales mysteriously lead back one way or another to Fargo, North Dakota.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0112864",
+   "type": "movie",
+   "name": "Die Hard with a Vengeance",
+   "poster": "https://images.metahub.space/poster/small/tt0112864/img",
+   "background": "https://images.metahub.space/background/medium/tt0112864/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0112864/img",
+   "releaseInfo": "1995",
+   "runtime": "128 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "description": "John McClane is forced out of suspension to play a game of \"Simon Says\" by a terrorist who has planted bombs all around New York City and will detonate them if McClane doesn't do what he says.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt7587890",
+   "type": "series",
+   "name": "The Rookie",
+   "poster": "https://images.metahub.space/poster/small/tt7587890/img",
+   "background": "https://images.metahub.space/background/medium/tt7587890/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7587890/img",
+   "releaseInfo": "2018–",
+   "runtime": "44 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife ...",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0137523",
+   "type": "movie",
+   "name": "Fight Club",
+   "poster": "https://images.metahub.space/poster/small/tt0137523/img",
+   "background": "https://images.metahub.space/background/medium/tt0137523/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0137523/img",
+   "releaseInfo": "1999",
+   "runtime": "139 min",
+   "imdbRating": "8.8",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1693592",
+   "type": "series",
+   "name": "Vera",
+   "poster": "https://images.metahub.space/poster/small/tt1693592/img",
+   "background": "https://images.metahub.space/background/medium/tt1693592/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1693592/img",
+   "releaseInfo": "2011–2025",
+   "runtime": "90 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "With her caustic wit and singular charm, DCI Vera Stanhope leads her team as they face a series of captivating murder mysteries set against the breathtaking Northumberland landscape.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt3460252",
+   "type": "movie",
+   "name": "The Hateful Eight",
+   "poster": "https://images.metahub.space/poster/small/tt3460252/img",
+   "background": "https://images.metahub.space/background/medium/tt3460252/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3460252/img",
+   "releaseInfo": "2015",
+   "runtime": "188 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "In the dead of a Wyoming winter with a blizzard on the way, a bounty hunter and his prisoner find shelter in a remote stagecoach way station inhabited by a collection of nefarious characters.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0452046",
+   "type": "series",
+   "name": "Criminal Minds",
+   "poster": "https://images.metahub.space/poster/small/tt0452046/img",
+   "background": "https://images.metahub.space/background/medium/tt0452046/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0452046/img",
+   "releaseInfo": "2005–",
+   "runtime": "46 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "The FBI's Behavioral Analysis Unit in Quantico helps police solve violent serial crimes using profiling. Team members analyze evidence and psychology to catch unknown subjects, but their demanding work affects personal lives.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0372784",
+   "type": "movie",
+   "name": "Batman Begins",
+   "poster": "https://images.metahub.space/poster/small/tt0372784/img",
+   "background": "https://images.metahub.space/background/medium/tt0372784/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0372784/img",
+   "releaseInfo": "2005",
+   "runtime": "140 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime"
+   ],
+   "description": "After witnessing his parents' death, billionaire Bruce Wayne learns the art of fighting to confront injustice. When he returns to Gotham as Batman, he must stop a secret society that intends to destroy the city.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt9288030",
+   "type": "series",
+   "name": "Reacher",
+   "poster": "https://images.metahub.space/poster/small/tt9288030/img",
+   "background": "https://images.metahub.space/background/medium/tt9288030/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9288030/img",
+   "releaseInfo": "2022–",
+   "runtime": "49 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Itinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0468569",
+   "type": "movie",
+   "name": "The Dark Knight",
+   "poster": "https://images.metahub.space/poster/small/tt0468569/img",
+   "background": "https://images.metahub.space/background/medium/tt0468569/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0468569/img",
+   "releaseInfo": "2008",
+   "runtime": "152 min",
+   "imdbRating": "9.1",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "description": "When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2149175",
+   "type": "series",
+   "name": "The Americans",
+   "poster": "https://images.metahub.space/poster/small/tt2149175/img",
+   "background": "https://images.metahub.space/background/medium/tt2149175/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2149175/img",
+   "releaseInfo": "2013–2018",
+   "runtime": "47 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "At the height of the Cold War, married KGB spies pose as Americans in Washington, D.C.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0104257",
+   "type": "movie",
+   "name": "A Few Good Men",
+   "poster": "https://images.metahub.space/poster/small/tt0104257/img",
+   "background": "https://images.metahub.space/background/medium/tt0104257/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0104257/img",
+   "releaseInfo": "1992",
+   "runtime": "138 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "A military lawyer intends to prove that two US Marines charged with murdering a fellow Marine were only following their base commander's orders.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0455275",
+   "type": "series",
+   "name": "Prison Break",
+   "poster": "https://images.metahub.space/poster/small/tt0455275/img",
+   "background": "https://images.metahub.space/background/medium/tt0455275/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0455275/img",
+   "releaseInfo": "2005–2017",
+   "runtime": "45 min",
+   "imdbRating": "8.3",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "A structural engineer installs himself in a prison his company helped design, to save his falsely accused brother from a death sentence by breaking both of them out from the inside.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0117381",
+   "type": "movie",
+   "name": "Primal Fear",
+   "poster": "https://images.metahub.space/poster/small/tt0117381/img",
+   "background": "https://images.metahub.space/background/medium/tt0117381/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0117381/img",
+   "releaseInfo": "1996",
+   "runtime": "130 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "A high-profile murder intrigues a publicity hungry lawyer.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0773262",
+   "type": "series",
+   "name": "Dexter",
+   "poster": "https://images.metahub.space/poster/small/tt0773262/img",
+   "background": "https://images.metahub.space/background/medium/tt0773262/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0773262/img",
+   "releaseInfo": "2006–2013",
+   "runtime": "53 min",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "He's smart. He's lovable. He's Dexter Morgan, America's favorite serial killer, who spends his days solving crimes and his nights committing them.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0381061",
+   "type": "movie",
+   "name": "Casino Royale",
+   "poster": "https://images.metahub.space/poster/small/tt0381061/img",
+   "background": "https://images.metahub.space/background/medium/tt0381061/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0381061/img",
+   "releaseInfo": "2006",
+   "runtime": "144 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "description": "After earning a licence to kill, secret agent James Bond sets out on his first mission as 007. Bond must defeat a private banker funding terrorists in a high-stakes game of poker at Casino Royale, in Montenegro.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt3205802",
+   "type": "series",
+   "name": "How to Get Away with Murder",
+   "poster": "https://images.metahub.space/poster/small/tt3205802/img",
+   "background": "https://images.metahub.space/background/medium/tt3205802/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3205802/img",
+   "releaseInfo": "2014–2020",
+   "runtime": "44 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "A group of ambitious law students and their brilliant criminal defense professor become involved in a twisted murder plot that promises to change the course of their lives.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0947798",
+   "type": "movie",
+   "name": "Black Swan",
+   "poster": "https://images.metahub.space/poster/small/tt0947798/img",
+   "background": "https://images.metahub.space/background/medium/tt0947798/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0947798/img",
+   "releaseInfo": "2010",
+   "runtime": "108 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "An insecure ballerina finally gets the role she has always dreamed of, but as the pressures mount her line between reality and illusion starts to blur.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1839578",
+   "type": "series",
+   "name": "Person of Interest",
+   "poster": "https://images.metahub.space/poster/small/tt1839578/img",
+   "background": "https://images.metahub.space/background/medium/tt1839578/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1839578/img",
+   "releaseInfo": "2011–2016",
+   "runtime": "43 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "An off-the-grid and presumed-dead former CIA agent, John Reese, is hired by a mysterious tech billionaire software genius, Harold Finch, to prevent violent crimes before they happen in New York City via an advanced surveillance so...",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0120689",
+   "type": "movie",
+   "name": "The Green Mile",
+   "poster": "https://images.metahub.space/poster/small/tt0120689/img",
+   "background": "https://images.metahub.space/background/medium/tt0120689/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120689/img",
+   "releaseInfo": "1999",
+   "runtime": "189 min",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Fantasy"
+   ],
+   "description": "A death row guard learns that a gentle giant in his charge possesses a mysterious gift.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2442560",
+   "type": "series",
+   "name": "Peaky Blinders",
+   "poster": "https://images.metahub.space/poster/small/tt2442560/img",
+   "background": "https://images.metahub.space/background/medium/tt2442560/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2442560/img",
+   "releaseInfo": "2013–2022",
+   "runtime": "59 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "A gangster family epic set in 1919 Birmingham, England; centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0116282",
+   "type": "movie",
+   "name": "Fargo",
+   "poster": "https://images.metahub.space/poster/small/tt0116282/img",
+   "background": "https://images.metahub.space/background/medium/tt0116282/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0116282/img",
+   "releaseInfo": "1996",
+   "runtime": "98 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "A car salesman's inept crime falls apart due to his and his henchmen's bungling and the persistent police work of a dogged detective.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1856010",
+   "type": "series",
+   "name": "House of Cards",
+   "poster": "https://images.metahub.space/poster/small/tt1856010/img",
+   "background": "https://images.metahub.space/background/medium/tt1856010/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1856010/img",
+   "releaseInfo": "2013–2018",
+   "runtime": "51 min",
+   "imdbRating": "8.6",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "A Congressman works with his equally conniving wife to exact revenge on the people who betrayed him.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0206634",
+   "type": "movie",
+   "name": "Children of Men",
+   "poster": "https://images.metahub.space/poster/small/tt0206634/img",
+   "background": "https://images.metahub.space/background/medium/tt0206634/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0206634/img",
+   "releaseInfo": "2007",
+   "runtime": "109 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "description": "In 2027, in a chaotic world in which women have somehow become infertile, a former activist agrees to help transport a miraculously pregnant woman to a sanctuary at sea.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2805096",
+   "type": "series",
+   "name": "Chicago P.D.",
+   "poster": "https://images.metahub.space/poster/small/tt2805096/img",
+   "background": "https://images.metahub.space/background/medium/tt2805096/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2805096/img",
+   "releaseInfo": "2014–",
+   "runtime": "41 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Follows the lives of the personnel of the fictional 21st District, which houses both uniformed officers and the department's elite Intelligence Unit as they fight every day to keep the city of Chicago, Illinois safe.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2582782",
+   "type": "movie",
+   "name": "Hell or High Water",
+   "poster": "https://images.metahub.space/poster/small/tt2582782/img",
+   "background": "https://images.metahub.space/background/medium/tt2582782/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2582782/img",
+   "releaseInfo": "2016",
+   "runtime": "102 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "A divorced father and his ex-con brother plan a series of heists against the bank that's about to foreclose on their family ranch.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt3281796",
+   "type": "series",
+   "name": "Power",
+   "poster": "https://images.metahub.space/poster/small/tt3281796/img",
+   "background": "https://images.metahub.space/background/medium/tt3281796/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3281796/img",
+   "releaseInfo": "2014–2020",
+   "runtime": "61 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "James \"Ghost\" St. Patrick--a wealthy New York nightclub owner who has it all: dreaming big, catering to the city's elite, and living a double life as a drug kingpin.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2267998",
+   "type": "movie",
+   "name": "Gone Girl",
+   "poster": "https://images.metahub.space/poster/small/tt2267998/img",
+   "background": "https://images.metahub.space/background/medium/tt2267998/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2267998/img",
+   "releaseInfo": "2014",
+   "runtime": "149 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "The husband of a missing woman becomes the main suspect in her disappearance.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt3032476",
+   "type": "series",
+   "name": "Better Call Saul",
+   "poster": "https://images.metahub.space/poster/small/tt3032476/img",
+   "background": "https://images.metahub.space/background/medium/tt3032476/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3032476/img",
+   "releaseInfo": "2015–2022",
+   "runtime": "50 min",
+   "imdbRating": "9.0",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Albuquerque lawyer Jimmy McGill scrapes for clients and respect, but every win drags him closer to shady deals, dangerous players, and the alter ego Saul Goodman.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0372183",
+   "type": "movie",
+   "name": "The Bourne Supremacy",
+   "poster": "https://images.metahub.space/poster/small/tt0372183/img",
+   "background": "https://images.metahub.space/background/medium/tt0372183/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0372183/img",
+   "releaseInfo": "2004",
+   "runtime": "108 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "When Jason Bourne is framed for a CIA operation gone awry, he is forced to resume his former life as a trained assassin to survive.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2303687",
+   "type": "series",
+   "name": "Line of Duty",
+   "poster": "https://images.metahub.space/poster/small/tt2303687/img",
+   "background": "https://images.metahub.space/background/medium/tt2303687/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2303687/img",
+   "releaseInfo": "2012–",
+   "runtime": "60 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "British crime drama series following a team of elite detectives tasked with investigating police corruption.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt37287335",
+   "type": "movie",
+   "name": "Obsession",
+   "poster": "https://images.metahub.space/poster/small/tt37287335/img",
+   "background": "https://images.metahub.space/background/medium/tt37287335/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37287335/img",
+   "releaseInfo": "2026",
+   "runtime": "109 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1091909",
+   "type": "series",
+   "name": "Murdoch Mysteries",
+   "poster": "https://images.metahub.space/poster/small/tt1091909/img",
+   "background": "https://images.metahub.space/background/medium/tt1091909/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1091909/img",
+   "releaseInfo": "2008–",
+   "runtime": "44 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "In the 1890s, William Murdoch uses radical forensic techniques for the time, including fingerprinting and trace evidence, to solve some of the city's most gruesome murders.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0099685",
+   "type": "movie",
+   "name": "GoodFellas",
+   "poster": "https://images.metahub.space/poster/small/tt0099685/img",
+   "background": "https://images.metahub.space/background/medium/tt0099685/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099685/img",
+   "releaseInfo": "1990",
+   "runtime": "145 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+   ],
+   "description": "The story of Henry Hill and his life in the mafia, covering his relationship with his wife Karen and his mob partners Jimmy Conway and Tommy DeVito.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt4158110",
+   "type": "series",
+   "name": "Mr. Robot",
+   "poster": "https://images.metahub.space/poster/small/tt4158110/img",
+   "background": "https://images.metahub.space/background/medium/tt4158110/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4158110/img",
+   "releaseInfo": "2015–2019",
+   "runtime": "50 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Elliot, a brilliant but unstable cyber-security engineer and vigilante hacker, becomes a key figure in a complex game of global chaos when he and his shadowy allies try to take down the corrupt corporation his company is paid to p...",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0110912",
+   "type": "movie",
+   "name": "Pulp Fiction",
+   "poster": "https://images.metahub.space/poster/small/tt0110912/img",
+   "background": "https://images.metahub.space/background/medium/tt0110912/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0110912/img",
+   "releaseInfo": "1994",
+   "runtime": "154 min",
+   "imdbRating": "8.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2788432",
+   "type": "series",
+   "name": "American Crime Story",
+   "poster": "https://images.metahub.space/poster/small/tt2788432/img",
+   "background": "https://images.metahub.space/background/medium/tt2788432/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2788432/img",
+   "releaseInfo": "2016–2021",
+   "runtime": "56 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+   ],
+   "description": "An anthology series centered around America's most notorious crimes and criminals. American Crime Story focuses on epic events in America's history.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0477348",
+   "type": "movie",
+   "name": "No Country for Old Men",
+   "poster": "https://images.metahub.space/poster/small/tt0477348/img",
+   "background": "https://images.metahub.space/background/medium/tt0477348/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0477348/img",
+   "releaseInfo": "2007",
+   "runtime": "122 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Violence and mayhem ensue after a hunter stumbles upon the aftermath of a drug deal gone wrong and over two million dollars in cash near the Rio Grande.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1430509",
+   "type": "series",
+   "name": "Inspector George Gently",
+   "poster": "https://images.metahub.space/poster/small/tt1430509/img",
+   "background": "https://images.metahub.space/background/medium/tt1430509/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1430509/img",
+   "releaseInfo": "2007–2017",
+   "runtime": "90 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "In the 1960s, with the help of DS John Bacchus, DCI George Gently spends his days bringing to justice members of the criminal underworld who are unfortunate enough to have the intrepid investigator assigned to their cases.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt5362988",
+   "type": "movie",
+   "name": "Wind River",
+   "poster": "https://images.metahub.space/poster/small/tt5362988/img",
+   "background": "https://images.metahub.space/background/medium/tt5362988/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5362988/img",
+   "releaseInfo": "2017",
+   "runtime": "107 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "A wildlife officer helps a rookie FBI agent investigate the murder of a young woman on an American Indian reservation in Wyoming.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2356777",
+   "type": "series",
+   "name": "True Detective",
+   "poster": "https://images.metahub.space/poster/small/tt2356777/img",
+   "background": "https://images.metahub.space/background/medium/tt2356777/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2356777/img",
+   "releaseInfo": "2014–",
+   "runtime": "61 min",
+   "imdbRating": "8.8",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Anthology series in which police investigations unearth the personal and professional secrets of those involved, both within and outside the law.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt9603212",
+   "type": "movie",
+   "name": "Mission: Impossible - Dead Reckoning Part One",
+   "poster": "https://images.metahub.space/poster/small/tt9603212/img",
+   "background": "https://images.metahub.space/background/medium/tt9603212/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9603212/img",
+   "releaseInfo": "2023",
+   "runtime": "164 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "description": "Ethan Hunt and his IMF team must track down a terrifying new weapon that threatens all of humanity.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1235099",
+   "type": "series",
+   "name": "Lie to Me",
+   "poster": "https://images.metahub.space/poster/small/tt1235099/img",
+   "background": "https://images.metahub.space/background/medium/tt1235099/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1235099/img",
+   "releaseInfo": "2009–2011",
+   "runtime": "43 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "The world's leading deception researcher, Dr. Cal Lightman, studies facial expression, body language and tone of voice to determine when a person is lying and why, which helps law enforcement and government agencies uncover the tr...",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0327056",
+   "type": "movie",
+   "name": "Mystic River",
+   "poster": "https://images.metahub.space/poster/small/tt0327056/img",
+   "background": "https://images.metahub.space/background/medium/tt0327056/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0327056/img",
+   "releaseInfo": "2003",
+   "runtime": "138 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "The tragic murder of a 19-year-old girl reunites three childhood friends still living in Boston--the victim's gangster father, a detective, and the disturbed man they both suspect of killing her.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0478942",
+   "type": "series",
+   "name": "Life on Mars",
+   "poster": "https://images.metahub.space/poster/small/tt0478942/img",
+   "background": "https://images.metahub.space/background/medium/tt0478942/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0478942/img",
+   "releaseInfo": "2006–2007",
+   "runtime": "1 min",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "After being involved in a car accident in 2006, DCI Sam Tyler wakes up in 1973. Lost and demoted, will he find his way home?",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0454848",
+   "type": "movie",
+   "name": "Inside Man",
+   "poster": "https://images.metahub.space/poster/small/tt0454848/img",
+   "background": "https://images.metahub.space/background/medium/tt0454848/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0454848/img",
+   "releaseInfo": "2006",
+   "runtime": "129 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "A police detective, a bank robber and a high-power broker enter high-stakes negotiations after the criminal's brilliant heist spirals into a hostage situation.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1520211",
+   "type": "series",
+   "name": "The Walking Dead",
+   "poster": "https://images.metahub.space/poster/small/tt1520211/img",
+   "background": "https://images.metahub.space/background/medium/tt1520211/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1520211/img",
+   "releaseInfo": "2010–2022",
+   "runtime": "46 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Thriller"
+   ],
+   "description": "Sheriff Deputy Rick Grimes wakes up from a coma to learn the world is in ruins and must lead a group of survivors to stay alive.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1392214",
+   "type": "movie",
+   "name": "Prisoners",
+   "poster": "https://images.metahub.space/poster/small/tt1392214/img",
+   "background": "https://images.metahub.space/background/medium/tt1392214/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1392214/img",
+   "releaseInfo": "2013",
+   "runtime": "153 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "A desperate father takes the law into his own hands after police fail to find two kidnapped girls.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1796960",
+   "type": "series",
+   "name": "Homeland",
+   "poster": "https://images.metahub.space/poster/small/tt1796960/img",
+   "background": "https://images.metahub.space/background/medium/tt1796960/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1796960/img",
+   "releaseInfo": "2011–2020",
+   "runtime": "53 min",
+   "imdbRating": "8.3",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "A bipolar CIA Case Officer conducts covert operations to protect her nation from terrorist acts.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt5052448",
+   "type": "movie",
+   "name": "Get Out",
+   "poster": "https://images.metahub.space/poster/small/tt5052448/img",
+   "background": "https://images.metahub.space/background/medium/tt5052448/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5052448/img",
+   "releaseInfo": "2017",
+   "runtime": "104 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "description": "A young African-American visits his white girlfriend's parents for the weekend, where his simmering uneasiness about their reception of him eventually reaches a boiling point.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt27995114",
+   "type": "series",
+   "name": "Dept. Q",
+   "poster": "https://images.metahub.space/poster/small/tt27995114/img",
+   "background": "https://images.metahub.space/background/medium/tt27995114/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27995114/img",
+   "releaseInfo": "2025–",
+   "runtime": "54 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Carl, a former top-rated detective, is wracked with guilt following an attack that left his partner paralyzed and another policeman dead. On his return to work, Carl is assigned to a cold case that will consume his life.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt30144839",
+   "type": "movie",
+   "name": "One Battle After Another",
+   "poster": "https://images.metahub.space/poster/small/tt30144839/img",
+   "background": "https://images.metahub.space/background/medium/tt30144839/img",
+   "logo": "https://images.metahub.space/logo/medium/tt30144839/img",
+   "releaseInfo": "2025",
+   "runtime": "162 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "description": "When their enemy resurfaces after 16 years, a group of ex-revolutionaries reunite to rescue the daughter of one of their own.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt33043892",
+   "type": "series",
+   "name": "Dexter: Resurrection",
+   "poster": "https://images.metahub.space/poster/small/tt33043892/img",
+   "background": "https://images.metahub.space/background/medium/tt33043892/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33043892/img",
+   "releaseInfo": "2025–",
+   "runtime": "54 min",
+   "imdbRating": "9.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Dexter Morgan awakens from a coma and sets out for New York City, determined to find Harrison and make things right. But when Miami Metro's Angel Batista arrives with questions, Dexter realizes his past is catching up to him fast.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0114814",
+   "type": "movie",
+   "name": "The Usual Suspects",
+   "poster": "https://images.metahub.space/poster/small/tt0114814/img",
+   "background": "https://images.metahub.space/background/medium/tt0114814/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0114814/img",
+   "releaseInfo": "1995",
+   "runtime": "106 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "The sole survivor of a pier shoot-out tells the story of how a notorious criminal influenced the events that began with five criminals meeting in a seemingly random police lineup.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0460690",
+   "type": "series",
+   "name": "The Unit",
+   "poster": "https://images.metahub.space/poster/small/tt0460690/img",
+   "background": "https://images.metahub.space/background/medium/tt0460690/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0460690/img",
+   "releaseInfo": "2006–2009",
+   "runtime": "60 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "A secret U.S. military group conducts covert operations across the world, facing several life-threatening situations during their missions.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0407887",
+   "type": "movie",
+   "name": "The Departed",
+   "poster": "https://images.metahub.space/poster/small/tt0407887/img",
+   "background": "https://images.metahub.space/background/medium/tt0407887/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0407887/img",
+   "releaseInfo": "2006",
+   "runtime": "151 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "An undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston.",
+   "posterShape": "poster"
+  }
+ ]
+}

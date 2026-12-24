@@ -1,14 +1,15 @@
 {
   "id": "community.now-in-4k",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "name": "Now in 4K",
-  "description": "Five rows that keep themselves fresh: new movies in real 4K, ten picks for tonight, shows with a finished season, movies that show off your TV, and movies with an IMAX version.",
+  "description": "Six rows that keep themselves fresh: new movies in real 4K, ten picks for tonight, shows with a finished season, movies that show off your TV, crime and thrillers, and movies with an IMAX version.",
   "resources": [
     "catalog"
   ],
   "types": [
     "movie",
-    "series"
+    "series",
+    "all"
   ],
   "idPrefixes": [
     "tt"
@@ -38,6 +39,11 @@
       "type": "movie",
       "id": "showcase",
       "name": "Shows Off Your TV"
+    },
+    {
+      "type": "all",
+      "id": "crime",
+      "name": "Crime & Thrillers"
     }
   ]
 }

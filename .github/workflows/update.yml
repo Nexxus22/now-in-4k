@@ -37,6 +37,10 @@ jobs:
         id: tv
         run: python showcase.py
         continue-on-error: true
+      - name: Crime & Thrillers
+        id: crime
+        run: python crime.py
+        continue-on-error: true
       - name: Tonight's Picks
         id: tonight
         run: python tonight.py

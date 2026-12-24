@@ -9,6 +9,7 @@ links are stored or published. Standard library only.
 import datetime as dt
 import json
 import pathlib
+import random
 import re
 import sys
 import time
@@ -76,6 +77,17 @@ def rating(m):
         return float(m.get("imdbRating") or 0)
     except ValueError:
         return 0.0
+
+
+def list_day():
+    """Lists that change daily turn over at 10:00 UTC, early morning in the US, so an evening never loses its list."""
+    return (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=10)).date()
+
+
+def daily_shuffle(items, weight, salt):
+    """A new order every day. Items with more weight are more likely to come first."""
+    rnd = random.Random(f"{list_day()} {salt}")
+    return sorted(items, key=lambda i: rnd.random() ** (1 / max(weight(i), 0.01)), reverse=True)
 
 
 def request(url, body=None, tries=3):

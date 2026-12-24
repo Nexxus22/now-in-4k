@@ -1,11 +1,12 @@
 # Now in 4K
 
-Five Stremio rows that keep themselves fresh:
+Six Stremio rows that keep themselves fresh:
 
 - **Now in 4K:** popular new movies that just got a real 4K version, newest first.
 - **Tonight's Picks:** ten well-liked movies, one per mood, swapped every morning.
 - **Ready to Binge:** good shows whose newest season just finished, so there is no waiting for episodes.
 - **Shows Off Your TV:** the movies named most often on "best looking 4K disc" lists.
+- **Crime & Thrillers:** well rated crime shows and movies taking turns, in a new order every day.
 - **IMAX:** movies whose IMAX version, with the taller picture, is out.
 
 How it works:
@@ -20,8 +21,11 @@ How it works:
 | `build.py` | Now in 4K and IMAX |
 | `tonight.py` | Tonight's Picks |
 | `binge.py` | Ready to Binge |
+| `crime.py` | Crime & Thrillers |
 | `showcase.py` | Shows Off Your TV, from the counts in `showcase.json` |
 
 The settings are at the top of each file.
+
+Add new rows at the end of `docs/manifest.json`. Stremio numbers rows by their place, so a new row in the middle scrambles the order people have set.
 
 TV schedules come from [TVmaze](https://www.tvmaze.com) (CC BY-SA). Movie and show details come from Stremio's Cinemeta.

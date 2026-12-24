@@ -8,7 +8,7 @@ import json
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-from build import CINEMETA, HERE, OUT, request, to_row, write_row
+from build import CINEMETA, HERE, OUT, daily_shuffle, request, to_row, write_row
 
 
 def main():
@@ -29,7 +29,7 @@ def main():
     if len(full) < 20:
         sys.exit("Too few movies loaded, so the published list was left alone.")
     rows = []
-    for p, m in full:
+    for p, m in daily_shuffle(full, lambda x: x[0]["sites"], "showcase"):
         why = f"One of the best looking 4K movies · named by {p['sites']} review sites" if p["sites"] > 1 else "Reference quality picture in 4K"
         rows.append(to_row(m, why + ".\n" + (m.get("description") or "")))
     write_row("showcase", rows)

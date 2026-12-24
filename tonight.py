@@ -9,7 +9,7 @@ import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-from build import BAD_DC, CINEMETA, MARVEL, OUT, norm, rating, request, to_row, write_row
+from build import BAD_DC, CINEMETA, MARVEL, OUT, list_day, norm, rating, request, to_row, write_row
 
 CACHE = OUT.parent / "cache-tonight.json"
 GENRES = ["Action", "Adventure", "Animation", "Biography", "Comedy", "Crime", "Drama", "Fantasy", "History", "Horror",
@@ -89,8 +89,7 @@ def choose(movies, recent, day):
 
 
 def main():
-    # The day turns over at 10:00 UTC, early morning in the US, so an evening never loses its list.
-    today = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=10)).date()
+    today = list_day()
     cache = json.loads(CACHE.read_text("utf8")) if CACHE.exists() else {}
     if cache.get(today.isoformat()) and (OUT / "catalog/movie/tonight.json").exists() and "--force" not in sys.argv:
         print("Tonight: already picked for", today)
