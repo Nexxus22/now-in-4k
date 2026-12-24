@@ -257,7 +257,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Oct 13 · HDR · Atmos · 4K Blu-ray out.\nA former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl."
+   "description": "In 4K since Oct 13 · HDR · 4K Blu-ray out.\nA former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl."
   },
   {
    "id": "tt2321555",
@@ -276,23 +276,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Dec 21 · Dolby Vision.\nMeet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme."
-  },
-  {
-   "id": "tt18270542",
-   "name": "Ray Gunn",
-   "poster": "https://images.metahub.space/poster/small/tt18270542/img",
-   "background": "https://images.metahub.space/background/medium/tt18270542/img",
-   "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
-   "releaseInfo": "2026",
-   "runtime": "120 min",
-   "genres": [
-    "Animation",
-    "Family",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Dec 19 · Dolby Vision · Atmos.\nThe film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future wor..."
   }
  ]
 }
