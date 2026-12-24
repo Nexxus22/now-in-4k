@@ -9,13 +9,14 @@ import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-from build import BAD_DC, CINEMETA, MARVEL, OUT, list_day, norm, rating, request, to_row, write_row
+from build import BAD_DC, CINEMETA, MARVEL, OUT, history, is_real, list_day, norm, rating, request, to_row, write_row
 
 CACHE = OUT.parent / "cache-tonight.json"
 GENRES = ["Action", "Adventure", "Animation", "Biography", "Comedy", "Crime", "Drama", "Fantasy", "History", "Horror",
           "Mystery", "Romance", "Sci-Fi", "Thriller", "War"]
 MIN_RATING = 7.5
 NO_REPEAT_DAYS = 120
+TRIES = 8  # how many movies per mood to check for a 4K version
 ENGLISH = ("United States", "United Kingdom", "Ireland", "Australia", "Canada", "New Zealand")
 
 
@@ -73,8 +74,19 @@ def pool():
     return out
 
 
-def choose(movies, recent, day):
-    """Pick one movie per mood. `recent` maps movie id to the last day it was shown."""
+def in_4k(m, known):
+    """True if a real 4K version is out. Answers are kept, because they rarely change."""
+    if m["id"] not in known:
+        try:
+            known[m["id"]] = is_real(history(m["name"], year(m)))
+        except Exception as e:
+            print("could not check", m["name"], type(e).__name__, file=sys.stderr)
+            return False
+    return known[m["id"]]
+
+
+def choose(movies, recent, day, sharp=lambda m: True):
+    """Pick one movie per mood. `recent` maps movie id to the last day it was shown. `sharp` says if it is out in 4K."""
     rnd = random.Random(day)
     picks = []
     for mood, fits in MOODS:
@@ -83,7 +95,10 @@ def choose(movies, recent, day):
         # Once a mood runs out, bring back the ones shown longest ago.
         options = [i for i in options if i not in recent] or sorted(options, key=recent.get)[:5]
         if options:
-            picks.append((mood, movies[rnd.choice(options)]))
+            rnd.shuffle(options)
+            # The first few that are out in 4K win. If none are, take the first anyway.
+            best = next((i for i in options[:TRIES] if sharp(movies[i])), options[0])
+            picks.append((mood, movies[best]))
     rnd.shuffle(picks)
     return picks
 
@@ -95,10 +110,11 @@ def main():
         print("Tonight: already picked for", today)
         return
     since = (today - dt.timedelta(days=NO_REPEAT_DAYS)).isoformat()
+    known = cache.get("4k", {})
     cache = {d: v for d, v in cache.items() if since <= d < today.isoformat()}
     movies = pool()
     print("Tonight:", len(movies), "movies to pick from;", {n: sum(map(f, movies.values())) for n, f in MOODS})
-    picks = choose(movies, {i: d for d, v in sorted(cache.items()) for i in v}, today.isoformat())
+    picks = choose(movies, {i: d for d, v in sorted(cache.items()) for i in v}, today.isoformat(), lambda m: in_4k(m, known))
     if len(picks) < 8:
         sys.exit("Too few movies to pick from, so the published list was left alone.")
     rows = []
@@ -106,10 +122,12 @@ def main():
         if not m.get("description"):
             m = {**m, **{k: v for k, v in (request(f"{CINEMETA}/meta/movie/{m['id']}.json").get("meta") or {}).items() if v}}
         t = minutes(m)
-        rows.append(to_row(m, f"{mood} · {t // 60}h {t % 60:02d}m.\n{m.get('description') or ''}"))
-        print(f"  {mood}: {m['name']} ({year(m)}) {m.get('imdbRating')} {t} min")
+        note = f"{mood} · {t // 60}h {t % 60:02d}m" + (" · in 4K" if known.get(m["id"]) else "")
+        rows.append(to_row(m, f"{note}.\n{m.get('description') or ''}"))
+        print(f"  {mood}: {m['name']} ({year(m)}) {m.get('imdbRating')} {t} min, 4K: {known.get(m['id'])}")
     write_row("tonight", rows)
     cache[today.isoformat()] = [m["id"] for _, m in picks]
+    cache["4k"] = known
     CACHE.write_text(json.dumps(cache, indent=0), "utf8")
 
 

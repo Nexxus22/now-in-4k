@@ -1,164 +1,22 @@
 {
  "metas": [
   {
-   "id": "tt0088247",
-   "name": "The Terminator",
-   "poster": "https://images.metahub.space/poster/small/tt0088247/img",
-   "background": "https://images.metahub.space/background/medium/tt0088247/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0088247/img",
-   "releaseInfo": "1984",
-   "runtime": "108 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Big and loud · 1h 48m.\nA cyborg assassin from the future attempts to find and kill a young woman who is destined to give birth to a warrior that will lead a resistance to save humankind from extinction."
-  },
-  {
-   "id": "tt0083658",
-   "name": "Blade Runner",
-   "poster": "https://images.metahub.space/poster/small/tt0083658/img",
-   "background": "https://images.metahub.space/background/medium/tt0083658/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0083658/img",
-   "releaseInfo": "1982",
-   "runtime": "118 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Drama",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Bends your brain · 1h 58m.\nA blade runner must pursue and terminate four replicants who stole a ship in space and have returned to Earth to find their creator."
-  },
-  {
-   "id": "tt0087469",
-   "name": "Indiana Jones and the Temple of Doom",
-   "poster": "https://images.metahub.space/poster/small/tt0087469/img",
-   "background": "https://images.metahub.space/background/medium/tt0087469/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0087469/img",
-   "releaseInfo": "1984",
-   "runtime": "118 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Adventure"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Oscar winner · 1h 58m.\nIn 1935, Indiana Jones is tasked by Indian villagers with reclaiming a sacred stone stolen from them by a secret cult."
-  },
-  {
-   "id": "tt0416320",
-   "name": "Match Point",
-   "poster": "https://images.metahub.space/poster/small/tt0416320/img",
-   "background": "https://images.metahub.space/background/medium/tt0416320/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0416320/img",
-   "releaseInfo": "2006",
-   "runtime": "124 min",
+   "id": "tt1318514",
+   "name": "Rise of the Planet of the Apes",
+   "poster": "https://images.metahub.space/poster/small/tt1318514/img",
+   "background": "https://images.metahub.space/background/medium/tt1318514/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1318514/img",
+   "releaseInfo": "2011",
+   "runtime": "105 min",
    "imdbRating": "7.6",
    "genres": [
+    "Action",
     "Drama",
-    "Romance",
-    "Thriller"
+    "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "On the edge of your seat · 2h 04m.\nAt a turning point in his life, a former tennis pro falls for an actress who happens to be dating his friend and soon-to-be brother-in-law."
-  },
-  {
-   "id": "tt0107207",
-   "name": "In the Name of the Father",
-   "poster": "https://images.metahub.space/poster/small/tt0107207/img",
-   "background": "https://images.metahub.space/background/medium/tt0107207/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0107207/img",
-   "releaseInfo": "1994",
-   "runtime": "133 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Biography",
-    "Crime",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Older classic · 2h 13m.\nAn Irish man's coerced confession to an I.R.A. bombing he did not commit results in the imprisonment of his father as well. Meanwhile, a British lawyer fights to clear their names and free them."
-  },
-  {
-   "id": "tt4468740",
-   "name": "Paddington 2",
-   "poster": "https://images.metahub.space/poster/small/tt4468740/img",
-   "background": "https://images.metahub.space/background/medium/tt4468740/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4468740/img",
-   "releaseInfo": "2018",
-   "runtime": "104 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Family"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Something funny · 1h 44m.\nPaddington, now happily settled with the Brown family and a popular member of the local community, picks up a series of odd jobs to buy the perfect present for his Aunt Lucy's 100th birthday, only for the gift to be stolen."
-  },
-  {
-   "id": "tt2663812",
-   "name": "An Adventure in Space and Time",
-   "poster": "https://images.metahub.space/poster/small/tt2663812/img",
-   "background": "https://images.metahub.space/background/medium/tt2663812/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2663812/img",
-   "releaseInfo": "2013",
-   "runtime": "83 min",
-   "imdbRating": "8.2",
-   "genres": [
-    "Biography",
-    "Drama",
-    "History"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "True story · 1h 23m.\nAn actor tapped by a succession of hard-man roles and a wannabe producer frustrated by the TV industry's glass ceiling find unlikely hope and unexpected challenges in the form of a Saturday tea-time drama, time travel and monsters."
-  },
-  {
-   "id": "tt0084516",
-   "name": "Poltergeist",
-   "poster": "https://images.metahub.space/poster/small/tt0084516/img",
-   "background": "https://images.metahub.space/background/medium/tt0084516/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0084516/img",
-   "releaseInfo": "1982",
-   "runtime": "114 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Horror",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Lights off · 1h 54m.\nA family's home becomes the center of paranormal activity that opens a doorway to the \"other side.\" With help, they must cross over to get their daughter back."
-  },
-  {
-   "id": "tt0266543",
-   "name": "Finding Nemo",
-   "poster": "https://images.metahub.space/poster/small/tt0266543/img",
-   "background": "https://images.metahub.space/background/medium/tt0266543/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0266543/img",
-   "releaseInfo": "2003",
-   "runtime": "100 min",
-   "imdbRating": "8.2",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Animated · 1h 40m.\nAfter his son is captured in the Great Barrier Reef and taken to Sydney, a timid clownfish sets out on a journey to bring him home."
+   "description": "Big and loud · 1h 45m · in 4K.\nA substance designed to help the brain repair itself gives advanced intelligence to a chimpanzee who leads an ape uprising."
   },
   {
    "id": "tt6644200",
@@ -176,7 +34,148 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Short one, under 100 minutes · 1h 31m.\nA family struggles for survival in a world invaded by blind alien creatures with ultra-sensitive hearing."
+   "description": "Bends your brain · 1h 31m · in 4K.\nA family struggles for survival in a world invaded by blind alien creatures with ultra-sensitive hearing."
+  },
+  {
+   "id": "tt5198068",
+   "name": "Wolfwalkers",
+   "poster": "https://images.metahub.space/poster/small/tt5198068/img",
+   "background": "https://images.metahub.space/background/medium/tt5198068/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5198068/img",
+   "releaseInfo": "2020",
+   "runtime": "102 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Animated · 1h 42m · in 4K.\nA young apprentice hunter and her father journey to Ireland to help wipe out the last wolf pack. But everything changes when she befriends a free-spirited girl from a mysterious tribe rumored to transform into wolves by night."
+  },
+  {
+   "id": "tt0425112",
+   "name": "Hot Fuzz",
+   "poster": "https://images.metahub.space/poster/small/tt0425112/img",
+   "background": "https://images.metahub.space/background/medium/tt0425112/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0425112/img",
+   "releaseInfo": "2007",
+   "runtime": "121 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Something funny · 2h 01m · in 4K.\nAn overachieving London police sergeant is transferred to a village where the easygoing officers object to his fervor for regulations, all while a string of grisly murders strikes the town."
+  },
+  {
+   "id": "tt0067185",
+   "name": "Harold and Maude",
+   "poster": "https://images.metahub.space/poster/small/tt0067185/img",
+   "background": "https://images.metahub.space/background/medium/tt0067185/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0067185/img",
+   "releaseInfo": "1971",
+   "runtime": "92 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Short one, under 100 minutes · 1h 32m · in 4K.\nYoung, rich, and obsessed with death, Harold finds himself changed forever when he meets lively septuagenarian Maude at a funeral."
+  },
+  {
+   "id": "tt0093058",
+   "name": "Full Metal Jacket",
+   "poster": "https://images.metahub.space/poster/small/tt0093058/img",
+   "background": "https://images.metahub.space/background/medium/tt0093058/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0093058/img",
+   "releaseInfo": "1987",
+   "runtime": "117 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Older classic · 1h 57m · in 4K.\nA pragmatic U.S. Marine observes the dehumanizing effects the Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue."
+  },
+  {
+   "id": "tt3783958",
+   "name": "La La Land",
+   "poster": "https://images.metahub.space/poster/small/tt3783958/img",
+   "background": "https://images.metahub.space/background/medium/tt3783958/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3783958/img",
+   "releaseInfo": "2016",
+   "runtime": "129 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Oscar winner · 2h 09m · in 4K.\nWhen Sebastian, a pianist, and Mia, an actress, follow their passion and achieve success in their respective fields, they find themselves torn between their love for each other and their careers."
+  },
+  {
+   "id": "tt1979320",
+   "name": "Rush",
+   "poster": "https://images.metahub.space/poster/small/tt1979320/img",
+   "background": "https://images.metahub.space/background/medium/tt1979320/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1979320/img",
+   "releaseInfo": "2013",
+   "runtime": "123 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "True story · 2h 03m · in 4K.\nJames Hunt and Niki Lauda, two extremely skilled Formula One racers, have an intense rivalry with each other. However, it is their enmity that pushes them to their limits."
+  },
+  {
+   "id": "tt0089175",
+   "name": "Fright Night",
+   "poster": "https://images.metahub.space/poster/small/tt0089175/img",
+   "background": "https://images.metahub.space/background/medium/tt0089175/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0089175/img",
+   "releaseInfo": "1985",
+   "runtime": "107 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Lights off · 1h 47m · in 4K.\nCharlie Brewster, a teenager believing that the newcomer in his neighborhood is a vampire. He turns to an actor in a television hosted horror movie show for help to deal with the undead."
+  },
+  {
+   "id": "tt4912910",
+   "name": "Mission: Impossible - Fallout",
+   "poster": "https://images.metahub.space/poster/small/tt4912910/img",
+   "background": "https://images.metahub.space/background/medium/tt4912910/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4912910/img",
+   "releaseInfo": "2018",
+   "runtime": "147 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "On the edge of your seat · 2h 27m · in 4K.\nA group of terrorists plans to detonate three plutonium cores for a simultaneous nuclear attack on different cities. Ethan Hunt, along with his IMF team, sets out to stop the carnage."
   }
  ]
 }

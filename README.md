@@ -3,7 +3,7 @@
 Six Stremio rows that keep themselves fresh:
 
 - **Now in 4K:** popular new movies that just got a real 4K version, newest first.
-- **Tonight's Picks:** ten well-liked movies, one per mood, swapped every morning.
+- **Tonight's Picks:** ten well-liked movies, one per mood, swapped every morning. Movies with a real 4K version go first.
 - **Ready to Binge:** good shows whose newest season just finished, so there is no waiting for episodes.
 - **Shows Off Your TV:** the movies named most often on "best looking 4K disc" lists.
 - **Crime & Thrillers:** well rated crime shows and movies taking turns, in a new order every day.
