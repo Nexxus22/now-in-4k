@@ -11,11 +11,11 @@
  "how to rob a bank|2026": {
   "first": "2026-12-08"
  },
- "clayface|2026": {
-  "first": "2026-12-05"
- },
  "la bola negra|2026": {
   "first": "2026-12-02"
+ },
+ "whalefall|2026": {
+  "first": "2026-12-01"
  },
  "street fighter|2026": {
   "first": "2026-11-26"
@@ -31,6 +31,9 @@
  },
  "heart of the beast|2026": {
   "first": "2026-11-05"
+ },
+ "avatar aang the last airbender|2026": {
+  "first": "2026-11-04"
  },
  "resident evil|2026": {
   "first": "2026-11-02"
@@ -49,15 +52,7 @@
  },
  "imax": [
   [
-   "the odyssey",
-   2026
-  ],
-  [
-   "interstellar",
-   2014
-  ],
-  [
-   "street fighter",
+   "spider man brand new day",
    2026
   ],
   [
@@ -69,28 +64,20 @@
    2026
   ],
   [
+   "the odyssey",
+   2026
+  ],
+  [
    "tenet",
    2020
   ],
   [
-   "the dark knight",
-   2008
-  ],
-  [
-   "spider man brand new day",
-   2026
-  ],
-  [
-   "star wars the mandalorian and grogu",
-   2026
+   "mission impossible fallout",
+   2018
   ],
   [
    "star trek into darkness",
    2013
-  ],
-  [
-   "mission impossible fallout",
-   2018
   ],
   [
    "tron legacy",
@@ -99,10 +86,6 @@
   [
    "black widow",
    2021
-  ],
-  [
-   "batman v superman dawn of justice",
-   2016
   ],
   [
    "dunkirk",
@@ -129,24 +112,32 @@
    2019
   ],
   [
+   "avengers infinity war",
+   2018
+  ],
+  [
    "iron man",
    2008
   ],
   [
-   "doctor strange in the multiverse of madness",
-   2022
+   "the fantastic four first steps",
+   2025
+  ],
+  [
+   "star wars the mandalorian and grogu",
+   2026
   ],
   [
    "tron ares",
    2025
   ],
   [
-   "guardians of the galaxy vol 2",
-   2017
+   "interstellar",
+   2014
   ],
   [
-   "avengers infinity war",
-   2018
+   "guardians of the galaxy vol 2",
+   2017
   ],
   [
    "top gun maverick",
@@ -169,20 +160,20 @@
    2020
   ],
   [
-   "captain america brave new world",
-   2025
-  ],
-  [
-   "thor ragnarok",
-   2017
-  ],
-  [
    "thor love and thunder",
    2022
   ],
   [
+   "the dark knight",
+   2008
+  ],
+  [
    "eternals",
    2021
+  ],
+  [
+   "captain america brave new world",
+   2025
   ],
   [
    "doctor strange",
@@ -213,12 +204,28 @@
    2022
   ],
   [
+   "street fighter",
+   2026
+  ],
+  [
    "spider man no way home",
    2021
   ],
   [
    "spider man far from home",
    2019
+  ],
+  [
+   "batman v superman dawn of justice",
+   2016
+  ],
+  [
+   "doctor strange in the multiverse of madness",
+   2022
+  ],
+  [
+   "thor ragnarok",
+   2017
   ],
   [
    "how to train your dragon",

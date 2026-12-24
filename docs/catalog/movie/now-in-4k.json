@@ -8,6 +8,7 @@
    "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
    "releaseInfo": "2026",
    "runtime": "141 min",
+   "imdbRating": "7.7",
    "genres": [
     "Action",
     "Comedy",
@@ -31,7 +32,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 15 · Dolby Vision · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
+   "description": "In 4K since Dec 15 · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
   },
   {
    "id": "tt38807532",
@@ -68,24 +69,6 @@
    "description": "In 4K since Dec 8 · Dolby Vision.\nBank robbers are posting their heists on social media, causing police to chase them."
   },
   {
-   "id": "tt34890576",
-   "name": "Clayface",
-   "poster": "https://images.metahub.space/poster/small/tt34890576/img",
-   "background": "https://images.metahub.space/background/medium/tt34890576/img",
-   "logo": "https://images.metahub.space/logo/medium/tt34890576/img",
-   "releaseInfo": "2026",
-   "runtime": "109 min",
-   "imdbRating": "7.4",
-   "genres": [
-    "Horror",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Dec 5 · Dolby Vision.\nRising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity."
-  },
-  {
    "id": "tt35511966",
    "name": "La bola negra",
    "poster": "https://images.metahub.space/poster/small/tt35511966/img",
@@ -102,6 +85,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Dec 2 · Atmos.\nExplores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance."
+  },
+  {
+   "id": "tt28535715",
+   "name": "Whalefall",
+   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+   "background": "https://images.metahub.space/background/medium/tt28535715/img",
+   "logo": "https://images.metahub.space/logo/medium/tt28535715/img",
+   "releaseInfo": "2026",
+   "runtime": "106 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 1 · Dolby Vision.\nFollows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out."
   },
   {
    "id": "tt27419420",
@@ -188,6 +188,23 @@
    "description": "In 4K since Nov 5 · Dolby Vision.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
   },
   {
+   "id": "tt18259538",
+   "name": "Avatar Aang: The Last Airbender",
+   "poster": "https://images.metahub.space/poster/small/tt18259538/img",
+   "background": "https://images.metahub.space/background/medium/tt18259538/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18259538/img",
+   "releaseInfo": "2026",
+   "runtime": "99 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Nov 4 · Dolby Vision · Atmos · 4K Blu-ray out.\nAvatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands."
+  },
+  {
    "id": "tt35538033",
    "name": "Resident Evil",
    "poster": "https://images.metahub.space/poster/small/tt35538033/img",
@@ -202,7 +219,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Nov 2 · Dolby Vision · Atmos · 4K Blu-ray out.\nFollows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive."
+   "description": "In 4K since Nov 2 · Dolby Vision · Atmos.\nFollows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive."
   },
   {
    "id": "tt32261958",
