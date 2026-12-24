@@ -8,6 +8,9 @@
  "i play rocky|2026": {
   "first": "2026-12-16"
  },
+ "paper tiger|2026": {
+  "first": "2026-12-15"
+ },
  "batman knightfall part 2 knightquest|2026": {
   "first": "2026-12-10"
  },
@@ -58,20 +61,16 @@
  },
  "imax": [
   [
-   "interstellar",
-   2014
-  ],
-  [
-   "street fighter",
-   2026
-  ],
-  [
    "oppenheimer",
    2023
   ],
   [
    "the odyssey",
    2026
+  ],
+  [
+   "interstellar",
+   2014
   ],
   [
    "tenet",
@@ -256,6 +255,10 @@
   [
    "black panther wakanda forever",
    2022
+  ],
+  [
+   "street fighter",
+   2026
   ],
   [
    "spider man far from home",

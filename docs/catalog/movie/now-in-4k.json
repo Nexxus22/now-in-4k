@@ -52,6 +52,24 @@
    "description": "In 4K since Dec 16 · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
   },
   {
+   "id": "tt34385689",
+   "name": "Paper Tiger",
+   "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+   "background": "https://images.metahub.space/background/medium/tt34385689/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
+   "releaseInfo": "2026",
+   "runtime": "115 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 15 · Dolby Vision.\nTwo brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible."
+  },
+  {
    "id": "tt38807532",
    "name": "Batman Knightfall Part 2: Knightquest",
    "poster": "https://images.metahub.space/poster/small/tt38807532/img",
@@ -271,7 +289,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Nov 2 · Dolby Vision · Atmos · 4K Blu-ray out.\nFollows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive."
+   "description": "In 4K since Nov 2 · Dolby Vision · Atmos.\nFollows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive."
   },
   {
    "id": "tt32261958",
