@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "id": "n4k-final-destination",
+  "name": "Final Destination",
+  "poster": "https://images.metahub.space/poster/small/tt0195714/img",
+  "background": "https://images.metahub.space/background/medium/tt0195714/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0195714/img",
+  "releaseInfo": "2000-2025",
+  "runtime": "563 min",
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "6 movies · 9h 23m in total. When one ends, the next one starts.\nFinal Destination, Final Destination 2, Final Destination 3, The Final Destination, Final Destination 5, Final Destination: Bloodlines.",
+  "videos": [
+   {
+    "id": "tt0195714",
+    "title": "Final Destination",
+    "season": 1,
+    "episode": 1,
+    "released": "2000-03-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0195714/img",
+    "overview": "After getting a premonition about a plane crash on his school trip, Alex, a student, saves a few of his classmates. However, their situation gets complicated when death starts chasing them."
+   },
+   {
+    "id": "tt0309593",
+    "title": "Final Destination 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2003-01-31T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0309593/img",
+    "overview": "Death is stalking Kimberly Corman and multiple survivors of a deadly highway accident."
+   },
+   {
+    "id": "tt0414982",
+    "title": "Final Destination 3",
+    "season": 1,
+    "episode": 3,
+    "released": "2006-02-10T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0414982/img",
+    "overview": "Wendy Christensen and a group of teens who escaped a fatal roller-coaster crash face a bloody date with Death."
+   },
+   {
+    "id": "tt1144884",
+    "title": "The Final Destination",
+    "season": 1,
+    "episode": 4,
+    "released": "2009-08-28T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1144884/img",
+    "overview": "A horrifying premonition saves a young man and his friends from death during a racetrack accident but terrible fates await them nonetheless."
+   },
+   {
+    "id": "tt1622979",
+    "title": "Final Destination 5",
+    "season": 1,
+    "episode": 5,
+    "released": "2011-08-12T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1622979/img",
+    "overview": "Death returns to claim the lucky survivors of a deadly bridge collapse in this fifth frightening installment in the series."
+   },
+   {
+    "id": "tt9619824",
+    "title": "Final Destination: Bloodlines",
+    "season": 1,
+    "episode": 6,
+    "released": "2025-05-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt9619824/img",
+    "overview": "Plagued by a recurring violent nightmare, a college student returns home to find the one person who can break the cycle and save her family from the horrific fate that inevitably awaits them."
+   }
+  ]
+ }
+}

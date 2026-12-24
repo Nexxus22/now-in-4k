@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-back-to-the-future",
+  "name": "Back to the Future",
+  "poster": "https://images.metahub.space/poster/small/tt0088763/img",
+  "background": "https://images.metahub.space/background/medium/tt0088763/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0088763/img",
+  "releaseInfo": "1985-1990",
+  "runtime": "343 min",
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 43m in total. When one ends, the next one starts.\nBack to the Future, Back to the Future Part II, Back to the Future Part III.",
+  "videos": [
+   {
+    "id": "tt0088763",
+    "title": "Back to the Future",
+    "season": 1,
+    "episode": 1,
+    "released": "1985-07-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0088763/img",
+    "overview": "Marty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown."
+   },
+   {
+    "id": "tt0096874",
+    "title": "Back to the Future Part II",
+    "season": 1,
+    "episode": 2,
+    "released": "1989-11-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0096874/img",
+    "overview": "After visiting 2015, Marty McFly must repeat his visit to 1955 to prevent disastrous changes to 1985, without interfering with his first trip."
+   },
+   {
+    "id": "tt0099088",
+    "title": "Back to the Future Part III",
+    "season": 1,
+    "episode": 3,
+    "released": "1990-05-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0099088/img",
+    "overview": "Stranded in 1955, Marty McFly learns about the death of Doc Brown in 1885 and must travel back in time to save him. With no fuel readily available for the DeLorean, the two must figure how to escape the Old West before Emmett is m..."
+   }
+  ]
+ }
+}

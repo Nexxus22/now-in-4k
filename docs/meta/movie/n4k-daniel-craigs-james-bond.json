@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "id": "n4k-daniel-craigs-james-bond",
+  "name": "Daniel Craig's James Bond",
+  "poster": "https://images.metahub.space/poster/small/tt0381061/img",
+  "background": "https://images.metahub.space/background/medium/tt0381061/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0381061/img",
+  "releaseInfo": "2006-2021",
+  "runtime": "704 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "5 movies · 11h 44m in total. When one ends, the next one starts.\nCasino Royale, Quantum of Solace, Skyfall, Spectre, No Time to Die.",
+  "videos": [
+   {
+    "id": "tt0381061",
+    "title": "Casino Royale",
+    "season": 1,
+    "episode": 1,
+    "released": "2006-11-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0381061/img",
+    "overview": "After earning a licence to kill, secret agent James Bond sets out on his first mission as 007. Bond must defeat a private banker funding terrorists in a high-stakes game of poker at Casino Royale, in Montenegro."
+   },
+   {
+    "id": "tt0830515",
+    "title": "Quantum of Solace",
+    "season": 1,
+    "episode": 2,
+    "released": "2008-11-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0830515/img",
+    "overview": "James Bond tries to stop an organisation from eliminating a country's most valuable resource."
+   },
+   {
+    "id": "tt1074638",
+    "title": "Skyfall",
+    "season": 1,
+    "episode": 3,
+    "released": "2012-11-09T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1074638/img",
+    "overview": "James Bond's loyalty to M is tested when her past comes back to haunt her. When MI6 comes under attack, 007 must track down and destroy the threat, no matter how personal the cost."
+   },
+   {
+    "id": "tt2379713",
+    "title": "Spectre",
+    "season": 1,
+    "episode": 4,
+    "released": "2015-11-06T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2379713/img",
+    "overview": "A cryptic message from James Bond's past sends him on a trail to uncover the existence of a sinister organisation named SPECTRE. With a new threat dawning, Bond learns the terrible truth about the author of all his pain in his mos..."
+   },
+   {
+    "id": "tt2382320",
+    "title": "No Time to Die",
+    "season": 1,
+    "episode": 5,
+    "released": "2021-10-08T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2382320/img",
+    "overview": "James Bond has left active service. His peace is short-lived when Felix Leiter, an old friend from the CIA, turns up asking for help, leading Bond onto the trail of a mysterious villain armed with dangerous new technology."
+   }
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "meta": {
+  "id": "n4k-the-dark-knight",
+  "name": "The Dark Knight",
+  "poster": "https://images.metahub.space/poster/small/tt0372784/img",
+  "background": "https://images.metahub.space/background/medium/tt0372784/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0372784/img",
+  "releaseInfo": "2005-2012",
+  "runtime": "457 min",
+  "genres": [
+   "Crime"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 7h 37m in total. When one ends, the next one starts.\nBatman Begins, The Dark Knight, The Dark Knight Rises.",
+  "videos": [
+   {
+    "id": "tt0372784",
+    "title": "Batman Begins",
+    "season": 1,
+    "episode": 1,
+    "released": "2005-06-15T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0372784/img",
+    "overview": "After witnessing his parents' death, billionaire Bruce Wayne learns the art of fighting to confront injustice. When he returns to Gotham as Batman, he must stop a secret society that intends to destroy the city."
+   },
+   {
+    "id": "tt0468569",
+    "title": "The Dark Knight",
+    "season": 1,
+    "episode": 2,
+    "released": "2008-07-18T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0468569/img",
+    "overview": "When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness."
+   },
+   {
+    "id": "tt1345836",
+    "title": "The Dark Knight Rises",
+    "season": 1,
+    "episode": 3,
+    "released": "2012-07-20T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1345836/img",
+    "overview": "Bane, an imposing terrorist, attacks Gotham City and disrupts its eight-year-long period of peace. This forces Bruce Wayne to come out of hiding and don the cape and cowl of Batman again."
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "id": "n4k-28-days-later",
+  "name": "28 Days Later",
+  "poster": "https://images.metahub.space/poster/small/tt0289043/img",
+  "background": "https://images.metahub.space/background/medium/tt0289043/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0289043/img",
+  "releaseInfo": "2003-2026",
+  "runtime": "436 min",
+  "genres": [
+   "Drama",
+   "Horror",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "4 movies · 7h 16m in total. When one ends, the next one starts.\n28 Days Later, 28 Weeks Later, 28 Years Later, 28 Years Later: The Bone Temple.",
+  "videos": [
+   {
+    "id": "tt0289043",
+    "title": "28 Days Later",
+    "season": 1,
+    "episode": 1,
+    "released": "2003-06-27T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0289043/img",
+    "overview": "Four weeks after a mysterious, incurable virus spreads throughout the United Kingdom, a handful of survivors try to find sanctuary."
+   },
+   {
+    "id": "tt0463854",
+    "title": "28 Weeks Later",
+    "season": 1,
+    "episode": 2,
+    "released": "2007-05-11T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0463854/img",
+    "overview": "Six months after the rage virus was inflicted on the population of Great Britain, the US Army helps to secure a small area of London for the survivors to repopulate and start again. But not everything goes according to plan."
+   },
+   {
+    "id": "tt10548174",
+    "title": "28 Years Later",
+    "season": 1,
+    "episode": 3,
+    "released": "2025-06-20T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt10548174/img",
+    "overview": "A group of survivors of the rage virus live on a small island. When one of the group leaves the island on a mission into the mainland, he discovers secrets, wonders, and horrors that have mutated not only the infected but other su..."
+   },
+   {
+    "id": "tt32141377",
+    "title": "28 Years Later: The Bone Temple",
+    "season": 1,
+    "episode": 4,
+    "released": "2026-01-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt32141377/img",
+    "overview": "As Spike is inducted into Jimmy Crystal's gang on the mainland, Dr. Kelson makes a discovery that could alter the world."
+   }
+  ]
+ }
+}

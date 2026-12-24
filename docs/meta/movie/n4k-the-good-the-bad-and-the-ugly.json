@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "n4k-the-good-the-bad-and-the-ugly",
+  "name": "The Good, the Bad and the Ugly",
+  "poster": "https://images.metahub.space/poster/small/tt0058461/img",
+  "background": "https://images.metahub.space/background/medium/tt0058461/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0058461/img",
+  "releaseInfo": "1967-1967",
+  "runtime": "392 min",
+  "genres": [
+   "Drama",
+   "Western"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 6h 32m in total. When one ends, the next one starts.\nA Fistful of Dollars, For a Few Dollars More, The Good, the Bad and the Ugly.",
+  "videos": [
+   {
+    "id": "tt0058461",
+    "title": "A Fistful of Dollars",
+    "season": 1,
+    "episode": 1,
+    "released": "1967-01-18T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0058461/img",
+    "overview": "A wandering gunfighter plays two rival families against each other in a town torn apart by greed, pride, and revenge."
+   },
+   {
+    "id": "tt0059578",
+    "title": "For a Few Dollars More",
+    "season": 1,
+    "episode": 2,
+    "released": "1967-05-10T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0059578/img",
+    "overview": "Two bounty killers with similar intentions but different motivations team up to take down a psychotic Mexican outlaw before he and his gang can carry out an audacious bank robbery."
+   },
+   {
+    "id": "tt0060196",
+    "title": "The Good, the Bad and the Ugly",
+    "season": 1,
+    "episode": 3,
+    "released": "1967-12-29T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0060196/img",
+    "overview": "A bounty-hunting scam joins two men in an uneasy alliance against a third in a race to find a fortune in gold buried in a remote cemetery."
+   }
+  ]
+ }
+}

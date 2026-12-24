@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-sicario",
+  "name": "Sicario",
+  "poster": "https://images.metahub.space/poster/small/tt3397884/img",
+  "background": "https://images.metahub.space/background/medium/tt3397884/img",
+  "logo": "https://images.metahub.space/logo/medium/tt3397884/img",
+  "releaseInfo": "2015-2018",
+  "runtime": "244 min",
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 4h 04m in total. When one ends, the next one starts.\nSicario, Sicario: Day of the Soldado.",
+  "videos": [
+   {
+    "id": "tt3397884",
+    "title": "Sicario",
+    "season": 1,
+    "episode": 1,
+    "released": "2015-10-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3397884/img",
+    "overview": "An FBI agent joins a covert DoD task force targeting a Mexican cartel. Operating outside legal boundaries with a CIA handler and a mysterious fixer, she discovers the mission's true purpose goes far beyond what she was told."
+   },
+   {
+    "id": "tt5052474",
+    "title": "Sicario: Day of the Soldado",
+    "season": 1,
+    "episode": 2,
+    "released": "2018-06-29T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt5052474/img",
+    "overview": "The drug war on the U.S.-Mexico border has escalated as the cartels have begun trafficking terrorists across the US border. To fight the war, federal agent Matt Graver re-teams with the mercurial Alejandro."
+   }
+  ]
+ }
+}
