@@ -32,7 +32,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 15 · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
+   "description": "In 4K since Dec 15 · Dolby Vision · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
   },
   {
    "id": "tt38807532",
@@ -69,6 +69,24 @@
    "description": "In 4K since Dec 8 · Dolby Vision.\nBank robbers are posting their heists on social media, causing police to chase them."
   },
   {
+   "id": "tt34890576",
+   "name": "Clayface",
+   "poster": "https://images.metahub.space/poster/small/tt34890576/img",
+   "background": "https://images.metahub.space/background/medium/tt34890576/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34890576/img",
+   "releaseInfo": "2026",
+   "runtime": "109 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 5 · Dolby Vision.\nRising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity."
+  },
+  {
    "id": "tt16995302",
    "name": "The Man with the Bag",
    "poster": "https://images.metahub.space/poster/small/tt16995302/img",
@@ -84,7 +102,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 2 · Atmos.\nWhen Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back."
+   "description": "In 4K since Dec 2 · Dolby Vision · Atmos.\nWhen Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back."
   },
   {
    "id": "tt35511966",
@@ -103,6 +121,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Dec 2 · Atmos.\nExplores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance."
+  },
+  {
+   "id": "tt28535715",
+   "name": "Whalefall",
+   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
+   "background": "https://images.metahub.space/background/medium/tt28535715/img",
+   "logo": "https://images.metahub.space/logo/medium/tt28535715/img",
+   "releaseInfo": "2026",
+   "runtime": "106 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 1 · Dolby Vision.\nFollows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out."
   },
   {
    "id": "tt27419420",
@@ -136,23 +171,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Nov 26 · Dolby Vision · 4K Blu-ray out.\nAn immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system."
-  },
-  {
-   "id": "tt45368240",
-   "name": "You Can See Everything",
-   "poster": "https://images.metahub.space/poster/small/tt45368240/img",
-   "background": "https://images.metahub.space/background/medium/tt45368240/img",
-   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
-   "releaseInfo": "2026",
-   "runtime": "175 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Documentary",
-    "Biography"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Nov 24 · Dolby Vision · Atmos.\nThirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey."
   },
   {
    "id": "tt36586020",

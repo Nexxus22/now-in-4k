@@ -11,20 +11,23 @@
  "how to rob a bank|2026": {
   "first": "2026-12-08"
  },
+ "clayface|2026": {
+  "first": "2026-12-05"
+ },
  "the man with the bag|2026": {
   "first": "2026-12-02"
  },
  "la bola negra|2026": {
   "first": "2026-12-02"
  },
+ "whalefall|2026": {
+  "first": "2026-12-01"
+ },
  "street fighter|2026": {
   "first": "2026-11-26"
  },
  "fjord|2026": {
   "first": "2026-11-26"
- },
- "you can see everything|2026": {
-  "first": "2026-11-24"
  },
  "other mommy|2026": {
   "first": "2026-11-10"
@@ -49,14 +52,6 @@
  },
  "imax": [
   [
-   "the odyssey",
-   2026
-  ],
-  [
-   "interstellar",
-   2014
-  ],
-  [
    "street fighter",
    2026
   ],
@@ -69,19 +64,15 @@
    2023
   ],
   [
+   "project hail mary",
+   2026
+  ],
+  [
    "avengers infinity war",
    2018
   ],
   [
-   "guardians of the galaxy vol 3",
-   2023
-  ],
-  [
-   "guardians of the galaxy",
-   2014
-  ],
-  [
-   "project hail mary",
+   "the odyssey",
    2026
   ],
   [
@@ -105,6 +96,10 @@
    2025
   ],
   [
+   "top gun maverick",
+   2022
+  ],
+  [
    "black widow",
    2021
   ],
@@ -113,32 +108,36 @@
    2016
   ],
   [
-   "dunkirk",
-   2017
-  ],
-  [
    "aquaman",
    2018
+  ],
+  [
+   "guardians of the galaxy",
+   2014
   ],
   [
    "the dark knight rises",
    2012
   ],
   [
-   "mission impossible the final reckoning",
-   2025
+   "dunkirk",
+   2017
+  ],
+  [
+   "interstellar",
+   2014
   ],
   [
    "avengers endgame",
    2019
   ],
   [
-   "iron man",
-   2008
-  ],
-  [
    "eternals",
    2021
+  ],
+  [
+   "iron man",
+   2008
   ],
   [
    "tron ares",
@@ -157,8 +156,12 @@
    2017
   ],
   [
-   "top gun maverick",
-   2022
+   "mission impossible the final reckoning",
+   2025
+  ],
+  [
+   "the hunger games catching fire",
+   2013
   ],
   [
    "captain america civil war",
@@ -167,6 +170,10 @@
   [
    "black panther",
    2018
+  ],
+  [
+   "guardians of the galaxy vol 3",
+   2023
   ],
   [
    "captain america brave new world",
@@ -207,10 +214,6 @@
   [
    "nope",
    2022
-  ],
-  [
-   "the hunger games catching fire",
-   2013
   ],
   [
    "spider man no way home",
