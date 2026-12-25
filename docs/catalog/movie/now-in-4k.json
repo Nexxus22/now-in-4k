@@ -19,6 +19,24 @@
    "description": "In 4K since Dec 23 · Dolby Vision · Atmos.\nShowcases more of Cliff Booth's backstory in his new role as a Hollywood fixer."
   },
   {
+   "id": "tt34385689",
+   "name": "Paper Tiger",
+   "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+   "background": "https://images.metahub.space/background/medium/tt34385689/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
+   "releaseInfo": "2026",
+   "runtime": "115 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 16 · Dolby Vision.\nTwo brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible."
+  },
+  {
    "id": "tt11995650",
    "name": "I Play Rocky",
    "poster": "https://images.metahub.space/poster/small/tt11995650/img",
@@ -87,23 +105,6 @@
    "description": "In 4K since Dec 2 · Atmos.\nExplores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance."
   },
   {
-   "id": "tt28535715",
-   "name": "Whalefall",
-   "poster": "https://images.metahub.space/poster/small/tt28535715/img",
-   "background": "https://images.metahub.space/background/medium/tt28535715/img",
-   "logo": "https://images.metahub.space/logo/medium/tt28535715/img",
-   "releaseInfo": "2026",
-   "runtime": "106 min",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Nov 30 · Dolby Vision.\nFollows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out."
-  },
-  {
    "id": "tt27419420",
    "name": "Street Fighter",
    "poster": "https://images.metahub.space/poster/small/tt27419420/img",
@@ -117,7 +118,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Nov 26 · Dolby Vision · Atmos.\nStreet Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction."
+   "description": "In 4K since Nov 26 · Dolby Vision.\nStreet Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction."
   },
   {
    "id": "tt35410859",
@@ -135,6 +136,41 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Nov 26 · Dolby Vision · 4K Blu-ray out.\nAn immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system."
+  },
+  {
+   "id": "tt45368240",
+   "name": "You Can See Everything",
+   "poster": "https://images.metahub.space/poster/small/tt45368240/img",
+   "background": "https://images.metahub.space/background/medium/tt45368240/img",
+   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
+   "releaseInfo": "2026",
+   "runtime": "175 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Nov 24 · Dolby Vision · Atmos.\nThirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey."
+  },
+  {
+   "id": "tt27369017",
+   "name": "Hope",
+   "poster": "https://images.metahub.space/poster/small/tt27369017/img",
+   "background": "https://images.metahub.space/background/medium/tt27369017/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27369017/img",
+   "releaseInfo": "2026",
+   "runtime": "157 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action",
+    "Drama",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Nov 12 · HDR.\nA mysterious discovery is made on the outskirts of the remote harbor town. The residents find themselves in a desperate fight for survival against something they have never encountered before."
   },
   {
    "id": "tt33764258",
@@ -170,7 +206,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Nov 5 · Dolby Vision.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
+   "description": "In 4K since Nov 5 · Dolby Vision · Atmos.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
   },
   {
    "id": "tt18259538",
@@ -257,7 +293,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Oct 13 · HDR · 4K Blu-ray out.\nA former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl."
+   "description": "In 4K since Oct 13 · HDR · Atmos · 4K Blu-ray out.\nA former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl."
   },
   {
    "id": "tt2321555",

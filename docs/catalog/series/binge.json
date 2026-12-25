@@ -87,6 +87,23 @@
    "description": "Season 2 is complete · 10 episodes · finished Nov 20.\nPower is up for grabs as two warring crime families clash in a battle that threatens to topple empires. In the crossfire stands Harry Da Souza, a street-smart 'fixer' who knows too well where loyalties lie when opposing forces col..."
   },
   {
+   "id": "tt26598805",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Nocturne",
+   "poster": "https://images.metahub.space/poster/small/tt26598805/img",
+   "background": "https://images.metahub.space/background/medium/tt26598805/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
+   "releaseInfo": "2026–",
+   "runtime": "47 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Season 1 is complete · 10 episodes · finished Dec 23.\nEx-soldier Jonah Lynn leaves Philadelphia for a quiet life. When serial killer Jurek Walter threatens his new home and family, Jonah must protect them, even as he sends his FBI agent daughter Saga to track the killer's last victim."
+  },
+  {
    "id": "tt5622316",
    "type": "series",
    "posterShape": "poster",
@@ -123,23 +140,6 @@
    "description": "Season 13 is complete · 13 episodes · finished Oct 29.\nAn anthology horror drama series centering on different characters and locations, showcasing different aspects of horror. Created and produced by Ryan Murphy and Brad Falchuk."
   },
   {
-   "id": "tt26598805",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Nocturne",
-   "poster": "https://images.metahub.space/poster/small/tt26598805/img",
-   "background": "https://images.metahub.space/background/medium/tt26598805/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26598805/img",
-   "releaseInfo": "2026–",
-   "runtime": "47 min",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Season 1 is complete · 10 episodes · finished Dec 23.\nEx-soldier Jonah Lynn leaves Philadelphia for a quiet life. When serial killer Jurek Walter threatens his new home and family, Jonah must protect them, even as he sends his FBI agent daughter Saga to track the killer's last victim."
-  },
-  {
    "id": "tt0472954",
    "type": "series",
    "posterShape": "poster",
@@ -173,24 +173,6 @@
    "description": "Season 20 is complete · 10 episodes · finished Dec 6.\nA multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times."
   },
   {
-   "id": "tt9288030",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Reacher",
-   "poster": "https://images.metahub.space/poster/small/tt9288030/img",
-   "background": "https://images.metahub.space/background/medium/tt9288030/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9288030/img",
-   "releaseInfo": "2022–",
-   "runtime": "49 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Season 4 is complete · 8 episodes · finished Sep 16.\nItinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child."
-  },
-  {
    "id": "tt2396135",
    "type": "series",
    "posterShape": "poster",
@@ -207,6 +189,24 @@
     "Mystery"
    ],
    "description": "Season 11 is complete · 6 episodes · finished Dec 17.\nA local police team investigates crimes within the close-knit island community of Shetland."
+  },
+  {
+   "id": "tt9288030",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Reacher",
+   "poster": "https://images.metahub.space/poster/small/tt9288030/img",
+   "background": "https://images.metahub.space/background/medium/tt9288030/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9288030/img",
+   "releaseInfo": "2022–",
+   "runtime": "49 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Season 4 is complete · 8 episodes · finished Sep 16.\nItinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child."
   },
   {
    "id": "tt5875444",
@@ -433,6 +433,23 @@
    "description": "Season 4 is complete · 8 episodes · finished Oct 15.\nIn the midst of an international crisis, Kate Wyler, a career diplomat, lands in a high-profile job for which she is not suited, with tectonic implications for her marriage and her political future."
   },
   {
+   "id": "tt10590066",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "All Creatures Great & Small",
+   "poster": "https://images.metahub.space/poster/small/tt10590066/img",
+   "background": "https://images.metahub.space/background/medium/tt10590066/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10590066/img",
+   "releaseInfo": "2020–",
+   "runtime": "47 min",
+   "imdbRating": "8.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Season 7 is complete · 6 episodes · finished Oct 22.\nThe heartwarming life and work of country vets in the 1930s and 1940s Yorkshire Dales, based on the beloved books by James Herriot."
+  },
+  {
    "id": "tt14379784",
    "type": "series",
    "posterShape": "poster",
@@ -638,7 +655,7 @@
    "logo": "https://images.metahub.space/logo/medium/tt23148340/img",
    "releaseInfo": "2026–",
    "runtime": "50 min",
-   "imdbRating": "7.5",
+   "imdbRating": "7.8",
    "genres": [
     "Drama",
     "Horror",
@@ -679,24 +696,6 @@
     "Drama"
    ],
    "description": "Limited series is complete · 7 episodes · finished Oct 1.\nIn the farmlands of the Salinas Valley in California, successive generations of two families, the Trasks and the Hamiltons, are destined to reenact the fateful story of Cain and Abel."
-  },
-  {
-   "id": "tt33539520",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Neagley",
-   "poster": "https://images.metahub.space/poster/small/tt33539520/img",
-   "background": "https://images.metahub.space/background/medium/tt33539520/img",
-   "logo": "https://images.metahub.space/logo/medium/tt33539520/img",
-   "releaseInfo": "2026–",
-   "runtime": "49 min",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Season 1 is complete · 8 episodes · finished Sep 16.\nNeagley, drawing from her experience with Jack Reacher and the 110 Special Investigators, embarks on a perilous mission to expose a sinister threat, risking her life to unravel the mystery."
   }
  ]
 }
