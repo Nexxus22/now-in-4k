@@ -1,180 +1,184 @@
 {
  "metas": [
   {
-   "id": "tt5040012",
-   "name": "Nosferatu",
-   "poster": "https://images.metahub.space/poster/small/tt5040012/img",
-   "background": "https://images.metahub.space/background/medium/tt5040012/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5040012/img",
-   "releaseInfo": "2024",
-   "runtime": "133 min",
-   "imdbRating": "7.1",
+   "id": "tt5052448",
+   "name": "Get Out",
+   "poster": "https://images.metahub.space/poster/small/tt5052448/img",
+   "background": "https://images.metahub.space/background/medium/tt5052448/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5052448/img",
+   "releaseInfo": "2017",
+   "runtime": "104 min",
+   "imdbRating": "7.8",
    "genres": [
-    "Fantasy",
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Lights off · 1h 44m · in 4K.\nA young African-American visits his white girlfriend's parents for the weekend, where his simmering uneasiness about their reception of him eventually reaches a boiling point."
+  },
+  {
+   "id": "tt0080455",
+   "name": "The Blues Brothers",
+   "poster": "https://images.metahub.space/poster/small/tt0080455/img",
+   "background": "https://images.metahub.space/background/medium/tt0080455/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0080455/img",
+   "releaseInfo": "1980",
+   "runtime": "133 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Something funny · 2h 13m · in 4K.\nJake Blues rejoins his brother Elwood after being released from prison, but the duo has just days to reunite their old R&amp;B band and save the Catholic home where the two were raised, outrunning the police as they tear through Chicago."
+  },
+  {
+   "id": "tt0378194",
+   "name": "Kill Bill: Vol. 2",
+   "poster": "https://images.metahub.space/poster/small/tt0378194/img",
+   "background": "https://images.metahub.space/background/medium/tt0378194/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0378194/img",
+   "releaseInfo": "2004",
+   "runtime": "136 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "On the edge of your seat · 2h 16m.\nThe Bride continues her quest for vengeance, tracking the remaining Deadly Viper assassins and closing in on the man who betrayed her."
+  },
+  {
+   "id": "tt8503618",
+   "name": "Hamilton",
+   "poster": "https://images.metahub.space/poster/small/tt8503618/img",
+   "background": "https://images.metahub.space/background/medium/tt8503618/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8503618/img",
+   "releaseInfo": "2020",
+   "runtime": "160 min",
+   "imdbRating": "8.3",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "True story · 2h 40m · in 4K.\nThe real life of one of America's foremost founding fathers and first Secretary of the Treasury, Alexander Hamilton. Captured live on Broadway from the Richard Rodgers Theater with the original Broadway cast."
+  },
+  {
+   "id": "tt0078788",
+   "name": "Apocalypse Now",
+   "poster": "https://images.metahub.space/poster/small/tt0078788/img",
+   "background": "https://images.metahub.space/background/medium/tt0078788/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0078788/img",
+   "releaseInfo": "1979",
+   "runtime": "147 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "War"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Oscar winner · 2h 27m · in 4K.\nA U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel who sees himself as a god."
+  },
+  {
+   "id": "tt9639470",
+   "name": "Last Night in Soho",
+   "poster": "https://images.metahub.space/poster/small/tt9639470/img",
+   "background": "https://images.metahub.space/background/medium/tt9639470/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9639470/img",
+   "releaseInfo": "2021",
+   "runtime": "116 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Drama",
     "Horror",
     "Mystery"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Bends your brain · 2h 13m · in 4K.\nA gothic tale of obsession between a haunted young woman and the terrifying vampire infatuated with her, causing untold horror in its wake."
+   "description": "Bends your brain · 1h 56m · in 4K.\nAspiring fashion designer Eloise is mysteriously able to return to 1960s London, where she encounters dazzling wannabe singer Sandie. But the glamour is not as it seems, and the dreams of the past crack and splinter into something..."
   },
   {
-   "id": "tt0071562",
-   "name": "The Godfather Part II",
-   "poster": "https://images.metahub.space/poster/small/tt0071562/img",
-   "background": "https://images.metahub.space/background/medium/tt0071562/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0071562/img",
-   "releaseInfo": "1974",
-   "runtime": "202 min",
-   "imdbRating": "9.0",
+   "id": "tt0090605",
+   "name": "Aliens",
+   "poster": "https://images.metahub.space/poster/small/tt0090605/img",
+   "background": "https://images.metahub.space/background/medium/tt0090605/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090605/img",
+   "releaseInfo": "1986",
+   "runtime": "137 min",
+   "imdbRating": "8.4",
    "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Older classic · 3h 22m · in 4K.\nThe early life and career of Vito Corleone in 1920s New York City is portrayed, while his son, Michael, expands and tightens his grip on the family crime syndicate."
-  },
-  {
-   "id": "tt0097576",
-   "name": "Indiana Jones and the Last Crusade",
-   "poster": "https://images.metahub.space/poster/small/tt0097576/img",
-   "background": "https://images.metahub.space/background/medium/tt0097576/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0097576/img",
-   "releaseInfo": "1989",
-   "runtime": "127 min",
-   "imdbRating": "8.2",
-   "genres": [
-    "Adventure"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Oscar winner · 2h 07m · in 4K.\nIn 1938, after his father goes missing while pursuing the Holy Grail, Indiana Jones finds himself up against the Nazis again to stop them from obtaining its powers."
-  },
-  {
-   "id": "tt0099685",
-   "name": "GoodFellas",
-   "poster": "https://images.metahub.space/poster/small/tt0099685/img",
-   "background": "https://images.metahub.space/background/medium/tt0099685/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0099685/img",
-   "releaseInfo": "1990",
-   "runtime": "145 min",
-   "imdbRating": "8.7",
-   "genres": [
-    "Biography",
-    "Crime",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "True story · 2h 25m · in 4K.\nThe story of Henry Hill and his life in the mafia, covering his relationship with his wife Karen and his mob partners Jimmy Conway and Tommy DeVito."
-  },
-  {
-   "id": "tt0096874",
-   "name": "Back to the Future Part II",
-   "poster": "https://images.metahub.space/poster/small/tt0096874/img",
-   "background": "https://images.metahub.space/background/medium/tt0096874/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0096874/img",
-   "releaseInfo": "1989",
-   "runtime": "108 min",
-   "imdbRating": "7.8",
-   "genres": [
+    "Action",
     "Adventure",
-    "Comedy",
     "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Something funny · 1h 48m.\nAfter visiting 2015, Marty McFly must repeat his visit to 1955 to prevent disastrous changes to 1985, without interfering with his first trip."
+   "description": "Older classic · 2h 17m · in 4K.\nDecades after surviving the Nostromo incident, Ellen Ripley is sent out to re-establish contact with a terraforming colony but finds herself battling the Alien Queen and her offspring."
   },
   {
-   "id": "tt0092005",
-   "name": "Stand by Me",
-   "poster": "https://images.metahub.space/poster/small/tt0092005/img",
-   "background": "https://images.metahub.space/background/medium/tt0092005/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0092005/img",
-   "releaseInfo": "1986",
-   "runtime": "89 min",
-   "imdbRating": "8.1",
+   "id": "tt2713180",
+   "name": "Fury",
+   "poster": "https://images.metahub.space/poster/small/tt2713180/img",
+   "background": "https://images.metahub.space/background/medium/tt2713180/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2713180/img",
+   "releaseInfo": "2014",
+   "runtime": "135 min",
+   "imdbRating": "7.6",
    "genres": [
-    "Adventure",
-    "Drama"
+    "Action",
+    "Drama",
+    "War"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Short one, under 100 minutes · 1h 29m · in 4K.\nA writer recounts a childhood journey with his friends to view the body of a boy who went missing in the woods."
+   "description": "Big and loud · 2h 15m · in 4K.\nA grizzled tank commander makes tough decisions as he and his crew fight their way across Germany in April, 1945."
   },
   {
-   "id": "tt0892769",
-   "name": "How to Train Your Dragon",
-   "poster": "https://images.metahub.space/poster/small/tt0892769/img",
-   "background": "https://images.metahub.space/background/medium/tt0892769/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0892769/img",
-   "releaseInfo": "2010",
-   "runtime": "98 min",
-   "imdbRating": "8.1",
+   "id": "tt0103639",
+   "name": "Aladdin",
+   "poster": "https://images.metahub.space/poster/small/tt0103639/img",
+   "background": "https://images.metahub.space/background/medium/tt0103639/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0103639/img",
+   "releaseInfo": "1992",
+   "runtime": "91 min",
+   "imdbRating": "8.0",
    "genres": [
     "Animation",
-    "Action",
-    "Adventure"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Animated · 1h 38m · in 4K.\nA hapless young Viking who aspires to hunt dragons becomes the unlikely friend of a young dragon himself, and learns there may be more to the creatures than he assumed."
-  },
-  {
-   "id": "tt1392190",
-   "name": "Mad Max: Fury Road",
-   "poster": "https://images.metahub.space/poster/small/tt1392190/img",
-   "background": "https://images.metahub.space/background/medium/tt1392190/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1392190/img",
-   "releaseInfo": "2015",
-   "runtime": "121 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
     "Adventure",
-    "Sci-Fi"
+    "Comedy"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Big and loud · 2h 01m · in 4K.\nIn a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler in search for her homeland with the aid of a group of female prisoners, a psychotic worshipper and a drifter named Max."
+   "description": "Animated · 1h 31m · in 4K.\nA kind-hearted street urchin and a power-hungry Grand Vizier vie for a magic lamp that has the power to make their deepest wishes come true."
   },
   {
-   "id": "tt0066999",
-   "name": "Dirty Harry",
-   "poster": "https://images.metahub.space/poster/small/tt0066999/img",
-   "background": "https://images.metahub.space/background/medium/tt0066999/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0066999/img",
-   "releaseInfo": "1971",
-   "runtime": "102 min",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "On the edge of your seat · 1h 42m · in 4K.\nWhen a killer calling himself \"Scorpio\" menaces San Francisco, tough-as-nails Police Inspector \"Dirty\" Harry Callahan is assigned to track down the crazed psychopath."
-  },
-  {
-   "id": "tt0134847",
-   "name": "Pitch Black",
-   "poster": "https://images.metahub.space/poster/small/tt0134847/img",
-   "background": "https://images.metahub.space/background/medium/tt0134847/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0134847/img",
-   "releaseInfo": "2000",
-   "runtime": "108 min",
-   "imdbRating": "7.0",
+   "id": "tt0071222",
+   "name": "Black Christmas",
+   "poster": "https://images.metahub.space/poster/small/tt0071222/img",
+   "background": "https://images.metahub.space/background/medium/tt0071222/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0071222/img",
+   "releaseInfo": "1974",
+   "runtime": "98 min",
+   "imdbRating": "7.1",
    "genres": [
     "Horror",
-    "Sci-Fi",
+    "Mystery",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Lights off · 1h 48m · in 4K.\nA transport ship crashes and leaves its crew stranded on a desert planet inhabited by bloodthirsty creatures that come out during an eclipse."
+   "description": "Short one, under 100 minutes · 1h 38m · in 4K.\nDuring their Christmas break, a group of sorority girls are stalked by a stranger."
   }
  ]
 }

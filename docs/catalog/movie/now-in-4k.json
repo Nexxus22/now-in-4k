@@ -19,24 +19,6 @@
    "description": "In 4K since Dec 23 · Dolby Vision · Atmos.\nShowcases more of Cliff Booth's backstory in his new role as a Hollywood fixer."
   },
   {
-   "id": "tt34385689",
-   "name": "Paper Tiger",
-   "poster": "https://images.metahub.space/poster/small/tt34385689/img",
-   "background": "https://images.metahub.space/background/medium/tt34385689/img",
-   "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
-   "releaseInfo": "2026",
-   "runtime": "115 min",
-   "imdbRating": "6.9",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Dec 16 · Dolby Vision.\nTwo brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible."
-  },
-  {
    "id": "tt11995650",
    "name": "I Play Rocky",
    "poster": "https://images.metahub.space/poster/small/tt11995650/img",
@@ -85,6 +67,24 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Dec 8 · Dolby Vision.\nBank robbers are posting their heists on social media, causing police to chase them."
+  },
+  {
+   "id": "tt16995302",
+   "name": "The Man with the Bag",
+   "poster": "https://images.metahub.space/poster/small/tt16995302/img",
+   "background": "https://images.metahub.space/background/medium/tt16995302/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
+   "releaseInfo": "2026",
+   "runtime": "114 min",
+   "imdbRating": "5.8",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 2 · Atmos.\nWhen Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back."
   },
   {
    "id": "tt35511966",
@@ -155,22 +155,19 @@
    "description": "In 4K since Nov 24 · Dolby Vision · Atmos.\nThirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey."
   },
   {
-   "id": "tt27369017",
-   "name": "Hope",
-   "poster": "https://images.metahub.space/poster/small/tt27369017/img",
-   "background": "https://images.metahub.space/background/medium/tt27369017/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27369017/img",
+   "id": "tt36586020",
+   "name": "Other Mommy",
+   "poster": "https://images.metahub.space/poster/small/tt36586020/img",
+   "background": "https://images.metahub.space/background/medium/tt36586020/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36586020/img",
    "releaseInfo": "2026",
-   "runtime": "157 min",
-   "imdbRating": "6.9",
+   "runtime": "93 min",
    "genres": [
-    "Action",
-    "Drama",
     "Horror"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Nov 12 · HDR.\nA mysterious discovery is made on the outskirts of the remote harbor town. The residents find themselves in a desperate fight for survival against something they have never encountered before."
+   "description": "In 4K since Nov 10 · Dolby Vision · Atmos.\nBela, an 8-year-old girl living in a home with marital problems, confronts a sinister entity which comes out of her closet. The presence, whom she calls \"Other Mommy,\" becomes increasingly threatening to her and her family."
   },
   {
    "id": "tt33764258",
@@ -206,24 +203,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Nov 5 · Dolby Vision · Atmos.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
-  },
-  {
-   "id": "tt18259538",
-   "name": "Avatar Aang: The Last Airbender",
-   "poster": "https://images.metahub.space/poster/small/tt18259538/img",
-   "background": "https://images.metahub.space/background/medium/tt18259538/img",
-   "logo": "https://images.metahub.space/logo/medium/tt18259538/img",
-   "releaseInfo": "2026",
-   "runtime": "99 min",
-   "genres": [
-    "Animation",
-    "Action",
-    "Adventure"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Nov 4 · Dolby Vision · Atmos · 4K Blu-ray out.\nAvatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands."
+   "description": "In 4K since Nov 5 · Dolby Vision.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
   },
   {
    "id": "tt35538033",
@@ -240,7 +220,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Nov 2 · Dolby Vision · Atmos.\nFollows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive."
+   "description": "In 4K since Nov 2 · Dolby Vision · Atmos · 4K Blu-ray out.\nFollows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive."
   },
   {
    "id": "tt32261958",
@@ -260,24 +240,6 @@
    "description": "In 4K since Oct 27 · Dolby Vision · Atmos · 4K Blu-ray out.\nLowen Ashleigh gets hired by Jeremy Crawford to ghostwrite novels for his bestselling author wife Verity, who's unable to finish after an accident. Lowen uncovers Verity's disturbing truths while residing at the Crawfords' home to..."
   },
   {
-   "id": "tt21285562",
-   "name": "The Dog Stars",
-   "poster": "https://images.metahub.space/poster/small/tt21285562/img",
-   "background": "https://images.metahub.space/background/medium/tt21285562/img",
-   "logo": "https://images.metahub.space/logo/medium/tt21285562/img",
-   "releaseInfo": "2026",
-   "runtime": "119 min",
-   "imdbRating": "6.2",
-   "genres": [
-    "Action",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Oct 26 · Dolby Vision · Atmos · 4K Blu-ray out.\nIn a post-apocalyptic world, a virus wipes out humanity. Survivors face roaming scavengers called Reapers. Protagonist Hig, a pilot, survived the flu but lost his wife."
-  },
-  {
    "id": "tt31349844",
    "name": "Runner",
    "poster": "https://images.metahub.space/poster/small/tt31349844/img",
@@ -293,7 +255,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Oct 13 · HDR · Atmos · 4K Blu-ray out.\nA former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl."
+   "description": "In 4K since Oct 13 · HDR · 4K Blu-ray out.\nA former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl."
   },
   {
    "id": "tt2321555",
