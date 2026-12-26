@@ -1,157 +1,66 @@
 {
  "metas": [
   {
-   "id": "tt5052448",
-   "name": "Get Out",
-   "poster": "https://images.metahub.space/poster/small/tt5052448/img",
-   "background": "https://images.metahub.space/background/medium/tt5052448/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5052448/img",
-   "releaseInfo": "2017",
-   "runtime": "104 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Lights off · 1h 44m · in 4K.\nA young African-American visits his white girlfriend's parents for the weekend, where his simmering uneasiness about their reception of him eventually reaches a boiling point."
-  },
-  {
-   "id": "tt0080455",
-   "name": "The Blues Brothers",
-   "poster": "https://images.metahub.space/poster/small/tt0080455/img",
-   "background": "https://images.metahub.space/background/medium/tt0080455/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0080455/img",
-   "releaseInfo": "1980",
-   "runtime": "133 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Crime"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Something funny · 2h 13m · in 4K.\nJake Blues rejoins his brother Elwood after being released from prison, but the duo has just days to reunite their old R&amp;B band and save the Catholic home where the two were raised, outrunning the police as they tear through Chicago."
-  },
-  {
-   "id": "tt0378194",
-   "name": "Kill Bill: Vol. 2",
-   "poster": "https://images.metahub.space/poster/small/tt0378194/img",
-   "background": "https://images.metahub.space/background/medium/tt0378194/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0378194/img",
-   "releaseInfo": "2004",
-   "runtime": "136 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "On the edge of your seat · 2h 16m.\nThe Bride continues her quest for vengeance, tracking the remaining Deadly Viper assassins and closing in on the man who betrayed her."
-  },
-  {
-   "id": "tt8503618",
-   "name": "Hamilton",
-   "poster": "https://images.metahub.space/poster/small/tt8503618/img",
-   "background": "https://images.metahub.space/background/medium/tt8503618/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8503618/img",
-   "releaseInfo": "2020",
-   "runtime": "160 min",
-   "imdbRating": "8.3",
-   "genres": [
-    "Biography",
-    "Drama",
-    "History"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "True story · 2h 40m · in 4K.\nThe real life of one of America's foremost founding fathers and first Secretary of the Treasury, Alexander Hamilton. Captured live on Broadway from the Richard Rodgers Theater with the original Broadway cast."
-  },
-  {
-   "id": "tt0078788",
-   "name": "Apocalypse Now",
-   "poster": "https://images.metahub.space/poster/small/tt0078788/img",
-   "background": "https://images.metahub.space/background/medium/tt0078788/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0078788/img",
-   "releaseInfo": "1979",
-   "runtime": "147 min",
-   "imdbRating": "8.4",
+   "id": "tt0109830",
+   "name": "Forrest Gump",
+   "poster": "https://images.metahub.space/poster/small/tt0109830/img",
+   "background": "https://images.metahub.space/background/medium/tt0109830/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0109830/img",
+   "releaseInfo": "1994",
+   "runtime": "142 min",
+   "imdbRating": "8.8",
    "genres": [
     "Drama",
-    "Mystery",
-    "War"
+    "Romance"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Oscar winner · 2h 27m · in 4K.\nA U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel who sees himself as a god."
+   "description": "Older classic · 2h 22m · in 4K.\nThe history of the United States from the 1950s to the '70s unfolds from the perspective of an Alabama man with an IQ of 75, who yearns to be reunited with his childhood sweetheart."
   },
   {
-   "id": "tt9639470",
-   "name": "Last Night in Soho",
-   "poster": "https://images.metahub.space/poster/small/tt9639470/img",
-   "background": "https://images.metahub.space/background/medium/tt9639470/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9639470/img",
-   "releaseInfo": "2021",
-   "runtime": "116 min",
-   "imdbRating": "7.0",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Bends your brain · 1h 56m · in 4K.\nAspiring fashion designer Eloise is mysteriously able to return to 1960s London, where she encounters dazzling wannabe singer Sandie. But the glamour is not as it seems, and the dreams of the past crack and splinter into something..."
-  },
-  {
-   "id": "tt0090605",
-   "name": "Aliens",
-   "poster": "https://images.metahub.space/poster/small/tt0090605/img",
-   "background": "https://images.metahub.space/background/medium/tt0090605/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0090605/img",
-   "releaseInfo": "1986",
-   "runtime": "137 min",
-   "imdbRating": "8.4",
+   "id": "tt6710474",
+   "name": "Everything Everywhere All at Once",
+   "poster": "https://images.metahub.space/poster/small/tt6710474/img",
+   "background": "https://images.metahub.space/background/medium/tt6710474/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6710474/img",
+   "releaseInfo": "2022",
+   "runtime": "140 min",
+   "imdbRating": "7.7",
    "genres": [
     "Action",
     "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Oscar winner · 2h 20m · in 4K.\nA middle-aged Chinese immigrant is swept up into an insane adventure in which she alone can save existence by exploring other universes and connecting with the lives she could have led."
+  },
+  {
+   "id": "tt0086541",
+   "name": "Videodrome",
+   "poster": "https://images.metahub.space/poster/small/tt0086541/img",
+   "background": "https://images.metahub.space/background/medium/tt0086541/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0086541/img",
+   "releaseInfo": "1983",
+   "runtime": "88 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Drama",
+    "Horror",
     "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Older classic · 2h 17m · in 4K.\nDecades after surviving the Nostromo incident, Ellen Ripley is sent out to re-establish contact with a terraforming colony but finds herself battling the Alien Queen and her offspring."
+   "description": "Short one, under 100 minutes · 1h 28m.\nA Toronto cable TV station co-owner who specializes in adult entertainment searches for the producers of a dangerous and bizarre broadcast titled \"Videodrome.\""
   },
   {
-   "id": "tt2713180",
-   "name": "Fury",
-   "poster": "https://images.metahub.space/poster/small/tt2713180/img",
-   "background": "https://images.metahub.space/background/medium/tt2713180/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2713180/img",
-   "releaseInfo": "2014",
-   "runtime": "135 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Drama",
-    "War"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Big and loud · 2h 15m · in 4K.\nA grizzled tank commander makes tough decisions as he and his crew fight their way across Germany in April, 1945."
-  },
-  {
-   "id": "tt0103639",
-   "name": "Aladdin",
-   "poster": "https://images.metahub.space/poster/small/tt0103639/img",
-   "background": "https://images.metahub.space/background/medium/tt0103639/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0103639/img",
-   "releaseInfo": "1992",
-   "runtime": "91 min",
+   "id": "tt2948372",
+   "name": "Soul",
+   "poster": "https://images.metahub.space/poster/small/tt2948372/img",
+   "background": "https://images.metahub.space/background/medium/tt2948372/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2948372/img",
+   "releaseInfo": "2020",
+   "runtime": "101 min",
    "imdbRating": "8.0",
    "genres": [
     "Animation",
@@ -160,25 +69,113 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Animated · 1h 31m · in 4K.\nA kind-hearted street urchin and a power-hungry Grand Vizier vie for a magic lamp that has the power to make their deepest wishes come true."
+   "description": "Animated · 1h 41m · in 4K.\nJoe is a middle-school band teacher whose life hasn't quite gone the way he expected. His true passion is jazz. But when he travels to another realm to help someone find their passion, he soon discovers what it means to have soul."
   },
   {
-   "id": "tt0071222",
-   "name": "Black Christmas",
-   "poster": "https://images.metahub.space/poster/small/tt0071222/img",
-   "background": "https://images.metahub.space/background/medium/tt0071222/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0071222/img",
-   "releaseInfo": "1974",
-   "runtime": "98 min",
-   "imdbRating": "7.1",
+   "id": "tt1877830",
+   "name": "The Batman",
+   "poster": "https://images.metahub.space/poster/small/tt1877830/img",
+   "background": "https://images.metahub.space/background/medium/tt1877830/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1877830/img",
+   "releaseInfo": "2022",
+   "runtime": "177 min",
+   "imdbRating": "7.8",
    "genres": [
-    "Horror",
-    "Mystery",
+    "Action",
+    "Crime",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Big and loud · 2h 57m · in 4K.\nWhen a sadistic serial killer begins murdering key political figures in Gotham, the Batman is forced to investigate the city's hidden corruption and question his family's involvement."
+  },
+  {
+   "id": "tt0840361",
+   "name": "The Town",
+   "poster": "https://images.metahub.space/poster/small/tt0840361/img",
+   "background": "https://images.metahub.space/background/medium/tt0840361/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0840361/img",
+   "releaseInfo": "2010",
+   "runtime": "125 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Short one, under 100 minutes · 1h 38m · in 4K.\nDuring their Christmas break, a group of sorority girls are stalked by a stranger."
+   "description": "On the edge of your seat · 2h 05m · in 4K.\nA proficient group of thieves rob a bank and hold the manager hostage. Things begin to get complicated when one of the crew members falls in love with her."
+  },
+  {
+   "id": "tt0099785",
+   "name": "Home Alone",
+   "poster": "https://images.metahub.space/poster/small/tt0099785/img",
+   "background": "https://images.metahub.space/background/medium/tt0099785/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099785/img",
+   "releaseInfo": "1990",
+   "runtime": "103 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Something funny · 1h 43m · in 4K.\nAn eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve."
+  },
+  {
+   "id": "tt8772262",
+   "name": "Midsommar",
+   "poster": "https://images.metahub.space/poster/small/tt8772262/img",
+   "background": "https://images.metahub.space/background/medium/tt8772262/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8772262/img",
+   "releaseInfo": "2019",
+   "runtime": "147 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Lights off · 2h 27m · in 4K.\nA couple travels to Northern Europe to visit a rural hometown's fabled Swedish mid-summer festival. What begins as an idyllic retreat quickly devolves into an increasingly violent and bizarre competition at the hands of a pagan cult."
+  },
+  {
+   "id": "tt9620288",
+   "name": "King Richard",
+   "poster": "https://images.metahub.space/poster/small/tt9620288/img",
+   "background": "https://images.metahub.space/background/medium/tt9620288/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9620288/img",
+   "releaseInfo": "2021",
+   "runtime": "144 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "True story · 2h 24m.\nA look at how tennis superstars Venus and Serena Williams became who they are after the coaching from their father Richard."
+  },
+  {
+   "id": "tt26581740",
+   "name": "Weapons",
+   "poster": "https://images.metahub.space/poster/small/tt26581740/img",
+   "background": "https://images.metahub.space/background/medium/tt26581740/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26581740/img",
+   "releaseInfo": "2025",
+   "runtime": "128 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Bends your brain · 2h 08m · in 4K.\nWhen all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance."
   }
  ]
 }
