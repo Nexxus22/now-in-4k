@@ -17,12 +17,6 @@
  "how to rob a bank|2026": {
   "first": "2026-12-08"
  },
- "clayface|2026": {
-  "first": "2026-12-05"
- },
- "the man with the bag|2026": {
-  "first": "2026-12-02"
- },
  "la bola negra|2026": {
   "first": "2026-12-02"
  },
@@ -32,8 +26,8 @@
  "fjord|2026": {
   "first": "2026-11-26"
  },
- "you can see everything|2026": {
-  "first": "2026-11-24"
+ "hope|2026": {
+  "first": "2026-11-12"
  },
  "other mommy|2026": {
   "first": "2026-11-10"
@@ -61,6 +55,10 @@
  },
  "imax": [
   [
+   "mission impossible the final reckoning",
+   2025
+  ],
+  [
    "the odyssey",
    2026
   ],
@@ -73,10 +71,6 @@
    2026
   ],
   [
-   "spider man brand new day",
-   2026
-  ],
-  [
    "oppenheimer",
    2023
   ],
@@ -85,16 +79,12 @@
    2026
   ],
   [
-   "captain america civil war",
-   2016
+   "avengers infinity war",
+   2018
   ],
   [
-   "sinners",
-   2025
-  ],
-  [
-   "guardians of the galaxy vol 3",
-   2023
+   "spider man brand new day",
+   2026
   ],
   [
    "star wars the mandalorian and grogu",
@@ -113,40 +103,48 @@
    2021
   ],
   [
+   "black panther wakanda forever",
+   2022
+  ],
+  [
+   "batman v superman dawn of justice",
+   2016
+  ],
+  [
    "aquaman",
    2018
+  ],
+  [
+   "captain america civil war",
+   2016
   ],
   [
    "dunkirk",
    2017
   ],
   [
-   "avengers endgame",
-   2019
+   "the dark knight rises",
+   2012
   ],
   [
    "guardians of the galaxy",
    2014
   ],
   [
-   "the dark knight rises",
-   2012
+   "avengers endgame",
+   2019
   ],
   [
    "iron man",
    2008
   ],
   [
-   "doctor strange in the multiverse of madness",
-   2022
+   "guardians of the galaxy vol 2",
+   2017
   ],
   [
    "tron ares",
    2025
-  ],
-  [
-   "guardians of the galaxy vol 2",
-   2017
   ],
   [
    "spider man no way home",
@@ -155,10 +153,6 @@
   [
    "lightyear",
    2022
-  ],
-  [
-   "avengers infinity war",
-   2018
   ],
   [
    "black panther",
@@ -181,8 +175,12 @@
    2021
   ],
   [
-   "mission impossible the final reckoning",
-   2025
+   "guardians of the galaxy vol 3",
+   2023
+  ],
+  [
+   "thor ragnarok",
+   2017
   ],
   [
    "thor love and thunder",
@@ -193,32 +191,20 @@
    2025
   ],
   [
-   "thor ragnarok",
-   2017
+   "doctor strange",
+   2016
   ],
   [
    "wonder woman 1984",
    2020
   ],
   [
-   "doctor strange",
-   2016
-  ],
-  [
    "avatar the way of water",
-   2022
-  ],
-  [
-   "black panther wakanda forever",
    2022
   ],
   [
    "ant man and the wasp quantumania",
    2023
-  ],
-  [
-   "shang chi and the legend of the ten rings",
-   2021
   ],
   [
    "nope",
@@ -227,6 +213,18 @@
   [
    "spider man far from home",
    2019
+  ],
+  [
+   "sinners",
+   2025
+  ],
+  [
+   "doctor strange in the multiverse of madness",
+   2022
+  ],
+  [
+   "shang chi and the legend of the ten rings",
+   2021
   ],
   [
    "transformers age of extinction",
@@ -239,10 +237,6 @@
   [
    "first man",
    2018
-  ],
-  [
-   "batman v superman dawn of justice",
-   2016
   ],
   [
    "the fantastic four first steps",
