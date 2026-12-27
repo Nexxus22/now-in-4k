@@ -29,6 +29,8 @@ How it works:
 | `showcase.py` | Shows Off Your TV, from the counts in `showcase.json` |
 | `foryou.py` | A fresh daily pick from the ranked lists in `foryou.json`, made with [EASE](https://arxiv.org/abs/1905.03375) and the [MovieLens 32M](https://grouplens.org/datasets/movielens/32m/) ratings (Harper and Konstan, 2015, https://doi.org/10.1145/2827872). Lists are for non-commercial use, under the MovieLens terms |
 | `posters.py` | Posters with ratings on them, from the free tier of [RatingPosterDB](https://ratingposterdb.com/) |
+| `everything.py` | One big list for Discover, with movies and shows from every service |
+| `series_posters.py` | Series posters with average scores. IMDb from Cinemeta, the rest from Wikidata |
 | `marathon.py` | Movie Series, from the series in `marathons.json` |
 
 The settings are at the top of each file.

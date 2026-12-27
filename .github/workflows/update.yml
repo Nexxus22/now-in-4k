@@ -60,6 +60,10 @@ jobs:
         id: foryou
         run: python foryou.py
         continue-on-error: true
+      - name: Everything
+        id: everything
+        run: python everything.py
+        continue-on-error: true
       - name: Rating posters
         id: posters
         run: python posters.py
@@ -68,7 +72,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs cache*.json series.json
+          git add docs cache* series.json
           git diff --cached --quiet || { git commit -m "Update rows" && git push; }
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

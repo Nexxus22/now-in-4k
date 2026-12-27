@@ -9,6 +9,7 @@ import re
 import shutil
 import sys
 import urllib.parse
+import zlib
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
@@ -77,6 +78,9 @@ def page(name, movies):
         "id": m["id"], "title": m["name"] + (f" · ★ {m['imdbRating']}" if m.get("imdbRating") else ""), "season": 1, "episode": n, "released": m.get("released"),
         "thumbnail": m.get("background") or m.get("poster"), "overview": (f"{minutes(m) // 60}h {minutes(m) % 60:02d}m. " if minutes(m) else "") + (m.get("description") or ""),
     } for n, m in enumerate(movies, 1)]
+    drawn = OUT / f"posters/{slug}.jpg"  # made by series_posters.py, with the average scores on it
+    if drawn.exists():
+        tile["poster"] = f"https://nexxus22.github.io/now-in-4k/posters/{slug}.jpg?v={zlib.crc32(drawn.read_bytes()):x}"
     # One tap on a movie's name opens its own page: same series on the side, but its own art, rating and length.
     jump = [{"name": m["name"], "category": "Movies", "url": f"stremio:///detail/movie/{slug}--{n}/{m['id']}"} for n, m in enumerate(movies, 1)]
     pages = {slug: {**tile, "videos": videos, "links": badge(tile.get("imdbRating"), first["id"]) + jump + genre_links(tile)}}
