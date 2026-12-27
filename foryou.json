@@ -492,6 +492,23 @@
 "description": "Similar to John Wick.\nA man fighting in a war against aliens must relive the same day every time he dies until he can find a way to stop their power source with the help of an elite soldier."
 },
 {
+"id": "tt16419074",
+"name": "Air",
+"poster": "https://images.metahub.space/poster/small/tt16419074/img",
+"background": "https://images.metahub.space/background/medium/tt16419074/img",
+"logo": "https://images.metahub.space/logo/medium/tt16419074/img",
+"releaseInfo": "2023",
+"runtime": "112 min",
+"imdbRating": "7.4",
+"genres": [
+"Drama",
+"Sport"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "New, and your kind of movie.\nThe history of the game-changing partnership between a then undiscovered Michael Jordan and Nike's fledgling basketball division which revolutionized the world of sports and culture with the Air Jordan brand."
+},
+{
 "id": "tt0446029",
 "name": "Scott Pilgrim vs. the World",
 "poster": "https://images.metahub.space/poster/small/tt0446029/img",
@@ -564,21 +581,22 @@
 "description": "Similar to The Dark Knight.\nAfter the Empire overpowers the Rebel Alliance, Luke Skywalker begins training with Jedi Master Yoda, while Darth Vader and bounty hunter Boba Fett pursue his friends across the galaxy."
 },
 {
-"id": "tt16419074",
-"name": "Air",
-"poster": "https://images.metahub.space/poster/small/tt16419074/img",
-"background": "https://images.metahub.space/background/medium/tt16419074/img",
-"logo": "https://images.metahub.space/logo/medium/tt16419074/img",
-"releaseInfo": "2023",
-"runtime": "112 min",
+"id": "tt12300742",
+"name": "Bugonia",
+"poster": "https://images.metahub.space/poster/small/tt12300742/img",
+"background": "https://images.metahub.space/background/medium/tt12300742/img",
+"logo": "https://images.metahub.space/logo/medium/tt12300742/img",
+"releaseInfo": "2025",
+"runtime": "119 min",
 "imdbRating": "7.4",
 "genres": [
-"Drama",
-"Sport"
+"Comedy",
+"Crime",
+"Sci-Fi"
 ],
 "type": "movie",
 "posterShape": "poster",
-"description": "New, and your kind of movie.\nThe history of the game-changing partnership between a then undiscovered Michael Jordan and Nike's fledgling basketball division which revolutionized the world of sports and culture with the Air Jordan brand."
+"description": "New, and your kind of movie.\nTwo conspiracy-obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth."
 },
 {
 "id": "tt8946378",
@@ -651,22 +669,20 @@
 "description": "Similar to Forrest Gump.\nAn industrialist invites some experts to visit his theme park of cloned dinosaurs. After a power failure, the creatures run loose, putting everyone's lives, including his grandchildren's, in danger."
 },
 {
-"id": "tt12300742",
-"name": "Bugonia",
-"poster": "https://images.metahub.space/poster/small/tt12300742/img",
-"background": "https://images.metahub.space/background/medium/tt12300742/img",
-"logo": "https://images.metahub.space/logo/medium/tt12300742/img",
+"id": "tt31193180",
+"name": "Sinners",
+"poster": "https://images.metahub.space/poster/small/tt31193180/img",
+"background": "https://images.metahub.space/background/medium/tt31193180/img",
+"logo": "https://images.metahub.space/logo/medium/tt31193180/img",
 "releaseInfo": "2025",
-"runtime": "119 min",
-"imdbRating": "7.4",
+"runtime": "138 min",
+"imdbRating": "7.5",
 "genres": [
-"Comedy",
-"Crime",
-"Sci-Fi"
+"Horror"
 ],
 "type": "movie",
 "posterShape": "poster",
-"description": "New, and your kind of movie.\nTwo conspiracy-obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth."
+"description": "New, and your kind of movie.\nTrying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back."
 },
 {
 "id": "tt0081505",
@@ -738,20 +754,22 @@
 "description": "Similar to Get Out.\nA struggling salesman takes custody of his son as he's poised to begin a life-changing professional career."
 },
 {
-"id": "tt31193180",
-"name": "Sinners",
-"poster": "https://images.metahub.space/poster/small/tt31193180/img",
-"background": "https://images.metahub.space/background/medium/tt31193180/img",
-"logo": "https://images.metahub.space/logo/medium/tt31193180/img",
-"releaseInfo": "2025",
-"runtime": "138 min",
-"imdbRating": "7.5",
+"id": "tt28014327",
+"name": "Mayday",
+"poster": "https://images.metahub.space/poster/small/tt28014327/img",
+"background": "https://images.metahub.space/background/medium/tt28014327/img",
+"logo": "https://images.metahub.space/logo/medium/tt28014327/img",
+"releaseInfo": "2026",
+"runtime": "111 min",
+"imdbRating": "6.8",
 "genres": [
-"Horror"
+"Action",
+"Adventure",
+"Comedy"
 ],
 "type": "movie",
 "posterShape": "poster",
-"description": "New, and your kind of movie.\nTrying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back."
+"description": "New, and your kind of movie.\nLieutenant Troy Brennan's reconnaissance mission over Soviet territory goes awry, forcing him to crash-land and survive in Russian wilderness while evading capture or rescue."
 },
 {
 "id": "tt1205489",
@@ -824,22 +842,21 @@
 "description": "Similar to John Wick.\nA spy organisation recruits a promising street kid into the agency's training program, while a global threat emerges from a twisted tech genius."
 },
 {
-"id": "tt28014327",
-"name": "Mayday",
-"poster": "https://images.metahub.space/poster/small/tt28014327/img",
-"background": "https://images.metahub.space/background/medium/tt28014327/img",
-"logo": "https://images.metahub.space/logo/medium/tt28014327/img",
-"releaseInfo": "2026",
-"runtime": "111 min",
-"imdbRating": "6.8",
+"id": "tt13238346",
+"name": "Past Lives",
+"poster": "https://images.metahub.space/poster/small/tt13238346/img",
+"background": "https://images.metahub.space/background/medium/tt13238346/img",
+"logo": "https://images.metahub.space/logo/medium/tt13238346/img",
+"releaseInfo": "2023",
+"runtime": "106 min",
+"imdbRating": "7.8",
 "genres": [
-"Action",
-"Adventure",
-"Comedy"
+"Drama",
+"Romance"
 ],
 "type": "movie",
 "posterShape": "poster",
-"description": "New, and your kind of movie.\nLieutenant Troy Brennan's reconnaissance mission over Soviet territory goes awry, forcing him to crash-land and survive in Russian wilderness while evading capture or rescue."
+"description": "New, and your kind of movie.\nNora and Hae Sung, two deeply connected childhood friends, are wrested apart after Nora's family emigrates from South Korea. Twenty years later, they are reunited for one fateful week as they confront notions of love and destiny."
 },
 {
 "id": "tt6644200",
@@ -913,21 +930,22 @@
 "description": "Similar to Superbad.\nGuided by his buddies, a nerdy guy who's never \"done the deed\" only finds the pressure mounting when he meets a single mother."
 },
 {
-"id": "tt13238346",
-"name": "Past Lives",
-"poster": "https://images.metahub.space/poster/small/tt13238346/img",
-"background": "https://images.metahub.space/background/medium/tt13238346/img",
-"logo": "https://images.metahub.space/logo/medium/tt13238346/img",
-"releaseInfo": "2023",
-"runtime": "106 min",
-"imdbRating": "7.8",
+"id": "tt9214772",
+"name": "Monkey Man",
+"poster": "https://images.metahub.space/poster/small/tt9214772/img",
+"background": "https://images.metahub.space/background/medium/tt9214772/img",
+"logo": "https://images.metahub.space/logo/medium/tt9214772/img",
+"releaseInfo": "2024",
+"runtime": "122 min",
+"imdbRating": "6.8",
 "genres": [
-"Drama",
-"Romance"
+"Action",
+"Crime",
+"Thriller"
 ],
 "type": "movie",
 "posterShape": "poster",
-"description": "New, and your kind of movie.\nNora and Hae Sung, two deeply connected childhood friends, are wrested apart after Nora's family emigrates from South Korea. Twenty years later, they are reunited for one fateful week as they confront notions of love and destiny."
+"description": "New, and your kind of movie.\nAn anonymous young man unleashes a campaign of vengeance against the corrupt leaders who murdered his mother and continue to systematically victimize the poor and powerless."
 },
 {
 "id": "tt0409459",
@@ -1001,22 +1019,22 @@
 "description": "Similar to Superbad.\nFaced with an unplanned pregnancy, an offbeat young woman makes a selfless decision regarding the unborn child."
 },
 {
-"id": "tt9214772",
-"name": "Monkey Man",
-"poster": "https://images.metahub.space/poster/small/tt9214772/img",
-"background": "https://images.metahub.space/background/medium/tt9214772/img",
-"logo": "https://images.metahub.space/logo/medium/tt9214772/img",
-"releaseInfo": "2024",
-"runtime": "122 min",
-"imdbRating": "6.8",
+"id": "tt14230458",
+"name": "Poor Things",
+"poster": "https://images.metahub.space/poster/small/tt14230458/img",
+"background": "https://images.metahub.space/background/medium/tt14230458/img",
+"logo": "https://images.metahub.space/logo/medium/tt14230458/img",
+"releaseInfo": "2023",
+"runtime": "141 min",
+"imdbRating": "7.7",
 "genres": [
-"Action",
-"Crime",
-"Thriller"
+"Comedy",
+"Drama",
+"Romance"
 ],
 "type": "movie",
 "posterShape": "poster",
-"description": "New, and your kind of movie.\nAn anonymous young man unleashes a campaign of vengeance against the corrupt leaders who murdered his mother and continue to systematically victimize the poor and powerless."
+"description": "New, and your kind of movie.\nAn account of the fantastical evolution of Bella Baxter, a young woman brought back to life by the brilliant and unorthodox scientist Dr. Godwin Baxter."
 },
 {
 "id": "tt0338013",
@@ -1089,22 +1107,22 @@
 "description": "Similar to Dune.\nArmed with only the word \"Tenet,\" and fighting for the survival of the entire world, CIA operative, The Protagonist, journeys through a twilight world of international espionage on a global mission that unfolds beyond real time."
 },
 {
-"id": "tt14230458",
-"name": "Poor Things",
-"poster": "https://images.metahub.space/poster/small/tt14230458/img",
-"background": "https://images.metahub.space/background/medium/tt14230458/img",
-"logo": "https://images.metahub.space/logo/medium/tt14230458/img",
-"releaseInfo": "2023",
-"runtime": "141 min",
-"imdbRating": "7.7",
+"id": "tt11389872",
+"name": "Kingdom of the Planet of the Apes",
+"poster": "https://images.metahub.space/poster/small/tt11389872/img",
+"background": "https://images.metahub.space/background/medium/tt11389872/img",
+"logo": "https://images.metahub.space/logo/medium/tt11389872/img",
+"releaseInfo": "2024",
+"runtime": "145 min",
+"imdbRating": "6.8",
 "genres": [
-"Comedy",
-"Drama",
-"Romance"
+"Action",
+"Adventure",
+"Drama"
 ],
 "type": "movie",
 "posterShape": "poster",
-"description": "New, and your kind of movie.\nAn account of the fantastical evolution of Bella Baxter, a young woman brought back to life by the brilliant and unorthodox scientist Dr. Godwin Baxter."
+"description": "New, and your kind of movie.\nMany years after the reign of Caesar, a young ape goes on a journey that will lead him to question everything he's been taught about the past and make choices that will define a future for apes and humans alike."
 },
 {
 "id": "tt7784604",
@@ -1179,22 +1197,21 @@
 "description": "Similar to Nightcrawler.\nA frontiersman on a fur trading expedition in the 1820s fights for survival after being mauled by a bear and left for dead by members of his own hunting team."
 },
 {
-"id": "tt11389872",
-"name": "Kingdom of the Planet of the Apes",
-"poster": "https://images.metahub.space/poster/small/tt11389872/img",
-"background": "https://images.metahub.space/background/medium/tt11389872/img",
-"logo": "https://images.metahub.space/logo/medium/tt11389872/img",
+"id": "tt28015403",
+"name": "Heretic",
+"poster": "https://images.metahub.space/poster/small/tt28015403/img",
+"background": "https://images.metahub.space/background/medium/tt28015403/img",
+"logo": "https://images.metahub.space/logo/medium/tt28015403/img",
 "releaseInfo": "2024",
-"runtime": "145 min",
-"imdbRating": "6.8",
+"runtime": "111 min",
+"imdbRating": "7.0",
 "genres": [
-"Action",
-"Adventure",
-"Drama"
+"Horror",
+"Thriller"
 ],
 "type": "movie",
 "posterShape": "poster",
-"description": "New, and your kind of movie.\nMany years after the reign of Caesar, a young ape goes on a journey that will lead him to question everything he's been taught about the past and make choices that will define a future for apes and humans alike."
+"description": "New, and your kind of movie.\nTwo young Mormon women are drawn into a game of cat-and-mouse in the house of a strange man."
 },
 {
 "id": "tt0120338",
@@ -2725,24 +2742,6 @@
 "description": "Hidden gem · similar to The Place Beyond the Pines.\nFrightening visions convince an Ohio man that disaster looms on the horizon."
 },
 {
-"id": "tt1291584",
-"name": "Warrior",
-"poster": "https://images.metahub.space/poster/small/tt1291584/img",
-"background": "https://images.metahub.space/background/medium/tt1291584/img",
-"logo": "https://images.metahub.space/logo/medium/tt1291584/img",
-"releaseInfo": "2011",
-"runtime": "140 min",
-"imdbRating": "8.1",
-"genres": [
-"Action",
-"Drama",
-"Sport"
-],
-"type": "movie",
-"posterShape": "poster",
-"description": "Hidden gem · similar to Drive.\nThe youngest son of an alcoholic former boxer returns home, where he's trained by his father for competition in a mixed martial arts tournament - a path that puts the fighter on a collision course with his estranged, older brother."
-},
-{
 "id": "tt7984766",
 "name": "The King",
 "poster": "https://images.metahub.space/poster/small/tt7984766/img",
@@ -2901,6 +2900,24 @@
 "type": "movie",
 "posterShape": "poster",
 "description": "Hidden gem.\nThe rap group NWA emerges from the mean streets of Compton in the mid-1980s and revolutionizes hip-hop culture with their music and tales about life in the hood."
+},
+{
+"id": "tt4209788",
+"name": "Molly's Game",
+"poster": "https://images.metahub.space/poster/small/tt4209788/img",
+"background": "https://images.metahub.space/background/medium/tt4209788/img",
+"logo": "https://images.metahub.space/logo/medium/tt4209788/img",
+"releaseInfo": "2018",
+"runtime": "141 min",
+"imdbRating": "7.4",
+"genres": [
+"Biography",
+"Crime",
+"Drama"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Hidden gem.\nThe true story of Molly Bloom, an Olympic-class skier who ran the world's most exclusive high-stakes poker game and became an FBI target."
 }
 ],
 "different": [
@@ -3591,6 +3608,23 @@
 "description": "Directed by Danny Boyle.\nA team of international astronauts is sent on a dangerous mission to reignite the dying Sun with a nuclear fission bomb in 2057."
 },
 {
+"id": "tt2080374",
+"name": "Steve Jobs",
+"poster": "https://images.metahub.space/poster/small/tt2080374/img",
+"background": "https://images.metahub.space/background/medium/tt2080374/img",
+"logo": "https://images.metahub.space/logo/medium/tt2080374/img",
+"releaseInfo": "2015",
+"runtime": "122 min",
+"imdbRating": "7.2",
+"genres": [
+"Biography",
+"Drama"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Directed by Danny Boyle.\nSteve Jobs takes us behind the scenes of the digital revolution, to paint a portrait of the man at its epicenter. The story unfolds backstage at three iconic product launches, ending in 1998 with the unveiling of the iMac."
+},
+{
 "id": "tt10640346",
 "name": "Babylon",
 "poster": "https://images.metahub.space/poster/small/tt10640346/img",
@@ -3748,6 +3782,22 @@
 "type": "movie",
 "posterShape": "poster",
 "description": "Directed by Jordan Peele.\nThe residents of a lonely gulch in inland California bear witness to an uncanny and chilling phenomenon."
+},
+{
+"id": "tt1127180",
+"name": "Drag Me to Hell",
+"poster": "https://images.metahub.space/poster/small/tt1127180/img",
+"background": "https://images.metahub.space/background/medium/tt1127180/img",
+"logo": "https://images.metahub.space/logo/medium/tt1127180/img",
+"releaseInfo": "2009",
+"runtime": "99 min",
+"imdbRating": "6.6",
+"genres": [
+"Horror"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Directed by Sam Raimi.\nAn ambitious loan officer must find a way to shatter a curse that threatens her soul with damnation."
 }
 ],
 "funny": [
@@ -5530,7 +5580,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Se7en.\nIn the late 1970s, two FBI agents broaden the realm of criminal science by investigating the psychology behind murder and end up getting too close to real-life monsters."
+"description": "Ended, 2 seasons, about 17 hours. Never got a real ending. Similar to Se7en.\nIn the late 1970s, two FBI agents broaden the realm of criminal science by investigating the psychology behind murder and end up getting too close to real-life monsters."
 },
 {
 "id": "tt2356777",
@@ -5548,7 +5598,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Se7en.\nAnthology series in which police investigations unearth the personal and professional secrets of those involved, both within and outside the law."
+"description": "Still going, 4 seasons, about 30 hours. New story every season, 1 is the best and 2 is the weak one. Similar to Se7en.\nAnthology series in which police investigations unearth the personal and professional secrets of those involved, both within and outside the law."
 },
 {
 "id": "tt0141842",
@@ -5565,7 +5615,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Breaking Bad.\nNew Jersey mob boss Tony Soprano deals with personal and professional issues in his home and business life that affect his mental state, leading him to seek professional psychiatric counseling."
+"description": "Finished, 6 seasons, about 77 hours. Similar to Breaking Bad.\nNew Jersey mob boss Tony Soprano deals with personal and professional issues in his home and business life that affect his mental state, leading him to seek professional psychiatric counseling."
 },
 {
 "id": "tt5071412",
@@ -5583,7 +5633,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Breaking Bad.\nA financial advisor drags his family from Chicago to the Missouri Ozarks, where he must launder money to appease a drug boss."
+"description": "Finished, 4 seasons, about 45 hours. Similar to Breaking Bad.\nA financial advisor drags his family from Chicago to the Missouri Ozarks, where he must launder money to appease a drug boss."
 },
 {
 "id": "tt2802850",
@@ -5601,7 +5651,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to No Country for Old Men.\nVarious chronicles of deception, intrigue, and murder in and around frozen Minnesota. All of these tales mysteriously lead back one way or another to Fargo, North Dakota."
+"description": "Still going, 5 seasons, about 44 hours. New story every season. Similar to No Country for Old Men.\nVarious chronicles of deception, intrigue, and murder in and around frozen Minnesota. All of these tales mysteriously lead back one way or another to Fargo, North Dakota."
 },
 {
 "id": "tt2707408",
@@ -5619,7 +5669,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Breaking Bad.\nA chronicled look at the criminal exploits of Colombian drug lord Pablo Escobar, as well as the many other drug kingpins who plagued the country through the years."
+"description": "Finished, 3 seasons, about 26 hours. Similar to Breaking Bad.\nA chronicled look at the criminal exploits of Colombian drug lord Pablo Escobar, as well as the many other drug kingpins who plagued the country through the years."
 },
 {
 "id": "tt4158110",
@@ -5637,7 +5687,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Nightcrawler.\nElliot, a brilliant but unstable cyber-security engineer and vigilante hacker, becomes a key figure in a complex game of global chaos when he and his shadowy allies try to take down the corrupt corporation his company is paid to p..."
+"description": "Finished, 4 seasons, about 38 hours. Similar to Nightcrawler.\nElliot, a brilliant but unstable cyber-security engineer and vigilante hacker, becomes a key figure in a complex game of global chaos when he and his shadowy allies try to take down the corrupt corporation his company is paid to p..."
 },
 {
 "id": "tt0286486",
@@ -5655,7 +5705,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Breaking Bad.\nA gang of corrupt Los Angeles Police Department cops uses illegal methods to maintain law and order, whilst engaging in a series of undercover dealings secretly in order to get rich."
+"description": "Finished, 7 seasons, about 69 hours. Similar to Breaking Bad.\nA gang of corrupt Los Angeles Police Department cops uses illegal methods to maintain law and order, whilst engaging in a series of undercover dealings secretly in order to get rich."
 },
 {
 "id": "tt2017109",
@@ -5673,7 +5723,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to John Wick.\nAn ex-con assumes the identity of a murdered sheriff in the small town of Banshee, Pennsylvania, where he has some unfinished business."
+"description": "Finished, 4 seasons, about 35 hours. Similar to John Wick.\nAn ex-con assumes the identity of a murdered sheriff in the small town of Banshee, Pennsylvania, where he has some unfinished business."
 },
 {
 "id": "tt13159924",
@@ -5691,7 +5741,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "From the world of The Boys.\nFrom the world of \"The Boys\" comes \"Gen V,\" which explores the first generation of superheroes to know that their super powers are from Compound V. These heroes put their physical and moral boundaries to the test competing for the..."
+"description": "Ended, 2 seasons, about 13 hours. From the world of The Boys.\nFrom the world of \"The Boys\" comes \"Gen V,\" which explores the first generation of superheroes to know that their super powers are from Compound V. These heroes put their physical and moral boundaries to the test competing for the..."
 },
 {
 "id": "tt13146488",
@@ -5709,7 +5759,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to The Boys.\nPicking up where The Suicide Squad (2021) left off, Peacemaker returns home after recovering from his encounter with Bloodsport - only to discover that his freedom comes at a price."
+"description": "Ended, 2 seasons, about 11 hours. Similar to The Boys.\nPicking up where The Suicide Squad (2021) left off, Peacemaker returns home after recovering from his encounter with Bloodsport - only to discover that his freedom comes at a price."
 },
 {
 "id": "tt15435876",
@@ -5726,7 +5776,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to The Batman.\nFollowing the events of The Batman (2022), Oz Cobb, a.k.a. the Penguin, makes a play to seize the reins of the crime world in Gotham."
+"description": "Finished, 1 season, about 8 hours. Similar to The Batman.\nFollowing the events of The Batman (2022), Oz Cobb, a.k.a. the Penguin, makes a play to seize the reins of the crime world in Gotham."
 },
 {
 "id": "tt9288030",
@@ -5744,7 +5794,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to John Wick.\nItinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child."
+"description": "Still going, 4 seasons, about 26 hours. Similar to John Wick.\nItinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child."
 },
 {
 "id": "tt5675620",
@@ -5762,7 +5812,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to John Wick.\nAfter his revenge on those who murdered his family, aimless Marine veteran Frank Castle finds a new meaning in life as a vigilante known as \"The Punisher\"."
+"description": "Ended, 2 seasons, about 23 hours. Similar to John Wick.\nAfter his revenge on those who murdered his family, aimless Marine veteran Frank Castle finds a new meaning in life as a vigilante known as \"The Punisher\"."
 },
 {
 "id": "tt0979432",
@@ -5779,7 +5829,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to The Sopranos.\nAn Atlantic City politician plays both sides of the law by conspiring with gangsters during the Prohibition era."
+"description": "Finished, 5 seasons, about 52 hours. Similar to The Sopranos.\nAn Atlantic City politician plays both sides of the law by conspiring with gangsters during the Prohibition era."
 },
 {
 "id": "tt0306414",
@@ -5797,7 +5847,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Breaking Bad.\nThe Baltimore drug scene, as seen through the eyes of drug dealers and law enforcement."
+"description": "Finished, 5 seasons, about 59 hours. Similar to Breaking Bad.\nThe Baltimore drug scene, as seen through the eyes of drug dealers and law enforcement."
 },
 {
 "id": "tt1124373",
@@ -5815,7 +5865,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Breaking Bad.\nA biker struggles to balance being a father and being involved in an outlaw motorcycle club."
+"description": "Finished, 7 seasons, about 80 hours. Similar to Breaking Bad.\nA biker struggles to balance being a father and being involved in an outlaw motorcycle club."
 },
 {
 "id": "tt1489428",
@@ -5833,7 +5883,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to No Country for Old Men.\nEnforcing his own brand of justice, U.S. Marshal Raylan Givens, a strong-willed, quiet law-man haunted by his past, returns to his native town to see that justice is served to those in need."
+"description": "Finished, 6 seasons, about 58 hours. Similar to No Country for Old Men.\nEnforcing his own brand of justice, U.S. Marshal Raylan Givens, a strong-willed, quiet law-man haunted by his past, returns to his native town to see that justice is served to those in need."
 },
 {
 "id": "tt2188671",
@@ -5851,7 +5901,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Dexter.\nAn intimate look into the unraveling of Norman Bates' psyche throughout his teenage years."
+"description": "Finished, 5 seasons, about 38 hours. Similar to Dexter.\nAn intimate look into the unraveling of Norman Bates' psyche throughout his teenage years."
 },
 {
 "id": "tt2294189",
@@ -5869,7 +5919,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Dexter.\nA Detective Superintendent from England investigates a politically-sensitive murder in Belfast."
+"description": "Finished, 3 seasons, about 17 hours. Similar to Dexter.\nA Detective Superintendent from England investigates a politically-sensitive murder in Belfast."
 },
 {
 "id": "tt2401256",
@@ -5887,7 +5937,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Se7en.\nAfter a night of partying with a woman he picked up, a man wakes up to find her stabbed to death and is charged with her murder."
+"description": "Finished, 1 season, about 9 hours. Similar to Se7en.\nAfter a night of partying with a woman he picked up, a man wakes up to find her stabbed to death and is charged with her murder."
 },
 {
 "id": "tt5875444",
@@ -5904,7 +5954,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "A sharp spy thriller.\nA dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces."
+"description": "Still going, 6 seasons, about 28 hours. A sharp spy thriller.\nA dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces."
 },
 {
 "id": "tt1475582",
@@ -5922,7 +5972,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to The Mentalist.\nIn modern-day London, brilliant but eccentric detective Sherlock Holmes teams with war veteran Dr. John Watson to crack baffling crimes, outwit formidable foes, and aid Scotland Yard with razor-sharp deduction."
+"description": "Finished, 4 seasons, about 18 hours. Season 4 is the weak one. Similar to The Mentalist.\nIn modern-day London, brilliant but eccentric detective Sherlock Holmes teams with war veteran Dr. John Watson to crack baffling crimes, outwit formidable foes, and aid Scotland Yard with razor-sharp deduction."
 },
 {
 "id": "tt1474684",
@@ -5940,7 +5990,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Dexter.\nJohn Luther is a brilliant homicide detective with a knack for getting inside the minds of murderers. Unfortunately, his unconventional methods and personal demons put him at odds with his team."
+"description": "Ended, 5 seasons, about 19 hours. Similar to Dexter.\nJohn Luther is a brilliant homicide detective with a knack for getting inside the minds of murderers. Unfortunately, his unconventional methods and personal demons put him at odds with his team."
 },
 {
 "id": "tt12637874",
@@ -5958,7 +6008,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to The Boys.\nIn a future, post-apocalyptic Los Angeles brought about by nuclear decimation, citizens must live in underground bunkers to protect themselves from radiation, mutants and bandits."
+"description": "Still going, 2 seasons, about 15 hours. Similar to The Boys.\nIn a future, post-apocalyptic Los Angeles brought about by nuclear decimation, citizens must live in underground bunkers to protect themselves from radiation, mutants and bandits."
 },
 {
 "id": "tt5016504",
@@ -5976,7 +6026,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to The Boys.\nAfter a supernatural event at his church, a preacher enlists the help of a vampire and his ex to find God."
+"description": "Finished, 4 seasons, about 32 hours. Similar to The Boys.\nAfter a supernatural event at his church, a preacher enlists the help of a vampire and his ex to find God."
 },
 {
 "id": "tt7049682",
@@ -5994,7 +6044,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to The Boys.\nSet in an alternate history where masked vigilantes are treated as outlaws, Watchmen embraces the nostalgia of the original groundbreaking graphic novel of the same name, while attempting to break new ground of its own."
+"description": "Finished, 1 season, about 9 hours. Similar to The Boys.\nSet in an alternate history where masked vigilantes are treated as outlaws, Watchmen embraces the nostalgia of the original groundbreaking graphic novel of the same name, while attempting to break new ground of its own."
 },
 {
 "id": "tt0944947",
@@ -6011,7 +6061,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Big, dark and brutal.\nNine noble families vie for control of Westeros and the Iron Throne, while an ancient threat beyond The Wall begins to stir."
+"description": "Finished, 8 seasons, about 69 hours. Drops off hard in the last two seasons. Big, dark and brutal.\nNine noble families vie for control of Westeros and the Iron Throne, while an ancient threat beyond The Wall begins to stir."
 },
 {
 "id": "tt7366338",
@@ -6029,7 +6079,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Tense true story.\nIn April 1986, the city of Chernobyl in the Soviet Union suffers one of the worst nuclear disasters in the history of mankind. Consequently, many heroes put their lives on the line in the following days, weeks and months."
+"description": "Finished, 1 season, about 5 hours. Tense true story.\nIn April 1986, the city of Chernobyl in the Soviet Union suffers one of the worst nuclear disasters in the history of mankind. Consequently, many heroes put their lives on the line in the following days, weeks and months."
 },
 {
 "id": "tt7660850",
@@ -6046,7 +6096,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Awful people, great show.\nThe Roy family is known for controlling the biggest media and entertainment company in the world. However, their world changes when their father steps down from the company."
+"description": "Finished, 4 seasons, about 40 hours. Awful people, great show.\nThe Roy family is known for controlling the biggest media and entertainment company in the world. However, their world changes when their father steps down from the company."
 },
 {
 "id": "tt2085059",
@@ -6064,7 +6114,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Get Out.\nFeaturing stand-alone dramas -- sharp, suspenseful, satirical tales that explore techno-paranoia -- \"Black Mirror\" is a contemporary reworking of \"The Twilight Zone\" with stories that tap into the collective unease about the moder..."
+"description": "Still going, 7 seasons, about 31 hours. New story every episode, watch in any order. Similar to Get Out.\nFeaturing stand-alone dramas -- sharp, suspenseful, satirical tales that explore techno-paranoia -- \"Black Mirror\" is a contemporary reworking of \"The Twilight Zone\" with stories that tap into the collective unease about the moder..."
 },
 {
 "id": "tt1839578",
@@ -6082,7 +6132,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to The Mentalist.\nAn off-the-grid and presumed-dead former CIA agent, John Reese, is hired by a mysterious tech billionaire software genius, Harold Finch, to prevent violent crimes before they happen in New York City via an advanced surveillance so..."
+"description": "Finished, 5 seasons, about 74 hours. Similar to The Mentalist.\nAn off-the-grid and presumed-dead former CIA agent, John Reese, is hired by a mysterious tech billionaire software genius, Harold Finch, to prevent violent crimes before they happen in New York City via an advanced surveillance so..."
 },
 {
 "id": "tt10155688",
@@ -6100,7 +6150,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Prisoners.\nA small-town police detective tries to keep her professional and personal lives separate while investigating the death of a teenage mother."
+"description": "Finished, 1 season, about 7 hours. Similar to Prisoners.\nA small-town police detective tries to keep her professional and personal lives separate while investigating the death of a teenage mother."
 },
 {
 "id": "tt24053860",
@@ -6118,7 +6168,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "A killer, from his side.\nThe Jackal is an elusive assassin who makes his living carrying out hits for the highest fee. He soon meets his match in a tenacious British intelligence officer who tracks him down in a thrilling cat-and-mouse chase across Europe."
+"description": "Still going, 1 season, about 8 hours. A killer, from his side.\nThe Jackal is an elusive assassin who makes his living carrying out hits for the highest fee. He soon meets his match in a tenacious British intelligence officer who tracks him down in a thrilling cat-and-mouse chase across Europe."
 },
 {
 "id": "tt7440726",
@@ -6136,7 +6186,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Breaking Bad.\nA judge confronts his convictions when his son is involved in a hit-and-run that embroils an organized-crime family."
+"description": "Finished, 2 seasons, about 19 hours. Similar to Breaking Bad.\nA judge confronts his convictions when his son is involved in a hit-and-run that embroils an organized-crime family."
 },
 {
 "id": "tt5743796",
@@ -6154,7 +6204,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to John Wick.\nDuring the Tong Wars in the late 1800s, Ah Sahm, a martial arts prodigy from China, immigrates to San Francisco and becomes a hatchet man for the most powerful tong in Chinatown."
+"description": "Ended, 3 seasons, about 26 hours. Similar to John Wick.\nDuring the Tong Wars in the late 1800s, Ah Sahm, a martial arts prodigy from China, immigrates to San Francisco and becomes a hatchet man for the most powerful tong in Chinatown."
 },
 {
 "id": "tt7661390",
@@ -6172,7 +6222,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to John Wick.\nTells the story of London being torn apart by the turbulent power struggles of its international gangs and the sudden power vacuum that's created when the head of London's most powerful crime family is assassinated."
+"description": "Still going, 3 seasons, about 22 hours. Similar to John Wick.\nTells the story of London being torn apart by the turbulent power struggles of its international gangs and the sudden power vacuum that's created when the head of London's most powerful crime family is assassinated."
 },
 {
 "id": "tt2788316",
@@ -6190,7 +6240,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Big, dark and brutal.\nWhen a mysterious European ship is found marooned in a nearby Japanese fishing village, Lord Yoshii Toranaga discovers secrets that could tip the scales of power and devastate his enemies."
+"description": "Still going, 1 season, about 10 hours. Big, dark and brutal.\nWhen a mysterious European ship is found marooned in a nearby Japanese fishing village, Lord Yoshii Toranaga discovers secrets that could tip the scales of power and devastate his enemies."
 },
 {
 "id": "tt14452776",
@@ -6207,7 +6257,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Whiplash.\nA young chef from the fine-dining world returns to Chicago to run his family's sandwich shop."
+"description": "Ended, 5 seasons, about 27 hours. Similar to Whiplash.\nA young chef from the fine-dining world returns to Chicago to run his family's sandwich shop."
 },
 {
 "id": "tt1637727",
@@ -6225,7 +6275,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Se7en.\nA police investigation, the saga of a grieving family, and a Seattle mayoral campaign all interlock after the body of 17-year-old Rosie Larsen is found in the trunk of a submerged car."
+"description": "Finished, 4 seasons, about 37 hours. Similar to Se7en.\nA police investigation, the saga of a grieving family, and a Seattle mayoral campaign all interlock after the body of 17-year-old Rosie Larsen is found in the trunk of a submerged car."
 },
 {
 "id": "tt16358384",
@@ -6243,7 +6293,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "A mobster starts over.\nAfter being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma."
+"description": "Still going, 4 seasons, about 26 hours. A mobster starts over.\nAfter being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma."
 },
 {
 "id": "tt11712058",
@@ -6261,7 +6311,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Sicario.\nThe McLusky family are power brokers tackling themes of systemic racism, corruption and inequality in Kingstown, Michigan, where the business of incarceration is the only thriving industry."
+"description": "Still going, 4 seasons, about 32 hours. Similar to Sicario.\nThe McLusky family are power brokers tackling themes of systemic racism, corruption and inequality in Kingstown, Michigan, where the business of incarceration is the only thriving industry."
 },
 {
 "id": "tt13210838",
@@ -6278,7 +6328,7 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Similar to Peaky Blinders.\nWhen aristocratic Eddie inherits the family estate, he discovers that it's home to a huge weed empire, and its proprietors aren't going anywhere."
+"description": "Still going, 2 seasons, about 14 hours. Similar to Peaky Blinders.\nWhen aristocratic Eddie inherits the family estate, he discovers that it's home to a huge weed empire, and its proprietors aren't going anywhere."
 }
 ]
 }
