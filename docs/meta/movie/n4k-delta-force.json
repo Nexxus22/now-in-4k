@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 59m in total. When one ends, the next one starts.\nThe Delta Force, Delta Force 2: The Colombian Connection.",
+  "imdbRating": "5.3",
   "videos": [
    {
     "id": "tt0090927",
-    "title": "The Delta Force",
+    "title": "The Delta Force · ★ 5.7",
     "season": 1,
     "episode": 1,
     "released": "1986-02-14T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0099399",
-    "title": "Delta Force 2: The Colombian Connection",
+    "title": "Delta Force 2: The Colombian Connection · ★ 5.0",
     "season": 1,
     "episode": 2,
     "released": "1990-08-24T00:00:00.000Z",

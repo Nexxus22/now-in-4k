@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 51m in total. When one ends, the next one starts.\nCamp Rock, Camp Rock 2: The Final Jam, Camp Rock 3.",
+  "imdbRating": "5.2",
   "videos": [
    {
     "id": "tt1055366",
-    "title": "Camp Rock",
+    "title": "Camp Rock · ★ 5.3",
     "season": 1,
     "episode": 1,
     "released": "2008-06-20T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1252380",
-    "title": "Camp Rock 2: The Final Jam",
+    "title": "Camp Rock 2: The Final Jam · ★ 5.3",
     "season": 1,
     "episode": 2,
     "released": "2010-09-03T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt6743524",
-    "title": "Camp Rock 3",
+    "title": "Camp Rock 3 · ★ 5.1",
     "season": 1,
     "episode": 3,
     "released": "2026-08-14T00:00:00.000Z",

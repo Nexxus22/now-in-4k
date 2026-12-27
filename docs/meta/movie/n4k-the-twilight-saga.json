@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 10h 09m in total. When one ends, the next one starts.\nTwilight, The Twilight Saga: New Moon, The Twilight Saga: Eclipse, The Twilight Saga: Breaking Dawn - Part 1, The Twilight Saga: Breaking Dawn - Part 2.",
+  "imdbRating": "5.2",
   "videos": [
    {
     "id": "tt1099212",
-    "title": "Twilight",
+    "title": "Twilight · ★ 5.4",
     "season": 1,
     "episode": 1,
     "released": "2008-11-21T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1259571",
-    "title": "The Twilight Saga: New Moon",
+    "title": "The Twilight Saga: New Moon · ★ 4.8",
     "season": 1,
     "episode": 2,
     "released": "2009-11-20T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1325004",
-    "title": "The Twilight Saga: Eclipse",
+    "title": "The Twilight Saga: Eclipse · ★ 5.1",
     "season": 1,
     "episode": 3,
     "released": "2010-06-30T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt1324999",
-    "title": "The Twilight Saga: Breaking Dawn - Part 1",
+    "title": "The Twilight Saga: Breaking Dawn - Part 1 · ★ 5.0",
     "season": 1,
     "episode": 4,
     "released": "2011-11-18T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt1673434",
-    "title": "The Twilight Saga: Breaking Dawn - Part 2",
+    "title": "The Twilight Saga: Breaking Dawn - Part 2 · ★ 5.6",
     "season": 1,
     "episode": 5,
     "released": "2012-11-16T00:00:00.000Z",

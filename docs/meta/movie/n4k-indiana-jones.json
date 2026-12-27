@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 10h 37m in total. When one ends, the next one starts.\nRaiders of the Lost Ark, Indiana Jones and the Temple of Doom, Indiana Jones and the Last Crusade, Indiana Jones and the Kingdom of the Crystal Skull, Indiana Jones and the Dial of Destiny.",
+  "imdbRating": "7.4",
   "videos": [
    {
     "id": "tt0082971",
-    "title": "Raiders of the Lost Ark",
+    "title": "Raiders of the Lost Ark · ★ 8.4",
     "season": 1,
     "episode": 1,
     "released": "1981-06-12T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt0087469",
-    "title": "Indiana Jones and the Temple of Doom",
+    "title": "Indiana Jones and the Temple of Doom · ★ 7.5",
     "season": 1,
     "episode": 2,
     "released": "1984-05-23T00:00:00.000Z",
@@ -34,7 +35,7 @@
    },
    {
     "id": "tt0097576",
-    "title": "Indiana Jones and the Last Crusade",
+    "title": "Indiana Jones and the Last Crusade · ★ 8.2",
     "season": 1,
     "episode": 3,
     "released": "1989-05-24T00:00:00.000Z",
@@ -43,7 +44,7 @@
    },
    {
     "id": "tt0367882",
-    "title": "Indiana Jones and the Kingdom of the Crystal Skull",
+    "title": "Indiana Jones and the Kingdom of the Crystal Skull · ★ 6.2",
     "season": 1,
     "episode": 4,
     "released": "2008-05-22T00:00:00.000Z",
@@ -52,7 +53,7 @@
    },
    {
     "id": "tt1462764",
-    "title": "Indiana Jones and the Dial of Destiny",
+    "title": "Indiana Jones and the Dial of Destiny · ★ 6.5",
     "season": 1,
     "episode": 5,
     "released": "2023-06-30T00:00:00.000Z",

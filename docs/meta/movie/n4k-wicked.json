@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 59m in total. When one ends, the next one starts.\nWicked, Wicked: For Good.",
+  "imdbRating": "6.9",
   "videos": [
    {
     "id": "tt1262426",
-    "title": "Wicked",
+    "title": "Wicked · ★ 7.3",
     "season": 1,
     "episode": 1,
     "released": "2024-11-22T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt19847976",
-    "title": "Wicked: For Good",
+    "title": "Wicked: For Good · ★ 6.6",
     "season": 1,
     "episode": 2,
     "released": "2025-11-21T00:00:00.000Z",

@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "8 movies · 18h 25m in total. When one ends, the next one starts.\nMission: Impossible, Mission: Impossible II, Mission: Impossible III, Mission: Impossible - Ghost Protocol, Mission: Impossible - Rogue Nation, Mission: Impossible - Fallout, Mission: Impossible - Dead Reckoning Part One, Mission: Impossible - The Final Reckoning.",
+  "imdbRating": "7.2",
   "videos": [
    {
     "id": "tt0117060",
-    "title": "Mission: Impossible",
+    "title": "Mission: Impossible · ★ 7.2",
     "season": 1,
     "episode": 1,
     "released": "1996-05-22T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0120755",
-    "title": "Mission: Impossible II",
+    "title": "Mission: Impossible II · ★ 6.1",
     "season": 1,
     "episode": 2,
     "released": "2000-05-24T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0317919",
-    "title": "Mission: Impossible III",
+    "title": "Mission: Impossible III · ★ 6.9",
     "season": 1,
     "episode": 3,
     "released": "2006-05-05T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt1229238",
-    "title": "Mission: Impossible - Ghost Protocol",
+    "title": "Mission: Impossible - Ghost Protocol · ★ 7.4",
     "season": 1,
     "episode": 4,
     "released": "2011-12-21T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt2381249",
-    "title": "Mission: Impossible - Rogue Nation",
+    "title": "Mission: Impossible - Rogue Nation · ★ 7.4",
     "season": 1,
     "episode": 5,
     "released": "2015-07-31T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt4912910",
-    "title": "Mission: Impossible - Fallout",
+    "title": "Mission: Impossible - Fallout · ★ 7.7",
     "season": 1,
     "episode": 6,
     "released": "2018-07-27T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt9603212",
-    "title": "Mission: Impossible - Dead Reckoning Part One",
+    "title": "Mission: Impossible - Dead Reckoning Part One · ★ 7.6",
     "season": 1,
     "episode": 7,
     "released": "2023-07-12T00:00:00.000Z",
@@ -81,7 +82,7 @@
    },
    {
     "id": "tt9603208",
-    "title": "Mission: Impossible - The Final Reckoning",
+    "title": "Mission: Impossible - The Final Reckoning · ★ 7.1",
     "season": 1,
     "episode": 8,
     "released": "2025-05-23T00:00:00.000Z",

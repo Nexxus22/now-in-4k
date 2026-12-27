@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 41m in total. When one ends, the next one starts.\n21 Jump Street, 22 Jump Street.",
+  "imdbRating": "7.1",
   "videos": [
    {
     "id": "tt1232829",
-    "title": "21 Jump Street",
+    "title": "21 Jump Street · ★ 7.2",
     "season": 1,
     "episode": 1,
     "released": "2012-03-16T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt2294449",
-    "title": "22 Jump Street",
+    "title": "22 Jump Street · ★ 7.0",
     "season": 1,
     "episode": 2,
     "released": "2014-06-13T00:00:00.000Z",

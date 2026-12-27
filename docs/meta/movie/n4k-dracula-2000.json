@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 03m in total. When one ends, the next one starts.\nDracula 2000, Dracula II: Ascension.",
+  "imdbRating": "4.8",
   "videos": [
    {
     "id": "tt0219653",
-    "title": "Dracula 2000",
+    "title": "Dracula 2000 · ★ 4.9",
     "season": 1,
     "episode": 1,
     "released": "2000-12-22T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0336325",
-    "title": "Dracula II: Ascension",
+    "title": "Dracula II: Ascension · ★ 4.7",
     "season": 1,
     "episode": 2,
     "released": "2003-06-07T00:00:00.000Z",

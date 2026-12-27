@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 34m in total. When one ends, the next one starts.\nFear Street: Part One - 1994, Fear Street: Part Two - 1978, Fear Street: Part Three - 1666.",
+  "imdbRating": "6.5",
   "videos": [
    {
     "id": "tt6566576",
-    "title": "Fear Street: Part One - 1994",
+    "title": "Fear Street: Part One - 1994 · ★ 6.2",
     "season": 1,
     "episode": 1,
     "released": "2021-07-02T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt9701940",
-    "title": "Fear Street: Part Two - 1978",
+    "title": "Fear Street: Part Two - 1978 · ★ 6.7",
     "season": 1,
     "episode": 2,
     "released": "2021-07-09T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt9701942",
-    "title": "Fear Street: Part Three - 1666",
+    "title": "Fear Street: Part Three - 1666 · ★ 6.6",
     "season": 1,
     "episode": 3,
     "released": "2021-07-16T00:00:00.000Z",

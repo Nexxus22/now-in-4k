@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 6h 27m in total. When one ends, the next one starts.\nThe Maze Runner, Maze Runner: The Scorch Trials, Maze Runner: The Death Cure.",
+  "imdbRating": "6.5",
   "videos": [
    {
     "id": "tt1790864",
-    "title": "The Maze Runner",
+    "title": "The Maze Runner · ★ 6.8",
     "season": 1,
     "episode": 1,
     "released": "2014-09-19T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt4046784",
-    "title": "Maze Runner: The Scorch Trials",
+    "title": "Maze Runner: The Scorch Trials · ★ 6.3",
     "season": 1,
     "episode": 2,
     "released": "2015-09-18T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt4500922",
-    "title": "Maze Runner: The Death Cure",
+    "title": "Maze Runner: The Death Cure · ★ 6.3",
     "season": 1,
     "episode": 3,
     "released": "2018-01-26T00:00:00.000Z",

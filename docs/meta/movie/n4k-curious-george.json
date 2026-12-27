@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 09m in total. When one ends, the next one starts.\nCurious George, Curious George 2: Follow That Monkey!, Curious George 3: Back to the Jungle.",
+  "imdbRating": "5.9",
   "videos": [
    {
     "id": "tt0381971",
-    "title": "Curious George",
+    "title": "Curious George · ★ 6.5",
     "season": 1,
     "episode": 1,
     "released": "2006-02-10T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1350484",
-    "title": "Curious George 2: Follow That Monkey!",
+    "title": "Curious George 2: Follow That Monkey! · ★ 5.6",
     "season": 1,
     "episode": 2,
     "released": "2009-07-10T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt4622340",
-    "title": "Curious George 3: Back to the Jungle",
+    "title": "Curious George 3: Back to the Jungle · ★ 5.5",
     "season": 1,
     "episode": 3,
     "released": "2015-07-16T00:00:00.000Z",

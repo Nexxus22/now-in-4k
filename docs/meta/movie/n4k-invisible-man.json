@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "6 movies · 7h 46m in total. When one ends, the next one starts.\nThe Invisible Man, The Invisible Man Returns, The Invisible Woman, Invisible Agent, The Invisible Man's Revenge, Bud Abbott and Lou Costello Meet the Invisible Man.",
+  "imdbRating": "6.4",
   "videos": [
    {
     "id": "tt0024184",
-    "title": "The Invisible Man",
+    "title": "The Invisible Man · ★ 7.6",
     "season": 1,
     "episode": 1,
     "released": "1933-11-13T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0032635",
-    "title": "The Invisible Man Returns",
+    "title": "The Invisible Man Returns · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "1940-01-12T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0032637",
-    "title": "The Invisible Woman",
+    "title": "The Invisible Woman · ★ 6.0",
     "season": 1,
     "episode": 3,
     "released": "1940-12-27T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt0034902",
-    "title": "Invisible Agent",
+    "title": "Invisible Agent · ★ 5.9",
     "season": 1,
     "episode": 4,
     "released": "1942-08-07T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt0036959",
-    "title": "The Invisible Man's Revenge",
+    "title": "The Invisible Man's Revenge · ★ 5.7",
     "season": 1,
     "episode": 5,
     "released": "1944-07-12T00:00:00.000Z",
@@ -62,7 +63,7 @@
    },
    {
     "id": "tt0043255",
-    "title": "Bud Abbott and Lou Costello Meet the Invisible Man",
+    "title": "Bud Abbott and Lou Costello Meet the Invisible Man · ★ 6.6",
     "season": 1,
     "episode": 6,
     "released": "1951-03-07T00:00:00.000Z",

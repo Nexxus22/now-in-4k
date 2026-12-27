@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 10h 00m in total. When one ends, the next one starts.\nThe Bourne Identity, The Bourne Supremacy, The Bourne Ultimatum, The Bourne Legacy, Jason Bourne.",
+  "imdbRating": "7.3",
   "videos": [
    {
     "id": "tt0258463",
-    "title": "The Bourne Identity",
+    "title": "The Bourne Identity · ★ 7.8",
     "season": 1,
     "episode": 1,
     "released": "2002-06-14T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0372183",
-    "title": "The Bourne Supremacy",
+    "title": "The Bourne Supremacy · ★ 7.7",
     "season": 1,
     "episode": 2,
     "released": "2004-07-23T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0440963",
-    "title": "The Bourne Ultimatum",
+    "title": "The Bourne Ultimatum · ★ 8.0",
     "season": 1,
     "episode": 3,
     "released": "2007-08-03T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt1194173",
-    "title": "The Bourne Legacy",
+    "title": "The Bourne Legacy · ★ 6.6",
     "season": 1,
     "episode": 4,
     "released": "2012-08-10T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt4196776",
-    "title": "Jason Bourne",
+    "title": "Jason Bourne · ★ 6.6",
     "season": 1,
     "episode": 5,
     "released": "2016-07-29T00:00:00.000Z",

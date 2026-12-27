@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 58m in total. When one ends, the next one starts.\nExtraction, Extraction II.",
+  "imdbRating": "6.9",
   "videos": [
    {
     "id": "tt8936646",
-    "title": "Extraction",
+    "title": "Extraction · ★ 6.8",
     "season": 1,
     "episode": 1,
     "released": "2020-04-24T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt12263384",
-    "title": "Extraction II",
+    "title": "Extraction II · ★ 7.0",
     "season": 1,
     "episode": 2,
     "released": "2023-06-16T00:00:00.000Z",

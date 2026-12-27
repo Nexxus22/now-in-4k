@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 25m in total. When one ends, the next one starts.\nSilent Hill, Silent Hill: Revelation, Return to Silent Hill.",
+  "imdbRating": "5.1",
   "videos": [
    {
     "id": "tt0384537",
-    "title": "Silent Hill",
+    "title": "Silent Hill · ★ 6.5",
     "season": 1,
     "episode": 1,
     "released": "2006-04-21T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0938330",
-    "title": "Silent Hill: Revelation",
+    "title": "Silent Hill: Revelation · ★ 4.9",
     "season": 1,
     "episode": 2,
     "released": "2012-10-26T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt22868010",
-    "title": "Return to Silent Hill",
+    "title": "Return to Silent Hill · ★ 4.0",
     "season": 1,
     "episode": 3,
     "released": "2026-01-23T00:00:00.000Z",

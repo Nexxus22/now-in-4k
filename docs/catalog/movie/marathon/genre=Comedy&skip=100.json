@@ -15,7 +15,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 8h 15m in total. When one ends, the next one starts.\nThe Love Bug, Herbie Rides Again, Herbie Goes to Monte Carlo, Herbie Goes Bananas, Herbie: Fully Loaded."
+   "description": "5 movies · 8h 15m in total. When one ends, the next one starts.\nThe Love Bug, Herbie Rides Again, Herbie Goes to Monte Carlo, Herbie Goes Bananas, Herbie: Fully Loaded.",
+   "imdbRating": "5.6"
   },
   {
    "id": "n4k-an-american-tail",
@@ -32,7 +33,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nAn American Tail, An American Tail: Fievel Goes West, An American Tail: The Treasure of Manhattan Island, An American Tail: The Mystery of the Night Monster."
+   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nAn American Tail, An American Tail: Fievel Goes West, An American Tail: The Treasure of Manhattan Island, An American Tail: The Mystery of the Night Monster.",
+   "imdbRating": "6.3"
   },
   {
    "id": "n4k-curious-george",
@@ -49,7 +51,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 09m in total. When one ends, the next one starts.\nCurious George, Curious George 2: Follow That Monkey!, Curious George 3: Back to the Jungle."
+   "description": "3 movies · 4h 09m in total. When one ends, the next one starts.\nCurious George, Curious George 2: Follow That Monkey!, Curious George 3: Back to the Jungle.",
+   "imdbRating": "5.9"
   },
   {
    "id": "n4k-the-thin-man",
@@ -66,7 +69,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "6 movies · 9h 50m in total. When one ends, the next one starts.\nThe Thin Man, After the Thin Man, Another Thin Man, Shadow of the Thin Man, The Thin Man Goes Home, Song of the Thin Man."
+   "description": "6 movies · 9h 50m in total. When one ends, the next one starts.\nThe Thin Man, After the Thin Man, Another Thin Man, Shadow of the Thin Man, The Thin Man Goes Home, Song of the Thin Man.",
+   "imdbRating": "7.4"
   },
   {
    "id": "n4k-the-princess-switch",
@@ -83,7 +87,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 18m in total. When one ends, the next one starts.\nThe Princess Switch, The Princess Switch: Switched Again."
+   "description": "2 movies · 3h 18m in total. When one ends, the next one starts.\nThe Princess Switch, The Princess Switch: Switched Again.",
+   "imdbRating": "5.8"
   },
   {
    "id": "n4k-tremors",
@@ -99,7 +104,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "6 movies · 9h 58m in total. When one ends, the next one starts.\nTremors, Tremors II: Aftershocks, Tremors 3: Back to Perfection, Tremors 4: The Legend Begins, Tremors 5: Bloodlines, Tremors: A Cold Day in Hell."
+   "description": "6 movies · 9h 58m in total. When one ends, the next one starts.\nTremors, Tremors II: Aftershocks, Tremors 3: Back to Perfection, Tremors 4: The Legend Begins, Tremors 5: Bloodlines, Tremors: A Cold Day in Hell.",
+   "imdbRating": "5.7"
   },
   {
    "id": "n4k-the-marine",
@@ -116,7 +122,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 6h 03m in total. When one ends, the next one starts.\nThe Marine, The Marine 2, The Marine 3: Homefront, The Marine 4: Moving Target."
+   "description": "4 movies · 6h 03m in total. When one ends, the next one starts.\nThe Marine, The Marine 2, The Marine 3: Homefront, The Marine 4: Moving Target.",
+   "imdbRating": "5.0"
   },
   {
    "id": "n4k-the-cheetah-girls",
@@ -133,7 +140,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nThe Cheetah Girls, The Cheetah Girls 2, The Cheetah Girls: One World."
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nThe Cheetah Girls, The Cheetah Girls 2, The Cheetah Girls: One World.",
+   "imdbRating": "4.9"
   },
   {
    "id": "n4k-leprechaun",
@@ -150,7 +158,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "7 movies · 10h 37m in total. When one ends, the next one starts.\nLeprechaun, Leprechaun 2, Leprechaun 3, Leprechaun 4: In Space, Leprechaun 5: In the Hood, Leprechaun 6: Back 2 Tha Hood, Leprechaun: Origins."
+   "description": "7 movies · 10h 37m in total. When one ends, the next one starts.\nLeprechaun, Leprechaun 2, Leprechaun 3, Leprechaun 4: In Space, Leprechaun 5: In the Hood, Leprechaun 6: Back 2 Tha Hood, Leprechaun: Origins.",
+   "imdbRating": "4.1"
   },
   {
    "id": "n4k-3-ninjas",
@@ -167,7 +176,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\n3 Ninjas, 3 Ninjas Kick Back, 3 Ninjas: Knuckle Up, 3 Ninjas: High Noon at Mega Mountain."
+   "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\n3 Ninjas, 3 Ninjas Kick Back, 3 Ninjas: Knuckle Up, 3 Ninjas: High Noon at Mega Mountain.",
+   "imdbRating": "4.4"
   },
   {
    "id": "n4k-return-of-the-living-dead",
@@ -184,7 +194,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 37m in total. When one ends, the next one starts.\nThe Return of the Living Dead, Return of the Living Dead II, Return of the Living Dead III."
+   "description": "3 movies · 4h 37m in total. When one ends, the next one starts.\nThe Return of the Living Dead, Return of the Living Dead II, Return of the Living Dead III.",
+   "imdbRating": "6.3"
   },
   {
    "id": "n4k-tall-girl",
@@ -201,7 +212,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 18m in total. When one ends, the next one starts.\nTall Girl, Tall Girl 2."
+   "description": "2 movies · 3h 18m in total. When one ends, the next one starts.\nTall Girl, Tall Girl 2.",
+   "imdbRating": "5.0"
   },
   {
    "id": "n4k-road-to",
@@ -218,7 +230,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 7h 29m in total. When one ends, the next one starts.\nRoad to Singapore, Road to Zanzibar, Road to Morocco, Road to Rio, Road to Bali."
+   "description": "5 movies · 7h 29m in total. When one ends, the next one starts.\nRoad to Singapore, Road to Zanzibar, Road to Morocco, Road to Rio, Road to Bali.",
+   "imdbRating": "6.9"
   },
   {
    "id": "n4k-sharknado",
@@ -235,7 +248,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "6 movies · 8h 55m in total. When one ends, the next one starts.\nSharknado, Sharknado 2: The Second One, Sharknado 3: Oh Hell No!, Sharknado 4: The 4th Awakens, Sharknado 5: Global Swarming, The Last Sharknado: It's About Time."
+   "description": "6 movies · 8h 55m in total. When one ends, the next one starts.\nSharknado, Sharknado 2: The Second One, Sharknado 3: Oh Hell No!, Sharknado 4: The 4th Awakens, Sharknado 5: Global Swarming, The Last Sharknado: It's About Time.",
+   "imdbRating": "3.8"
   },
   {
    "id": "n4k-lake-placid",
@@ -252,7 +266,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 5h 55m in total. When one ends, the next one starts.\nLake Placid, Lake Placid 2, Lake Placid 3, Lake Placid vs. Anaconda."
+   "description": "4 movies · 5h 55m in total. When one ends, the next one starts.\nLake Placid, Lake Placid 2, Lake Placid 3, Lake Placid vs. Anaconda.",
+   "imdbRating": "3.9"
   },
   {
    "id": "n4k-the-toxic-avenger",
@@ -269,7 +284,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 6h 56m in total. When one ends, the next one starts.\nThe Toxic Avenger, The Toxic Avenger Part II, The Toxic Avenger Part III: The Last Temptation of Toxie, Citizen Toxie: The Toxic Avenger IV."
+   "description": "4 movies · 6h 56m in total. When one ends, the next one starts.\nThe Toxic Avenger, The Toxic Avenger Part II, The Toxic Avenger Part III: The Last Temptation of Toxie, Citizen Toxie: The Toxic Avenger IV.",
+   "imdbRating": "5.3"
   },
   {
    "id": "n4k-teenage-apocalypse-trilogy",
@@ -286,7 +302,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 07m in total. When one ends, the next one starts.\nTotally F***ed Up, The Doom Generation, Nowhere."
+   "description": "3 movies · 4h 07m in total. When one ends, the next one starts.\nTotally F***ed Up, The Doom Generation, Nowhere.",
+   "imdbRating": "6.4"
   },
   {
    "id": "n4k-halloweentown",
@@ -303,7 +320,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 2h 45m in total. When one ends, the next one starts.\nHalloweentown, Halloweentown II: Kalabar's Revenge."
+   "description": "2 movies · 2h 45m in total. When one ends, the next one starts.\nHalloweentown, Halloweentown II: Kalabar's Revenge.",
+   "imdbRating": "6.4"
   },
   {
    "id": "n4k-eating-out",
@@ -320,7 +338,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 5h 34m in total. When one ends, the next one starts.\nEating Out, Eating Out 2: Sloppy Seconds, Eating Out: All You Can Eat, Eating Out: Drama Camp."
+   "description": "4 movies · 5h 34m in total. When one ends, the next one starts.\nEating Out, Eating Out 2: Sloppy Seconds, Eating Out: All You Can Eat, Eating Out: Drama Camp.",
+   "imdbRating": "5.8"
   },
   {
    "id": "n4k-the-fairly-oddparents",
@@ -337,7 +356,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 2h 02m in total. When one ends, the next one starts.\nA Fairly Odd Movie: Grow Up, Timmy Turner!, A Fairly Odd Christmas."
+   "description": "2 movies · 2h 02m in total. When one ends, the next one starts.\nA Fairly Odd Movie: Grow Up, Timmy Turner!, A Fairly Odd Christmas.",
+   "imdbRating": "4.0"
   },
   {
    "id": "n4k-the-loud-house",
@@ -354,7 +374,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 5h 14m in total. When one ends, the next one starts.\nThe Loud House Movie, A Loud House Christmas, The Casagrandes Movie, No Time to Spy: A Loud House Movie."
+   "description": "4 movies · 5h 14m in total. When one ends, the next one starts.\nThe Loud House Movie, A Loud House Christmas, The Casagrandes Movie, No Time to Spy: A Loud House Movie.",
+   "imdbRating": "5.6"
   },
   {
    "id": "n4k-mega-shark",
@@ -371,7 +392,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nMega Shark vs. Giant Octopus, Mega Shark vs. Crocosaurus, Mega Shark vs. Mecha Shark."
+   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nMega Shark vs. Giant Octopus, Mega Shark vs. Crocosaurus, Mega Shark vs. Mecha Shark.",
+   "imdbRating": "2.5"
   }
  ]
 }

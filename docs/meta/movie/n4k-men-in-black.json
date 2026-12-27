@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 52m in total. When one ends, the next one starts.\nMen in Black, Men in Black II, Men in Black 3.",
+  "imdbRating": "6.8",
   "videos": [
    {
     "id": "tt0119654",
-    "title": "Men in Black",
+    "title": "Men in Black · ★ 7.3",
     "season": 1,
     "episode": 1,
     "released": "1997-07-02T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0120912",
-    "title": "Men in Black II",
+    "title": "Men in Black II · ★ 6.2",
     "season": 1,
     "episode": 2,
     "released": "2002-07-03T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1409024",
-    "title": "Men in Black 3",
+    "title": "Men in Black 3 · ★ 6.8",
     "season": 1,
     "episode": 3,
     "released": "2012-05-25T00:00:00.000Z",

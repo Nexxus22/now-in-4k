@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 7h 54m in total. When one ends, the next one starts.\nThe Hobbit: An Unexpected Journey, The Hobbit: The Desolation of Smaug, The Hobbit: The Battle of the Five Armies.",
+  "imdbRating": "7.7",
   "videos": [
    {
     "id": "tt0903624",
-    "title": "The Hobbit: An Unexpected Journey",
+    "title": "The Hobbit: An Unexpected Journey · ★ 7.8",
     "season": 1,
     "episode": 1,
     "released": "2012-12-14T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt1170358",
-    "title": "The Hobbit: The Desolation of Smaug",
+    "title": "The Hobbit: The Desolation of Smaug · ★ 7.8",
     "season": 1,
     "episode": 2,
     "released": "2013-12-13T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt2310332",
-    "title": "The Hobbit: The Battle of the Five Armies",
+    "title": "The Hobbit: The Battle of the Five Armies · ★ 7.4",
     "season": 1,
     "episode": 3,
     "released": "2014-12-17T00:00:00.000Z",

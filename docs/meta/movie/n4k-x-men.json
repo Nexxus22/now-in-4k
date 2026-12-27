@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "14 movies · 28h 03m in total. When one ends, the next one starts.\nX-Men, X2: X-Men United, X-Men: The Last Stand, X-Men Origins: Wolverine, X-Men: First Class, The Wolverine, X-Men: Days of Future Past, Deadpool, X-Men: Apocalypse, Logan, Deadpool 2, X-Men: Dark Phoenix, The New Mutants, Deadpool & Wolverine.",
+  "imdbRating": "7.1",
   "videos": [
    {
     "id": "tt0120903",
-    "title": "X-Men",
+    "title": "X-Men · ★ 7.3",
     "season": 1,
     "episode": 1,
     "released": "2000-07-14T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0290334",
-    "title": "X2: X-Men United",
+    "title": "X2: X-Men United · ★ 7.4",
     "season": 1,
     "episode": 2,
     "released": "2003-05-02T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0376994",
-    "title": "X-Men: The Last Stand",
+    "title": "X-Men: The Last Stand · ★ 6.6",
     "season": 1,
     "episode": 3,
     "released": "2006-05-26T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0458525",
-    "title": "X-Men Origins: Wolverine",
+    "title": "X-Men Origins: Wolverine · ★ 6.5",
     "season": 1,
     "episode": 4,
     "released": "2009-05-01T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt1270798",
-    "title": "X-Men: First Class",
+    "title": "X-Men: First Class · ★ 7.7",
     "season": 1,
     "episode": 5,
     "released": "2011-06-03T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt1430132",
-    "title": "The Wolverine",
+    "title": "The Wolverine · ★ 6.7",
     "season": 1,
     "episode": 6,
     "released": "2013-07-26T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt1877832",
-    "title": "X-Men: Days of Future Past",
+    "title": "X-Men: Days of Future Past · ★ 7.9",
     "season": 1,
     "episode": 7,
     "released": "2014-05-23T00:00:00.000Z",
@@ -81,7 +82,7 @@
    },
    {
     "id": "tt1431045",
-    "title": "Deadpool",
+    "title": "Deadpool · ★ 8.0",
     "season": 1,
     "episode": 8,
     "released": "2016-02-12T00:00:00.000Z",
@@ -90,7 +91,7 @@
    },
    {
     "id": "tt3385516",
-    "title": "X-Men: Apocalypse",
+    "title": "X-Men: Apocalypse · ★ 6.8",
     "season": 1,
     "episode": 9,
     "released": "2016-05-27T00:00:00.000Z",
@@ -99,7 +100,7 @@
    },
    {
     "id": "tt3315342",
-    "title": "Logan",
+    "title": "Logan · ★ 8.1",
     "season": 1,
     "episode": 10,
     "released": "2017-03-03T00:00:00.000Z",
@@ -108,7 +109,7 @@
    },
    {
     "id": "tt5463162",
-    "title": "Deadpool 2",
+    "title": "Deadpool 2 · ★ 7.6",
     "season": 1,
     "episode": 11,
     "released": "2018-05-18T00:00:00.000Z",
@@ -117,7 +118,7 @@
    },
    {
     "id": "tt6565702",
-    "title": "X-Men: Dark Phoenix",
+    "title": "X-Men: Dark Phoenix · ★ 5.7",
     "season": 1,
     "episode": 12,
     "released": "2019-06-07T00:00:00.000Z",
@@ -126,7 +127,7 @@
    },
    {
     "id": "tt4682266",
-    "title": "The New Mutants",
+    "title": "The New Mutants · ★ 5.3",
     "season": 1,
     "episode": 13,
     "released": "2020-08-28T00:00:00.000Z",
@@ -135,7 +136,7 @@
    },
    {
     "id": "tt6263850",
-    "title": "Deadpool & Wolverine",
+    "title": "Deadpool & Wolverine · ★ 7.5",
     "season": 1,
     "episode": 14,
     "released": "2024-07-26T00:00:00.000Z",

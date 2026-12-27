@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 11m in total. When one ends, the next one starts.\nNight at the Museum, Night at the Museum: Battle of the Smithsonian, Night at the Museum: Secret of the Tomb.",
+  "imdbRating": "6.2",
   "videos": [
    {
     "id": "tt0477347",
-    "title": "Night at the Museum",
+    "title": "Night at the Museum · ★ 6.5",
     "season": 1,
     "episode": 1,
     "released": "2006-12-22T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1078912",
-    "title": "Night at the Museum: Battle of the Smithsonian",
+    "title": "Night at the Museum: Battle of the Smithsonian · ★ 6.0",
     "season": 1,
     "episode": 2,
     "released": "2009-05-22T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt2692250",
-    "title": "Night at the Museum: Secret of the Tomb",
+    "title": "Night at the Museum: Secret of the Tomb · ★ 6.2",
     "season": 1,
     "episode": 3,
     "released": "2014-12-19T00:00:00.000Z",

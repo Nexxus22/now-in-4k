@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nSmile, Smile 2.",
+  "imdbRating": "6.6",
   "videos": [
    {
     "id": "tt15474916",
-    "title": "Smile",
+    "title": "Smile · ★ 6.5",
     "season": 1,
     "episode": 1,
     "released": "2022-09-30T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt29268110",
-    "title": "Smile 2",
+    "title": "Smile 2 · ★ 6.7",
     "season": 1,
     "episode": 2,
     "released": "2024-10-18T00:00:00.000Z",

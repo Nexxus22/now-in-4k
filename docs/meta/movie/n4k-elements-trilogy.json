@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nFire, Earth, Water.",
+  "imdbRating": "7.5",
   "videos": [
    {
     "id": "tt0116308",
-    "title": "Fire",
+    "title": "Fire · ★ 7.1",
     "season": 1,
     "episode": 1,
     "released": "1997-08-22T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0150433",
-    "title": "Earth",
+    "title": "Earth · ★ 7.6",
     "season": 1,
     "episode": 2,
     "released": "1999-09-10T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0240200",
-    "title": "Water",
+    "title": "Water · ★ 7.7",
     "season": 1,
     "episode": 3,
     "released": "2006-05-26T00:00:00.000Z",

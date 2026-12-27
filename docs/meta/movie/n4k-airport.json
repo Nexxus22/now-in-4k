@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 7h 58m in total. When one ends, the next one starts.\nAirport, Airport 1975, Airport '77, The Concorde... Airport '79.",
+  "imdbRating": "5.7",
   "videos": [
    {
     "id": "tt0065377",
-    "title": "Airport",
+    "title": "Airport · ★ 6.6",
     "season": 1,
     "episode": 1,
     "released": "1970-03-19T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0071110",
-    "title": "Airport 1975",
+    "title": "Airport 1975 · ★ 5.8",
     "season": 1,
     "episode": 2,
     "released": "1974-10-18T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0075648",
-    "title": "Airport '77",
+    "title": "Airport '77 · ★ 5.8",
     "season": 1,
     "episode": 3,
     "released": "1977-03-25T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0078740",
-    "title": "The Concorde... Airport '79",
+    "title": "The Concorde... Airport '79 · ★ 4.5",
     "season": 1,
     "episode": 4,
     "released": "1979-08-17T00:00:00.000Z",

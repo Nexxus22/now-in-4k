@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "10 movies · 15h 22m in total. When one ends, the next one starts.\nTeenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles II: The Secret of the Ooze, Teenage Mutant Ninja Turtles III, TMNT, Turtles Forever, Teenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles: Out of the Shadows, Batman vs Teenage Mutant Ninja Turtles, Rise of the Teenage Mutant Ninja Turtles: The Movie, Teenage Mutant Ninja Turtles: Mutant Mayhem.",
+  "imdbRating": "6.4",
   "videos": [
    {
     "id": "tt0100758",
-    "title": "Teenage Mutant Ninja Turtles",
+    "title": "Teenage Mutant Ninja Turtles · ★ 6.8",
     "season": 1,
     "episode": 1,
     "released": "1990-03-30T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0103060",
-    "title": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+    "title": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze · ★ 6.1",
     "season": 1,
     "episode": 2,
     "released": "1991-03-22T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0108308",
-    "title": "Teenage Mutant Ninja Turtles III",
+    "title": "Teenage Mutant Ninja Turtles III · ★ 4.8",
     "season": 1,
     "episode": 3,
     "released": "1993-03-19T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0453556",
-    "title": "TMNT",
+    "title": "TMNT · ★ 6.2",
     "season": 1,
     "episode": 4,
     "released": "2007-03-23T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt1543920",
-    "title": "Turtles Forever",
+    "title": "Turtles Forever · ★ 7.6",
     "season": 1,
     "episode": 5,
     "released": "2009-11-21T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt1291150",
-    "title": "Teenage Mutant Ninja Turtles",
+    "title": "Teenage Mutant Ninja Turtles · ★ 5.8",
     "season": 1,
     "episode": 6,
     "released": "2014-08-08T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt3949660",
-    "title": "Teenage Mutant Ninja Turtles: Out of the Shadows",
+    "title": "Teenage Mutant Ninja Turtles: Out of the Shadows · ★ 5.9",
     "season": 1,
     "episode": 7,
     "released": "2016-06-03T00:00:00.000Z",
@@ -81,7 +82,7 @@
    },
    {
     "id": "tt9775360",
-    "title": "Batman vs Teenage Mutant Ninja Turtles",
+    "title": "Batman vs Teenage Mutant Ninja Turtles · ★ 7.1",
     "season": 1,
     "episode": 8,
     "released": "2019-05-14T00:00:00.000Z",
@@ -90,7 +91,7 @@
    },
    {
     "id": "tt9784708",
-    "title": "Rise of the Teenage Mutant Ninja Turtles: The Movie",
+    "title": "Rise of the Teenage Mutant Ninja Turtles: The Movie · ★ 6.2",
     "season": 1,
     "episode": 9,
     "released": "2022-08-05T00:00:00.000Z",
@@ -99,7 +100,7 @@
    },
    {
     "id": "tt8589698",
-    "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+    "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem · ★ 7.2",
     "season": 1,
     "episode": 10,
     "released": "2023-08-02T00:00:00.000Z",

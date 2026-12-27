@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nAn American Tail, An American Tail: Fievel Goes West, An American Tail: The Treasure of Manhattan Island, An American Tail: The Mystery of the Night Monster.",
+  "imdbRating": "6.3",
   "videos": [
    {
     "id": "tt0090633",
-    "title": "An American Tail",
+    "title": "An American Tail · ★ 6.9",
     "season": 1,
     "episode": 1,
     "released": "1986-11-21T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0101329",
-    "title": "An American Tail: Fievel Goes West",
+    "title": "An American Tail: Fievel Goes West · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "1991-11-22T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0166973",
-    "title": "An American Tail: The Treasure of Manhattan Island",
+    "title": "An American Tail: The Treasure of Manhattan Island · ★ 5.9",
     "season": 1,
     "episode": 3,
     "released": "2000-02-15T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0197230",
-    "title": "An American Tail: The Mystery of the Night Monster",
+    "title": "An American Tail: The Mystery of the Night Monster · ★ 6.0",
     "season": 1,
     "episode": 4,
     "released": "2000-07-25T00:00:00.000Z",

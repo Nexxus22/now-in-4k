@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 10h 49m in total. When one ends, the next one starts.\nJohn Wick, John Wick: Chapter 2, John Wick: Chapter 3 - Parabellum, John Wick: Chapter 4, Ballerina.",
+  "imdbRating": "7.3",
   "videos": [
    {
     "id": "tt2911666",
-    "title": "John Wick",
+    "title": "John Wick · ★ 7.5",
     "season": 1,
     "episode": 1,
     "released": "2014-10-24T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt4425200",
-    "title": "John Wick: Chapter 2",
+    "title": "John Wick: Chapter 2 · ★ 7.4",
     "season": 1,
     "episode": 2,
     "released": "2017-02-10T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt6146586",
-    "title": "John Wick: Chapter 3 - Parabellum",
+    "title": "John Wick: Chapter 3 - Parabellum · ★ 7.4",
     "season": 1,
     "episode": 3,
     "released": "2019-05-17T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt10366206",
-    "title": "John Wick: Chapter 4",
+    "title": "John Wick: Chapter 4 · ★ 7.6",
     "season": 1,
     "episode": 4,
     "released": "2023-03-24T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt7181546",
-    "title": "Ballerina",
+    "title": "Ballerina · ★ 6.8",
     "season": 1,
     "episode": 5,
     "released": "2025-06-06T00:00:00.000Z",

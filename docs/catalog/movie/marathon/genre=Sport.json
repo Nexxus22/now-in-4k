@@ -15,7 +15,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 6h 19m in total. When one ends, the next one starts.\nCreed, Creed II, Creed III."
+   "description": "3 movies · 6h 19m in total. When one ends, the next one starts.\nCreed, Creed II, Creed III.",
+   "imdbRating": "7.1"
   },
   {
    "id": "n4k-rocky-and-creed",
@@ -31,7 +32,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "9 movies · 16h 53m in total. When one ends, the next one starts.\nRocky, Rocky II, Rocky III, Rocky IV, Rocky V, Rocky Balboa, Creed, Creed II, Creed III."
+   "description": "9 movies · 16h 53m in total. When one ends, the next one starts.\nRocky, Rocky II, Rocky III, Rocky IV, Rocky V, Rocky Balboa, Creed, Creed II, Creed III.",
+   "imdbRating": "7.0"
   },
   {
    "id": "n4k-bloodsport",
@@ -48,7 +50,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 02m in total. When one ends, the next one starts.\nBloodsport, Bloodsport 2."
+   "description": "2 movies · 3h 02m in total. When one ends, the next one starts.\nBloodsport, Bloodsport 2.",
+   "imdbRating": "5.8"
   },
   {
    "id": "n4k-goal",
@@ -65,7 +68,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nGoal! The Dream Begins, Goal II: Living the Dream, Goal! III."
+   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nGoal! The Dream Begins, Goal II: Living the Dream, Goal! III.",
+   "imdbRating": "5.2"
   },
   {
    "id": "n4k-bring-it-on",
@@ -82,7 +86,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 8h 00m in total. When one ends, the next one starts.\nBring It On, Bring It On: Again, Bring It On: All or Nothing, Bring It On: In It to Win It, Bring It On: Fight to the Finish."
+   "description": "5 movies · 8h 00m in total. When one ends, the next one starts.\nBring It On, Bring It On: Again, Bring It On: All or Nothing, Bring It On: In It to Win It, Bring It On: Fight to the Finish.",
+   "imdbRating": "5.3"
   },
   {
    "id": "n4k-herbie",
@@ -99,7 +104,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 8h 15m in total. When one ends, the next one starts.\nThe Love Bug, Herbie Rides Again, Herbie Goes to Monte Carlo, Herbie Goes Bananas, Herbie: Fully Loaded."
+   "description": "5 movies · 8h 15m in total. When one ends, the next one starts.\nThe Love Bug, Herbie Rides Again, Herbie Goes to Monte Carlo, Herbie Goes Bananas, Herbie: Fully Loaded.",
+   "imdbRating": "5.6"
   },
   {
    "id": "n4k-kickboxer",
@@ -116,7 +122,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "7 movies · 10h 58m in total. When one ends, the next one starts.\nKickboxer, Kickboxer 2: The Road Back, Kickboxer 3: The Art of War, Kickboxer 4: The Aggressor, The Redemption: Kickboxer 5, Kickboxer: Vengeance, Kickboxer: Retaliation."
+   "description": "7 movies · 10h 58m in total. When one ends, the next one starts.\nKickboxer, Kickboxer 2: The Road Back, Kickboxer 3: The Art of War, Kickboxer 4: The Aggressor, The Redemption: Kickboxer 5, Kickboxer: Vengeance, Kickboxer: Retaliation.",
+   "imdbRating": "4.8"
   },
   {
    "id": "n4k-best-of-the-best",
@@ -133,7 +140,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 48m in total. When one ends, the next one starts.\nBest of the Best, Best of the Best II, Best of the Best 3: No Turning Back."
+   "description": "3 movies · 4h 48m in total. When one ends, the next one starts.\nBest of the Best, Best of the Best II, Best of the Best 3: No Turning Back.",
+   "imdbRating": "5.6"
   }
  ]
 }

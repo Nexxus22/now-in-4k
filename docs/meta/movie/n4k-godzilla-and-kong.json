@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 10h 02m in total. When one ends, the next one starts.\nGodzilla, Kong: Skull Island, Godzilla: King of the Monsters, Godzilla vs. Kong, Godzilla X Kong: The New Empire.",
+  "imdbRating": "6.3",
   "videos": [
    {
     "id": "tt0831387",
-    "title": "Godzilla",
+    "title": "Godzilla · ★ 6.4",
     "season": 1,
     "episode": 1,
     "released": "2014-05-16T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt3731562",
-    "title": "Kong: Skull Island",
+    "title": "Kong: Skull Island · ★ 6.7",
     "season": 1,
     "episode": 2,
     "released": "2017-03-10T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt3741700",
-    "title": "Godzilla: King of the Monsters",
+    "title": "Godzilla: King of the Monsters · ★ 6.0",
     "season": 1,
     "episode": 3,
     "released": "2019-05-31T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt5034838",
-    "title": "Godzilla vs. Kong",
+    "title": "Godzilla vs. Kong · ★ 6.3",
     "season": 1,
     "episode": 4,
     "released": "2021-03-31T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt14539740",
-    "title": "Godzilla X Kong: The New Empire",
+    "title": "Godzilla X Kong: The New Empire · ★ 6.0",
     "season": 1,
     "episode": 5,
     "released": "2024-03-29T00:00:00.000Z",

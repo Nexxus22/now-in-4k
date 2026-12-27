@@ -16,10 +16,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 12m in total. When one ends, the next one starts.\nPuppet Master II, Puppet Master III: Toulon's Revenge, Puppet Master 5.",
+  "imdbRating": "5.5",
   "videos": [
    {
     "id": "tt0100438",
-    "title": "Puppet Master II",
+    "title": "Puppet Master II · ★ 5.5",
     "season": 1,
     "episode": 1,
     "released": "1991-02-07T00:00:00.000Z",
@@ -28,7 +29,7 @@
    },
    {
     "id": "tt0102728",
-    "title": "Puppet Master III: Toulon's Revenge",
+    "title": "Puppet Master III: Toulon's Revenge · ★ 6.0",
     "season": 1,
     "episode": 2,
     "released": "1992-05-01T00:00:00.000Z",
@@ -37,7 +38,7 @@
    },
    {
     "id": "tt0110916",
-    "title": "Puppet Master 5",
+    "title": "Puppet Master 5 · ★ 5.0",
     "season": 1,
     "episode": 3,
     "released": "1995-09-22T00:00:00.000Z",

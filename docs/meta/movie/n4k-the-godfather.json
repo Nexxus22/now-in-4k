@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 8h 59m in total. When one ends, the next one starts.\nThe Godfather, The Godfather Part II, The Godfather Part III.",
+  "imdbRating": "8.6",
   "videos": [
    {
     "id": "tt0068646",
-    "title": "The Godfather",
+    "title": "The Godfather · ★ 9.2",
     "season": 1,
     "episode": 1,
     "released": "1972-03-24T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0071562",
-    "title": "The Godfather Part II",
+    "title": "The Godfather Part II · ★ 9.0",
     "season": 1,
     "episode": 2,
     "released": "1974-12-18T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0099674",
-    "title": "The Godfather Part III",
+    "title": "The Godfather Part III · ★ 7.5",
     "season": 1,
     "episode": 3,
     "released": "1990-12-25T00:00:00.000Z",

@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "8 movies · 12h 32m in total. When one ends, the next one starts.\nA Nightmare on Elm Street, A Nightmare on Elm Street Part 2: Freddy's Revenge, A Nightmare on Elm Street 3: Dream Warriors, A Nightmare on Elm Street 4: The Dream Master, A Nightmare on Elm Street: The Dream Child, Freddy's Dead: The Final Nightmare, New Nightmare, A Nightmare on Elm Street.",
+  "imdbRating": "5.8",
   "videos": [
    {
     "id": "tt0087800",
-    "title": "A Nightmare on Elm Street",
+    "title": "A Nightmare on Elm Street · ★ 7.4",
     "season": 1,
     "episode": 1,
     "released": "1984-11-16T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt0089686",
-    "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
+    "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge · ★ 5.5",
     "season": 1,
     "episode": 2,
     "released": "1985-11-01T00:00:00.000Z",
@@ -34,7 +35,7 @@
    },
    {
     "id": "tt0093629",
-    "title": "A Nightmare on Elm Street 3: Dream Warriors",
+    "title": "A Nightmare on Elm Street 3: Dream Warriors · ★ 6.7",
     "season": 1,
     "episode": 3,
     "released": "1987-02-27T00:00:00.000Z",
@@ -43,7 +44,7 @@
    },
    {
     "id": "tt0095742",
-    "title": "A Nightmare on Elm Street 4: The Dream Master",
+    "title": "A Nightmare on Elm Street 4: The Dream Master · ★ 5.6",
     "season": 1,
     "episode": 4,
     "released": "1988-08-19T00:00:00.000Z",
@@ -52,7 +53,7 @@
    },
    {
     "id": "tt0097981",
-    "title": "A Nightmare on Elm Street: The Dream Child",
+    "title": "A Nightmare on Elm Street: The Dream Child · ★ 5.1",
     "season": 1,
     "episode": 5,
     "released": "1989-08-11T00:00:00.000Z",
@@ -61,7 +62,7 @@
    },
    {
     "id": "tt0101917",
-    "title": "Freddy's Dead: The Final Nightmare",
+    "title": "Freddy's Dead: The Final Nightmare · ★ 4.7",
     "season": 1,
     "episode": 6,
     "released": "1991-09-13T00:00:00.000Z",
@@ -70,7 +71,7 @@
    },
    {
     "id": "tt0111686",
-    "title": "New Nightmare",
+    "title": "New Nightmare · ★ 6.4",
     "season": 1,
     "episode": 7,
     "released": "1994-10-14T00:00:00.000Z",
@@ -79,7 +80,7 @@
    },
    {
     "id": "tt1179056",
-    "title": "A Nightmare on Elm Street",
+    "title": "A Nightmare on Elm Street · ★ 5.2",
     "season": 1,
     "episode": 8,
     "released": "2010-04-30T00:00:00.000Z",

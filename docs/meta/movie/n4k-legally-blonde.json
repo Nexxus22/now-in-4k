@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 11m in total. When one ends, the next one starts.\nLegally Blonde, Legally Blonde 2: Red, White & Blonde.",
+  "imdbRating": "5.7",
   "videos": [
    {
     "id": "tt0250494",
-    "title": "Legally Blonde",
+    "title": "Legally Blonde · ★ 6.5",
     "season": 1,
     "episode": 1,
     "released": "2001-07-13T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0333780",
-    "title": "Legally Blonde 2: Red, White & Blonde",
+    "title": "Legally Blonde 2: Red, White & Blonde · ★ 4.8",
     "season": 1,
     "episode": 2,
     "released": "2003-07-02T00:00:00.000Z",

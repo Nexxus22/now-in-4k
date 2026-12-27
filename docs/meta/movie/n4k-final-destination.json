@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "6 movies · 9h 23m in total. When one ends, the next one starts.\nFinal Destination, Final Destination 2, Final Destination 3, The Final Destination, Final Destination 5, Final Destination: Bloodlines.",
+  "imdbRating": "6.1",
   "videos": [
    {
     "id": "tt0195714",
-    "title": "Final Destination",
+    "title": "Final Destination · ★ 6.7",
     "season": 1,
     "episode": 1,
     "released": "2000-03-17T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0309593",
-    "title": "Final Destination 2",
+    "title": "Final Destination 2 · ★ 6.2",
     "season": 1,
     "episode": 2,
     "released": "2003-01-31T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0414982",
-    "title": "Final Destination 3",
+    "title": "Final Destination 3 · ★ 5.9",
     "season": 1,
     "episode": 3,
     "released": "2006-02-10T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt1144884",
-    "title": "The Final Destination",
+    "title": "The Final Destination · ★ 5.1",
     "season": 1,
     "episode": 4,
     "released": "2009-08-28T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt1622979",
-    "title": "Final Destination 5",
+    "title": "Final Destination 5 · ★ 5.9",
     "season": 1,
     "episode": 5,
     "released": "2011-08-12T00:00:00.000Z",
@@ -62,7 +63,7 @@
    },
    {
     "id": "tt9619824",
-    "title": "Final Destination: Bloodlines",
+    "title": "Final Destination: Bloodlines · ★ 6.7",
     "season": 1,
     "episode": 6,
     "released": "2025-05-16T00:00:00.000Z",

@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 15m in total. When one ends, the next one starts.\nHouse of 1000 Corpses, The Devil's Rejects, 3 from Hell.",
+  "imdbRating": "6.0",
   "videos": [
    {
     "id": "tt0251736",
-    "title": "House of 1000 Corpses",
+    "title": "House of 1000 Corpses · ★ 6.0",
     "season": 1,
     "episode": 1,
     "released": "2003-04-11T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt0395584",
-    "title": "The Devil's Rejects",
+    "title": "The Devil's Rejects · ★ 6.7",
     "season": 1,
     "episode": 2,
     "released": "2005-07-22T00:00:00.000Z",
@@ -34,7 +35,7 @@
    },
    {
     "id": "tt8134742",
-    "title": "3 from Hell",
+    "title": "3 from Hell · ★ 5.4",
     "season": 1,
     "episode": 3,
     "released": "2019-09-16T00:00:00.000Z",

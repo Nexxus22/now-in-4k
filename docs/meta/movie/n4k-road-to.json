@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 7h 29m in total. When one ends, the next one starts.\nRoad to Singapore, Road to Zanzibar, Road to Morocco, Road to Rio, Road to Bali.",
+  "imdbRating": "6.9",
   "videos": [
    {
     "id": "tt0032993",
-    "title": "Road to Singapore",
+    "title": "Road to Singapore · ★ 6.6",
     "season": 1,
     "episode": 1,
     "released": "1940-03-22T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0034116",
-    "title": "Road to Zanzibar",
+    "title": "Road to Zanzibar · ★ 7.2",
     "season": 1,
     "episode": 2,
     "released": "1941-04-11T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0035262",
-    "title": "Road to Morocco",
+    "title": "Road to Morocco · ★ 7.3",
     "season": 1,
     "episode": 3,
     "released": "1943-04-08T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0039776",
-    "title": "Road to Rio",
+    "title": "Road to Rio · ★ 6.9",
     "season": 1,
     "episode": 4,
     "released": "1947-12-25T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt0045094",
-    "title": "Road to Bali",
+    "title": "Road to Bali · ★ 6.4",
     "season": 1,
     "episode": 5,
     "released": "1952-12-25T00:00:00.000Z",

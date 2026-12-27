@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 6h 48m in total. When one ends, the next one starts.\nThe Amityville Horror, Amityville II: The Possession, Amityville Horror: The Evil Escapes, The Amityville Curse.",
+  "imdbRating": "4.8",
   "videos": [
    {
     "id": "tt0078767",
-    "title": "The Amityville Horror",
+    "title": "The Amityville Horror · ★ 6.2",
     "season": 1,
     "episode": 1,
     "released": "1979-07-27T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt0083550",
-    "title": "Amityville II: The Possession",
+    "title": "Amityville II: The Possession · ★ 5.6",
     "season": 1,
     "episode": 2,
     "released": "1982-09-24T00:00:00.000Z",
@@ -34,7 +35,7 @@
    },
    {
     "id": "tt0096808",
-    "title": "Amityville Horror: The Evil Escapes",
+    "title": "Amityville Horror: The Evil Escapes · ★ 4.4",
     "season": 1,
     "episode": 3,
     "released": "1989-05-12T00:00:00.000Z",
@@ -43,7 +44,7 @@
    },
    {
     "id": "tt0099030",
-    "title": "The Amityville Curse",
+    "title": "The Amityville Curse · ★ 2.9",
     "season": 1,
     "episode": 4,
     "released": "1990-06-06T00:00:00.000Z",

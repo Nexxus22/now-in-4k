@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nMoana, Moana 2.",
+  "imdbRating": "6.9",
   "videos": [
    {
     "id": "tt3521164",
-    "title": "Moana",
+    "title": "Moana · ★ 7.6",
     "season": 1,
     "episode": 1,
     "released": "2016-11-23T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt13622970",
-    "title": "Moana 2",
+    "title": "Moana 2 · ★ 6.3",
     "season": 1,
     "episode": 2,
     "released": "2024-11-27T00:00:00.000Z",

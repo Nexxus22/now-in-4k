@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 29m in total. When one ends, the next one starts.\nShaun of the Dead, Hot Fuzz, The World's End.",
+  "imdbRating": "7.5",
   "videos": [
    {
     "id": "tt0365748",
-    "title": "Shaun of the Dead",
+    "title": "Shaun of the Dead · ★ 7.8",
     "season": 1,
     "episode": 1,
     "released": "2004-09-24T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0425112",
-    "title": "Hot Fuzz",
+    "title": "Hot Fuzz · ★ 7.8",
     "season": 1,
     "episode": 2,
     "released": "2007-04-20T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt1213663",
-    "title": "The World's End",
+    "title": "The World's End · ★ 6.9",
     "season": 1,
     "episode": 3,
     "released": "2013-08-23T00:00:00.000Z",

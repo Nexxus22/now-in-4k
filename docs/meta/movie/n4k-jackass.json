@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 6h 08m in total. When one ends, the next one starts.\nJackass: The Movie, Jackass Number Two, Jackass 3D, Jackass Forever.",
+  "imdbRating": "6.8",
   "videos": [
    {
     "id": "tt0322802",
-    "title": "Jackass: The Movie",
+    "title": "Jackass: The Movie · ★ 6.6",
     "season": 1,
     "episode": 1,
     "released": "2002-10-25T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0493430",
-    "title": "Jackass Number Two",
+    "title": "Jackass Number Two · ★ 7.0",
     "season": 1,
     "episode": 2,
     "released": "2006-09-22T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1116184",
-    "title": "Jackass 3D",
+    "title": "Jackass 3D · ★ 7.0",
     "season": 1,
     "episode": 3,
     "released": "2010-10-15T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt11466222",
-    "title": "Jackass Forever",
+    "title": "Jackass Forever · ★ 6.8",
     "season": 1,
     "episode": 4,
     "released": "2022-02-04T00:00:00.000Z",

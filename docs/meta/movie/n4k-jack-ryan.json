@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 10h 22m in total. When one ends, the next one starts.\nThe Hunt for Red October, Patriot Games, Clear and Present Danger, The Sum of All Fears, Jack Ryan: Shadow Recruit.",
+  "imdbRating": "6.8",
   "videos": [
    {
     "id": "tt0099810",
-    "title": "The Hunt for Red October",
+    "title": "The Hunt for Red October · ★ 7.5",
     "season": 1,
     "episode": 1,
     "released": "1990-03-02T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0105112",
-    "title": "Patriot Games",
+    "title": "Patriot Games · ★ 6.9",
     "season": 1,
     "episode": 2,
     "released": "1992-06-05T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0109444",
-    "title": "Clear and Present Danger",
+    "title": "Clear and Present Danger · ★ 6.9",
     "season": 1,
     "episode": 3,
     "released": "1994-08-03T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0164184",
-    "title": "The Sum of All Fears",
+    "title": "The Sum of All Fears · ★ 6.5",
     "season": 1,
     "episode": 4,
     "released": "2002-05-31T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt1205537",
-    "title": "Jack Ryan: Shadow Recruit",
+    "title": "Jack Ryan: Shadow Recruit · ★ 6.2",
     "season": 1,
     "episode": 5,
     "released": "2014-01-17T00:00:00.000Z",

@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 42m in total. When one ends, the next one starts.\nTed, Ted 2.",
+  "imdbRating": "6.6",
   "videos": [
    {
     "id": "tt1637725",
-    "title": "Ted",
+    "title": "Ted · ★ 6.9",
     "season": 1,
     "episode": 1,
     "released": "2012-06-29T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt2637276",
-    "title": "Ted 2",
+    "title": "Ted 2 · ★ 6.3",
     "season": 1,
     "episode": 2,
     "released": "2015-06-26T00:00:00.000Z",

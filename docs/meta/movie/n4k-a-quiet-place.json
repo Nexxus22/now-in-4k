@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 48m in total. When one ends, the next one starts.\nA Quiet Place, A Quiet Place Part II, A Quiet Place: Day One.",
+  "imdbRating": "7.0",
   "videos": [
    {
     "id": "tt6644200",
-    "title": "A Quiet Place",
+    "title": "A Quiet Place · ★ 7.5",
     "season": 1,
     "episode": 1,
     "released": "2018-04-06T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt8332922",
-    "title": "A Quiet Place Part II",
+    "title": "A Quiet Place Part II · ★ 7.2",
     "season": 1,
     "episode": 2,
     "released": "2021-05-28T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt13433802",
-    "title": "A Quiet Place: Day One",
+    "title": "A Quiet Place: Day One · ★ 6.2",
     "season": 1,
     "episode": 3,
     "released": "2024-06-28T00:00:00.000Z",

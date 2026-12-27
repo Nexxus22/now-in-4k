@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "7 movies · 10h 43m in total. When one ends, the next one starts.\nThe Curse of Frankenstein, The Revenge of Frankenstein, The Evil of Frankenstein, Frankenstein Created Woman, Frankenstein Must Be Destroyed, The Horror of Frankenstein, Frankenstein and the Monster from Hell.",
+  "imdbRating": "6.4",
   "videos": [
    {
     "id": "tt0050280",
-    "title": "The Curse of Frankenstein",
+    "title": "The Curse of Frankenstein · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "1957-06-25T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0050894",
-    "title": "The Revenge of Frankenstein",
+    "title": "The Revenge of Frankenstein · ★ 6.7",
     "season": 1,
     "episode": 2,
     "released": "1958-09-05T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0058073",
-    "title": "The Evil of Frankenstein",
+    "title": "The Evil of Frankenstein · ★ 6.0",
     "season": 1,
     "episode": 3,
     "released": "1964-05-08T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0061683",
-    "title": "Frankenstein Created Woman",
+    "title": "Frankenstein Created Woman · ★ 6.5",
     "season": 1,
     "episode": 4,
     "released": "1967-03-15T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt0065738",
-    "title": "Frankenstein Must Be Destroyed",
+    "title": "Frankenstein Must Be Destroyed · ★ 6.7",
     "season": 1,
     "episode": 5,
     "released": "1970-02-11T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt0065851",
-    "title": "The Horror of Frankenstein",
+    "title": "The Horror of Frankenstein · ★ 5.8",
     "season": 1,
     "episode": 6,
     "released": "1971-06-17T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt0071519",
-    "title": "Frankenstein and the Monster from Hell",
+    "title": "Frankenstein and the Monster from Hell · ★ 6.2",
     "season": 1,
     "episode": 7,
     "released": "1974-05-12T00:00:00.000Z",

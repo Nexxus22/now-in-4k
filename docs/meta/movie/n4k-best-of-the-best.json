@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 48m in total. When one ends, the next one starts.\nBest of the Best, Best of the Best II, Best of the Best 3: No Turning Back.",
+  "imdbRating": "5.6",
   "videos": [
    {
     "id": "tt0096913",
-    "title": "Best of the Best",
+    "title": "Best of the Best · ★ 6.4",
     "season": 1,
     "episode": 1,
     "released": "1989-11-10T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0106393",
-    "title": "Best of the Best II",
+    "title": "Best of the Best II · ★ 5.6",
     "season": 1,
     "episode": 2,
     "released": "1993-03-05T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0112483",
-    "title": "Best of the Best 3: No Turning Back",
+    "title": "Best of the Best 3: No Turning Back · ★ 4.8",
     "season": 1,
     "episode": 3,
     "released": "1995-05-17T00:00:00.000Z",

@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 23m in total. When one ends, the next one starts.\nThe Element of Crime, Epidemic, Europa.",
+  "imdbRating": "6.7",
   "videos": [
    {
     "id": "tt0087280",
-    "title": "The Element of Crime",
+    "title": "The Element of Crime · ★ 6.7",
     "season": 1,
     "episode": 1,
     "released": "1984-05-14T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0092972",
-    "title": "Epidemic",
+    "title": "Epidemic · ★ 6.0",
     "season": 1,
     "episode": 2,
     "released": "1987-09-11T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0101829",
-    "title": "Europa",
+    "title": "Europa · ★ 7.5",
     "season": 1,
     "episode": 3,
     "released": "1991-06-27T00:00:00.000Z",

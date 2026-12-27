@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 6h 02m in total. When one ends, the next one starts.\nThe Equalizer, The Equalizer 2, The Equalizer 3.",
+  "imdbRating": "6.9",
   "videos": [
    {
     "id": "tt0455944",
-    "title": "The Equalizer",
+    "title": "The Equalizer · ★ 7.3",
     "season": 1,
     "episode": 1,
     "released": "2014-09-26T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt3766354",
-    "title": "The Equalizer 2",
+    "title": "The Equalizer 2 · ★ 6.7",
     "season": 1,
     "episode": 2,
     "released": "2018-07-20T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt17024450",
-    "title": "The Equalizer 3",
+    "title": "The Equalizer 3 · ★ 6.8",
     "season": 1,
     "episode": 3,
     "released": "2023-09-01T00:00:00.000Z",

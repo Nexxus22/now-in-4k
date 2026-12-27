@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 56m in total. When one ends, the next one starts.\nDeadpool, Deadpool 2, Deadpool & Wolverine.",
+  "imdbRating": "7.7",
   "videos": [
    {
     "id": "tt1431045",
-    "title": "Deadpool",
+    "title": "Deadpool · ★ 8.0",
     "season": 1,
     "episode": 1,
     "released": "2016-02-12T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt5463162",
-    "title": "Deadpool 2",
+    "title": "Deadpool 2 · ★ 7.6",
     "season": 1,
     "episode": 2,
     "released": "2018-05-18T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt6263850",
-    "title": "Deadpool & Wolverine",
+    "title": "Deadpool & Wolverine · ★ 7.5",
     "season": 1,
     "episode": 3,
     "released": "2024-07-26T00:00:00.000Z",

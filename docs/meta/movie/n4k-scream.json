@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "7 movies · 13h 30m in total. When one ends, the next one starts.\nScream, Scream 2, Scream 3, Scream 4, Scream, Scream VI, Scream 7.",
+  "imdbRating": "6.3",
   "videos": [
    {
     "id": "tt0117571",
-    "title": "Scream",
+    "title": "Scream · ★ 7.4",
     "season": 1,
     "episode": 1,
     "released": "1996-12-20T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0120082",
-    "title": "Scream 2",
+    "title": "Scream 2 · ★ 6.4",
     "season": 1,
     "episode": 2,
     "released": "1997-12-12T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0134084",
-    "title": "Scream 3",
+    "title": "Scream 3 · ★ 5.7",
     "season": 1,
     "episode": 3,
     "released": "2000-02-04T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt1262416",
-    "title": "Scream 4",
+    "title": "Scream 4 · ★ 6.3",
     "season": 1,
     "episode": 4,
     "released": "2011-04-15T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt11245972",
-    "title": "Scream",
+    "title": "Scream · ★ 6.3",
     "season": 1,
     "episode": 5,
     "released": "2022-01-14T00:00:00.000Z",
@@ -62,7 +63,7 @@
    },
    {
     "id": "tt17663992",
-    "title": "Scream VI",
+    "title": "Scream VI · ★ 6.4",
     "season": 1,
     "episode": 6,
     "released": "2023-03-10T00:00:00.000Z",
@@ -71,7 +72,7 @@
    },
    {
     "id": "tt27047903",
-    "title": "Scream 7",
+    "title": "Scream 7 · ★ 5.5",
     "season": 1,
     "episode": 7,
     "released": "2026-02-27T00:00:00.000Z",

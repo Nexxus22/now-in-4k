@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 05m in total. When one ends, the next one starts.\nPaddington, Paddington 2, Paddington in Peru.",
+  "imdbRating": "7.2",
   "videos": [
    {
     "id": "tt1109624",
-    "title": "Paddington",
+    "title": "Paddington · ★ 7.3",
     "season": 1,
     "episode": 1,
     "released": "2015-01-16T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt4468740",
-    "title": "Paddington 2",
+    "title": "Paddington 2 · ★ 7.8",
     "season": 1,
     "episode": 2,
     "released": "2018-01-12T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt5822536",
-    "title": "Paddington in Peru",
+    "title": "Paddington in Peru · ★ 6.6",
     "season": 1,
     "episode": 3,
     "released": "2025-02-14T00:00:00.000Z",

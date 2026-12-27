@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 6h 19m in total. When one ends, the next one starts.\nThe Transporter, Transporter 2, Transporter 3, The Transporter Refueled.",
+  "imdbRating": "6.1",
   "videos": [
    {
     "id": "tt0293662",
-    "title": "The Transporter",
+    "title": "The Transporter · ★ 6.8",
     "season": 1,
     "episode": 1,
     "released": "2002-10-11T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0388482",
-    "title": "Transporter 2",
+    "title": "Transporter 2 · ★ 6.3",
     "season": 1,
     "episode": 2,
     "released": "2005-09-02T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1129442",
-    "title": "Transporter 3",
+    "title": "Transporter 3 · ★ 6.1",
     "season": 1,
     "episode": 3,
     "released": "2008-11-26T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt2938956",
-    "title": "The Transporter Refueled",
+    "title": "The Transporter Refueled · ★ 5.2",
     "season": 1,
     "episode": 4,
     "released": "2015-09-04T00:00:00.000Z",

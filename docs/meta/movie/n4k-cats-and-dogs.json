@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 2h 49m in total. When one ends, the next one starts.\nCats & Dogs, Cats & Dogs: The Revenge of Kitty Galore.",
+  "imdbRating": "4.8",
   "videos": [
    {
     "id": "tt0239395",
-    "title": "Cats & Dogs",
+    "title": "Cats & Dogs · ★ 5.2",
     "season": 1,
     "episode": 1,
     "released": "2001-07-04T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1287468",
-    "title": "Cats & Dogs: The Revenge of Kitty Galore",
+    "title": "Cats & Dogs: The Revenge of Kitty Galore · ★ 4.4",
     "season": 1,
     "episode": 2,
     "released": "2010-07-30T00:00:00.000Z",

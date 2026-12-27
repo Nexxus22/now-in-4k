@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 6h 41m in total. When one ends, the next one starts.\nKingsman: The Secret Service, Kingsman: The Golden Circle, The King's Man.",
+  "imdbRating": "6.9",
   "videos": [
    {
     "id": "tt2802144",
-    "title": "Kingsman: The Secret Service",
+    "title": "Kingsman: The Secret Service · ★ 7.7",
     "season": 1,
     "episode": 1,
     "released": "2015-02-13T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt4649466",
-    "title": "Kingsman: The Golden Circle",
+    "title": "Kingsman: The Golden Circle · ★ 6.7",
     "season": 1,
     "episode": 2,
     "released": "2017-09-22T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt6856242",
-    "title": "The King's Man",
+    "title": "The King's Man · ★ 6.3",
     "season": 1,
     "episode": 3,
     "released": "2021-12-22T00:00:00.000Z",

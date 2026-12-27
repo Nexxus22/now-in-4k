@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 5h 39m in total. When one ends, the next one starts.\nThe Naked Gun: From the Files of Police Squad!, The Naked Gun 2½: The Smell of Fear, Naked Gun 33 1/3: The Final Insult, The Naked Gun.",
+  "imdbRating": "6.8",
   "videos": [
    {
     "id": "tt0095705",
-    "title": "The Naked Gun: From the Files of Police Squad!",
+    "title": "The Naked Gun: From the Files of Police Squad! · ★ 7.6",
     "season": 1,
     "episode": 1,
     "released": "1988-12-02T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0102510",
-    "title": "The Naked Gun 2½: The Smell of Fear",
+    "title": "The Naked Gun 2½: The Smell of Fear · ★ 6.9",
     "season": 1,
     "episode": 2,
     "released": "1991-06-28T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0110622",
-    "title": "Naked Gun 33 1/3: The Final Insult",
+    "title": "Naked Gun 33 1/3: The Final Insult · ★ 6.5",
     "season": 1,
     "episode": 3,
     "released": "1994-03-18T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt3402138",
-    "title": "The Naked Gun",
+    "title": "The Naked Gun · ★ 6.3",
     "season": 1,
     "episode": 4,
     "released": "2025-08-01T00:00:00.000Z",

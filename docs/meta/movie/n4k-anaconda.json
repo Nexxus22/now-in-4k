@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 7h 38m in total. When one ends, the next one starts.\nAnaconda, Anacondas: The Hunt for the Blood Orchid, Anaconda 3: Offspring, Anacondas: Trail of Blood, Lake Placid vs. Anaconda.",
+  "imdbRating": "3.7",
   "videos": [
    {
     "id": "tt0118615",
-    "title": "Anaconda",
+    "title": "Anaconda · ★ 5.0",
     "season": 1,
     "episode": 1,
     "released": "1997-04-11T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0366174",
-    "title": "Anacondas: The Hunt for the Blood Orchid",
+    "title": "Anacondas: The Hunt for the Blood Orchid · ★ 4.8",
     "season": 1,
     "episode": 2,
     "released": "2004-08-27T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1137996",
-    "title": "Anaconda 3: Offspring",
+    "title": "Anaconda 3: Offspring · ★ 2.8",
     "season": 1,
     "episode": 3,
     "released": "2008-07-26T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt1150934",
-    "title": "Anacondas: Trail of Blood",
+    "title": "Anacondas: Trail of Blood · ★ 2.9",
     "season": 1,
     "episode": 4,
     "released": "2009-02-28T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt4497416",
-    "title": "Lake Placid vs. Anaconda",
+    "title": "Lake Placid vs. Anaconda · ★ 3.2",
     "season": 1,
     "episode": 5,
     "released": "2015-04-25T00:00:00.000Z",

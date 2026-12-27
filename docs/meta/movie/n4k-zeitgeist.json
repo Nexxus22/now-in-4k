@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 6h 42m in total. When one ends, the next one starts.\nZeitgeist, Zeitgeist: Addendum, Zeitgeist: Moving Forward.",
+  "imdbRating": "8.1",
   "videos": [
    {
     "id": "tt1166827",
-    "title": "Zeitgeist",
+    "title": "Zeitgeist · ★ 8.1",
     "season": 1,
     "episode": 1,
     "released": "2007-06-01T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt1332128",
-    "title": "Zeitgeist: Addendum",
+    "title": "Zeitgeist: Addendum · ★ 8.2",
     "season": 1,
     "episode": 2,
     "released": "2008-10-02T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt1781069",
-    "title": "Zeitgeist: Moving Forward",
+    "title": "Zeitgeist: Moving Forward · ★ 8.1",
     "season": 1,
     "episode": 3,
     "released": "2011-01-15T00:00:00.000Z",

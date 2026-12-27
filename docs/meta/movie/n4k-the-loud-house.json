@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 5h 14m in total. When one ends, the next one starts.\nThe Loud House Movie, A Loud House Christmas, The Casagrandes Movie, No Time to Spy: A Loud House Movie.",
+  "imdbRating": "5.6",
   "videos": [
    {
     "id": "tt6714432",
-    "title": "The Loud House Movie",
+    "title": "The Loud House Movie · ★ 6.0",
     "season": 1,
     "episode": 1,
     "released": "2021-08-20T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt11947282",
-    "title": "A Loud House Christmas",
+    "title": "A Loud House Christmas · ★ 4.5",
     "season": 1,
     "episode": 2,
     "released": "2021-11-26T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt31123288",
-    "title": "The Casagrandes Movie",
+    "title": "The Casagrandes Movie · ★ 5.6",
     "season": 1,
     "episode": 3,
     "released": "2024-03-22T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt32223312",
-    "title": "No Time to Spy: A Loud House Movie",
+    "title": "No Time to Spy: A Loud House Movie · ★ 6.4",
     "season": 1,
     "episode": 4,
     "released": "2024-06-21T00:00:00.000Z",

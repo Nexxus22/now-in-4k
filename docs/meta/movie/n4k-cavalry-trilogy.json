@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 37m in total. When one ends, the next one starts.\nFort Apache, She Wore a Yellow Ribbon, Rio Grande.",
+  "imdbRating": "7.2",
   "videos": [
    {
     "id": "tt0040369",
-    "title": "Fort Apache",
+    "title": "Fort Apache · ★ 7.4",
     "season": 1,
     "episode": 1,
     "released": "1948-05-21T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0041866",
-    "title": "She Wore a Yellow Ribbon",
+    "title": "She Wore a Yellow Ribbon · ★ 7.2",
     "season": 1,
     "episode": 2,
     "released": "1949-10-22T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0042895",
-    "title": "Rio Grande",
+    "title": "Rio Grande · ★ 7.0",
     "season": 1,
     "episode": 3,
     "released": "1950-11-15T00:00:00.000Z",

@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 3h 51m in total. When one ends, the next one starts.\nBalto, Balto: Wolf Quest, Balto III: Wings of Change.",
+  "imdbRating": "6.5",
   "videos": [
    {
     "id": "tt0112453",
-    "title": "Balto",
+    "title": "Balto · ★ 7.1",
     "season": 1,
     "episode": 1,
     "released": "1995-12-22T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0281634",
-    "title": "Balto: Wolf Quest",
+    "title": "Balto: Wolf Quest · ★ 6.1",
     "season": 1,
     "episode": 2,
     "released": "2002-02-19T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0423849",
-    "title": "Balto III: Wings of Change",
+    "title": "Balto III: Wings of Change · ★ 6.2",
     "season": 1,
     "episode": 3,
     "released": "2004-09-30T00:00:00.000Z",

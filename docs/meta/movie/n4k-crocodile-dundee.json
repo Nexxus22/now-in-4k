@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 03m in total. When one ends, the next one starts.\nCrocodile Dundee, Crocodile Dundee II, Crocodile Dundee in Los Angeles.",
+  "imdbRating": "5.8",
   "videos": [
    {
     "id": "tt0090555",
-    "title": "Crocodile Dundee",
+    "title": "Crocodile Dundee · ★ 6.7",
     "season": 1,
     "episode": 1,
     "released": "1986-09-26T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0092493",
-    "title": "Crocodile Dundee II",
+    "title": "Crocodile Dundee II · ★ 5.7",
     "season": 1,
     "episode": 2,
     "released": "1988-05-25T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0231402",
-    "title": "Crocodile Dundee in Los Angeles",
+    "title": "Crocodile Dundee in Los Angeles · ★ 4.9",
     "season": 1,
     "episode": 3,
     "released": "2001-04-20T00:00:00.000Z",

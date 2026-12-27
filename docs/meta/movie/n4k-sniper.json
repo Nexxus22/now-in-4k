@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 7h 58m in total. When one ends, the next one starts.\nSniper, Sniper 2, Sniper: Reloaded, Sniper: Legacy, Sniper: Ghost Shooter.",
+  "imdbRating": "5.5",
   "videos": [
    {
     "id": "tt0108171",
-    "title": "Sniper",
+    "title": "Sniper · ★ 6.1",
     "season": 1,
     "episode": 1,
     "released": "1993-01-29T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0338450",
-    "title": "Sniper 2",
+    "title": "Sniper 2 · ★ 5.2",
     "season": 1,
     "episode": 2,
     "released": "2008-01-15T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1571243",
-    "title": "Sniper: Reloaded",
+    "title": "Sniper: Reloaded · ★ 5.4",
     "season": 1,
     "episode": 3,
     "released": "2011-04-26T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt3776288",
-    "title": "Sniper: Legacy",
+    "title": "Sniper: Legacy · ★ 5.3",
     "season": 1,
     "episode": 4,
     "released": "2015-02-23T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt5090828",
-    "title": "Sniper: Ghost Shooter",
+    "title": "Sniper: Ghost Shooter · ★ 5.4",
     "season": 1,
     "episode": 5,
     "released": "2016-08-02T00:00:00.000Z",

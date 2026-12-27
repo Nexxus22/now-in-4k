@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "6 movies · 11h 31m in total. When one ends, the next one starts.\nThe Exorcist, Exorcist II: The Heretic, The Exorcist III, Exorcist: The Beginning, Dominion: Prequel to the Exorcist, The Exorcist: Believer.",
+  "imdbRating": "5.6",
   "videos": [
    {
     "id": "tt0070047",
-    "title": "The Exorcist",
+    "title": "The Exorcist · ★ 8.1",
     "season": 1,
     "episode": 1,
     "released": "1973-12-26T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt0076009",
-    "title": "Exorcist II: The Heretic",
+    "title": "Exorcist II: The Heretic · ★ 3.8",
     "season": 1,
     "episode": 2,
     "released": "1977-06-17T00:00:00.000Z",
@@ -34,7 +35,7 @@
    },
    {
     "id": "tt0099528",
-    "title": "The Exorcist III",
+    "title": "The Exorcist III · ★ 6.6",
     "season": 1,
     "episode": 3,
     "released": "1990-08-17T00:00:00.000Z",
@@ -43,7 +44,7 @@
    },
    {
     "id": "tt0204313",
-    "title": "Exorcist: The Beginning",
+    "title": "Exorcist: The Beginning · ★ 5.1",
     "season": 1,
     "episode": 4,
     "released": "2004-08-20T00:00:00.000Z",
@@ -52,7 +53,7 @@
    },
    {
     "id": "tt0449086",
-    "title": "Dominion: Prequel to the Exorcist",
+    "title": "Dominion: Prequel to the Exorcist · ★ 5.1",
     "season": 1,
     "episode": 5,
     "released": "2005-08-01T00:00:00.000Z",
@@ -61,7 +62,7 @@
    },
    {
     "id": "tt12921446",
-    "title": "The Exorcist: Believer",
+    "title": "The Exorcist: Believer · ★ 4.8",
     "season": 1,
     "episode": 6,
     "released": "2023-10-06T00:00:00.000Z",

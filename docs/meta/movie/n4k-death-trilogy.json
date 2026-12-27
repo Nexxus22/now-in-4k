@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 27m in total. When one ends, the next one starts.\n21 Grams, Babel.",
+  "imdbRating": "7.5",
   "videos": [
    {
     "id": "tt0315733",
-    "title": "21 Grams",
+    "title": "21 Grams · ★ 7.6",
     "season": 1,
     "episode": 1,
     "released": "2004-01-16T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0449467",
-    "title": "Babel",
+    "title": "Babel · ★ 7.4",
     "season": 1,
     "episode": 2,
     "released": "2006-11-10T00:00:00.000Z",

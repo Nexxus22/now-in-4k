@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "6 movies · 9h 50m in total. When one ends, the next one starts.\nThe Thin Man, After the Thin Man, Another Thin Man, Shadow of the Thin Man, The Thin Man Goes Home, Song of the Thin Man.",
+  "imdbRating": "7.4",
   "videos": [
    {
     "id": "tt0025878",
-    "title": "The Thin Man",
+    "title": "The Thin Man · ★ 7.9",
     "season": 1,
     "episode": 1,
     "released": "1934-05-25T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0027260",
-    "title": "After the Thin Man",
+    "title": "After the Thin Man · ★ 7.6",
     "season": 1,
     "episode": 2,
     "released": "1936-12-25T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0031047",
-    "title": "Another Thin Man",
+    "title": "Another Thin Man · ★ 7.3",
     "season": 1,
     "episode": 3,
     "released": "1939-11-17T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0034172",
-    "title": "Shadow of the Thin Man",
+    "title": "Shadow of the Thin Man · ★ 7.2",
     "season": 1,
     "episode": 4,
     "released": "1941-11-01T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt0037365",
-    "title": "The Thin Man Goes Home",
+    "title": "The Thin Man Goes Home · ★ 7.3",
     "season": 1,
     "episode": 5,
     "released": "1945-01-01T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt0039853",
-    "title": "Song of the Thin Man",
+    "title": "Song of the Thin Man · ★ 6.9",
     "season": 1,
     "episode": 6,
     "released": "1947-09-01T00:00:00.000Z",

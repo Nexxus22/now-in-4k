@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 6h 49m in total. When one ends, the next one starts.\nFantastic Beasts and Where to Find Them, Fantastic Beasts: The Crimes of Grindelwald, Fantastic Beasts: The Secrets of Dumbledore.",
+  "imdbRating": "6.6",
   "videos": [
    {
     "id": "tt3183660",
-    "title": "Fantastic Beasts and Where to Find Them",
+    "title": "Fantastic Beasts and Where to Find Them · ★ 7.2",
     "season": 1,
     "episode": 1,
     "released": "2016-11-18T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt4123430",
-    "title": "Fantastic Beasts: The Crimes of Grindelwald",
+    "title": "Fantastic Beasts: The Crimes of Grindelwald · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "2018-11-16T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt4123432",
-    "title": "Fantastic Beasts: The Secrets of Dumbledore",
+    "title": "Fantastic Beasts: The Secrets of Dumbledore · ★ 6.2",
     "season": 1,
     "episode": 3,
     "released": "2022-04-15T00:00:00.000Z",

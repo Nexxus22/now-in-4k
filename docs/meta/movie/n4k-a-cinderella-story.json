@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\nA Cinderella Story, Another Cinderella Story, A Cinderella Story: Once Upon a Song, A Cinderella Story: If the Shoe Fits.",
+  "imdbRating": "5.9",
   "videos": [
    {
     "id": "tt0356470",
-    "title": "A Cinderella Story",
+    "title": "A Cinderella Story · ★ 6.0",
     "season": 1,
     "episode": 1,
     "released": "2004-07-16T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1071358",
-    "title": "Another Cinderella Story",
+    "title": "Another Cinderella Story · ★ 5.8",
     "season": 1,
     "episode": 2,
     "released": "2008-09-16T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1814614",
-    "title": "A Cinderella Story: Once Upon a Song",
+    "title": "A Cinderella Story: Once Upon a Song · ★ 6.0",
     "season": 1,
     "episode": 3,
     "released": "2011-09-06T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt5822648",
-    "title": "A Cinderella Story: If the Shoe Fits",
+    "title": "A Cinderella Story: If the Shoe Fits · ★ 5.8",
     "season": 1,
     "episode": 4,
     "released": "2016-09-21T00:00:00.000Z",

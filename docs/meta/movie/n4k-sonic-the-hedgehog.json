@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 32m in total. When one ends, the next one starts.\nSonic the Hedgehog, Sonic the Hedgehog 2, Sonic the Hedgehog 3.",
+  "imdbRating": "6.6",
   "videos": [
    {
     "id": "tt3794354",
-    "title": "Sonic the Hedgehog",
+    "title": "Sonic the Hedgehog · ★ 6.5",
     "season": 1,
     "episode": 1,
     "released": "2020-02-14T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt12412888",
-    "title": "Sonic the Hedgehog 2",
+    "title": "Sonic the Hedgehog 2 · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "2022-04-08T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt18259086",
-    "title": "Sonic the Hedgehog 3",
+    "title": "Sonic the Hedgehog 3 · ★ 6.9",
     "season": 1,
     "episode": 3,
     "released": "2024-12-20T00:00:00.000Z",

@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 48m in total. When one ends, the next one starts.\nThe Devil Wears Prada, The Devil Wears Prada 2.",
+  "imdbRating": "6.7",
   "videos": [
    {
     "id": "tt0458352",
-    "title": "The Devil Wears Prada",
+    "title": "The Devil Wears Prada · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "2006-06-30T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt33612209",
-    "title": "The Devil Wears Prada 2",
+    "title": "The Devil Wears Prada 2 · ★ 6.3",
     "season": 1,
     "episode": 2,
     "released": "2026-05-01T00:00:00.000Z",

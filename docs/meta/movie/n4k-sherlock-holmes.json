@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 18m in total. When one ends, the next one starts.\nSherlock Holmes, Sherlock Holmes: A Game of Shadows.",
+  "imdbRating": "7.5",
   "videos": [
    {
     "id": "tt0988045",
-    "title": "Sherlock Holmes",
+    "title": "Sherlock Holmes · ★ 7.5",
     "season": 1,
     "episode": 1,
     "released": "2009-12-25T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1515091",
-    "title": "Sherlock Holmes: A Game of Shadows",
+    "title": "Sherlock Holmes: A Game of Shadows · ★ 7.4",
     "season": 1,
     "episode": 2,
     "released": "2011-12-16T00:00:00.000Z",

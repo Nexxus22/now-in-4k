@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 15m in total. When one ends, the next one starts.\nThe Craft, The Craft: Legacy.",
+  "imdbRating": "5.5",
   "videos": [
    {
     "id": "tt0115963",
-    "title": "The Craft",
+    "title": "The Craft · ★ 6.5",
     "season": 1,
     "episode": 1,
     "released": "1996-05-03T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt4685762",
-    "title": "The Craft: Legacy",
+    "title": "The Craft: Legacy · ★ 4.6",
     "season": 1,
     "episode": 2,
     "released": "2020-10-28T00:00:00.000Z",

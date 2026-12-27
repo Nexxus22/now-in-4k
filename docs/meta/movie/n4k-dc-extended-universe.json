@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "15 movies · 33h 16m in total. When one ends, the next one starts.\nMan of Steel, Batman v Superman: Dawn of Justice, Suicide Squad, Wonder Woman, Justice League, Aquaman, Shazam!, Birds of Prey and the Fantabulous Emancipation of One Harley Quinn, Wonder Woman 1984, The Suicide Squad, Black Adam, Shazam! Fury of the Gods, The Flash, Blue Beetle, Aquaman and the Lost Kingdom.",
+  "imdbRating": "6.3",
   "videos": [
    {
     "id": "tt0770828",
-    "title": "Man of Steel",
+    "title": "Man of Steel · ★ 7.1",
     "season": 1,
     "episode": 1,
     "released": "2013-06-14T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt2975590",
-    "title": "Batman v Superman: Dawn of Justice",
+    "title": "Batman v Superman: Dawn of Justice · ★ 6.4",
     "season": 1,
     "episode": 2,
     "released": "2016-03-25T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1386697",
-    "title": "Suicide Squad",
+    "title": "Suicide Squad · ★ 5.9",
     "season": 1,
     "episode": 3,
     "released": "2016-08-05T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0451279",
-    "title": "Wonder Woman",
+    "title": "Wonder Woman · ★ 7.3",
     "season": 1,
     "episode": 4,
     "released": "2017-06-02T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt0974015",
-    "title": "Justice League",
+    "title": "Justice League · ★ 6.0",
     "season": 1,
     "episode": 5,
     "released": "2017-11-17T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt1477834",
-    "title": "Aquaman",
+    "title": "Aquaman · ★ 6.8",
     "season": 1,
     "episode": 6,
     "released": "2018-12-21T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt0448115",
-    "title": "Shazam!",
+    "title": "Shazam! · ★ 7.0",
     "season": 1,
     "episode": 7,
     "released": "2019-04-05T00:00:00.000Z",
@@ -81,7 +82,7 @@
    },
    {
     "id": "tt7713068",
-    "title": "Birds of Prey and the Fantabulous Emancipation of One Harley Quinn",
+    "title": "Birds of Prey and the Fantabulous Emancipation of One Harley Quinn · ★ 6.0",
     "season": 1,
     "episode": 8,
     "released": "2020-02-07T00:00:00.000Z",
@@ -90,7 +91,7 @@
    },
    {
     "id": "tt7126948",
-    "title": "Wonder Woman 1984",
+    "title": "Wonder Woman 1984 · ★ 5.3",
     "season": 1,
     "episode": 9,
     "released": "2020-12-25T00:00:00.000Z",
@@ -99,7 +100,7 @@
    },
    {
     "id": "tt6334354",
-    "title": "The Suicide Squad",
+    "title": "The Suicide Squad · ★ 7.2",
     "season": 1,
     "episode": 10,
     "released": "2021-08-05T00:00:00.000Z",
@@ -108,7 +109,7 @@
    },
    {
     "id": "tt6443346",
-    "title": "Black Adam",
+    "title": "Black Adam · ★ 6.1",
     "season": 1,
     "episode": 11,
     "released": "2022-10-21T00:00:00.000Z",
@@ -117,7 +118,7 @@
    },
    {
     "id": "tt10151854",
-    "title": "Shazam! Fury of the Gods",
+    "title": "Shazam! Fury of the Gods · ★ 5.9",
     "season": 1,
     "episode": 12,
     "released": "2023-03-17T00:00:00.000Z",
@@ -126,7 +127,7 @@
    },
    {
     "id": "tt0439572",
-    "title": "The Flash",
+    "title": "The Flash · ★ 6.6",
     "season": 1,
     "episode": 13,
     "released": "2023-06-16T00:00:00.000Z",
@@ -135,7 +136,7 @@
    },
    {
     "id": "tt9362930",
-    "title": "Blue Beetle",
+    "title": "Blue Beetle · ★ 5.9",
     "season": 1,
     "episode": 14,
     "released": "2023-08-18T00:00:00.000Z",
@@ -144,7 +145,7 @@
    },
    {
     "id": "tt9663764",
-    "title": "Aquaman and the Lost Kingdom",
+    "title": "Aquaman and the Lost Kingdom · ★ 5.6",
     "season": 1,
     "episode": 15,
     "released": "2023-12-22T00:00:00.000Z",

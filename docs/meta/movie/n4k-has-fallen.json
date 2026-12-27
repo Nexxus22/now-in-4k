@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 41m in total. When one ends, the next one starts.\nOlympus Has Fallen, London Has Fallen, Angel Has Fallen.",
+  "imdbRating": "6.3",
   "videos": [
    {
     "id": "tt2302755",
-    "title": "Olympus Has Fallen",
+    "title": "Olympus Has Fallen · ★ 6.5",
     "season": 1,
     "episode": 1,
     "released": "2013-03-22T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt3300542",
-    "title": "London Has Fallen",
+    "title": "London Has Fallen · ★ 5.9",
     "season": 1,
     "episode": 2,
     "released": "2016-03-04T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt6189022",
-    "title": "Angel Has Fallen",
+    "title": "Angel Has Fallen · ★ 6.4",
     "season": 1,
     "episode": 3,
     "released": "2019-08-23T00:00:00.000Z",

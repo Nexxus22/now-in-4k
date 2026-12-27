@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 27m in total. When one ends, the next one starts.\nAquaman, Aquaman and the Lost Kingdom.",
+  "imdbRating": "6.2",
   "videos": [
    {
     "id": "tt1477834",
-    "title": "Aquaman",
+    "title": "Aquaman · ★ 6.8",
     "season": 1,
     "episode": 1,
     "released": "2018-12-21T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt9663764",
-    "title": "Aquaman and the Lost Kingdom",
+    "title": "Aquaman and the Lost Kingdom · ★ 5.6",
     "season": 1,
     "episode": 2,
     "released": "2023-12-22T00:00:00.000Z",

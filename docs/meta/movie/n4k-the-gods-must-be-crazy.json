@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nThe Gods Must Be Crazy, The Gods Must Be Crazy II.",
+  "imdbRating": "7.0",
   "videos": [
    {
     "id": "tt0080801",
-    "title": "The Gods Must Be Crazy",
+    "title": "The Gods Must Be Crazy · ★ 7.3",
     "season": 1,
     "episode": 1,
     "released": "1984-10-26T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0097443",
-    "title": "The Gods Must Be Crazy II",
+    "title": "The Gods Must Be Crazy II · ★ 6.8",
     "season": 1,
     "episode": 2,
     "released": "1990-04-13T00:00:00.000Z",

@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 33m in total. When one ends, the next one starts.\nParadise: Love, Paradise: Hope.",
+  "imdbRating": "6.8",
   "videos": [
    {
     "id": "tt1403214",
-    "title": "Paradise: Love",
+    "title": "Paradise: Love · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "2013-04-26T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt2371834",
-    "title": "Paradise: Hope",
+    "title": "Paradise: Hope · ★ 6.7",
     "season": 1,
     "episode": 2,
     "released": "2013-12-18T00:00:00.000Z",

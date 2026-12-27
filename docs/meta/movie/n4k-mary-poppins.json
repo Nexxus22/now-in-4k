@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 30m in total. When one ends, the next one starts.\nMary Poppins, Mary Poppins Returns.",
+  "imdbRating": "7.2",
   "videos": [
    {
     "id": "tt0058331",
-    "title": "Mary Poppins",
+    "title": "Mary Poppins · ★ 7.8",
     "season": 1,
     "episode": 1,
     "released": "1965-06-18T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt5028340",
-    "title": "Mary Poppins Returns",
+    "title": "Mary Poppins Returns · ★ 6.6",
     "season": 1,
     "episode": 2,
     "released": "2018-12-19T00:00:00.000Z",

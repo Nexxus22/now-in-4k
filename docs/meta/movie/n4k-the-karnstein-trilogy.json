@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 29m in total. When one ends, the next one starts.\nThe Vampire Lovers, Lust for a Vampire, Twins of Evil.",
+  "imdbRating": "6.2",
   "videos": [
    {
     "id": "tt0066518",
-    "title": "The Vampire Lovers",
+    "title": "The Vampire Lovers · ★ 6.4",
     "season": 1,
     "episode": 1,
     "released": "1970-11-23T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt0067367",
-    "title": "Lust for a Vampire",
+    "title": "Lust for a Vampire · ★ 5.7",
     "season": 1,
     "episode": 2,
     "released": "1971-09-02T00:00:00.000Z",
@@ -34,7 +35,7 @@
    },
    {
     "id": "tt0069427",
-    "title": "Twins of Evil",
+    "title": "Twins of Evil · ★ 6.6",
     "season": 1,
     "episode": 3,
     "released": "1971-10-03T00:00:00.000Z",

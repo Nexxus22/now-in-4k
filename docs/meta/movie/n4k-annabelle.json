@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 15m in total. When one ends, the next one starts.\nAnnabelle, Annabelle: Creation, Annabelle Comes Home.",
+  "imdbRating": "6.0",
   "videos": [
    {
     "id": "tt3322940",
-    "title": "Annabelle",
+    "title": "Annabelle · ★ 5.5",
     "season": 1,
     "episode": 1,
     "released": "2014-10-03T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt5140878",
-    "title": "Annabelle: Creation",
+    "title": "Annabelle: Creation · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "2017-08-11T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt8350360",
-    "title": "Annabelle Comes Home",
+    "title": "Annabelle Comes Home · ★ 5.9",
     "season": 1,
     "episode": 3,
     "released": "2019-06-26T00:00:00.000Z",

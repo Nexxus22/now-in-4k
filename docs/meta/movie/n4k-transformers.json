@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "7 movies · 16h 48m in total. When one ends, the next one starts.\nTransformers, Transformers: Revenge of the Fallen, Transformers: Dark of the Moon, Transformers: Age of Extinction, Transformers: The Last Knight, Bumblebee, Transformers: Rise of the Beasts.",
+  "imdbRating": "6.1",
   "videos": [
    {
     "id": "tt0418279",
-    "title": "Transformers",
+    "title": "Transformers · ★ 7.1",
     "season": 1,
     "episode": 1,
     "released": "2007-07-03T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1055369",
-    "title": "Transformers: Revenge of the Fallen",
+    "title": "Transformers: Revenge of the Fallen · ★ 6.0",
     "season": 1,
     "episode": 2,
     "released": "2009-06-24T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1399103",
-    "title": "Transformers: Dark of the Moon",
+    "title": "Transformers: Dark of the Moon · ★ 6.2",
     "season": 1,
     "episode": 3,
     "released": "2011-06-29T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt2109248",
-    "title": "Transformers: Age of Extinction",
+    "title": "Transformers: Age of Extinction · ★ 5.6",
     "season": 1,
     "episode": 4,
     "released": "2014-06-27T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt3371366",
-    "title": "Transformers: The Last Knight",
+    "title": "Transformers: The Last Knight · ★ 5.2",
     "season": 1,
     "episode": 5,
     "released": "2017-06-21T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt4701182",
-    "title": "Bumblebee",
+    "title": "Bumblebee · ★ 6.7",
     "season": 1,
     "episode": 6,
     "released": "2018-12-21T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt5090568",
-    "title": "Transformers: Rise of the Beasts",
+    "title": "Transformers: Rise of the Beasts · ★ 6.0",
     "season": 1,
     "episode": 7,
     "released": "2023-06-09T00:00:00.000Z",

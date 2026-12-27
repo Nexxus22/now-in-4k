@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 08m in total. When one ends, the next one starts.\nOuija, Ouija: Origin of Evil.",
+  "imdbRating": "5.3",
   "videos": [
    {
     "id": "tt1204977",
-    "title": "Ouija",
+    "title": "Ouija · ★ 4.5",
     "season": 1,
     "episode": 1,
     "released": "2014-10-24T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt4361050",
-    "title": "Ouija: Origin of Evil",
+    "title": "Ouija: Origin of Evil · ★ 6.2",
     "season": 1,
     "episode": 2,
     "released": "2016-10-21T00:00:00.000Z",

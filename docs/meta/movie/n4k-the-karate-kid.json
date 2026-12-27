@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 9h 59m in total. When one ends, the next one starts.\nThe Karate Kid, The Karate Kid Part II, The Karate Kid Part III, The Next Karate Kid, The Karate Kid.",
+  "imdbRating": "6.0",
   "videos": [
    {
     "id": "tt0087538",
-    "title": "The Karate Kid",
+    "title": "The Karate Kid · ★ 7.4",
     "season": 1,
     "episode": 1,
     "released": "1984-06-22T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0091326",
-    "title": "The Karate Kid Part II",
+    "title": "The Karate Kid Part II · ★ 6.2",
     "season": 1,
     "episode": 2,
     "released": "1986-06-20T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0097647",
-    "title": "The Karate Kid Part III",
+    "title": "The Karate Kid Part III · ★ 5.4",
     "season": 1,
     "episode": 3,
     "released": "1989-06-30T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0110657",
-    "title": "The Next Karate Kid",
+    "title": "The Next Karate Kid · ★ 4.6",
     "season": 1,
     "episode": 4,
     "released": "1994-09-09T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt1155076",
-    "title": "The Karate Kid",
+    "title": "The Karate Kid · ★ 6.3",
     "season": 1,
     "episode": 5,
     "released": "2010-06-11T00:00:00.000Z",

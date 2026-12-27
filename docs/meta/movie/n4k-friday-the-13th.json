@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "12 movies · 18h 26m in total. When one ends, the next one starts.\nFriday the 13th, Friday the 13th: Part 2, Friday the 13th: Part 3, Friday the 13th: The Final Chapter, Friday the 13th: A New Beginning, Friday the 13th Part VI: Jason Lives, Friday the 13th: The New Blood, Friday the 13th Part VIII: Jason Takes Manhattan, Jason Goes to Hell: The Final Friday, Jason X, Freddy vs. Jason, Friday the 13th.",
+  "imdbRating": "5.4",
   "videos": [
    {
     "id": "tt0080761",
-    "title": "Friday the 13th",
+    "title": "Friday the 13th · ★ 6.3",
     "season": 1,
     "episode": 1,
     "released": "1980-05-09T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0082418",
-    "title": "Friday the 13th: Part 2",
+    "title": "Friday the 13th: Part 2 · ★ 6.1",
     "season": 1,
     "episode": 2,
     "released": "1981-05-01T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0083972",
-    "title": "Friday the 13th: Part 3",
+    "title": "Friday the 13th: Part 3 · ★ 5.6",
     "season": 1,
     "episode": 3,
     "released": "1982-08-13T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0087298",
-    "title": "Friday the 13th: The Final Chapter",
+    "title": "Friday the 13th: The Final Chapter · ★ 6.0",
     "season": 1,
     "episode": 4,
     "released": "1984-04-13T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt0089173",
-    "title": "Friday the 13th: A New Beginning",
+    "title": "Friday the 13th: A New Beginning · ★ 4.8",
     "season": 1,
     "episode": 5,
     "released": "1985-03-22T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt0091080",
-    "title": "Friday the 13th Part VI: Jason Lives",
+    "title": "Friday the 13th Part VI: Jason Lives · ★ 6.0",
     "season": 1,
     "episode": 6,
     "released": "1986-08-01T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt0095179",
-    "title": "Friday the 13th: The New Blood",
+    "title": "Friday the 13th: The New Blood · ★ 5.2",
     "season": 1,
     "episode": 7,
     "released": "1988-05-13T00:00:00.000Z",
@@ -81,7 +82,7 @@
    },
    {
     "id": "tt0097388",
-    "title": "Friday the 13th Part VIII: Jason Takes Manhattan",
+    "title": "Friday the 13th Part VIII: Jason Takes Manhattan · ★ 4.5",
     "season": 1,
     "episode": 8,
     "released": "1989-07-28T00:00:00.000Z",
@@ -90,7 +91,7 @@
    },
    {
     "id": "tt0107254",
-    "title": "Jason Goes to Hell: The Final Friday",
+    "title": "Jason Goes to Hell: The Final Friday · ★ 4.1",
     "season": 1,
     "episode": 9,
     "released": "1993-08-13T00:00:00.000Z",
@@ -99,7 +100,7 @@
    },
    {
     "id": "tt0211443",
-    "title": "Jason X",
+    "title": "Jason X · ★ 4.5",
     "season": 1,
     "episode": 10,
     "released": "2002-04-26T00:00:00.000Z",
@@ -108,7 +109,7 @@
    },
    {
     "id": "tt0329101",
-    "title": "Freddy vs. Jason",
+    "title": "Freddy vs. Jason · ★ 5.8",
     "season": 1,
     "episode": 11,
     "released": "2003-08-15T00:00:00.000Z",
@@ -117,7 +118,7 @@
    },
    {
     "id": "tt0758746",
-    "title": "Friday the 13th",
+    "title": "Friday the 13th · ★ 5.5",
     "season": 1,
     "episode": 12,
     "released": "2009-02-13T00:00:00.000Z",

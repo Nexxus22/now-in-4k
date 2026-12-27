@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 53m in total. When one ends, the next one starts.\nThe Incredibles, Incredibles 2.",
+  "imdbRating": "7.8",
   "videos": [
    {
     "id": "tt0317705",
-    "title": "The Incredibles",
+    "title": "The Incredibles · ★ 8.0",
     "season": 1,
     "episode": 1,
     "released": "2004-11-05T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt3606756",
-    "title": "Incredibles 2",
+    "title": "Incredibles 2 · ★ 7.5",
     "season": 1,
     "episode": 2,
     "released": "2018-06-15T00:00:00.000Z",

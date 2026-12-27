@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 52m in total. When one ends, the next one starts.\nUnbreakable, Split, Glass.",
+  "imdbRating": "7.1",
   "videos": [
    {
     "id": "tt0217869",
-    "title": "Unbreakable",
+    "title": "Unbreakable · ★ 7.3",
     "season": 1,
     "episode": 1,
     "released": "2000-11-22T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt4972582",
-    "title": "Split",
+    "title": "Split · ★ 7.3",
     "season": 1,
     "episode": 2,
     "released": "2017-01-20T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt6823368",
-    "title": "Glass",
+    "title": "Glass · ★ 6.6",
     "season": 1,
     "episode": 3,
     "released": "2019-01-18T00:00:00.000Z",

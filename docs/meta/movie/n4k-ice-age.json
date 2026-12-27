@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "6 movies · 8h 51m in total. When one ends, the next one starts.\nIce Age, Ice Age: The Meltdown, Ice Age: Dawn of the Dinosaurs, Ice Age: Continental Drift, Ice Age: Collision Course, The Ice Age Adventures of Buck Wild.",
+  "imdbRating": "6.3",
   "videos": [
    {
     "id": "tt0268380",
-    "title": "Ice Age",
+    "title": "Ice Age · ★ 7.5",
     "season": 1,
     "episode": 1,
     "released": "2002-03-15T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0438097",
-    "title": "Ice Age: The Meltdown",
+    "title": "Ice Age: The Meltdown · ★ 6.8",
     "season": 1,
     "episode": 2,
     "released": "2006-03-31T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1080016",
-    "title": "Ice Age: Dawn of the Dinosaurs",
+    "title": "Ice Age: Dawn of the Dinosaurs · ★ 6.9",
     "season": 1,
     "episode": 3,
     "released": "2009-07-01T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt1667889",
-    "title": "Ice Age: Continental Drift",
+    "title": "Ice Age: Continental Drift · ★ 6.5",
     "season": 1,
     "episode": 4,
     "released": "2012-07-13T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt3416828",
-    "title": "Ice Age: Collision Course",
+    "title": "Ice Age: Collision Course · ★ 5.7",
     "season": 1,
     "episode": 5,
     "released": "2016-07-22T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt13634480",
-    "title": "The Ice Age Adventures of Buck Wild",
+    "title": "The Ice Age Adventures of Buck Wild · ★ 4.4",
     "season": 1,
     "episode": 6,
     "released": "2022-01-28T00:00:00.000Z",

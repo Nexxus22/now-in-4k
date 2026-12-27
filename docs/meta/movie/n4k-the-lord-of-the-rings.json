@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 9h 19m in total. When one ends, the next one starts.\nThe Lord of the Rings: The Fellowship of the Ring, The Lord of the Rings: The Two Towers, The Lord of the Rings: The Return of the King.",
+  "imdbRating": "8.9",
   "videos": [
    {
     "id": "tt0120737",
-    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "title": "The Lord of the Rings: The Fellowship of the Ring · ★ 8.9",
     "season": 1,
     "episode": 1,
     "released": "2001-12-19T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0167261",
-    "title": "The Lord of the Rings: The Two Towers",
+    "title": "The Lord of the Rings: The Two Towers · ★ 8.8",
     "season": 1,
     "episode": 2,
     "released": "2002-12-18T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0167260",
-    "title": "The Lord of the Rings: The Return of the King",
+    "title": "The Lord of the Rings: The Return of the King · ★ 9.0",
     "season": 1,
     "episode": 3,
     "released": "2003-12-17T00:00:00.000Z",

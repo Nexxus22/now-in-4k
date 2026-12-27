@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 26m in total. When one ends, the next one starts.\nHorrible Bosses, Horrible Bosses 2.",
+  "imdbRating": "6.6",
   "videos": [
    {
     "id": "tt1499658",
-    "title": "Horrible Bosses",
+    "title": "Horrible Bosses · ★ 6.9",
     "season": 1,
     "episode": 1,
     "released": "2011-07-08T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt2170439",
-    "title": "Horrible Bosses 2",
+    "title": "Horrible Bosses 2 · ★ 6.3",
     "season": 1,
     "episode": 2,
     "released": "2014-11-26T00:00:00.000Z",

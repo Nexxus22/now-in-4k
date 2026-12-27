@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 6h 46m in total. When one ends, the next one starts.\nI Spit on Your Grave, I Spit on Your Grave, I Spit on Your Grave 2, I Spit on Your Grave: Vengeance Is Mine.",
+  "imdbRating": "5.7",
   "videos": [
    {
     "id": "tt0077713",
-    "title": "I Spit on Your Grave",
+    "title": "I Spit on Your Grave · ★ 5.7",
     "season": 1,
     "episode": 1,
     "released": "1978-11-22T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt1242432",
-    "title": "I Spit on Your Grave",
+    "title": "I Spit on Your Grave · ★ 6.2",
     "season": 1,
     "episode": 2,
     "released": "2010-06-17T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt2537176",
-    "title": "I Spit on Your Grave 2",
+    "title": "I Spit on Your Grave 2 · ★ 5.7",
     "season": 1,
     "episode": 3,
     "released": "2013-09-05T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt4530884",
-    "title": "I Spit on Your Grave: Vengeance Is Mine",
+    "title": "I Spit on Your Grave: Vengeance Is Mine · ★ 5.1",
     "season": 1,
     "episode": 4,
     "released": "2015-11-29T00:00:00.000Z",

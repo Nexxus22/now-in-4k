@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 43m in total. When one ends, the next one starts.\nBack to the Future, Back to the Future Part II, Back to the Future Part III.",
+  "imdbRating": "7.9",
   "videos": [
    {
     "id": "tt0088763",
-    "title": "Back to the Future",
+    "title": "Back to the Future · ★ 8.5",
     "season": 1,
     "episode": 1,
     "released": "1985-07-03T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0096874",
-    "title": "Back to the Future Part II",
+    "title": "Back to the Future Part II · ★ 7.8",
     "season": 1,
     "episode": 2,
     "released": "1989-11-22T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0099088",
-    "title": "Back to the Future Part III",
+    "title": "Back to the Future Part III · ★ 7.5",
     "season": 1,
     "episode": 3,
     "released": "1990-05-25T00:00:00.000Z",

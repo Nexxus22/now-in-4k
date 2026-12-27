@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 54m in total. When one ends, the next one starts.\nGod's Not Dead, God's Not Dead 2.",
+  "imdbRating": "4.5",
   "videos": [
    {
     "id": "tt2528814",
-    "title": "God's Not Dead",
+    "title": "God's Not Dead · ★ 4.6",
     "season": 1,
     "episode": 1,
     "released": "2014-03-21T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt4824308",
-    "title": "God's Not Dead 2",
+    "title": "God's Not Dead 2 · ★ 4.4",
     "season": 1,
     "episode": 2,
     "released": "2016-04-01T00:00:00.000Z",

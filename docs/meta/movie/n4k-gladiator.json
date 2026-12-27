@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 5h 03m in total. When one ends, the next one starts.\nGladiator, Gladiator II.",
+  "imdbRating": "7.5",
   "videos": [
    {
     "id": "tt0172495",
-    "title": "Gladiator",
+    "title": "Gladiator · ★ 8.5",
     "season": 1,
     "episode": 1,
     "released": "2000-05-05T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt9218128",
-    "title": "Gladiator II",
+    "title": "Gladiator II · ★ 6.4",
     "season": 1,
     "episode": 2,
     "released": "2024-11-22T00:00:00.000Z",

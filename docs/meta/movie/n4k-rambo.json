@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 7h 52m in total. When one ends, the next one starts.\nFirst Blood, Rambo: First Blood Part II, Rambo III, Rambo, Rambo: Last Blood.",
+  "imdbRating": "6.6",
   "videos": [
    {
     "id": "tt0083944",
-    "title": "First Blood",
+    "title": "First Blood · ★ 7.7",
     "season": 1,
     "episode": 1,
     "released": "1982-10-22T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0089880",
-    "title": "Rambo: First Blood Part II",
+    "title": "Rambo: First Blood Part II · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "1985-05-22T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0095956",
-    "title": "Rambo III",
+    "title": "Rambo III · ★ 5.8",
     "season": 1,
     "episode": 3,
     "released": "1988-05-25T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0462499",
-    "title": "Rambo",
+    "title": "Rambo · ★ 7.0",
     "season": 1,
     "episode": 4,
     "released": "2008-01-25T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt1206885",
-    "title": "Rambo: Last Blood",
+    "title": "Rambo: Last Blood · ★ 6.1",
     "season": 1,
     "episode": 5,
     "released": "2019-09-20T00:00:00.000Z",

@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 24m in total. When one ends, the next one starts.\nThe Blob, Son of Blob, The Blob.",
+  "imdbRating": "5.7",
   "videos": [
    {
     "id": "tt0051418",
-    "title": "The Blob",
+    "title": "The Blob · ★ 6.3",
     "season": 1,
     "episode": 1,
     "released": "1958-09-10T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0068271",
-    "title": "Son of Blob",
+    "title": "Son of Blob · ★ 4.1",
     "season": 1,
     "episode": 2,
     "released": "1972-06-21T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0094761",
-    "title": "The Blob",
+    "title": "The Blob · ★ 6.7",
     "season": 1,
     "episode": 3,
     "released": "1988-08-05T00:00:00.000Z",

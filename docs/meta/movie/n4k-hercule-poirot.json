@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 45m in total. When one ends, the next one starts.\nMurder on the Orient Express, Death on the Nile, A Haunting in Venice.",
+  "imdbRating": "6.4",
   "videos": [
    {
     "id": "tt3402236",
-    "title": "Murder on the Orient Express",
+    "title": "Murder on the Orient Express · ★ 6.5",
     "season": 1,
     "episode": 1,
     "released": "2017-11-10T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt7657566",
-    "title": "Death on the Nile",
+    "title": "Death on the Nile · ★ 6.3",
     "season": 1,
     "episode": 2,
     "released": "2022-02-11T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt22687790",
-    "title": "A Haunting in Venice",
+    "title": "A Haunting in Venice · ★ 6.5",
     "season": 1,
     "episode": 3,
     "released": "2023-09-15T00:00:00.000Z",

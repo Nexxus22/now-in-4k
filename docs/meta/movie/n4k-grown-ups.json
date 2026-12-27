@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 23m in total. When one ends, the next one starts.\nGrown Ups, Grown Ups 2.",
+  "imdbRating": "5.7",
   "videos": [
    {
     "id": "tt1375670",
-    "title": "Grown Ups",
+    "title": "Grown Ups · ★ 6.0",
     "season": 1,
     "episode": 1,
     "released": "2010-06-25T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt2191701",
-    "title": "Grown Ups 2",
+    "title": "Grown Ups 2 · ★ 5.4",
     "season": 1,
     "episode": 2,
     "released": "2013-07-12T00:00:00.000Z",

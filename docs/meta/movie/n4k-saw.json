@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "10 movies · 16h 14m in total. When one ends, the next one starts.\nSaw, Saw II, Saw III, Saw IV, Saw V, Saw VI, Saw 3D, Jigsaw, Spiral, Saw X.",
+  "imdbRating": "6.1",
   "videos": [
    {
     "id": "tt0387564",
-    "title": "Saw",
+    "title": "Saw · ★ 7.6",
     "season": 1,
     "episode": 1,
     "released": "2004-10-29T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0432348",
-    "title": "Saw II",
+    "title": "Saw II · ★ 6.6",
     "season": 1,
     "episode": 2,
     "released": "2005-10-28T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0489270",
-    "title": "Saw III",
+    "title": "Saw III · ★ 6.2",
     "season": 1,
     "episode": 3,
     "released": "2006-10-27T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0890870",
-    "title": "Saw IV",
+    "title": "Saw IV · ★ 5.9",
     "season": 1,
     "episode": 4,
     "released": "2007-10-26T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt1132626",
-    "title": "Saw V",
+    "title": "Saw V · ★ 5.8",
     "season": 1,
     "episode": 5,
     "released": "2008-10-24T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt1233227",
-    "title": "Saw VI",
+    "title": "Saw VI · ★ 6.1",
     "season": 1,
     "episode": 6,
     "released": "2009-10-23T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt1477076",
-    "title": "Saw 3D",
+    "title": "Saw 3D · ★ 5.5",
     "season": 1,
     "episode": 7,
     "released": "2010-10-29T00:00:00.000Z",
@@ -81,7 +82,7 @@
    },
    {
     "id": "tt3348730",
-    "title": "Jigsaw",
+    "title": "Jigsaw · ★ 5.7",
     "season": 1,
     "episode": 8,
     "released": "2017-10-27T00:00:00.000Z",
@@ -90,7 +91,7 @@
    },
    {
     "id": "tt10342730",
-    "title": "Spiral",
+    "title": "Spiral · ★ 5.2",
     "season": 1,
     "episode": 9,
     "released": "2021-05-14T00:00:00.000Z",
@@ -99,7 +100,7 @@
    },
    {
     "id": "tt21807222",
-    "title": "Saw X",
+    "title": "Saw X · ★ 6.6",
     "season": 1,
     "episode": 10,
     "released": "2023-09-29T00:00:00.000Z",

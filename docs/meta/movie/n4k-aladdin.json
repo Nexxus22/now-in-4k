@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 01m in total. When one ends, the next one starts.\nAladdin, The Return of Jafar, Aladdin and the King of Thieves.",
+  "imdbRating": "6.8",
   "videos": [
    {
     "id": "tt0103639",
-    "title": "Aladdin",
+    "title": "Aladdin · ★ 8.0",
     "season": 1,
     "episode": 1,
     "released": "1992-11-25T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0107952",
-    "title": "The Return of Jafar",
+    "title": "The Return of Jafar · ★ 5.9",
     "season": 1,
     "episode": 2,
     "released": "1994-05-20T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0115491",
-    "title": "Aladdin and the King of Thieves",
+    "title": "Aladdin and the King of Thieves · ★ 6.4",
     "season": 1,
     "episode": 3,
     "released": "1996-08-13T00:00:00.000Z",

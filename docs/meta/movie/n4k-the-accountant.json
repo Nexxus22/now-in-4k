@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 21m in total. When one ends, the next one starts.\nThe Accountant, The Accountant 2.",
+  "imdbRating": "6.9",
   "videos": [
    {
     "id": "tt2140479",
-    "title": "The Accountant",
+    "title": "The Accountant · ★ 7.3",
     "season": 1,
     "episode": 1,
     "released": "2016-10-14T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt7068946",
-    "title": "The Accountant 2",
+    "title": "The Accountant 2 · ★ 6.6",
     "season": 1,
     "episode": 2,
     "released": "2025-04-25T00:00:00.000Z",

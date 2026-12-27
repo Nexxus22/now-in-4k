@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 13m in total. When one ends, the next one starts.\nGoosebumps, Goosebumps 2: Haunted Halloween.",
+  "imdbRating": "5.9",
   "videos": [
    {
     "id": "tt1051904",
-    "title": "Goosebumps",
+    "title": "Goosebumps · ★ 6.3",
     "season": 1,
     "episode": 1,
     "released": "2015-10-16T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt5664636",
-    "title": "Goosebumps 2: Haunted Halloween",
+    "title": "Goosebumps 2: Haunted Halloween · ★ 5.6",
     "season": 1,
     "episode": 2,
     "released": "2018-10-12T00:00:00.000Z",

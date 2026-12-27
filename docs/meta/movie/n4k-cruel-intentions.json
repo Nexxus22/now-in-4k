@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 29m in total. When one ends, the next one starts.\nCruel Intentions, Cruel Intentions 2, Cruel Intentions 3.",
+  "imdbRating": "5.3",
   "videos": [
    {
     "id": "tt0139134",
-    "title": "Cruel Intentions",
+    "title": "Cruel Intentions · ★ 6.8",
     "season": 1,
     "episode": 1,
     "released": "1999-03-05T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0196267",
-    "title": "Cruel Intentions 2",
+    "title": "Cruel Intentions 2 · ★ 4.4",
     "season": 1,
     "episode": 2,
     "released": "2001-03-13T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0391891",
-    "title": "Cruel Intentions 3",
+    "title": "Cruel Intentions 3 · ★ 4.6",
     "season": 1,
     "episode": 3,
     "released": "2004-05-25T00:00:00.000Z",

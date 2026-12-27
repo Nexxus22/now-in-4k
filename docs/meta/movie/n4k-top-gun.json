@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 01m in total. When one ends, the next one starts.\nTop Gun, Top Gun: Maverick.",
+  "imdbRating": "7.6",
   "videos": [
    {
     "id": "tt0092099",
-    "title": "Top Gun",
+    "title": "Top Gun · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "1986-05-16T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt1745960",
-    "title": "Top Gun: Maverick",
+    "title": "Top Gun: Maverick · ★ 8.2",
     "season": 1,
     "episode": 2,
     "released": "2022-05-27T00:00:00.000Z",

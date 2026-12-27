@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 51m in total. When one ends, the next one starts.\nUrban Legend, Urban Legends: Final Cut, Urban Legends: Bloody Mary.",
+  "imdbRating": "4.8",
   "videos": [
    {
     "id": "tt0146336",
-    "title": "Urban Legend",
+    "title": "Urban Legend · ★ 5.6",
     "season": 1,
     "episode": 1,
     "released": "1998-09-25T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0192731",
-    "title": "Urban Legends: Final Cut",
+    "title": "Urban Legends: Final Cut · ★ 4.5",
     "season": 1,
     "episode": 2,
     "released": "2000-09-22T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0451957",
-    "title": "Urban Legends: Bloody Mary",
+    "title": "Urban Legends: Bloody Mary · ★ 4.2",
     "season": 1,
     "episode": 3,
     "released": "2005-07-19T00:00:00.000Z",

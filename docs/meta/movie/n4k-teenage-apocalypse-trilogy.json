@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 07m in total. When one ends, the next one starts.\nTotally F***ed Up, The Doom Generation, Nowhere.",
+  "imdbRating": "6.4",
   "videos": [
    {
     "id": "tt0108366",
-    "title": "Totally F***ed Up",
+    "title": "Totally F***ed Up · ★ 6.4",
     "season": 1,
     "episode": 1,
     "released": "1995-01-13T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0112887",
-    "title": "The Doom Generation",
+    "title": "The Doom Generation · ★ 6.1",
     "season": 1,
     "episode": 2,
     "released": "1995-10-27T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0119809",
-    "title": "Nowhere",
+    "title": "Nowhere · ★ 6.6",
     "season": 1,
     "episode": 3,
     "released": "1997-05-09T00:00:00.000Z",

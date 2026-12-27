@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 31m in total. When one ends, the next one starts.\nTrainspotting, T2 Trainspotting.",
+  "imdbRating": "7.6",
   "videos": [
    {
     "id": "tt0117951",
-    "title": "Trainspotting",
+    "title": "Trainspotting · ★ 8.1",
     "season": 1,
     "episode": 1,
     "released": "1996-08-09T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt2763304",
-    "title": "T2 Trainspotting",
+    "title": "T2 Trainspotting · ★ 7.1",
     "season": 1,
     "episode": 2,
     "released": "2017-03-31T00:00:00.000Z",

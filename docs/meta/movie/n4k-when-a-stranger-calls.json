@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 04m in total. When one ends, the next one starts.\nWhen a Stranger Calls, When a Stranger Calls.",
+  "imdbRating": "5.8",
   "videos": [
    {
     "id": "tt0080130",
-    "title": "When a Stranger Calls",
+    "title": "When a Stranger Calls · ★ 6.4",
     "season": 1,
     "episode": 1,
     "released": "1979-10-26T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0455857",
-    "title": "When a Stranger Calls",
+    "title": "When a Stranger Calls · ★ 5.1",
     "season": 1,
     "episode": 2,
     "released": "2006-02-03T00:00:00.000Z",

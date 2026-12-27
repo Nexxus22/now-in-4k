@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 25m in total. When one ends, the next one starts.\nCars, Cars 2, Cars 3.",
+  "imdbRating": "6.7",
   "videos": [
    {
     "id": "tt0317219",
-    "title": "Cars",
+    "title": "Cars · ★ 7.3",
     "season": 1,
     "episode": 1,
     "released": "2006-06-09T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1216475",
-    "title": "Cars 2",
+    "title": "Cars 2 · ★ 6.2",
     "season": 1,
     "episode": 2,
     "released": "2011-06-24T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt3606752",
-    "title": "Cars 3",
+    "title": "Cars 3 · ★ 6.7",
     "season": 1,
     "episode": 3,
     "released": "2017-06-16T00:00:00.000Z",

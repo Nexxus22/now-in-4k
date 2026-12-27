@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 24m in total. When one ends, the next one starts.\nMimic, Mimic 2, Mimic: Sentinel.",
+  "imdbRating": "5.0",
   "videos": [
    {
     "id": "tt0119675",
-    "title": "Mimic",
+    "title": "Mimic · ★ 6.0",
     "season": 1,
     "episode": 1,
     "released": "1997-08-22T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0239641",
-    "title": "Mimic 2",
+    "title": "Mimic 2 · ★ 4.6",
     "season": 1,
     "episode": 2,
     "released": "2001-07-17T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0330634",
-    "title": "Mimic: Sentinel",
+    "title": "Mimic: Sentinel · ★ 4.3",
     "season": 1,
     "episode": 3,
     "released": "2003-10-14T00:00:00.000Z",

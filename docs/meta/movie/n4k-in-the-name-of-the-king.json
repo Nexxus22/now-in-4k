@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 08m in total. When one ends, the next one starts.\nIn the Name of the King: A Dungeon Siege Tale, In the Name of the King: Two Worlds, In the Name of the King: The Last Mission.",
+  "imdbRating": "3.3",
   "videos": [
    {
     "id": "tt0460780",
-    "title": "In the Name of the King: A Dungeon Siege Tale",
+    "title": "In the Name of the King: A Dungeon Siege Tale · ★ 3.8",
     "season": 1,
     "episode": 1,
     "released": "2008-01-11T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1767319",
-    "title": "In the Name of the King: Two Worlds",
+    "title": "In the Name of the King: Two Worlds · ★ 3.1",
     "season": 1,
     "episode": 2,
     "released": "2014-04-03T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt2379386",
-    "title": "In the Name of the King: The Last Mission",
+    "title": "In the Name of the King: The Last Mission · ★ 3.0",
     "season": 1,
     "episode": 3,
     "released": "2014-02-26T00:00:00.000Z",

@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 7h 22m in total. When one ends, the next one starts.\nRoboCop, RoboCop 2, RoboCop 3, RoboCop.",
+  "imdbRating": "6.0",
   "videos": [
    {
     "id": "tt0093870",
-    "title": "RoboCop",
+    "title": "RoboCop · ★ 7.6",
     "season": 1,
     "episode": 1,
     "released": "1987-07-17T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0100502",
-    "title": "RoboCop 2",
+    "title": "RoboCop 2 · ★ 5.9",
     "season": 1,
     "episode": 2,
     "released": "1990-06-22T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0107978",
-    "title": "RoboCop 3",
+    "title": "RoboCop 3 · ★ 4.2",
     "season": 1,
     "episode": 3,
     "released": "1993-11-05T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt1234721",
-    "title": "RoboCop",
+    "title": "RoboCop · ★ 6.1",
     "season": 1,
     "episode": 4,
     "released": "2014-02-12T00:00:00.000Z",

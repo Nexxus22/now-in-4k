@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "7 movies · 10h 57m in total. When one ends, the next one starts.\nWrong Turn, Wrong Turn 2: Dead End, Wrong Turn 3: Left for Dead, Wrong Turn 4: Bloody Beginnings, Wrong Turn 5: Bloodlines, Wrong Turn 6: Last Resort, Wrong Turn.",
+  "imdbRating": "5.0",
   "videos": [
    {
     "id": "tt0295700",
-    "title": "Wrong Turn",
+    "title": "Wrong Turn · ★ 6.1",
     "season": 1,
     "episode": 1,
     "released": "2003-05-30T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0804555",
-    "title": "Wrong Turn 2: Dead End",
+    "title": "Wrong Turn 2: Dead End · ★ 5.5",
     "season": 1,
     "episode": 2,
     "released": "2007-10-09T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt1261978",
-    "title": "Wrong Turn 3: Left for Dead",
+    "title": "Wrong Turn 3: Left for Dead · ★ 4.6",
     "season": 1,
     "episode": 3,
     "released": "2009-10-20T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt1865567",
-    "title": "Wrong Turn 4: Bloody Beginnings",
+    "title": "Wrong Turn 4: Bloody Beginnings · ★ 4.6",
     "season": 1,
     "episode": 4,
     "released": "2012-10-10T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt2375779",
-    "title": "Wrong Turn 5: Bloodlines",
+    "title": "Wrong Turn 5: Bloodlines · ★ 4.1",
     "season": 1,
     "episode": 5,
     "released": "2013-02-22T00:00:00.000Z",
@@ -62,7 +63,7 @@
    },
    {
     "id": "tt3612032",
-    "title": "Wrong Turn 6: Last Resort",
+    "title": "Wrong Turn 6: Last Resort · ★ 4.2",
     "season": 1,
     "episode": 6,
     "released": "2014-10-13T00:00:00.000Z",
@@ -71,7 +72,7 @@
    },
    {
     "id": "tt9110170",
-    "title": "Wrong Turn",
+    "title": "Wrong Turn · ★ 5.6",
     "season": 1,
     "episode": 7,
     "released": "2021-02-26T00:00:00.000Z",

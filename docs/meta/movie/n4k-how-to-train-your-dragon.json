@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 04m in total. When one ends, the next one starts.\nHow to Train Your Dragon, How to Train Your Dragon 2, How to Train Your Dragon: The Hidden World.",
+  "imdbRating": "7.8",
   "videos": [
    {
     "id": "tt0892769",
-    "title": "How to Train Your Dragon",
+    "title": "How to Train Your Dragon · ★ 8.1",
     "season": 1,
     "episode": 1,
     "released": "2010-03-26T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1646971",
-    "title": "How to Train Your Dragon 2",
+    "title": "How to Train Your Dragon 2 · ★ 7.8",
     "season": 1,
     "episode": 2,
     "released": "2014-06-13T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt2386490",
-    "title": "How to Train Your Dragon: The Hidden World",
+    "title": "How to Train Your Dragon: The Hidden World · ★ 7.4",
     "season": 1,
     "episode": 3,
     "released": "2019-02-22T00:00:00.000Z",

@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "6 movies · 10h 06m in total. When one ends, the next one starts.\nPlanet of the Apes, Beneath the Planet of the Apes, Escape from the Planet of the Apes, Conquest of the Planet of the Apes, Battle for the Planet of the Apes, Planet of the Apes.",
+  "imdbRating": "6.2",
   "videos": [
    {
     "id": "tt0063442",
-    "title": "Planet of the Apes",
+    "title": "Planet of the Apes · ★ 8.0",
     "season": 1,
     "episode": 1,
     "released": "1968-04-03T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0065462",
-    "title": "Beneath the Planet of the Apes",
+    "title": "Beneath the Planet of the Apes · ★ 6.0",
     "season": 1,
     "episode": 2,
     "released": "1970-05-26T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0067065",
-    "title": "Escape from the Planet of the Apes",
+    "title": "Escape from the Planet of the Apes · ★ 6.3",
     "season": 1,
     "episode": 3,
     "released": "1971-07-09T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt0068408",
-    "title": "Conquest of the Planet of the Apes",
+    "title": "Conquest of the Planet of the Apes · ★ 6.1",
     "season": 1,
     "episode": 4,
     "released": "1972-06-30T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt0069768",
-    "title": "Battle for the Planet of the Apes",
+    "title": "Battle for the Planet of the Apes · ★ 5.4",
     "season": 1,
     "episode": 5,
     "released": "1973-06-15T00:00:00.000Z",
@@ -62,7 +63,7 @@
    },
    {
     "id": "tt0133152",
-    "title": "Planet of the Apes",
+    "title": "Planet of the Apes · ★ 5.7",
     "season": 1,
     "episode": 6,
     "released": "2001-07-27T00:00:00.000Z",

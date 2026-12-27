@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 23m in total. When one ends, the next one starts.\nChild's Play 2, Bride of Chucky, Child's Play.",
+  "imdbRating": "5.8",
   "videos": [
    {
     "id": "tt0099253",
-    "title": "Child's Play 2",
+    "title": "Child's Play 2 · ★ 6.0",
     "season": 1,
     "episode": 1,
     "released": "1990-11-09T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0144120",
-    "title": "Bride of Chucky",
+    "title": "Bride of Chucky · ★ 5.7",
     "season": 1,
     "episode": 2,
     "released": "1998-10-16T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt8663516",
-    "title": "Child's Play",
+    "title": "Child's Play · ★ 5.7",
     "season": 1,
     "episode": 3,
     "released": "2019-06-21T00:00:00.000Z",

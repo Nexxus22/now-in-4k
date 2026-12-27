@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 37m in total. When one ends, the next one starts.\nThe Amazing Spider-Man, The Amazing Spider-Man 2.",
+  "imdbRating": "6.8",
   "videos": [
    {
     "id": "tt0948470",
-    "title": "The Amazing Spider-Man",
+    "title": "The Amazing Spider-Man · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "2012-07-03T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt1872181",
-    "title": "The Amazing Spider-Man 2",
+    "title": "The Amazing Spider-Man 2 · ★ 6.6",
     "season": 1,
     "episode": 2,
     "released": "2014-05-02T00:00:00.000Z",

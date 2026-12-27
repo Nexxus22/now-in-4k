@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 33m in total. When one ends, the next one starts.\nWreck-It Ralph, Ralph Breaks the Internet.",
+  "imdbRating": "7.3",
   "videos": [
    {
     "id": "tt1772341",
-    "title": "Wreck-It Ralph",
+    "title": "Wreck-It Ralph · ★ 7.7",
     "season": 1,
     "episode": 1,
     "released": "2012-11-02T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt5848272",
-    "title": "Ralph Breaks the Internet",
+    "title": "Ralph Breaks the Internet · ★ 7.0",
     "season": 1,
     "episode": 2,
     "released": "2018-11-21T00:00:00.000Z",

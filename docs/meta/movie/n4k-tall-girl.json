@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 18m in total. When one ends, the next one starts.\nTall Girl, Tall Girl 2.",
+  "imdbRating": "5.0",
   "videos": [
    {
     "id": "tt9252508",
-    "title": "Tall Girl",
+    "title": "Tall Girl · ★ 5.2",
     "season": 1,
     "episode": 1,
     "released": "2019-09-13T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt16085592",
-    "title": "Tall Girl 2",
+    "title": "Tall Girl 2 · ★ 4.8",
     "season": 1,
     "episode": 2,
     "released": "2022-02-11T00:00:00.000Z",

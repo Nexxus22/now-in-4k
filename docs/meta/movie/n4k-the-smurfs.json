@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 57m in total. When one ends, the next one starts.\nThe Smurfs, The Smurfs 2, Smurfs: The Lost Village.",
+  "imdbRating": "5.6",
   "videos": [
    {
     "id": "tt0472181",
-    "title": "The Smurfs",
+    "title": "The Smurfs · ★ 5.4",
     "season": 1,
     "episode": 1,
     "released": "2011-07-29T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt2017020",
-    "title": "The Smurfs 2",
+    "title": "The Smurfs 2 · ★ 5.3",
     "season": 1,
     "episode": 2,
     "released": "2013-07-31T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt2398241",
-    "title": "Smurfs: The Lost Village",
+    "title": "Smurfs: The Lost Village · ★ 6.0",
     "season": 1,
     "episode": 3,
     "released": "2017-04-07T00:00:00.000Z",

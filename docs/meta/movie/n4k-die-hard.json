@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 10h 10m in total. When one ends, the next one starts.\nDie Hard, Die Hard 2, Die Hard with a Vengeance, Live Free or Die Hard, A Good Day to Die Hard.",
+  "imdbRating": "7.1",
   "videos": [
    {
     "id": "tt0095016",
-    "title": "Die Hard",
+    "title": "Die Hard · ★ 8.2",
     "season": 1,
     "episode": 1,
     "released": "1988-07-20T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0099423",
-    "title": "Die Hard 2",
+    "title": "Die Hard 2 · ★ 7.2",
     "season": 1,
     "episode": 2,
     "released": "1990-07-03T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0112864",
-    "title": "Die Hard with a Vengeance",
+    "title": "Die Hard with a Vengeance · ★ 7.6",
     "season": 1,
     "episode": 3,
     "released": "1995-05-19T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt0337978",
-    "title": "Live Free or Die Hard",
+    "title": "Live Free or Die Hard · ★ 7.1",
     "season": 1,
     "episode": 4,
     "released": "2007-06-27T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt1606378",
-    "title": "A Good Day to Die Hard",
+    "title": "A Good Day to Die Hard · ★ 5.2",
     "season": 1,
     "episode": 5,
     "released": "2013-02-14T00:00:00.000Z",

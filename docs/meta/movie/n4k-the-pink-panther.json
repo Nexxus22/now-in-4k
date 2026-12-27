@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "11 movies · 18h 31m in total. When one ends, the next one starts.\nThe Pink Panther, A Shot in the Dark, Inspector Clouseau, The Return of the Pink Panther, The Pink Panther Strikes Again, Revenge of the Pink Panther, Trail of the Pink Panther, Curse of the Pink Panther, Son of the Pink Panther, The Pink Panther, The Pink Panther 2.",
+  "imdbRating": "5.8",
   "videos": [
    {
     "id": "tt0057413",
-    "title": "The Pink Panther",
+    "title": "The Pink Panther · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "1964-03-18T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0058586",
-    "title": "A Shot in the Dark",
+    "title": "A Shot in the Dark · ★ 7.3",
     "season": 1,
     "episode": 2,
     "released": "1965-01-29T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0063135",
-    "title": "Inspector Clouseau",
+    "title": "Inspector Clouseau · ★ 4.7",
     "season": 1,
     "episode": 3,
     "released": "1968-07-19T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0072081",
-    "title": "The Return of the Pink Panther",
+    "title": "The Return of the Pink Panther · ★ 7.0",
     "season": 1,
     "episode": 4,
     "released": "1975-05-21T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt0075066",
-    "title": "The Pink Panther Strikes Again",
+    "title": "The Pink Panther Strikes Again · ★ 7.1",
     "season": 1,
     "episode": 5,
     "released": "1976-12-15T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt0078163",
-    "title": "Revenge of the Pink Panther",
+    "title": "Revenge of the Pink Panther · ★ 6.6",
     "season": 1,
     "episode": 6,
     "released": "1978-07-19T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt0084814",
-    "title": "Trail of the Pink Panther",
+    "title": "Trail of the Pink Panther · ★ 4.8",
     "season": 1,
     "episode": 7,
     "released": "1982-12-17T00:00:00.000Z",
@@ -81,7 +82,7 @@
    },
    {
     "id": "tt0085384",
-    "title": "Curse of the Pink Panther",
+    "title": "Curse of the Pink Panther · ★ 4.4",
     "season": 1,
     "episode": 8,
     "released": "1983-08-12T00:00:00.000Z",
@@ -90,7 +91,7 @@
    },
    {
     "id": "tt0108187",
-    "title": "Son of the Pink Panther",
+    "title": "Son of the Pink Panther · ★ 3.9",
     "season": 1,
     "episode": 9,
     "released": "1993-08-27T00:00:00.000Z",
@@ -99,7 +100,7 @@
    },
    {
     "id": "tt0383216",
-    "title": "The Pink Panther",
+    "title": "The Pink Panther · ★ 5.7",
     "season": 1,
     "episode": 10,
     "released": "2006-02-10T00:00:00.000Z",
@@ -108,7 +109,7 @@
    },
    {
     "id": "tt0838232",
-    "title": "The Pink Panther 2",
+    "title": "The Pink Panther 2 · ★ 5.6",
     "season": 1,
     "episode": 11,
     "released": "2009-02-06T00:00:00.000Z",

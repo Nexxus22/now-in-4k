@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "9 movies · 13h 30m in total. When one ends, the next one starts.\nHorror of Dracula, The Brides of Dracula, Dracula: Prince of Darkness, Dracula Has Risen from the Grave, Taste the Blood of Dracula, Scars of Dracula, Dracula A.D. 1972, The Satanic Rites of Dracula, The Legend of the 7 Golden Vampires.",
+  "imdbRating": "6.3",
   "videos": [
    {
     "id": "tt0051554",
-    "title": "Horror of Dracula",
+    "title": "Horror of Dracula · ★ 7.2",
     "season": 1,
     "episode": 1,
     "released": "1958-06-16T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0053677",
-    "title": "The Brides of Dracula",
+    "title": "The Brides of Dracula · ★ 6.6",
     "season": 1,
     "episode": 2,
     "released": "1960-09-05T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0059127",
-    "title": "Dracula: Prince of Darkness",
+    "title": "Dracula: Prince of Darkness · ★ 6.6",
     "season": 1,
     "episode": 3,
     "released": "1966-01-12T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt0062909",
-    "title": "Dracula Has Risen from the Grave",
+    "title": "Dracula Has Risen from the Grave · ★ 6.5",
     "season": 1,
     "episode": 4,
     "released": "1969-02-06T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt0065073",
-    "title": "Taste the Blood of Dracula",
+    "title": "Taste the Blood of Dracula · ★ 6.3",
     "season": 1,
     "episode": 5,
     "released": "1970-06-07T00:00:00.000Z",
@@ -62,7 +63,7 @@
    },
    {
     "id": "tt0067713",
-    "title": "Scars of Dracula",
+    "title": "Scars of Dracula · ★ 6.1",
     "season": 1,
     "episode": 6,
     "released": "1970-12-23T00:00:00.000Z",
@@ -71,7 +72,7 @@
    },
    {
     "id": "tt0068505",
-    "title": "Dracula A.D. 1972",
+    "title": "Dracula A.D. 1972 · ★ 5.9",
     "season": 1,
     "episode": 7,
     "released": "1972-11-17T00:00:00.000Z",
@@ -80,7 +81,7 @@
    },
    {
     "id": "tt0070634",
-    "title": "The Satanic Rites of Dracula",
+    "title": "The Satanic Rites of Dracula · ★ 5.5",
     "season": 1,
     "episode": 8,
     "released": "1974-01-13T00:00:00.000Z",
@@ -89,7 +90,7 @@
    },
    {
     "id": "tt0070297",
-    "title": "The Legend of the 7 Golden Vampires",
+    "title": "The Legend of the 7 Golden Vampires · ★ 5.8",
     "season": 1,
     "episode": 9,
     "released": "1979-06-01T00:00:00.000Z",

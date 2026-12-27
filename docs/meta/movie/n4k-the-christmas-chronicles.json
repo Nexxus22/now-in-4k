@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 36m in total. When one ends, the next one starts.\nThe Christmas Chronicles, The Christmas Chronicles: Part Two.",
+  "imdbRating": "6.5",
   "videos": [
    {
     "id": "tt2990140",
-    "title": "The Christmas Chronicles",
+    "title": "The Christmas Chronicles · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "2018-11-22T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt11057644",
-    "title": "The Christmas Chronicles: Part Two",
+    "title": "The Christmas Chronicles: Part Two · ★ 6.0",
     "season": 1,
     "episode": 2,
     "released": "2020-11-25T00:00:00.000Z",

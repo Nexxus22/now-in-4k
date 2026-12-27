@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nThe Three Musketeers, The Four Musketeers, The Return of the Musketeers.",
+  "imdbRating": "6.6",
   "videos": [
    {
     "id": "tt0072281",
-    "title": "The Three Musketeers",
+    "title": "The Three Musketeers · ★ 7.1",
     "season": 1,
     "episode": 1,
     "released": "1974-03-29T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0073012",
-    "title": "The Four Musketeers",
+    "title": "The Four Musketeers · ★ 6.9",
     "season": 1,
     "episode": 2,
     "released": "1975-02-26T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0098194",
-    "title": "The Return of the Musketeers",
+    "title": "The Return of the Musketeers · ★ 5.9",
     "season": 1,
     "episode": 3,
     "released": "1989-04-19T00:00:00.000Z",

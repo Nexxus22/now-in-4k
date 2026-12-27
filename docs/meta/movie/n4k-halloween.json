@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "10 movies · 15h 45m in total. When one ends, the next one starts.\nHalloween, Halloween II, Halloween III: Season of the Witch, Halloween 4: The Return of Michael Myers, Halloween 5: The Revenge of Michael Myers, Halloween: The Curse of Michael Myers, Halloween H20: 20 Years Later, Halloween: Resurrection, Halloween, Halloween II.",
+  "imdbRating": "5.5",
   "videos": [
    {
     "id": "tt0077651",
-    "title": "Halloween",
+    "title": "Halloween · ★ 7.7",
     "season": 1,
     "episode": 1,
     "released": "1978-10-27T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0082495",
-    "title": "Halloween II",
+    "title": "Halloween II · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "1981-10-30T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0085636",
-    "title": "Halloween III: Season of the Witch",
+    "title": "Halloween III: Season of the Witch · ★ 5.2",
     "season": 1,
     "episode": 3,
     "released": "1982-10-22T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt0095271",
-    "title": "Halloween 4: The Return of Michael Myers",
+    "title": "Halloween 4: The Return of Michael Myers · ★ 5.8",
     "season": 1,
     "episode": 4,
     "released": "1988-10-21T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt0097474",
-    "title": "Halloween 5: The Revenge of Michael Myers",
+    "title": "Halloween 5: The Revenge of Michael Myers · ★ 4.9",
     "season": 1,
     "episode": 5,
     "released": "1989-10-13T00:00:00.000Z",
@@ -62,7 +63,7 @@
    },
    {
     "id": "tt0113253",
-    "title": "Halloween: The Curse of Michael Myers",
+    "title": "Halloween: The Curse of Michael Myers · ★ 4.6",
     "season": 1,
     "episode": 6,
     "released": "1995-09-29T00:00:00.000Z",
@@ -71,7 +72,7 @@
    },
    {
     "id": "tt0120694",
-    "title": "Halloween H20: 20 Years Later",
+    "title": "Halloween H20: 20 Years Later · ★ 5.8",
     "season": 1,
     "episode": 7,
     "released": "1998-08-05T00:00:00.000Z",
@@ -80,7 +81,7 @@
    },
    {
     "id": "tt0220506",
-    "title": "Halloween: Resurrection",
+    "title": "Halloween: Resurrection · ★ 3.9",
     "season": 1,
     "episode": 8,
     "released": "2002-07-12T00:00:00.000Z",
@@ -89,7 +90,7 @@
    },
    {
     "id": "tt0373883",
-    "title": "Halloween",
+    "title": "Halloween · ★ 6.1",
     "season": 1,
     "episode": 9,
     "released": "2007-08-31T00:00:00.000Z",
@@ -98,7 +99,7 @@
    },
    {
     "id": "tt1311067",
-    "title": "Halloween II",
+    "title": "Halloween II · ★ 4.8",
     "season": 1,
     "episode": 10,
     "released": "2009-08-28T00:00:00.000Z",

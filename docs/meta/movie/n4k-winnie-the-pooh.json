@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "9 movies · 11h 13m in total. When one ends, the next one starts.\nThe Many Adventures of Winnie the Pooh, Pooh's Grand Adventure: The Search for Christopher Robin, The Tigger Movie, Piglet's Big Movie, Winnie the Pooh: Springtime with Roo, Pooh's Heffalump Movie, Pooh's Heffalump Halloween Movie, Winnie the Pooh, Christopher Robin.",
+  "imdbRating": "6.8",
   "videos": [
    {
     "id": "tt0076363",
-    "title": "The Many Adventures of Winnie the Pooh",
+    "title": "The Many Adventures of Winnie the Pooh · ★ 7.5",
     "season": 1,
     "episode": 1,
     "released": "1977-04-24T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0119918",
-    "title": "Pooh's Grand Adventure: The Search for Christopher Robin",
+    "title": "Pooh's Grand Adventure: The Search for Christopher Robin · ★ 7.1",
     "season": 1,
     "episode": 2,
     "released": "1997-08-05T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0220099",
-    "title": "The Tigger Movie",
+    "title": "The Tigger Movie · ★ 6.4",
     "season": 1,
     "episode": 3,
     "released": "2000-02-11T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0323642",
-    "title": "Piglet's Big Movie",
+    "title": "Piglet's Big Movie · ★ 6.2",
     "season": 1,
     "episode": 4,
     "released": "2003-04-22T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt0384696",
-    "title": "Winnie the Pooh: Springtime with Roo",
+    "title": "Winnie the Pooh: Springtime with Roo · ★ 6.5",
     "season": 1,
     "episode": 5,
     "released": "2004-03-09T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt0407121",
-    "title": "Pooh's Heffalump Movie",
+    "title": "Pooh's Heffalump Movie · ★ 6.4",
     "season": 1,
     "episode": 6,
     "released": "2005-02-11T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt0457437",
-    "title": "Pooh's Heffalump Halloween Movie",
+    "title": "Pooh's Heffalump Halloween Movie · ★ 6.6",
     "season": 1,
     "episode": 7,
     "released": "2005-09-13T00:00:00.000Z",
@@ -81,7 +82,7 @@
    },
    {
     "id": "tt1449283",
-    "title": "Winnie the Pooh",
+    "title": "Winnie the Pooh · ★ 7.1",
     "season": 1,
     "episode": 8,
     "released": "2011-08-29T00:00:00.000Z",
@@ -90,7 +91,7 @@
    },
    {
     "id": "tt4575576",
-    "title": "Christopher Robin",
+    "title": "Christopher Robin · ★ 7.2",
     "season": 1,
     "episode": 9,
     "released": "2018-08-03T00:00:00.000Z",

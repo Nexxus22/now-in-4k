@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 18m in total. When one ends, the next one starts.\nThe Princess Switch, The Princess Switch: Switched Again.",
+  "imdbRating": "5.8",
   "videos": [
    {
     "id": "tt8954732",
-    "title": "The Princess Switch",
+    "title": "The Princess Switch · ★ 6.1",
     "season": 1,
     "episode": 1,
     "released": "2018-11-16T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt11199410",
-    "title": "The Princess Switch: Switched Again",
+    "title": "The Princess Switch: Switched Again · ★ 5.5",
     "season": 1,
     "episode": 2,
     "released": "2020-11-19T00:00:00.000Z",

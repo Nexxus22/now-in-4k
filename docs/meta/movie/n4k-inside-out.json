@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 12m in total. When one ends, the next one starts.\nInside Out, Inside Out 2.",
+  "imdbRating": "7.8",
   "videos": [
    {
     "id": "tt2096673",
-    "title": "Inside Out",
+    "title": "Inside Out · ★ 8.1",
     "season": 1,
     "episode": 1,
     "released": "2015-06-19T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt22022452",
-    "title": "Inside Out 2",
+    "title": "Inside Out 2 · ★ 7.5",
     "season": 1,
     "episode": 2,
     "released": "2024-06-14T00:00:00.000Z",

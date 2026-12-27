@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 8h 06m in total. When one ends, the next one starts.\nSuperman, Superman II, Superman III, Superman IV: The Quest for Peace.",
+  "imdbRating": "5.8",
   "videos": [
    {
     "id": "tt0078346",
-    "title": "Superman",
+    "title": "Superman · ★ 7.4",
     "season": 1,
     "episode": 1,
     "released": "1978-12-15T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0081573",
-    "title": "Superman II",
+    "title": "Superman II · ★ 6.8",
     "season": 1,
     "episode": 2,
     "released": "1981-06-19T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0086393",
-    "title": "Superman III",
+    "title": "Superman III · ★ 5.0",
     "season": 1,
     "episode": 3,
     "released": "1983-06-17T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0094074",
-    "title": "Superman IV: The Quest for Peace",
+    "title": "Superman IV: The Quest for Peace · ★ 3.8",
     "season": 1,
     "episode": 4,
     "released": "1987-07-24T00:00:00.000Z",

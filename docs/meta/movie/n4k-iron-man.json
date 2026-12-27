@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 6h 20m in total. When one ends, the next one starts.\nIron Man, Iron Man 2, Iron Man 3.",
+  "imdbRating": "7.3",
   "videos": [
    {
     "id": "tt0371746",
-    "title": "Iron Man",
+    "title": "Iron Man · ★ 7.9",
     "season": 1,
     "episode": 1,
     "released": "2008-05-02T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1228705",
-    "title": "Iron Man 2",
+    "title": "Iron Man 2 · ★ 6.9",
     "season": 1,
     "episode": 2,
     "released": "2010-05-07T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1300854",
-    "title": "Iron Man 3",
+    "title": "Iron Man 3 · ★ 7.1",
     "season": 1,
     "episode": 3,
     "released": "2013-05-03T00:00:00.000Z",

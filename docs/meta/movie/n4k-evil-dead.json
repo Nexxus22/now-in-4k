@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 7h 25m in total. When one ends, the next one starts.\nThe Evil Dead, Evil Dead II, Army of Darkness, Evil Dead, Evil Dead Rise.",
+  "imdbRating": "7.1",
   "videos": [
    {
     "id": "tt0083907",
-    "title": "The Evil Dead",
+    "title": "The Evil Dead · ★ 7.3",
     "season": 1,
     "episode": 1,
     "released": "1983-04-15T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt0092991",
-    "title": "Evil Dead II",
+    "title": "Evil Dead II · ★ 7.6",
     "season": 1,
     "episode": 2,
     "released": "1987-03-13T00:00:00.000Z",
@@ -34,7 +35,7 @@
    },
    {
     "id": "tt0106308",
-    "title": "Army of Darkness",
+    "title": "Army of Darkness · ★ 7.4",
     "season": 1,
     "episode": 3,
     "released": "1993-02-19T00:00:00.000Z",
@@ -43,7 +44,7 @@
    },
    {
     "id": "tt1288558",
-    "title": "Evil Dead",
+    "title": "Evil Dead · ★ 6.5",
     "season": 1,
     "episode": 4,
     "released": "2013-04-05T00:00:00.000Z",
@@ -52,7 +53,7 @@
    },
    {
     "id": "tt13345606",
-    "title": "Evil Dead Rise",
+    "title": "Evil Dead Rise · ★ 6.5",
     "season": 1,
     "episode": 5,
     "released": "2023-04-21T00:00:00.000Z",

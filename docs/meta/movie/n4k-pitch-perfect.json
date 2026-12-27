@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 20m in total. When one ends, the next one starts.\nPitch Perfect, Pitch Perfect 2, Pitch Perfect 3.",
+  "imdbRating": "6.4",
   "videos": [
    {
     "id": "tt1981677",
-    "title": "Pitch Perfect",
+    "title": "Pitch Perfect · ★ 7.1",
     "season": 1,
     "episode": 1,
     "released": "2012-10-05T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt2848292",
-    "title": "Pitch Perfect 2",
+    "title": "Pitch Perfect 2 · ★ 6.4",
     "season": 1,
     "episode": 2,
     "released": "2015-05-15T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt4765284",
-    "title": "Pitch Perfect 3",
+    "title": "Pitch Perfect 3 · ★ 5.8",
     "season": 1,
     "episode": 3,
     "released": "2017-12-22T00:00:00.000Z",

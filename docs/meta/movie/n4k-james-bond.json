@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "27 movies · 57h 53m in total. When one ends, the next one starts.\nDr. No, From Russia with Love, Goldfinger, Thunderball, You Only Live Twice, Casino Royale, On Her Majesty's Secret Service, Diamonds Are Forever, Live and Let Die, The Man with the Golden Gun, The Spy Who Loved Me, Moonraker, For Your Eyes Only, Octopussy, Never Say Never Again, A View to a Kill, The Living Daylights, Licence to Kill, GoldenEye, Tomorrow Never Dies, The World Is Not Enough, Die Another Day, Casino Royale, Quantum of Solace, Skyfall, Spectre, No Time to Die.",
+  "imdbRating": "6.8",
   "videos": [
    {
     "id": "tt0055928",
-    "title": "Dr. No",
+    "title": "Dr. No · ★ 7.2",
     "season": 1,
     "episode": 1,
     "released": "1962-10-10T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0057076",
-    "title": "From Russia with Love",
+    "title": "From Russia with Love · ★ 7.3",
     "season": 1,
     "episode": 2,
     "released": "1964-05-27T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0058150",
-    "title": "Goldfinger",
+    "title": "Goldfinger · ★ 7.7",
     "season": 1,
     "episode": 3,
     "released": "1965-01-09T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0059800",
-    "title": "Thunderball",
+    "title": "Thunderball · ★ 6.9",
     "season": 1,
     "episode": 4,
     "released": "1965-12-22T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt0062512",
-    "title": "You Only Live Twice",
+    "title": "You Only Live Twice · ★ 6.8",
     "season": 1,
     "episode": 5,
     "released": "1967-06-13T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt0061452",
-    "title": "Casino Royale",
+    "title": "Casino Royale · ★ 5.0",
     "season": 1,
     "episode": 6,
     "released": "1967-04-28T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt0064757",
-    "title": "On Her Majesty's Secret Service",
+    "title": "On Her Majesty's Secret Service · ★ 6.7",
     "season": 1,
     "episode": 7,
     "released": "1969-12-19T00:00:00.000Z",
@@ -81,7 +82,7 @@
    },
    {
     "id": "tt0066995",
-    "title": "Diamonds Are Forever",
+    "title": "Diamonds Are Forever · ★ 6.5",
     "season": 1,
     "episode": 8,
     "released": "1971-12-17T00:00:00.000Z",
@@ -90,7 +91,7 @@
    },
    {
     "id": "tt0070328",
-    "title": "Live and Let Die",
+    "title": "Live and Let Die · ★ 6.7",
     "season": 1,
     "episode": 9,
     "released": "1973-06-27T00:00:00.000Z",
@@ -99,7 +100,7 @@
    },
    {
     "id": "tt0071807",
-    "title": "The Man with the Golden Gun",
+    "title": "The Man with the Golden Gun · ★ 6.7",
     "season": 1,
     "episode": 10,
     "released": "1974-12-20T00:00:00.000Z",
@@ -108,7 +109,7 @@
    },
    {
     "id": "tt0076752",
-    "title": "The Spy Who Loved Me",
+    "title": "The Spy Who Loved Me · ★ 7.0",
     "season": 1,
     "episode": 11,
     "released": "1977-08-03T00:00:00.000Z",
@@ -117,7 +118,7 @@
    },
    {
     "id": "tt0079574",
-    "title": "Moonraker",
+    "title": "Moonraker · ★ 6.3",
     "season": 1,
     "episode": 12,
     "released": "1979-06-29T00:00:00.000Z",
@@ -126,7 +127,7 @@
    },
    {
     "id": "tt0082398",
-    "title": "For Your Eyes Only",
+    "title": "For Your Eyes Only · ★ 6.7",
     "season": 1,
     "episode": 13,
     "released": "1981-06-26T00:00:00.000Z",
@@ -135,7 +136,7 @@
    },
    {
     "id": "tt0086034",
-    "title": "Octopussy",
+    "title": "Octopussy · ★ 6.5",
     "season": 1,
     "episode": 14,
     "released": "1983-06-10T00:00:00.000Z",
@@ -144,7 +145,7 @@
    },
    {
     "id": "tt0086006",
-    "title": "Never Say Never Again",
+    "title": "Never Say Never Again · ★ 6.1",
     "season": 1,
     "episode": 15,
     "released": "1983-10-07T00:00:00.000Z",
@@ -153,7 +154,7 @@
    },
    {
     "id": "tt0090264",
-    "title": "A View to a Kill",
+    "title": "A View to a Kill · ★ 6.3",
     "season": 1,
     "episode": 16,
     "released": "1985-05-24T00:00:00.000Z",
@@ -162,7 +163,7 @@
    },
    {
     "id": "tt0093428",
-    "title": "The Living Daylights",
+    "title": "The Living Daylights · ★ 6.7",
     "season": 1,
     "episode": 17,
     "released": "1987-07-31T00:00:00.000Z",
@@ -171,7 +172,7 @@
    },
    {
     "id": "tt0097742",
-    "title": "Licence to Kill",
+    "title": "Licence to Kill · ★ 6.7",
     "season": 1,
     "episode": 18,
     "released": "1989-07-14T00:00:00.000Z",
@@ -180,7 +181,7 @@
    },
    {
     "id": "tt0113189",
-    "title": "GoldenEye",
+    "title": "GoldenEye · ★ 7.2",
     "season": 1,
     "episode": 19,
     "released": "1995-11-17T00:00:00.000Z",
@@ -189,7 +190,7 @@
    },
    {
     "id": "tt0120347",
-    "title": "Tomorrow Never Dies",
+    "title": "Tomorrow Never Dies · ★ 6.5",
     "season": 1,
     "episode": 20,
     "released": "1997-12-19T00:00:00.000Z",
@@ -198,7 +199,7 @@
    },
    {
     "id": "tt0143145",
-    "title": "The World Is Not Enough",
+    "title": "The World Is Not Enough · ★ 6.4",
     "season": 1,
     "episode": 21,
     "released": "1999-11-19T00:00:00.000Z",
@@ -207,7 +208,7 @@
    },
    {
     "id": "tt0246460",
-    "title": "Die Another Day",
+    "title": "Die Another Day · ★ 6.1",
     "season": 1,
     "episode": 22,
     "released": "2002-11-22T00:00:00.000Z",
@@ -216,7 +217,7 @@
    },
    {
     "id": "tt0381061",
-    "title": "Casino Royale",
+    "title": "Casino Royale · ★ 8.0",
     "season": 1,
     "episode": 23,
     "released": "2006-11-17T00:00:00.000Z",
@@ -225,7 +226,7 @@
    },
    {
     "id": "tt0830515",
-    "title": "Quantum of Solace",
+    "title": "Quantum of Solace · ★ 6.5",
     "season": 1,
     "episode": 24,
     "released": "2008-11-14T00:00:00.000Z",
@@ -234,7 +235,7 @@
    },
    {
     "id": "tt1074638",
-    "title": "Skyfall",
+    "title": "Skyfall · ★ 7.8",
     "season": 1,
     "episode": 25,
     "released": "2012-11-09T00:00:00.000Z",
@@ -243,7 +244,7 @@
    },
    {
     "id": "tt2379713",
-    "title": "Spectre",
+    "title": "Spectre · ★ 6.8",
     "season": 1,
     "episode": 26,
     "released": "2015-11-06T00:00:00.000Z",
@@ -252,7 +253,7 @@
    },
    {
     "id": "tt2382320",
-    "title": "No Time to Die",
+    "title": "No Time to Die · ★ 7.3",
     "season": 1,
     "episode": 27,
     "released": "2021-10-08T00:00:00.000Z",

@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 54m in total. When one ends, the next one starts.\nTaken, Taken 2, Taken 3.",
+  "imdbRating": "6.6",
   "videos": [
    {
     "id": "tt0936501",
-    "title": "Taken",
+    "title": "Taken · ★ 7.7",
     "season": 1,
     "episode": 1,
     "released": "2009-01-30T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1397280",
-    "title": "Taken 2",
+    "title": "Taken 2 · ★ 6.2",
     "season": 1,
     "episode": 2,
     "released": "2012-10-05T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt2446042",
-    "title": "Taken 3",
+    "title": "Taken 3 · ★ 6.0",
     "season": 1,
     "episode": 3,
     "released": "2015-01-09T00:00:00.000Z",

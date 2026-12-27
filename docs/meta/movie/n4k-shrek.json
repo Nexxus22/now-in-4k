@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 7h 38m in total. When one ends, the next one starts.\nShrek, Shrek 2, Shrek the Third, Shrek Forever After, Puss in Boots.",
+  "imdbRating": "6.9",
   "videos": [
    {
     "id": "tt0126029",
-    "title": "Shrek",
+    "title": "Shrek · ★ 7.9",
     "season": 1,
     "episode": 1,
     "released": "2001-05-18T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0298148",
-    "title": "Shrek 2",
+    "title": "Shrek 2 · ★ 7.4",
     "season": 1,
     "episode": 2,
     "released": "2004-05-19T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0413267",
-    "title": "Shrek the Third",
+    "title": "Shrek the Third · ★ 6.1",
     "season": 1,
     "episode": 3,
     "released": "2007-05-18T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0892791",
-    "title": "Shrek Forever After",
+    "title": "Shrek Forever After · ★ 6.4",
     "season": 1,
     "episode": 4,
     "released": "2010-05-21T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt0448694",
-    "title": "Puss in Boots",
+    "title": "Puss in Boots · ★ 6.6",
     "season": 1,
     "episode": 5,
     "released": "2011-11-15T00:00:00.000Z",

@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 9h 12m in total. When one ends, the next one starts.\nAvatar, Avatar: The Way of Water, Avatar: Fire and Ash.",
+  "imdbRating": "7.5",
   "videos": [
    {
     "id": "tt0499549",
-    "title": "Avatar",
+    "title": "Avatar · ★ 7.9",
     "season": 1,
     "episode": 1,
     "released": "2009-12-18T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1630029",
-    "title": "Avatar: The Way of Water",
+    "title": "Avatar: The Way of Water · ★ 7.5",
     "season": 1,
     "episode": 2,
     "released": "2022-12-16T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1757678",
-    "title": "Avatar: Fire and Ash",
+    "title": "Avatar: Fire and Ash · ★ 7.2",
     "season": 1,
     "episode": 3,
     "released": "2025-12-19T00:00:00.000Z",

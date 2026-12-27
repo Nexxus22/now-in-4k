@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 7h 33m in total. When one ends, the next one starts.\nPhantasm, Phantasm II, Phantasm III: Lord of the Dead, Phantasm IV: Oblivion, Phantasm: Ravager.",
+  "imdbRating": "5.9",
   "videos": [
    {
     "id": "tt0079714",
-    "title": "Phantasm",
+    "title": "Phantasm · ★ 6.6",
     "season": 1,
     "episode": 1,
     "released": "1979-03-28T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0095863",
-    "title": "Phantasm II",
+    "title": "Phantasm II · ★ 6.4",
     "season": 1,
     "episode": 2,
     "released": "1988-07-08T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0110823",
-    "title": "Phantasm III: Lord of the Dead",
+    "title": "Phantasm III: Lord of the Dead · ★ 6.0",
     "season": 1,
     "episode": 3,
     "released": "1994-12-08T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt0138703",
-    "title": "Phantasm IV: Oblivion",
+    "title": "Phantasm IV: Oblivion · ★ 5.5",
     "season": 1,
     "episode": 4,
     "released": "1998-10-13T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt3627704",
-    "title": "Phantasm: Ravager",
+    "title": "Phantasm: Ravager · ★ 4.9",
     "season": 1,
     "episode": 5,
     "released": "2016-10-07T00:00:00.000Z",

@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 38m in total. When one ends, the next one starts.\nAustin Powers: International Man of Mystery, Austin Powers: The Spy Who Shagged Me, Austin Powers in Goldmember.",
+  "imdbRating": "6.7",
   "videos": [
    {
     "id": "tt0118655",
-    "title": "Austin Powers: International Man of Mystery",
+    "title": "Austin Powers: International Man of Mystery · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "1997-05-02T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0145660",
-    "title": "Austin Powers: The Spy Who Shagged Me",
+    "title": "Austin Powers: The Spy Who Shagged Me · ★ 6.7",
     "season": 1,
     "episode": 2,
     "released": "1999-06-11T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0295178",
-    "title": "Austin Powers in Goldmember",
+    "title": "Austin Powers in Goldmember · ★ 6.3",
     "season": 1,
     "episode": 3,
     "released": "2002-07-26T00:00:00.000Z",

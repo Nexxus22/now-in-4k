@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 42m in total. When one ends, the next one starts.\nBlade Runner, Blade Runner 2049.",
+  "imdbRating": "8.1",
   "videos": [
    {
     "id": "tt0083658",
-    "title": "Blade Runner",
+    "title": "Blade Runner · ★ 8.1",
     "season": 1,
     "episode": 1,
     "released": "1982-06-25T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1856101",
-    "title": "Blade Runner 2049",
+    "title": "Blade Runner 2049 · ★ 8.0",
     "season": 1,
     "episode": 2,
     "released": "2017-10-06T00:00:00.000Z",

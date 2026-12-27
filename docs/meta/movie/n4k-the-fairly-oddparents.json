@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 2h 02m in total. When one ends, the next one starts.\nA Fairly Odd Movie: Grow Up, Timmy Turner!, A Fairly Odd Christmas.",
+  "imdbRating": "4.0",
   "videos": [
    {
     "id": "tt1696192",
-    "title": "A Fairly Odd Movie: Grow Up, Timmy Turner!",
+    "title": "A Fairly Odd Movie: Grow Up, Timmy Turner! · ★ 3.8",
     "season": 1,
     "episode": 1,
     "released": "2011-07-09T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt2299368",
-    "title": "A Fairly Odd Christmas",
+    "title": "A Fairly Odd Christmas · ★ 4.3",
     "season": 1,
     "episode": 2,
     "released": "2012-11-29T00:00:00.000Z",

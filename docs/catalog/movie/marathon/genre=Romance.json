@@ -14,7 +14,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 11m in total. When one ends, the next one starts.\nLegally Blonde, Legally Blonde 2: Red, White & Blonde."
+   "description": "2 movies · 3h 11m in total. When one ends, the next one starts.\nLegally Blonde, Legally Blonde 2: Red, White & Blonde.",
+   "imdbRating": "5.7"
   },
   {
    "id": "n4k-before-sunrise",
@@ -31,7 +32,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 50m in total. When one ends, the next one starts.\nBefore Sunrise, Before Sunset, Before Midnight."
+   "description": "3 movies · 4h 50m in total. When one ends, the next one starts.\nBefore Sunrise, Before Sunset, Before Midnight.",
+   "imdbRating": "8.0"
   },
   {
    "id": "n4k-the-twilight-saga",
@@ -48,7 +50,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 10h 09m in total. When one ends, the next one starts.\nTwilight, The Twilight Saga: New Moon, The Twilight Saga: Eclipse, The Twilight Saga: Breaking Dawn - Part 1, The Twilight Saga: Breaking Dawn - Part 2."
+   "description": "5 movies · 10h 09m in total. When one ends, the next one starts.\nTwilight, The Twilight Saga: New Moon, The Twilight Saga: Eclipse, The Twilight Saga: Breaking Dawn - Part 1, The Twilight Saga: Breaking Dawn - Part 2.",
+   "imdbRating": "5.2"
   },
   {
    "id": "n4k-mamma-mia",
@@ -65,7 +68,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 42m in total. When one ends, the next one starts.\nMamma Mia!, Mamma Mia! Here We Go Again."
+   "description": "2 movies · 3h 42m in total. When one ends, the next one starts.\nMamma Mia!, Mamma Mia! Here We Go Again.",
+   "imdbRating": "6.5"
   },
   {
    "id": "n4k-wicked",
@@ -82,7 +86,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 4h 59m in total. When one ends, the next one starts.\nWicked, Wicked: For Good."
+   "description": "2 movies · 4h 59m in total. When one ends, the next one starts.\nWicked, Wicked: For Good.",
+   "imdbRating": "6.9"
   },
   {
    "id": "n4k-meet-the-parents",
@@ -98,7 +103,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 21m in total. When one ends, the next one starts.\nMeet the Parents, Meet the Fockers, Little Fockers."
+   "description": "3 movies · 5h 21m in total. When one ends, the next one starts.\nMeet the Parents, Meet the Fockers, Little Fockers.",
+   "imdbRating": "6.3"
   },
   {
    "id": "n4k-fifty-shades",
@@ -115,7 +121,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 53m in total. When one ends, the next one starts.\nFifty Shades of Grey, Fifty Shades Darker, Fifty Shades Freed."
+   "description": "3 movies · 5h 53m in total. When one ends, the next one starts.\nFifty Shades of Grey, Fifty Shades Darker, Fifty Shades Freed.",
+   "imdbRating": "4.5"
   },
   {
    "id": "n4k-pitch-perfect",
@@ -132,7 +139,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 20m in total. When one ends, the next one starts.\nPitch Perfect, Pitch Perfect 2, Pitch Perfect 3."
+   "description": "3 movies · 5h 20m in total. When one ends, the next one starts.\nPitch Perfect, Pitch Perfect 2, Pitch Perfect 3.",
+   "imdbRating": "6.4"
   },
   {
    "id": "n4k-bridget-jones",
@@ -149,7 +157,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 7h 32m in total. When one ends, the next one starts.\nBridget Jones's Diary, Bridget Jones: The Edge of Reason, Bridget Jones's Baby, Bridget Jones: Mad About the Boy."
+   "description": "4 movies · 7h 32m in total. When one ends, the next one starts.\nBridget Jones's Diary, Bridget Jones: The Edge of Reason, Bridget Jones's Baby, Bridget Jones: Mad About the Boy.",
+   "imdbRating": "6.4"
   },
   {
    "id": "n4k-a-cinderella-story",
@@ -166,7 +175,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\nA Cinderella Story, Another Cinderella Story, A Cinderella Story: Once Upon a Song, A Cinderella Story: If the Shoe Fits."
+   "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\nA Cinderella Story, Another Cinderella Story, A Cinderella Story: Once Upon a Song, A Cinderella Story: If the Shoe Fits.",
+   "imdbRating": "5.9"
   },
   {
    "id": "n4k-the-pink-panther",
@@ -183,7 +193,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "11 movies · 18h 31m in total. When one ends, the next one starts.\nThe Pink Panther, A Shot in the Dark, Inspector Clouseau, The Return of the Pink Panther, The Pink Panther Strikes Again, Revenge of the Pink Panther, Trail of the Pink Panther, Curse of the Pink Panther, Son of the Pink Panther, The Pink Panther, The Pink Panther 2."
+   "description": "11 movies · 18h 31m in total. When one ends, the next one starts.\nThe Pink Panther, A Shot in the Dark, Inspector Clouseau, The Return of the Pink Panther, The Pink Panther Strikes Again, Revenge of the Pink Panther, Trail of the Pink Panther, Curse of the Pink Panther, Son of the Pink Panther, The Pink Panther, The Pink Panther 2.",
+   "imdbRating": "5.8"
   },
   {
    "id": "n4k-cruel-intentions",
@@ -199,7 +210,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 29m in total. When one ends, the next one starts.\nCruel Intentions, Cruel Intentions 2, Cruel Intentions 3."
+   "description": "3 movies · 4h 29m in total. When one ends, the next one starts.\nCruel Intentions, Cruel Intentions 2, Cruel Intentions 3.",
+   "imdbRating": "5.3"
   },
   {
    "id": "n4k-to-all-the-boys",
@@ -216,7 +228,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nTo All the Boys I've Loved Before, To All the Boys: P.S. I Still Love You, To All the Boys: Always and Forever."
+   "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nTo All the Boys I've Loved Before, To All the Boys: P.S. I Still Love You, To All the Boys: Always and Forever.",
+   "imdbRating": "6.5"
   },
   {
    "id": "n4k-elements-trilogy",
@@ -233,7 +246,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nFire, Earth, Water."
+   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nFire, Earth, Water.",
+   "imdbRating": "7.5"
   },
   {
    "id": "n4k-the-musketeers",
@@ -250,7 +264,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nThe Three Musketeers, The Four Musketeers, The Return of the Musketeers."
+   "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nThe Three Musketeers, The Four Musketeers, The Return of the Musketeers.",
+   "imdbRating": "6.6"
   },
   {
    "id": "n4k-the-kissing-booth",
@@ -266,7 +281,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 49m in total. When one ends, the next one starts.\nThe Kissing Booth, The Kissing Booth 2, The Kissing Booth 3."
+   "description": "3 movies · 5h 49m in total. When one ends, the next one starts.\nThe Kissing Booth, The Kissing Booth 2, The Kissing Booth 3.",
+   "imdbRating": "5.5"
   },
   {
    "id": "n4k-the-sisterhood-of-the-traveling-pants",
@@ -283,7 +299,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 56m in total. When one ends, the next one starts.\nThe Sisterhood of the Traveling Pants, The Sisterhood of the Traveling Pants 2."
+   "description": "2 movies · 3h 56m in total. When one ends, the next one starts.\nThe Sisterhood of the Traveling Pants, The Sisterhood of the Traveling Pants 2.",
+   "imdbRating": "6.3"
   },
   {
    "id": "n4k-after",
@@ -299,7 +316,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 8h 18m in total. When one ends, the next one starts.\nAfter, After We Collided, After We Fell, After Ever Happy, After Everything."
+   "description": "5 movies · 8h 18m in total. When one ends, the next one starts.\nAfter, After We Collided, After We Fell, After Ever Happy, After Everything.",
+   "imdbRating": "5.0"
   },
   {
    "id": "n4k-goal",
@@ -316,7 +334,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nGoal! The Dream Begins, Goal II: Living the Dream, Goal! III."
+   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nGoal! The Dream Begins, Goal II: Living the Dream, Goal! III.",
+   "imdbRating": "5.2"
   },
   {
    "id": "n4k-bring-it-on",
@@ -333,7 +352,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 8h 00m in total. When one ends, the next one starts.\nBring It On, Bring It On: Again, Bring It On: All or Nothing, Bring It On: In It to Win It, Bring It On: Fight to the Finish."
+   "description": "5 movies · 8h 00m in total. When one ends, the next one starts.\nBring It On, Bring It On: Again, Bring It On: All or Nothing, Bring It On: In It to Win It, Bring It On: Fight to the Finish.",
+   "imdbRating": "5.3"
   },
   {
    "id": "n4k-barbie",
@@ -351,7 +371,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "20 movies · 26h 15m in total. When one ends, the next one starts.\nBarbie in the Nutcracker, Barbie as Rapunzel, Barbie of Swan Lake, Barbie: Fairytopia, Barbie as The Princess and the Pauper, Barbie and the Magic of Pegasus 3-D, Barbie Fairytopia: Mermaidia, Barbie Diaries, Barbie in the 12 Dancing Princesses, Barbie as the Island Princess, Barbie Mariposa and Her Butterfly Fairy Friends, Barbie in 'A Christmas Carol', Barbie and the Diamond Castle, Barbie Presents: Thumbelina, Barbie and the Three Musketeers, Barbie: A Fashion Fairytale, Barbie in a Mermaid Tale, Barbie: Princess Charm School, Barbie: A Fairy Secret, Barbie: The Princess & the Popstar."
+   "description": "20 movies · 26h 15m in total. When one ends, the next one starts.\nBarbie in the Nutcracker, Barbie as Rapunzel, Barbie of Swan Lake, Barbie: Fairytopia, Barbie as The Princess and the Pauper, Barbie and the Magic of Pegasus 3-D, Barbie Fairytopia: Mermaidia, Barbie Diaries, Barbie in the 12 Dancing Princesses, Barbie as the Island Princess, Barbie Mariposa and Her Butterfly Fairy Friends, Barbie in 'A Christmas Carol', Barbie and the Diamond Castle, Barbie Presents: Thumbelina, Barbie and the Three Musketeers, Barbie: A Fashion Fairytale, Barbie in a Mermaid Tale, Barbie: Princess Charm School, Barbie: A Fairy Secret, Barbie: The Princess & the Popstar.",
+   "imdbRating": "6.3"
   },
   {
    "id": "n4k-gods-not-dead",
@@ -367,7 +388,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 54m in total. When one ends, the next one starts.\nGod's Not Dead, God's Not Dead 2."
+   "description": "2 movies · 3h 54m in total. When one ends, the next one starts.\nGod's Not Dead, God's Not Dead 2.",
+   "imdbRating": "4.5"
   },
   {
    "id": "n4k-road-to",
@@ -384,7 +406,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 7h 29m in total. When one ends, the next one starts.\nRoad to Singapore, Road to Zanzibar, Road to Morocco, Road to Rio, Road to Bali."
+   "description": "5 movies · 7h 29m in total. When one ends, the next one starts.\nRoad to Singapore, Road to Zanzibar, Road to Morocco, Road to Rio, Road to Bali.",
+   "imdbRating": "6.9"
   },
   {
    "id": "n4k-teenage-apocalypse-trilogy",
@@ -401,7 +424,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 07m in total. When one ends, the next one starts.\nTotally F***ed Up, The Doom Generation, Nowhere."
+   "description": "3 movies · 4h 07m in total. When one ends, the next one starts.\nTotally F***ed Up, The Doom Generation, Nowhere.",
+   "imdbRating": "6.4"
   },
   {
    "id": "n4k-eating-out",
@@ -418,7 +442,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 5h 34m in total. When one ends, the next one starts.\nEating Out, Eating Out 2: Sloppy Seconds, Eating Out: All You Can Eat, Eating Out: Drama Camp."
+   "description": "4 movies · 5h 34m in total. When one ends, the next one starts.\nEating Out, Eating Out 2: Sloppy Seconds, Eating Out: All You Can Eat, Eating Out: Drama Camp.",
+   "imdbRating": "5.8"
   }
  ]
 }

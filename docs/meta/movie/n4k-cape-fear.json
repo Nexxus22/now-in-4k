@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 54m in total. When one ends, the next one starts.\nCape Fear, Cape Fear.",
+  "imdbRating": "7.5",
   "videos": [
    {
     "id": "tt0055824",
-    "title": "Cape Fear",
+    "title": "Cape Fear · ★ 7.7",
     "season": 1,
     "episode": 1,
     "released": "1962-06-15T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0101540",
-    "title": "Cape Fear",
+    "title": "Cape Fear · ★ 7.3",
     "season": 1,
     "episode": 2,
     "released": "1991-11-15T00:00:00.000Z",

@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 7h 11m in total. When one ends, the next one starts.\nBeverly Hills Cop, Beverly Hills Cop II, Beverly Hills Cop III, Beverly Hills Cop: Axel F.",
+  "imdbRating": "6.5",
   "videos": [
    {
     "id": "tt0086960",
-    "title": "Beverly Hills Cop",
+    "title": "Beverly Hills Cop · ★ 7.4",
     "season": 1,
     "episode": 1,
     "released": "1984-12-05T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0092644",
-    "title": "Beverly Hills Cop II",
+    "title": "Beverly Hills Cop II · ★ 6.6",
     "season": 1,
     "episode": 2,
     "released": "1987-05-20T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0109254",
-    "title": "Beverly Hills Cop III",
+    "title": "Beverly Hills Cop III · ★ 5.5",
     "season": 1,
     "episode": 3,
     "released": "1994-05-25T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt3083016",
-    "title": "Beverly Hills Cop: Axel F",
+    "title": "Beverly Hills Cop: Axel F · ★ 6.4",
     "season": 1,
     "episode": 4,
     "released": "2024-07-03T00:00:00.000Z",

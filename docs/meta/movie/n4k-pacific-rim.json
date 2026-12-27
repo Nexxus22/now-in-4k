@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nPacific Rim, Pacific Rim: Uprising.",
+  "imdbRating": "6.2",
   "videos": [
    {
     "id": "tt1663662",
-    "title": "Pacific Rim",
+    "title": "Pacific Rim · ★ 6.9",
     "season": 1,
     "episode": 1,
     "released": "2013-07-12T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt2557478",
-    "title": "Pacific Rim: Uprising",
+    "title": "Pacific Rim: Uprising · ★ 5.6",
     "season": 1,
     "episode": 2,
     "released": "2018-03-23T00:00:00.000Z",

@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 8h 19m in total. When one ends, the next one starts.\nHome Alone, Home Alone 2: Lost in New York, Home Alone 3, Home Alone 4: Taking Back the House, Home Alone: The Holiday Heist.",
+  "imdbRating": "5.1",
   "videos": [
    {
     "id": "tt0099785",
-    "title": "Home Alone",
+    "title": "Home Alone · ★ 7.8",
     "season": 1,
     "episode": 1,
     "released": "1990-11-16T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0104431",
-    "title": "Home Alone 2: Lost in New York",
+    "title": "Home Alone 2: Lost in New York · ★ 6.9",
     "season": 1,
     "episode": 2,
     "released": "1992-11-20T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0119303",
-    "title": "Home Alone 3",
+    "title": "Home Alone 3 · ★ 4.6",
     "season": 1,
     "episode": 3,
     "released": "1997-12-12T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt0329200",
-    "title": "Home Alone 4: Taking Back the House",
+    "title": "Home Alone 4: Taking Back the House · ★ 2.6",
     "season": 1,
     "episode": 4,
     "released": "2002-11-03T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt2308733",
-    "title": "Home Alone: The Holiday Heist",
+    "title": "Home Alone: The Holiday Heist · ★ 3.5",
     "season": 1,
     "episode": 5,
     "released": "2012-11-25T00:00:00.000Z",

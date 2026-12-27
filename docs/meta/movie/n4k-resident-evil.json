@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "8 movies · 13h 08m in total. When one ends, the next one starts.\nResident Evil, Resident Evil: Apocalypse, Resident Evil: Extinction, Resident Evil: Afterlife, Resident Evil: Retribution, Resident Evil: The Final Chapter, Resident Evil: Welcome to Raccoon City, Resident Evil.",
+  "imdbRating": "5.8",
   "videos": [
    {
     "id": "tt0120804",
-    "title": "Resident Evil",
+    "title": "Resident Evil · ★ 6.6",
     "season": 1,
     "episode": 1,
     "released": "2002-03-15T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0318627",
-    "title": "Resident Evil: Apocalypse",
+    "title": "Resident Evil: Apocalypse · ★ 6.1",
     "season": 1,
     "episode": 2,
     "released": "2004-09-10T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0432021",
-    "title": "Resident Evil: Extinction",
+    "title": "Resident Evil: Extinction · ★ 6.2",
     "season": 1,
     "episode": 3,
     "released": "2007-09-21T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt1220634",
-    "title": "Resident Evil: Afterlife",
+    "title": "Resident Evil: Afterlife · ★ 5.8",
     "season": 1,
     "episode": 4,
     "released": "2010-09-10T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt1855325",
-    "title": "Resident Evil: Retribution",
+    "title": "Resident Evil: Retribution · ★ 5.3",
     "season": 1,
     "episode": 5,
     "released": "2012-09-14T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt2592614",
-    "title": "Resident Evil: The Final Chapter",
+    "title": "Resident Evil: The Final Chapter · ★ 5.5",
     "season": 1,
     "episode": 6,
     "released": "2017-01-27T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt6920084",
-    "title": "Resident Evil: Welcome to Raccoon City",
+    "title": "Resident Evil: Welcome to Raccoon City · ★ 5.2",
     "season": 1,
     "episode": 7,
     "released": "2021-11-24T00:00:00.000Z",

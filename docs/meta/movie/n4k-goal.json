@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nGoal! The Dream Begins, Goal II: Living the Dream, Goal! III.",
+  "imdbRating": "5.2",
   "videos": [
    {
     "id": "tt0380389",
-    "title": "Goal! The Dream Begins",
+    "title": "Goal! The Dream Begins · ★ 6.7",
     "season": 1,
     "episode": 1,
     "released": "2006-05-12T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0473360",
-    "title": "Goal II: Living the Dream",
+    "title": "Goal II: Living the Dream · ★ 5.8",
     "season": 1,
     "episode": 2,
     "released": "2008-08-29T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0499487",
-    "title": "Goal! III",
+    "title": "Goal! III · ★ 3.2",
     "season": 1,
     "episode": 3,
     "released": "2008-11-06T00:00:00.000Z",

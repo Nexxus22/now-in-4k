@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 02m in total. When one ends, the next one starts.\nBloodsport, Bloodsport 2.",
+  "imdbRating": "5.8",
   "videos": [
    {
     "id": "tt0092675",
-    "title": "Bloodsport",
+    "title": "Bloodsport · ★ 6.8",
     "season": 1,
     "episode": 1,
     "released": "1988-04-29T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0112536",
-    "title": "Bloodsport 2",
+    "title": "Bloodsport 2 · ★ 4.9",
     "season": 1,
     "episode": 2,
     "released": "1996-03-01T00:00:00.000Z",

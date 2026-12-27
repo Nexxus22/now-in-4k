@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 56m in total. When one ends, the next one starts.\nBehind Enemy Lines, Behind Enemy Lines II: Axis of Evil, Behind Enemy Lines: Colombia.",
+  "imdbRating": "5.2",
   "videos": [
    {
     "id": "tt0159273",
-    "title": "Behind Enemy Lines",
+    "title": "Behind Enemy Lines · ★ 6.4",
     "season": 1,
     "episode": 1,
     "released": "2001-11-30T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0497329",
-    "title": "Behind Enemy Lines II: Axis of Evil",
+    "title": "Behind Enemy Lines II: Axis of Evil · ★ 4.5",
     "season": 1,
     "episode": 2,
     "released": "2006-10-17T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1208647",
-    "title": "Behind Enemy Lines: Colombia",
+    "title": "Behind Enemy Lines: Colombia · ★ 4.8",
     "season": 1,
     "episode": 3,
     "released": "2009-01-06T00:00:00.000Z",

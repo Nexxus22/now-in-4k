@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 33m in total. When one ends, the next one starts.\nIp Man 2, Ip Man 3.",
+  "imdbRating": "7.2",
   "videos": [
    {
     "id": "tt1386932",
-    "title": "Ip Man 2",
+    "title": "Ip Man 2 · ★ 7.5",
     "season": 1,
     "episode": 1,
     "released": "2025-10-05T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt2888046",
-    "title": "Ip Man 3",
+    "title": "Ip Man 3 · ★ 7.0",
     "season": 1,
     "episode": 2,
     "released": "2025-10-05T00:00:00.000Z",

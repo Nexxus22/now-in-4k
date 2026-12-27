@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 59m in total. When one ends, the next one starts.\nHigh School Musical, High School Musical 2, Sharpay's Fabulous Adventure.",
+  "imdbRating": "5.2",
   "videos": [
    {
     "id": "tt0475293",
-    "title": "High School Musical",
+    "title": "High School Musical · ★ 5.7",
     "season": 1,
     "episode": 1,
     "released": "2006-01-20T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0810900",
-    "title": "High School Musical 2",
+    "title": "High School Musical 2 · ★ 5.3",
     "season": 1,
     "episode": 2,
     "released": "2007-08-17T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1629440",
-    "title": "Sharpay's Fabulous Adventure",
+    "title": "Sharpay's Fabulous Adventure · ★ 4.7",
     "season": 1,
     "episode": 3,
     "released": "2011-04-19T00:00:00.000Z",

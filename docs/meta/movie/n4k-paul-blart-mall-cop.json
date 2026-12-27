@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 05m in total. When one ends, the next one starts.\nPaul Blart: Mall Cop, Paul Blart: Mall Cop 2.",
+  "imdbRating": "4.9",
   "videos": [
    {
     "id": "tt1114740",
-    "title": "Paul Blart: Mall Cop",
+    "title": "Paul Blart: Mall Cop · ★ 5.3",
     "season": 1,
     "episode": 1,
     "released": "2009-01-16T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt3450650",
-    "title": "Paul Blart: Mall Cop 2",
+    "title": "Paul Blart: Mall Cop 2 · ★ 4.5",
     "season": 1,
     "episode": 2,
     "released": "2015-04-17T00:00:00.000Z",

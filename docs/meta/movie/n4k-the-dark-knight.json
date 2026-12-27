@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 7h 37m in total. When one ends, the next one starts.\nBatman Begins, The Dark Knight, The Dark Knight Rises.",
+  "imdbRating": "8.6",
   "videos": [
    {
     "id": "tt0372784",
-    "title": "Batman Begins",
+    "title": "Batman Begins · ★ 8.2",
     "season": 1,
     "episode": 1,
     "released": "2005-06-15T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt0468569",
-    "title": "The Dark Knight",
+    "title": "The Dark Knight · ★ 9.1",
     "season": 1,
     "episode": 2,
     "released": "2008-07-18T00:00:00.000Z",
@@ -34,7 +35,7 @@
    },
    {
     "id": "tt1345836",
-    "title": "The Dark Knight Rises",
+    "title": "The Dark Knight Rises · ★ 8.4",
     "season": 1,
     "episode": 3,
     "released": "2012-07-20T00:00:00.000Z",

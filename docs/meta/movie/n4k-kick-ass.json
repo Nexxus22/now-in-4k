@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 41m in total. When one ends, the next one starts.\nKick-Ass, Kick-Ass 2.",
+  "imdbRating": "7.0",
   "videos": [
    {
     "id": "tt1250777",
-    "title": "Kick-Ass",
+    "title": "Kick-Ass · ★ 7.6",
     "season": 1,
     "episode": 1,
     "released": "2010-04-16T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1650554",
-    "title": "Kick-Ass 2",
+    "title": "Kick-Ass 2 · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "2013-08-16T00:00:00.000Z",

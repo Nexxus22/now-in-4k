@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 01m in total. When one ends, the next one starts.\nUnderworld, Underworld: Awakening, Underworld: Blood Wars.",
+  "imdbRating": "6.4",
   "videos": [
    {
     "id": "tt0320691",
-    "title": "Underworld",
+    "title": "Underworld · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "2003-09-19T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1496025",
-    "title": "Underworld: Awakening",
+    "title": "Underworld: Awakening · ★ 6.3",
     "season": 1,
     "episode": 2,
     "released": "2012-01-20T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt3717252",
-    "title": "Underworld: Blood Wars",
+    "title": "Underworld: Blood Wars · ★ 5.8",
     "season": 1,
     "episode": 3,
     "released": "2017-01-06T00:00:00.000Z",

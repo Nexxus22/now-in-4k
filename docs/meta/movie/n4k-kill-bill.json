@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 07m in total. When one ends, the next one starts.\nKill Bill: Vol. 1, Kill Bill: Vol. 2.",
+  "imdbRating": "8.1",
   "videos": [
    {
     "id": "tt0266697",
-    "title": "Kill Bill: Vol. 1",
+    "title": "Kill Bill: Vol. 1 · ★ 8.2",
     "season": 1,
     "episode": 1,
     "released": "2003-10-10T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0378194",
-    "title": "Kill Bill: Vol. 2",
+    "title": "Kill Bill: Vol. 2 · ★ 8.0",
     "season": 1,
     "episode": 2,
     "released": "2004-04-16T00:00:00.000Z",

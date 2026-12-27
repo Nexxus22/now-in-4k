@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 15m in total. When one ends, the next one starts.\nNational Treasure, National Treasure: Book of Secrets.",
+  "imdbRating": "6.7",
   "videos": [
    {
     "id": "tt0368891",
-    "title": "National Treasure",
+    "title": "National Treasure · ★ 6.9",
     "season": 1,
     "episode": 1,
     "released": "2004-11-19T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0465234",
-    "title": "National Treasure: Book of Secrets",
+    "title": "National Treasure: Book of Secrets · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "2007-12-21T00:00:00.000Z",

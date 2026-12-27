@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 20m in total. When one ends, the next one starts.\nJoker, Joker: Folie à Deux.",
+  "imdbRating": "6.8",
   "videos": [
    {
     "id": "tt7286456",
-    "title": "Joker",
+    "title": "Joker · ★ 8.3",
     "season": 1,
     "episode": 1,
     "released": "2019-10-04T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt11315808",
-    "title": "Joker: Folie à Deux",
+    "title": "Joker: Folie à Deux · ★ 5.2",
     "season": 1,
     "episode": 2,
     "released": "2024-10-04T00:00:00.000Z",

@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 6h 27m in total. When one ends, the next one starts.\nSpider-Man, Spider-Man 2, Spider-Man 3.",
+  "imdbRating": "7.1",
   "videos": [
    {
     "id": "tt0145487",
-    "title": "Spider-Man",
+    "title": "Spider-Man · ★ 7.4",
     "season": 1,
     "episode": 1,
     "released": "2002-05-03T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0316654",
-    "title": "Spider-Man 2",
+    "title": "Spider-Man 2 · ★ 7.5",
     "season": 1,
     "episode": 2,
     "released": "2004-06-30T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0413300",
-    "title": "Spider-Man 3",
+    "title": "Spider-Man 3 · ★ 6.3",
     "season": 1,
     "episode": 3,
     "released": "2007-05-04T00:00:00.000Z",

@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "6 movies · 9h 58m in total. When one ends, the next one starts.\nTremors, Tremors II: Aftershocks, Tremors 3: Back to Perfection, Tremors 4: The Legend Begins, Tremors 5: Bloodlines, Tremors: A Cold Day in Hell.",
+  "imdbRating": "5.7",
   "videos": [
    {
     "id": "tt0100814",
-    "title": "Tremors",
+    "title": "Tremors · ★ 7.2",
     "season": 1,
     "episode": 1,
     "released": "1990-01-19T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0114720",
-    "title": "Tremors II: Aftershocks",
+    "title": "Tremors II: Aftershocks · ★ 6.0",
     "season": 1,
     "episode": 2,
     "released": "1996-04-09T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0259685",
-    "title": "Tremors 3: Back to Perfection",
+    "title": "Tremors 3: Back to Perfection · ★ 5.3",
     "season": 1,
     "episode": 3,
     "released": "2001-10-02T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt0334541",
-    "title": "Tremors 4: The Legend Begins",
+    "title": "Tremors 4: The Legend Begins · ★ 5.3",
     "season": 1,
     "episode": 4,
     "released": "2004-01-02T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt4180514",
-    "title": "Tremors 5: Bloodlines",
+    "title": "Tremors 5: Bloodlines · ★ 5.3",
     "season": 1,
     "episode": 5,
     "released": "2015-10-06T00:00:00.000Z",
@@ -62,7 +63,7 @@
    },
    {
     "id": "tt6086082",
-    "title": "Tremors: A Cold Day in Hell",
+    "title": "Tremors: A Cold Day in Hell · ★ 5.0",
     "season": 1,
     "episode": 6,
     "released": "2018-05-01T00:00:00.000Z",

@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nBill & Ted's Excellent Adventure, Bill & Ted's Bogus Journey, Bill & Ted Face the Music.",
+  "imdbRating": "6.4",
   "videos": [
    {
     "id": "tt0096928",
-    "title": "Bill & Ted's Excellent Adventure",
+    "title": "Bill & Ted's Excellent Adventure · ★ 6.9",
     "season": 1,
     "episode": 1,
     "released": "1989-02-17T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0101452",
-    "title": "Bill & Ted's Bogus Journey",
+    "title": "Bill & Ted's Bogus Journey · ★ 6.3",
     "season": 1,
     "episode": 2,
     "released": "1991-07-19T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1086064",
-    "title": "Bill & Ted Face the Music",
+    "title": "Bill & Ted Face the Music · ★ 5.9",
     "season": 1,
     "episode": 3,
     "released": "2020-08-28T00:00:00.000Z",

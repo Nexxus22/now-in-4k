@@ -15,7 +15,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 52m in total. When one ends, the next one starts.\nUnbreakable, Split, Glass."
+   "description": "3 movies · 5h 52m in total. When one ends, the next one starts.\nUnbreakable, Split, Glass.",
+   "imdbRating": "7.1"
   },
   {
    "id": "n4k-planet-of-the-apes",
@@ -32,7 +33,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 8h 40m in total. When one ends, the next one starts.\nRise of the Planet of the Apes, Dawn of the Planet of the Apes, War for the Planet of the Apes, Kingdom of the Planet of the Apes."
+   "description": "4 movies · 8h 40m in total. When one ends, the next one starts.\nRise of the Planet of the Apes, Dawn of the Planet of the Apes, War for the Planet of the Apes, Kingdom of the Planet of the Apes.",
+   "imdbRating": "7.3"
   },
   {
    "id": "n4k-independence-day",
@@ -49,7 +51,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 4h 25m in total. When one ends, the next one starts.\nIndependence Day, Independence Day: Resurgence."
+   "description": "2 movies · 4h 25m in total. When one ends, the next one starts.\nIndependence Day, Independence Day: Resurgence.",
+   "imdbRating": "6.1"
   },
   {
    "id": "n4k-blade-runner",
@@ -66,7 +69,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 4h 42m in total. When one ends, the next one starts.\nBlade Runner, Blade Runner 2049."
+   "description": "2 movies · 4h 42m in total. When one ends, the next one starts.\nBlade Runner, Blade Runner 2049.",
+   "imdbRating": "8.1"
   },
   {
    "id": "n4k-godzilla-and-kong",
@@ -83,7 +87,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 10h 02m in total. When one ends, the next one starts.\nGodzilla, Kong: Skull Island, Godzilla: King of the Monsters, Godzilla vs. Kong, Godzilla X Kong: The New Empire."
+   "description": "5 movies · 10h 02m in total. When one ends, the next one starts.\nGodzilla, Kong: Skull Island, Godzilla: King of the Monsters, Godzilla vs. Kong, Godzilla X Kong: The New Empire.",
+   "imdbRating": "6.3"
   },
   {
    "id": "n4k-28-days-later",
@@ -100,7 +105,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 7h 16m in total. When one ends, the next one starts.\n28 Days Later, 28 Weeks Later, 28 Years Later, 28 Years Later: The Bone Temple."
+   "description": "4 movies · 7h 16m in total. When one ends, the next one starts.\n28 Days Later, 28 Weeks Later, 28 Years Later, 28 Years Later: The Bone Temple.",
+   "imdbRating": "7.0"
   },
   {
    "id": "n4k-the-hunger-games",
@@ -117,7 +123,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 11h 45m in total. When one ends, the next one starts.\nThe Hunger Games, The Hunger Games: Catching Fire, The Hunger Games: Mockingjay - Part 1, The Hunger Games: Mockingjay - Part 2, The Hunger Games: The Ballad of Songbirds & Snakes."
+   "description": "5 movies · 11h 45m in total. When one ends, the next one starts.\nThe Hunger Games, The Hunger Games: Catching Fire, The Hunger Games: Mockingjay - Part 1, The Hunger Games: Mockingjay - Part 2, The Hunger Games: The Ballad of Songbirds & Snakes.",
+   "imdbRating": "6.9"
   },
   {
    "id": "n4k-the-matrix",
@@ -133,7 +140,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 9h 11m in total. When one ends, the next one starts.\nThe Matrix, The Matrix Reloaded, The Matrix Revolutions, The Matrix Resurrections."
+   "description": "4 movies · 9h 11m in total. When one ends, the next one starts.\nThe Matrix, The Matrix Reloaded, The Matrix Revolutions, The Matrix Resurrections.",
+   "imdbRating": "7.1"
   },
   {
    "id": "n4k-mad-max",
@@ -150,7 +158,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 9h 24m in total. When one ends, the next one starts.\nMad Max, The Road Warrior, Mad Max: Beyond Thunderdome, Mad Max: Fury Road, Furiosa: A Mad Max Saga."
+   "description": "5 movies · 9h 24m in total. When one ends, the next one starts.\nMad Max, The Road Warrior, Mad Max: Beyond Thunderdome, Mad Max: Fury Road, Furiosa: A Mad Max Saga.",
+   "imdbRating": "7.2"
   },
   {
    "id": "n4k-the-purge",
@@ -167,7 +176,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 8h 17m in total. When one ends, the next one starts.\nThe Purge, The Purge: Anarchy, The Purge: Election Year, The First Purge, The Forever Purge."
+   "description": "5 movies · 8h 17m in total. When one ends, the next one starts.\nThe Purge, The Purge: Anarchy, The Purge: Election Year, The First Purge, The Forever Purge.",
+   "imdbRating": "5.8"
   },
   {
    "id": "n4k-back-to-the-future",
@@ -184,7 +194,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 43m in total. When one ends, the next one starts.\nBack to the Future, Back to the Future Part II, Back to the Future Part III."
+   "description": "3 movies · 5h 43m in total. When one ends, the next one starts.\nBack to the Future, Back to the Future Part II, Back to the Future Part III.",
+   "imdbRating": "7.9"
   },
   {
    "id": "n4k-deadpool",
@@ -201,7 +212,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 56m in total. When one ends, the next one starts.\nDeadpool, Deadpool 2, Deadpool & Wolverine."
+   "description": "3 movies · 5h 56m in total. When one ends, the next one starts.\nDeadpool, Deadpool 2, Deadpool & Wolverine.",
+   "imdbRating": "7.7"
   },
   {
    "id": "n4k-superman",
@@ -218,7 +230,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 8h 06m in total. When one ends, the next one starts.\nSuperman, Superman II, Superman III, Superman IV: The Quest for Peace."
+   "description": "4 movies · 8h 06m in total. When one ends, the next one starts.\nSuperman, Superman II, Superman III, Superman IV: The Quest for Peace.",
+   "imdbRating": "5.8"
   },
   {
    "id": "n4k-terminator",
@@ -235,7 +248,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "6 movies · 12h 03m in total. When one ends, the next one starts.\nThe Terminator, Terminator 2: Judgment Day, Terminator 3: Rise of the Machines, Terminator Salvation, Terminator Genisys, Terminator: Dark Fate."
+   "description": "6 movies · 12h 03m in total. When one ends, the next one starts.\nThe Terminator, Terminator 2: Judgment Day, Terminator 3: Rise of the Machines, Terminator Salvation, Terminator Genisys, Terminator: Dark Fate.",
+   "imdbRating": "7.0"
   },
   {
    "id": "n4k-jurassic-park",
@@ -251,7 +265,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "7 movies · 14h 42m in total. When one ends, the next one starts.\nJurassic Park, The Lost World: Jurassic Park, Jurassic Park III, Jurassic World, Jurassic World: Fallen Kingdom, Jurassic World: Dominion, Jurassic World: Rebirth."
+   "description": "7 movies · 14h 42m in total. When one ends, the next one starts.\nJurassic Park, The Lost World: Jurassic Park, Jurassic Park III, Jurassic World, Jurassic World: Fallen Kingdom, Jurassic World: Dominion, Jurassic World: Rebirth.",
+   "imdbRating": "6.5"
   },
   {
    "id": "n4k-alien",
@@ -266,7 +281,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "7 movies · 14h 02m in total. When one ends, the next one starts.\nAlien, Aliens, Alien³, Alien: Resurrection, Prometheus, Alien: Covenant, Alien: Romulus."
+   "description": "7 movies · 14h 02m in total. When one ends, the next one starts.\nAlien, Aliens, Alien³, Alien: Resurrection, Prometheus, Alien: Covenant, Alien: Romulus.",
+   "imdbRating": "7.1"
   },
   {
    "id": "n4k-planet-of-the-apes-originals",
@@ -282,7 +298,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "6 movies · 10h 06m in total. When one ends, the next one starts.\nPlanet of the Apes, Beneath the Planet of the Apes, Escape from the Planet of the Apes, Conquest of the Planet of the Apes, Battle for the Planet of the Apes, Planet of the Apes."
+   "description": "6 movies · 10h 06m in total. When one ends, the next one starts.\nPlanet of the Apes, Beneath the Planet of the Apes, Escape from the Planet of the Apes, Conquest of the Planet of the Apes, Battle for the Planet of the Apes, Planet of the Apes.",
+   "imdbRating": "6.2"
   },
   {
    "id": "n4k-tron",
@@ -299,7 +316,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 41m in total. When one ends, the next one starts.\nTron, Tron: Legacy, Tron: Ares."
+   "description": "3 movies · 5h 41m in total. When one ends, the next one starts.\nTron, Tron: Legacy, Tron: Ares.",
+   "imdbRating": "6.5"
   },
   {
    "id": "n4k-a-quiet-place",
@@ -316,7 +334,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 48m in total. When one ends, the next one starts.\nA Quiet Place, A Quiet Place Part II, A Quiet Place: Day One."
+   "description": "3 movies · 4h 48m in total. When one ends, the next one starts.\nA Quiet Place, A Quiet Place Part II, A Quiet Place: Day One.",
+   "imdbRating": "7.0"
   },
   {
    "id": "n4k-venom",
@@ -333,7 +352,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 18m in total. When one ends, the next one starts.\nVenom, Venom: Let There Be Carnage, Venom: The Last Dance."
+   "description": "3 movies · 5h 18m in total. When one ends, the next one starts.\nVenom, Venom: Let There Be Carnage, Venom: The Last Dance.",
+   "imdbRating": "6.2"
   },
   {
    "id": "n4k-iron-man",
@@ -350,7 +370,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 6h 20m in total. When one ends, the next one starts.\nIron Man, Iron Man 2, Iron Man 3."
+   "description": "3 movies · 6h 20m in total. When one ends, the next one starts.\nIron Man, Iron Man 2, Iron Man 3.",
+   "imdbRating": "7.3"
   },
   {
    "id": "n4k-spider-man-tobey-maguire",
@@ -367,7 +388,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 6h 27m in total. When one ends, the next one starts.\nSpider-Man, Spider-Man 2, Spider-Man 3."
+   "description": "3 movies · 6h 27m in total. When one ends, the next one starts.\nSpider-Man, Spider-Man 2, Spider-Man 3.",
+   "imdbRating": "7.1"
   },
   {
    "id": "n4k-avengers",
@@ -383,7 +405,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 10h 14m in total. When one ends, the next one starts.\nThe Avengers, Avengers: Age of Ultron, Avengers: Infinity War, Avengers: Endgame."
+   "description": "4 movies · 10h 14m in total. When one ends, the next one starts.\nThe Avengers, Avengers: Age of Ultron, Avengers: Infinity War, Avengers: Endgame.",
+   "imdbRating": "8.0"
   },
   {
    "id": "n4k-captain-america",
@@ -400,7 +423,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 8h 46m in total. When one ends, the next one starts.\nCaptain America: The First Avenger, Captain America: The Winter Soldier, Captain America: Civil War, Captain America: Brave New World."
+   "description": "4 movies · 8h 46m in total. When one ends, the next one starts.\nCaptain America: The First Avenger, Captain America: The Winter Soldier, Captain America: Civil War, Captain America: Brave New World.",
+   "imdbRating": "7.0"
   },
   {
    "id": "n4k-spider-man-tom-holland",
@@ -417,7 +441,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 9h 15m in total. When one ends, the next one starts.\nSpider-Man: Homecoming, Spider-Man: Far from Home, Spider-Man: No Way Home, Spider-Man: Brand New Day."
+   "description": "4 movies · 9h 15m in total. When one ends, the next one starts.\nSpider-Man: Homecoming, Spider-Man: Far from Home, Spider-Man: No Way Home, Spider-Man: Brand New Day.",
+   "imdbRating": "7.7"
   },
   {
    "id": "n4k-spider-man-andrew-garfield",
@@ -433,7 +458,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 4h 37m in total. When one ends, the next one starts.\nThe Amazing Spider-Man, The Amazing Spider-Man 2."
+   "description": "2 movies · 4h 37m in total. When one ends, the next one starts.\nThe Amazing Spider-Man, The Amazing Spider-Man 2.",
+   "imdbRating": "6.8"
   },
   {
    "id": "n4k-ant-man",
@@ -450,7 +476,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 6h 01m in total. When one ends, the next one starts.\nAnt-Man, Ant-Man and the Wasp, Ant-Man and the Wasp: Quantumania."
+   "description": "3 movies · 6h 01m in total. When one ends, the next one starts.\nAnt-Man, Ant-Man and the Wasp, Ant-Man and the Wasp: Quantumania.",
+   "imdbRating": "6.7"
   },
   {
    "id": "n4k-x-men",
@@ -467,7 +494,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "14 movies · 28h 03m in total. When one ends, the next one starts.\nX-Men, X2: X-Men United, X-Men: The Last Stand, X-Men Origins: Wolverine, X-Men: First Class, The Wolverine, X-Men: Days of Future Past, Deadpool, X-Men: Apocalypse, Logan, Deadpool 2, X-Men: Dark Phoenix, The New Mutants, Deadpool & Wolverine."
+   "description": "14 movies · 28h 03m in total. When one ends, the next one starts.\nX-Men, X2: X-Men United, X-Men: The Last Stand, X-Men Origins: Wolverine, X-Men: First Class, The Wolverine, X-Men: Days of Future Past, Deadpool, X-Men: Apocalypse, Logan, Deadpool 2, X-Men: Dark Phoenix, The New Mutants, Deadpool & Wolverine.",
+   "imdbRating": "7.1"
   },
   {
    "id": "n4k-dc-extended-universe",
@@ -484,7 +512,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "15 movies · 33h 16m in total. When one ends, the next one starts.\nMan of Steel, Batman v Superman: Dawn of Justice, Suicide Squad, Wonder Woman, Justice League, Aquaman, Shazam!, Birds of Prey and the Fantabulous Emancipation of One Harley Quinn, Wonder Woman 1984, The Suicide Squad, Black Adam, Shazam! Fury of the Gods, The Flash, Blue Beetle, Aquaman and the Lost Kingdom."
+   "description": "15 movies · 33h 16m in total. When one ends, the next one starts.\nMan of Steel, Batman v Superman: Dawn of Justice, Suicide Squad, Wonder Woman, Justice League, Aquaman, Shazam!, Birds of Prey and the Fantabulous Emancipation of One Harley Quinn, Wonder Woman 1984, The Suicide Squad, Black Adam, Shazam! Fury of the Gods, The Flash, Blue Beetle, Aquaman and the Lost Kingdom.",
+   "imdbRating": "6.3"
   },
   {
    "id": "n4k-star-trek",
@@ -501,7 +530,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "13 movies · 25h 13m in total. When one ends, the next one starts.\nStar Trek: The Motion Picture, Star Trek II: The Wrath of Khan, Star Trek III: The Search for Spock, Star Trek IV: The Voyage Home, Star Trek V: The Final Frontier, Star Trek VI: The Undiscovered Country, Star Trek: Generations, Star Trek: First Contact, Star Trek: Insurrection, Star Trek: Nemesis, Star Trek, Star Trek Into Darkness, Star Trek Beyond."
+   "description": "13 movies · 25h 13m in total. When one ends, the next one starts.\nStar Trek: The Motion Picture, Star Trek II: The Wrath of Khan, Star Trek III: The Search for Spock, Star Trek IV: The Voyage Home, Star Trek V: The Final Frontier, Star Trek VI: The Undiscovered Country, Star Trek: Generations, Star Trek: First Contact, Star Trek: Insurrection, Star Trek: Nemesis, Star Trek, Star Trek Into Darkness, Star Trek Beyond.",
+   "imdbRating": "7.0"
   },
   {
    "id": "n4k-transformers",
@@ -518,7 +548,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "7 movies · 16h 48m in total. When one ends, the next one starts.\nTransformers, Transformers: Revenge of the Fallen, Transformers: Dark of the Moon, Transformers: Age of Extinction, Transformers: The Last Knight, Bumblebee, Transformers: Rise of the Beasts."
+   "description": "7 movies · 16h 48m in total. When one ends, the next one starts.\nTransformers, Transformers: Revenge of the Fallen, Transformers: Dark of the Moon, Transformers: Age of Extinction, Transformers: The Last Knight, Bumblebee, Transformers: Rise of the Beasts.",
+   "imdbRating": "6.1"
   },
   {
    "id": "n4k-blade",
@@ -535,7 +566,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 51m in total. When one ends, the next one starts.\nBlade, Blade II, Blade: Trinity."
+   "description": "3 movies · 5h 51m in total. When one ends, the next one starts.\nBlade, Blade II, Blade: Trinity.",
+   "imdbRating": "6.5"
   },
   {
    "id": "n4k-maze-runner",
@@ -552,7 +584,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 6h 27m in total. When one ends, the next one starts.\nThe Maze Runner, Maze Runner: The Scorch Trials, Maze Runner: The Death Cure."
+   "description": "3 movies · 6h 27m in total. When one ends, the next one starts.\nThe Maze Runner, Maze Runner: The Scorch Trials, Maze Runner: The Death Cure.",
+   "imdbRating": "6.5"
   },
   {
    "id": "n4k-resident-evil",
@@ -569,7 +602,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "8 movies · 13h 08m in total. When one ends, the next one starts.\nResident Evil, Resident Evil: Apocalypse, Resident Evil: Extinction, Resident Evil: Afterlife, Resident Evil: Retribution, Resident Evil: The Final Chapter, Resident Evil: Welcome to Raccoon City, Resident Evil."
+   "description": "8 movies · 13h 08m in total. When one ends, the next one starts.\nResident Evil, Resident Evil: Apocalypse, Resident Evil: Extinction, Resident Evil: Afterlife, Resident Evil: Retribution, Resident Evil: The Final Chapter, Resident Evil: Welcome to Raccoon City, Resident Evil.",
+   "imdbRating": "5.8"
   },
   {
    "id": "n4k-robocop",
@@ -586,7 +620,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 7h 22m in total. When one ends, the next one starts.\nRoboCop, RoboCop 2, RoboCop 3, RoboCop."
+   "description": "4 movies · 7h 22m in total. When one ends, the next one starts.\nRoboCop, RoboCop 2, RoboCop 3, RoboCop.",
+   "imdbRating": "6.0"
   },
   {
    "id": "n4k-apocalypse-trilogy",
@@ -603,7 +638,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 06m in total. When one ends, the next one starts.\nThe Thing, Prince of Darkness, In the Mouth of Madness."
+   "description": "3 movies · 5h 06m in total. When one ends, the next one starts.\nThe Thing, Prince of Darkness, In the Mouth of Madness.",
+   "imdbRating": "7.3"
   },
   {
    "id": "n4k-pacific-rim",
@@ -620,7 +656,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nPacific Rim, Pacific Rim: Uprising."
+   "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nPacific Rim, Pacific Rim: Uprising.",
+   "imdbRating": "6.2"
   },
   {
    "id": "n4k-cloverfield",
@@ -637,7 +674,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 51m in total. When one ends, the next one starts.\nCloverfield, 10 Cloverfield Lane, The Cloverfield Paradox."
+   "description": "3 movies · 4h 51m in total. When one ends, the next one starts.\nCloverfield, 10 Cloverfield Lane, The Cloverfield Paradox.",
+   "imdbRating": "6.6"
   },
   {
    "id": "n4k-g-i-joe",
@@ -654,7 +692,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 49m in total. When one ends, the next one starts.\nG.I. Joe: The Rise of Cobra, G.I. Joe: Retaliation, Snake Eyes."
+   "description": "3 movies · 5h 49m in total. When one ends, the next one starts.\nG.I. Joe: The Rise of Cobra, G.I. Joe: Retaliation, Snake Eyes.",
+   "imdbRating": "5.6"
   },
   {
    "id": "n4k-m3gan",
@@ -671,7 +710,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 42m in total. When one ends, the next one starts.\nM3GAN, M3GAN 2.0."
+   "description": "2 movies · 3h 42m in total. When one ends, the next one starts.\nM3GAN, M3GAN 2.0.",
+   "imdbRating": "6.2"
   },
   {
    "id": "n4k-frankenstein",
@@ -688,7 +728,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "9 movies · 11h 50m in total. When one ends, the next one starts.\nFrankenstein, Bride of Frankenstein, Son of Frankenstein, The Ghost of Frankenstein, Frankenstein Meets the Wolf Man, House of Frankenstein, House of Dracula, Abbott and Costello Meet Frankenstein, Young Frankenstein."
+   "description": "9 movies · 11h 50m in total. When one ends, the next one starts.\nFrankenstein, Bride of Frankenstein, Son of Frankenstein, The Ghost of Frankenstein, Frankenstein Meets the Wolf Man, House of Frankenstein, House of Dracula, Abbott and Costello Meet Frankenstein, Young Frankenstein.",
+   "imdbRating": "6.9"
   },
   {
    "id": "n4k-cube",
@@ -705,7 +746,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 41m in total. When one ends, the next one starts.\nCube, Cube²: Hypercube, Cube Zero."
+   "description": "3 movies · 4h 41m in total. When one ends, the next one starts.\nCube, Cube²: Hypercube, Cube Zero.",
+   "imdbRating": "6.1"
   },
   {
    "id": "n4k-the-fly",
@@ -722,7 +764,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 6h 15m in total. When one ends, the next one starts.\nThe Fly, Return of the Fly, The Fly, The Fly II."
+   "description": "4 movies · 6h 15m in total. When one ends, the next one starts.\nThe Fly, Return of the Fly, The Fly, The Fly II.",
+   "imdbRating": "6.4"
   },
   {
    "id": "n4k-universal-soldier",
@@ -738,7 +781,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 6h 35m in total. When one ends, the next one starts.\nUniversal Soldier, Universal Soldier: The Return, Universal Soldier: Regeneration, Universal Soldier: Day of Reckoning."
+   "description": "4 movies · 6h 35m in total. When one ends, the next one starts.\nUniversal Soldier, Universal Soldier: The Return, Universal Soldier: Regeneration, Universal Soldier: Day of Reckoning.",
+   "imdbRating": "5.2"
   },
   {
    "id": "n4k-death-race",
@@ -755,7 +799,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 09m in total. When one ends, the next one starts.\nDeath Race, Death Race 2, Death Race: Inferno."
+   "description": "3 movies · 5h 09m in total. When one ends, the next one starts.\nDeath Race, Death Race 2, Death Race: Inferno.",
+   "imdbRating": "5.8"
   },
   {
    "id": "n4k-critters",
@@ -772,7 +817,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 5h 45m in total. When one ends, the next one starts.\nCritters, Critters 2: The Main Course, Critters 3, Critters 4."
+   "description": "4 movies · 5h 45m in total. When one ends, the next one starts.\nCritters, Critters 2: The Main Course, Critters 3, Critters 4.",
+   "imdbRating": "5.1"
   },
   {
    "id": "n4k-piranha",
@@ -789,7 +835,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 5h 59m in total. When one ends, the next one starts.\nPiranha, Piranha II: The Spawning, Piranha 3D, Piranha 3DD."
+   "description": "4 movies · 5h 59m in total. When one ends, the next one starts.\nPiranha, Piranha II: The Spawning, Piranha 3D, Piranha 3DD.",
+   "imdbRating": "4.8"
   },
   {
    "id": "n4k-species",
@@ -806,7 +853,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 6h 50m in total. When one ends, the next one starts.\nSpecies, Species II, Species III, Species: The Awakening."
+   "description": "4 movies · 6h 50m in total. When one ends, the next one starts.\nSpecies, Species II, Species III, Species: The Awakening.",
+   "imdbRating": "4.7"
   },
   {
    "id": "n4k-the-blob",
@@ -822,7 +870,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 24m in total. When one ends, the next one starts.\nThe Blob, Son of Blob, The Blob."
+   "description": "3 movies · 4h 24m in total. When one ends, the next one starts.\nThe Blob, Son of Blob, The Blob.",
+   "imdbRating": "5.7"
   },
   {
    "id": "n4k-frankenstein-1957",
@@ -839,7 +888,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "7 movies · 10h 43m in total. When one ends, the next one starts.\nThe Curse of Frankenstein, The Revenge of Frankenstein, The Evil of Frankenstein, Frankenstein Created Woman, Frankenstein Must Be Destroyed, The Horror of Frankenstein, Frankenstein and the Monster from Hell."
+   "description": "7 movies · 10h 43m in total. When one ends, the next one starts.\nThe Curse of Frankenstein, The Revenge of Frankenstein, The Evil of Frankenstein, Frankenstein Created Woman, Frankenstein Must Be Destroyed, The Horror of Frankenstein, Frankenstein and the Monster from Hell.",
+   "imdbRating": "6.4"
   },
   {
    "id": "n4k-phantasm",
@@ -855,7 +905,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 7h 33m in total. When one ends, the next one starts.\nPhantasm, Phantasm II, Phantasm III: Lord of the Dead, Phantasm IV: Oblivion, Phantasm: Ravager."
+   "description": "5 movies · 7h 33m in total. When one ends, the next one starts.\nPhantasm, Phantasm II, Phantasm III: Lord of the Dead, Phantasm IV: Oblivion, Phantasm: Ravager.",
+   "imdbRating": "5.9"
   },
   {
    "id": "n4k-invisible-man",
@@ -871,7 +922,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "6 movies · 7h 46m in total. When one ends, the next one starts.\nThe Invisible Man, The Invisible Man Returns, The Invisible Woman, Invisible Agent, The Invisible Man's Revenge, Bud Abbott and Lou Costello Meet the Invisible Man."
+   "description": "6 movies · 7h 46m in total. When one ends, the next one starts.\nThe Invisible Man, The Invisible Man Returns, The Invisible Woman, Invisible Agent, The Invisible Man's Revenge, Bud Abbott and Lou Costello Meet the Invisible Man.",
+   "imdbRating": "6.4"
   },
   {
    "id": "n4k-mimic",
@@ -887,7 +939,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 24m in total. When one ends, the next one starts.\nMimic, Mimic 2, Mimic: Sentinel."
+   "description": "3 movies · 4h 24m in total. When one ends, the next one starts.\nMimic, Mimic 2, Mimic: Sentinel.",
+   "imdbRating": "5.0"
   },
   {
    "id": "n4k-return-of-the-living-dead",
@@ -904,7 +957,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 37m in total. When one ends, the next one starts.\nThe Return of the Living Dead, Return of the Living Dead II, Return of the Living Dead III."
+   "description": "3 movies · 4h 37m in total. When one ends, the next one starts.\nThe Return of the Living Dead, Return of the Living Dead II, Return of the Living Dead III.",
+   "imdbRating": "6.3"
   },
   {
    "id": "n4k-darkman",
@@ -921,7 +975,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nDarkman, Darkman II: The Return of Durant, Darkman III: Die Darkman Die."
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nDarkman, Darkman II: The Return of Durant, Darkman III: Die Darkman Die.",
+   "imdbRating": "5.4"
   },
   {
    "id": "n4k-puppet-master",
@@ -939,7 +994,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 12m in total. When one ends, the next one starts.\nPuppet Master II, Puppet Master III: Toulon's Revenge, Puppet Master 5."
+   "description": "3 movies · 4h 12m in total. When one ends, the next one starts.\nPuppet Master II, Puppet Master III: Toulon's Revenge, Puppet Master 5.",
+   "imdbRating": "5.5"
   },
   {
    "id": "n4k-dc-animated-movie-universe",
@@ -958,7 +1014,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "13 movies · 17h 18m in total. When one ends, the next one starts.\nJustice League: The Flashpoint Paradox, Justice League: War, Son of Batman, Justice League: Throne of Atlantis, Batman vs. Robin, Justice League vs. Teen Titans, Batman: Bad Blood, Justice League Dark, Teen Titans: The Judas Contract, The Death of Superman, Batman: Hush, Reign of the Supermen, Justice League Dark: Apokolips War."
+   "description": "13 movies · 17h 18m in total. When one ends, the next one starts.\nJustice League: The Flashpoint Paradox, Justice League: War, Son of Batman, Justice League: Throne of Atlantis, Batman vs. Robin, Justice League vs. Teen Titans, Batman: Bad Blood, Justice League Dark, Teen Titans: The Judas Contract, The Death of Superman, Batman: Hush, Reign of the Supermen, Justice League Dark: Apokolips War.",
+   "imdbRating": "7.1"
   }
  ]
 }

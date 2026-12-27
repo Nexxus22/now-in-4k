@@ -15,7 +15,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 37m in total. When one ends, the next one starts.\nMagic Mike, Magic Mike XXL, Magic Mike's Last Dance."
+   "description": "3 movies · 5h 37m in total. When one ends, the next one starts.\nMagic Mike, Magic Mike XXL, Magic Mike's Last Dance.",
+   "imdbRating": "5.6"
   },
   {
    "id": "n4k-the-red-curtain-trilogy",
@@ -32,7 +33,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 42m in total. When one ends, the next one starts.\nStrictly Ballroom, Romeo + Juliet, Moulin Rouge!."
+   "description": "3 movies · 5h 42m in total. When one ends, the next one starts.\nStrictly Ballroom, Romeo + Juliet, Moulin Rouge!.",
+   "imdbRating": "7.1"
   },
   {
    "id": "n4k-pitch-perfect",
@@ -49,7 +51,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 20m in total. When one ends, the next one starts.\nPitch Perfect, Pitch Perfect 2, Pitch Perfect 3."
+   "description": "3 movies · 5h 20m in total. When one ends, the next one starts.\nPitch Perfect, Pitch Perfect 2, Pitch Perfect 3.",
+   "imdbRating": "6.4"
   },
   {
    "id": "n4k-sister-act",
@@ -66,7 +69,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nSister Act, Sister Act 2: Back in the Habit."
+   "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nSister Act, Sister Act 2: Back in the Habit.",
+   "imdbRating": "6.2"
   },
   {
    "id": "n4k-camp-rock",
@@ -83,7 +87,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 51m in total. When one ends, the next one starts.\nCamp Rock, Camp Rock 2: The Final Jam, Camp Rock 3."
+   "description": "3 movies · 4h 51m in total. When one ends, the next one starts.\nCamp Rock, Camp Rock 2: The Final Jam, Camp Rock 3.",
+   "imdbRating": "5.2"
   },
   {
    "id": "n4k-bill-and-ted",
@@ -100,7 +105,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nBill & Ted's Excellent Adventure, Bill & Ted's Bogus Journey, Bill & Ted Face the Music."
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nBill & Ted's Excellent Adventure, Bill & Ted's Bogus Journey, Bill & Ted Face the Music.",
+   "imdbRating": "6.4"
   },
   {
    "id": "n4k-qatsi-trilogy",
@@ -116,7 +122,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 09m in total. When one ends, the next one starts.\nPowaqqatsi, Naqoyqatsi."
+   "description": "2 movies · 3h 09m in total. When one ends, the next one starts.\nPowaqqatsi, Naqoyqatsi.",
+   "imdbRating": "6.8"
   }
  ]
 }

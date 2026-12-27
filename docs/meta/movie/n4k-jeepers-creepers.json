@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 6h 22m in total. When one ends, the next one starts.\nJeepers Creepers, Jeepers Creepers 2, Jeepers Creepers III, Jeepers Creepers: Reborn.",
+  "imdbRating": "4.6",
   "videos": [
    {
     "id": "tt0263488",
-    "title": "Jeepers Creepers",
+    "title": "Jeepers Creepers · ★ 6.3",
     "season": 1,
     "episode": 1,
     "released": "2001-08-31T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0301470",
-    "title": "Jeepers Creepers 2",
+    "title": "Jeepers Creepers 2 · ★ 5.7",
     "season": 1,
     "episode": 2,
     "released": "2003-08-29T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt1139592",
-    "title": "Jeepers Creepers III",
+    "title": "Jeepers Creepers III · ★ 3.9",
     "season": 1,
     "episode": 3,
     "released": "2017-11-02T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt14121726",
-    "title": "Jeepers Creepers: Reborn",
+    "title": "Jeepers Creepers: Reborn · ★ 2.6",
     "season": 1,
     "episode": 4,
     "released": "2022-09-19T00:00:00.000Z",

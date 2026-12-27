@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 6h 46m in total. When one ends, the next one starts.\nThe Chronicles of Narnia: The Lion, the Witch and the Wardrobe, The Chronicles of Narnia: Prince Caspian, The Chronicles of Narnia: The Voyage of the Dawn Treader.",
+  "imdbRating": "6.6",
   "videos": [
    {
     "id": "tt0363771",
-    "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+    "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe · ★ 6.9",
     "season": 1,
     "episode": 1,
     "released": "2005-12-09T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0499448",
-    "title": "The Chronicles of Narnia: Prince Caspian",
+    "title": "The Chronicles of Narnia: Prince Caspian · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "2008-05-16T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0980970",
-    "title": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
+    "title": "The Chronicles of Narnia: The Voyage of the Dawn Treader · ★ 6.3",
     "season": 1,
     "episode": 3,
     "released": "2010-12-10T00:00:00.000Z",

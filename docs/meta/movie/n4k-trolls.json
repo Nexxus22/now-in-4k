@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 34m in total. When one ends, the next one starts.\nTrolls, Trolls World Tour, Trolls Band Together.",
+  "imdbRating": "6.2",
   "videos": [
    {
     "id": "tt1679335",
-    "title": "Trolls",
+    "title": "Trolls · ★ 6.4",
     "season": 1,
     "episode": 1,
     "released": "2016-11-04T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt6587640",
-    "title": "Trolls World Tour",
+    "title": "Trolls World Tour · ★ 6.1",
     "season": 1,
     "episode": 2,
     "released": "2020-04-10T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt14362112",
-    "title": "Trolls Band Together",
+    "title": "Trolls Band Together · ★ 6.0",
     "season": 1,
     "episode": 3,
     "released": "2023-11-17T00:00:00.000Z",

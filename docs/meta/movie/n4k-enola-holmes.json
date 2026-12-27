@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 15m in total. When one ends, the next one starts.\nEnola Holmes, Enola Holmes 2.",
+  "imdbRating": "6.8",
   "videos": [
    {
     "id": "tt7846844",
-    "title": "Enola Holmes",
+    "title": "Enola Holmes · ★ 6.7",
     "season": 1,
     "episode": 1,
     "released": "2020-09-23T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt14641788",
-    "title": "Enola Holmes 2",
+    "title": "Enola Holmes 2 · ★ 6.8",
     "season": 1,
     "episode": 2,
     "released": "2022-11-04T00:00:00.000Z",

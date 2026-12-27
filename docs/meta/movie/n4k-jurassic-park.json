@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "7 movies · 14h 42m in total. When one ends, the next one starts.\nJurassic Park, The Lost World: Jurassic Park, Jurassic Park III, Jurassic World, Jurassic World: Fallen Kingdom, Jurassic World: Dominion, Jurassic World: Rebirth.",
+  "imdbRating": "6.5",
   "videos": [
    {
     "id": "tt0107290",
-    "title": "Jurassic Park",
+    "title": "Jurassic Park · ★ 8.2",
     "season": 1,
     "episode": 1,
     "released": "1993-06-11T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0119567",
-    "title": "The Lost World: Jurassic Park",
+    "title": "The Lost World: Jurassic Park · ★ 6.6",
     "season": 1,
     "episode": 2,
     "released": "1997-05-22T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0163025",
-    "title": "Jurassic Park III",
+    "title": "Jurassic Park III · ★ 6.0",
     "season": 1,
     "episode": 3,
     "released": "2001-07-18T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt0369610",
-    "title": "Jurassic World",
+    "title": "Jurassic World · ★ 6.9",
     "season": 1,
     "episode": 4,
     "released": "2015-06-12T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt4881806",
-    "title": "Jurassic World: Fallen Kingdom",
+    "title": "Jurassic World: Fallen Kingdom · ★ 6.2",
     "season": 1,
     "episode": 5,
     "released": "2018-06-22T00:00:00.000Z",
@@ -62,7 +63,7 @@
    },
    {
     "id": "tt8041270",
-    "title": "Jurassic World: Dominion",
+    "title": "Jurassic World: Dominion · ★ 5.6",
     "season": 1,
     "episode": 6,
     "released": "2022-06-10T00:00:00.000Z",
@@ -71,7 +72,7 @@
    },
    {
     "id": "tt31036941",
-    "title": "Jurassic World: Rebirth",
+    "title": "Jurassic World: Rebirth · ★ 5.8",
     "season": 1,
     "episode": 7,
     "released": "2025-07-02T00:00:00.000Z",

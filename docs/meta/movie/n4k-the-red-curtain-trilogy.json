@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 42m in total. When one ends, the next one starts.\nStrictly Ballroom, Romeo + Juliet, Moulin Rouge!.",
+  "imdbRating": "7.1",
   "videos": [
    {
     "id": "tt0105488",
-    "title": "Strictly Ballroom",
+    "title": "Strictly Ballroom · ★ 7.2",
     "season": 1,
     "episode": 1,
     "released": "1993-02-12T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0117509",
-    "title": "Romeo + Juliet",
+    "title": "Romeo + Juliet · ★ 6.7",
     "season": 1,
     "episode": 2,
     "released": "1996-11-01T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0203009",
-    "title": "Moulin Rouge!",
+    "title": "Moulin Rouge! · ★ 7.5",
     "season": 1,
     "episode": 3,
     "released": "2001-06-01T00:00:00.000Z",

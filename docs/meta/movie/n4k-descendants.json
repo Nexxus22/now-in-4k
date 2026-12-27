@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 7h 01m in total. When one ends, the next one starts.\nDescendants, Descendants 2, Descendants 3, Descendants: The Rise of Red.",
+  "imdbRating": "6.0",
   "videos": [
    {
     "id": "tt3440298",
-    "title": "Descendants",
+    "title": "Descendants · ★ 6.3",
     "season": 1,
     "episode": 1,
     "released": "2015-07-31T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt5117876",
-    "title": "Descendants 2",
+    "title": "Descendants 2 · ★ 6.4",
     "season": 1,
     "episode": 2,
     "released": "2017-07-21T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt8022928",
-    "title": "Descendants 3",
+    "title": "Descendants 3 · ★ 6.4",
     "season": 1,
     "episode": 3,
     "released": "2019-08-02T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt20202136",
-    "title": "Descendants: The Rise of Red",
+    "title": "Descendants: The Rise of Red · ★ 4.7",
     "season": 1,
     "episode": 4,
     "released": "2024-07-12T00:00:00.000Z",

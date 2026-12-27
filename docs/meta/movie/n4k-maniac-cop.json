@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 17m in total. When one ends, the next one starts.\nManiac Cop, Maniac Cop 2, Maniac Cop 3: Badge of Silence.",
+  "imdbRating": "5.6",
   "videos": [
    {
     "id": "tt0095583",
-    "title": "Maniac Cop",
+    "title": "Maniac Cop · ★ 6.0",
     "season": 1,
     "episode": 1,
     "released": "1988-05-13T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0100107",
-    "title": "Maniac Cop 2",
+    "title": "Maniac Cop 2 · ★ 5.9",
     "season": 1,
     "episode": 2,
     "released": "1990-07-18T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0104808",
-    "title": "Maniac Cop 3: Badge of Silence",
+    "title": "Maniac Cop 3: Badge of Silence · ★ 5.0",
     "season": 1,
     "episode": 3,
     "released": "1992-12-10T00:00:00.000Z",

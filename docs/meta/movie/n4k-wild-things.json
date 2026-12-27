@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 50m in total. When one ends, the next one starts.\nWild Things, Wild Things 2, Wild Things: Diamonds in the Rough.",
+  "imdbRating": "5.2",
   "videos": [
    {
     "id": "tt0120890",
-    "title": "Wild Things",
+    "title": "Wild Things · ★ 6.6",
     "season": 1,
     "episode": 1,
     "released": "1998-03-20T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0365270",
-    "title": "Wild Things 2",
+    "title": "Wild Things 2 · ★ 4.5",
     "season": 1,
     "episode": 2,
     "released": "2004-02-23T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0448179",
-    "title": "Wild Things: Diamonds in the Rough",
+    "title": "Wild Things: Diamonds in the Rough · ★ 4.5",
     "season": 1,
     "episode": 3,
     "released": "2005-02-19T00:00:00.000Z",

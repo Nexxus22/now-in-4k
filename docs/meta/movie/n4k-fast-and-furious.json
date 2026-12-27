@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "10 movies · 20h 45m in total. When one ends, the next one starts.\nThe Fast and the Furious, 2 Fast 2 Furious, The Fast and the Furious: Tokyo Drift, Fast & Furious, Fast Five, Fast & Furious 6, Furious 7, The Fate of the Furious, F9: The Fast Saga, Fast X.",
+  "imdbRating": "6.4",
   "videos": [
    {
     "id": "tt0232500",
-    "title": "The Fast and the Furious",
+    "title": "The Fast and the Furious · ★ 6.8",
     "season": 1,
     "episode": 1,
     "released": "2001-06-22T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0322259",
-    "title": "2 Fast 2 Furious",
+    "title": "2 Fast 2 Furious · ★ 6.0",
     "season": 1,
     "episode": 2,
     "released": "2003-06-06T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0463985",
-    "title": "The Fast and the Furious: Tokyo Drift",
+    "title": "The Fast and the Furious: Tokyo Drift · ★ 6.1",
     "season": 1,
     "episode": 3,
     "released": "2006-06-16T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt1013752",
-    "title": "Fast & Furious",
+    "title": "Fast & Furious · ★ 6.5",
     "season": 1,
     "episode": 4,
     "released": "2009-04-03T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt1596343",
-    "title": "Fast Five",
+    "title": "Fast Five · ★ 7.3",
     "season": 1,
     "episode": 5,
     "released": "2011-04-29T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt1905041",
-    "title": "Fast & Furious 6",
+    "title": "Fast & Furious 6 · ★ 7.0",
     "season": 1,
     "episode": 6,
     "released": "2013-05-24T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt2820852",
-    "title": "Furious 7",
+    "title": "Furious 7 · ★ 7.1",
     "season": 1,
     "episode": 7,
     "released": "2015-04-03T00:00:00.000Z",
@@ -81,7 +82,7 @@
    },
    {
     "id": "tt4630562",
-    "title": "The Fate of the Furious",
+    "title": "The Fate of the Furious · ★ 6.6",
     "season": 1,
     "episode": 8,
     "released": "2017-04-14T00:00:00.000Z",
@@ -90,7 +91,7 @@
    },
    {
     "id": "tt5433138",
-    "title": "F9: The Fast Saga",
+    "title": "F9: The Fast Saga · ★ 5.2",
     "season": 1,
     "episode": 9,
     "released": "2021-06-25T00:00:00.000Z",
@@ -99,7 +100,7 @@
    },
    {
     "id": "tt5433140",
-    "title": "Fast X",
+    "title": "Fast X · ★ 5.7",
     "season": 1,
     "episode": 10,
     "released": "2023-05-19T00:00:00.000Z",

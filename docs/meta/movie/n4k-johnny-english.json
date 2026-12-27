@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 36m in total. When one ends, the next one starts.\nJohnny English, Johnny English Reborn, Johnny English Strikes Again.",
+  "imdbRating": "6.3",
   "videos": [
    {
     "id": "tt0274166",
-    "title": "Johnny English",
+    "title": "Johnny English · ★ 6.3",
     "season": 1,
     "episode": 1,
     "released": "2003-07-18T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1634122",
-    "title": "Johnny English Reborn",
+    "title": "Johnny English Reborn · ★ 6.3",
     "season": 1,
     "episode": 2,
     "released": "2011-10-21T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt6921996",
-    "title": "Johnny English Strikes Again",
+    "title": "Johnny English Strikes Again · ★ 6.2",
     "season": 1,
     "episode": 3,
     "released": "2018-10-26T00:00:00.000Z",

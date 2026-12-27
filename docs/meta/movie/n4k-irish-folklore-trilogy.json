@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nThe Secret of Kells, Song of the Sea, Wolfwalkers.",
+  "imdbRating": "7.8",
   "videos": [
    {
     "id": "tt0485601",
-    "title": "The Secret of Kells",
+    "title": "The Secret of Kells · ★ 7.5",
     "season": 1,
     "episode": 1,
     "released": "2016-06-22T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1865505",
-    "title": "Song of the Sea",
+    "title": "Song of the Sea · ★ 8.0",
     "season": 1,
     "episode": 2,
     "released": "2015-11-20T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt5198068",
-    "title": "Wolfwalkers",
+    "title": "Wolfwalkers · ★ 8.0",
     "season": 1,
     "episode": 3,
     "released": "2020-11-13T00:00:00.000Z",

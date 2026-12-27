@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "9 movies · 16h 53m in total. When one ends, the next one starts.\nRocky, Rocky II, Rocky III, Rocky IV, Rocky V, Rocky Balboa, Creed, Creed II, Creed III.",
+  "imdbRating": "7.0",
   "videos": [
    {
     "id": "tt0075148",
-    "title": "Rocky",
+    "title": "Rocky · ★ 8.1",
     "season": 1,
     "episode": 1,
     "released": "1976-12-03T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0079817",
-    "title": "Rocky II",
+    "title": "Rocky II · ★ 7.3",
     "season": 1,
     "episode": 2,
     "released": "1979-06-15T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0084602",
-    "title": "Rocky III",
+    "title": "Rocky III · ★ 6.9",
     "season": 1,
     "episode": 3,
     "released": "1982-05-28T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt0089927",
-    "title": "Rocky IV",
+    "title": "Rocky IV · ★ 6.9",
     "season": 1,
     "episode": 4,
     "released": "1985-11-27T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt0100507",
-    "title": "Rocky V",
+    "title": "Rocky V · ★ 5.4",
     "season": 1,
     "episode": 5,
     "released": "1990-11-16T00:00:00.000Z",
@@ -62,7 +63,7 @@
    },
    {
     "id": "tt0479143",
-    "title": "Rocky Balboa",
+    "title": "Rocky Balboa · ★ 7.1",
     "season": 1,
     "episode": 6,
     "released": "2006-12-20T00:00:00.000Z",
@@ -71,7 +72,7 @@
    },
    {
     "id": "tt3076658",
-    "title": "Creed",
+    "title": "Creed · ★ 7.6",
     "season": 1,
     "episode": 7,
     "released": "2015-11-25T00:00:00.000Z",
@@ -80,7 +81,7 @@
    },
    {
     "id": "tt6343314",
-    "title": "Creed II",
+    "title": "Creed II · ★ 7.1",
     "season": 1,
     "episode": 8,
     "released": "2018-11-21T00:00:00.000Z",
@@ -89,7 +90,7 @@
    },
    {
     "id": "tt11145118",
-    "title": "Creed III",
+    "title": "Creed III · ★ 6.7",
     "season": 1,
     "episode": 9,
     "released": "2023-03-03T00:00:00.000Z",

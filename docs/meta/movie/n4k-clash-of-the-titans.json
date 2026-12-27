@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 25m in total. When one ends, the next one starts.\nClash of the Titans, Wrath of the Titans.",
+  "imdbRating": "5.8",
   "videos": [
    {
     "id": "tt0800320",
-    "title": "Clash of the Titans",
+    "title": "Clash of the Titans · ★ 5.8",
     "season": 1,
     "episode": 1,
     "released": "2010-04-02T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1646987",
-    "title": "Wrath of the Titans",
+    "title": "Wrath of the Titans · ★ 5.7",
     "season": 1,
     "episode": 2,
     "released": "2012-03-30T00:00:00.000Z",

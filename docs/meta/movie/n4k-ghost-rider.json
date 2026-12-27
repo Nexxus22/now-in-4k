@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 30m in total. When one ends, the next one starts.\nGhost Rider, Ghost Rider: Spirit of Vengeance.",
+  "imdbRating": "4.8",
   "videos": [
    {
     "id": "tt0259324",
-    "title": "Ghost Rider",
+    "title": "Ghost Rider · ★ 5.3",
     "season": 1,
     "episode": 1,
     "released": "2007-02-16T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1071875",
-    "title": "Ghost Rider: Spirit of Vengeance",
+    "title": "Ghost Rider: Spirit of Vengeance · ★ 4.4",
     "season": 1,
     "episode": 2,
     "released": "2012-02-17T00:00:00.000Z",

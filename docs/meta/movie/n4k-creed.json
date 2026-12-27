@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 6h 19m in total. When one ends, the next one starts.\nCreed, Creed II, Creed III.",
+  "imdbRating": "7.1",
   "videos": [
    {
     "id": "tt3076658",
-    "title": "Creed",
+    "title": "Creed · ★ 7.6",
     "season": 1,
     "episode": 1,
     "released": "2015-11-25T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt6343314",
-    "title": "Creed II",
+    "title": "Creed II · ★ 7.1",
     "season": 1,
     "episode": 2,
     "released": "2018-11-21T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt11145118",
-    "title": "Creed III",
+    "title": "Creed III · ★ 6.7",
     "season": 1,
     "episode": 3,
     "released": "2023-03-03T00:00:00.000Z",

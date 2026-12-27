@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 6h 36m in total. When one ends, the next one starts.\nV/H/S, V/H/S/2, V/H/S Viral, V/H/S/94.",
+  "imdbRating": "5.4",
   "videos": [
    {
     "id": "tt2105044",
-    "title": "V/H/S",
+    "title": "V/H/S · ★ 5.8",
     "season": 1,
     "episode": 1,
     "released": "2012-09-06T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt2450186",
-    "title": "V/H/S/2",
+    "title": "V/H/S/2 · ★ 6.0",
     "season": 1,
     "episode": 2,
     "released": "2013-06-06T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt3704538",
-    "title": "V/H/S Viral",
+    "title": "V/H/S Viral · ★ 4.2",
     "season": 1,
     "episode": 3,
     "released": "2014-10-23T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt14867006",
-    "title": "V/H/S/94",
+    "title": "V/H/S/94 · ★ 5.6",
     "season": 1,
     "episode": 4,
     "released": "2021-10-06T00:00:00.000Z",

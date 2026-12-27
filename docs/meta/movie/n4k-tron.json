@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 41m in total. When one ends, the next one starts.\nTron, Tron: Legacy, Tron: Ares.",
+  "imdbRating": "6.5",
   "videos": [
    {
     "id": "tt0084827",
-    "title": "Tron",
+    "title": "Tron · ★ 6.7",
     "season": 1,
     "episode": 1,
     "released": "1982-07-09T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1104001",
-    "title": "Tron: Legacy",
+    "title": "Tron: Legacy · ★ 6.8",
     "season": 1,
     "episode": 2,
     "released": "2010-12-17T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt6604188",
-    "title": "Tron: Ares",
+    "title": "Tron: Ares · ★ 6.1",
     "season": 1,
     "episode": 3,
     "released": "2025-10-10T00:00:00.000Z",

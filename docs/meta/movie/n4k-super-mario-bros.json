@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 11m in total. When one ends, the next one starts.\nThe Super Mario Bros. Movie, The Super Mario Galaxy Movie.",
+  "imdbRating": "6.6",
   "videos": [
    {
     "id": "tt6718170",
-    "title": "The Super Mario Bros. Movie",
+    "title": "The Super Mario Bros. Movie · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "2023-04-05T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt28650488",
-    "title": "The Super Mario Galaxy Movie",
+    "title": "The Super Mario Galaxy Movie · ★ 6.2",
     "season": 1,
     "episode": 2,
     "released": "2026-04-01T00:00:00.000Z",

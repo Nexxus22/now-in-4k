@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "6 movies · 8h 55m in total. When one ends, the next one starts.\nSharknado, Sharknado 2: The Second One, Sharknado 3: Oh Hell No!, Sharknado 4: The 4th Awakens, Sharknado 5: Global Swarming, The Last Sharknado: It's About Time.",
+  "imdbRating": "3.8",
   "videos": [
    {
     "id": "tt2724064",
-    "title": "Sharknado",
+    "title": "Sharknado · ★ 3.3",
     "season": 1,
     "episode": 1,
     "released": "2013-07-11T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt3062074",
-    "title": "Sharknado 2: The Second One",
+    "title": "Sharknado 2: The Second One · ★ 4.0",
     "season": 1,
     "episode": 2,
     "released": "2014-07-30T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt3899796",
-    "title": "Sharknado 3: Oh Hell No!",
+    "title": "Sharknado 3: Oh Hell No! · ★ 4.0",
     "season": 1,
     "episode": 3,
     "released": "2015-07-22T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt4831420",
-    "title": "Sharknado 4: The 4th Awakens",
+    "title": "Sharknado 4: The 4th Awakens · ★ 3.9",
     "season": 1,
     "episode": 4,
     "released": "2016-07-31T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt6298780",
-    "title": "Sharknado 5: Global Swarming",
+    "title": "Sharknado 5: Global Swarming · ★ 3.8",
     "season": 1,
     "episode": 5,
     "released": "2017-08-06T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt8031422",
-    "title": "The Last Sharknado: It's About Time",
+    "title": "The Last Sharknado: It's About Time · ★ 3.6",
     "season": 1,
     "episode": 6,
     "released": "2018-08-19T00:00:00.000Z",

@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 37m in total. When one ends, the next one starts.\nRush Hour, Rush Hour 2, Rush Hour 3.",
+  "imdbRating": "6.7",
   "videos": [
    {
     "id": "tt0120812",
-    "title": "Rush Hour",
+    "title": "Rush Hour · ★ 7.1",
     "season": 1,
     "episode": 1,
     "released": "1998-09-18T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0266915",
-    "title": "Rush Hour 2",
+    "title": "Rush Hour 2 · ★ 6.7",
     "season": 1,
     "episode": 2,
     "released": "2001-08-03T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0293564",
-    "title": "Rush Hour 3",
+    "title": "Rush Hour 3 · ★ 6.3",
     "season": 1,
     "episode": 3,
     "released": "2007-08-10T00:00:00.000Z",

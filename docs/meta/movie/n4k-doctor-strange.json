@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 01m in total. When one ends, the next one starts.\nDoctor Strange, Doctor Strange in the Multiverse of Madness.",
+  "imdbRating": "7.2",
   "videos": [
    {
     "id": "tt1211837",
-    "title": "Doctor Strange",
+    "title": "Doctor Strange · ★ 7.5",
     "season": 1,
     "episode": 1,
     "released": "2016-11-04T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt9419884",
-    "title": "Doctor Strange in the Multiverse of Madness",
+    "title": "Doctor Strange in the Multiverse of Madness · ★ 6.8",
     "season": 1,
     "episode": 2,
     "released": "2022-05-06T00:00:00.000Z",

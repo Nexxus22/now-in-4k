@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 8h 00m in total. When one ends, the next one starts.\nBring It On, Bring It On: Again, Bring It On: All or Nothing, Bring It On: In It to Win It, Bring It On: Fight to the Finish.",
+  "imdbRating": "5.3",
   "videos": [
    {
     "id": "tt0204946",
-    "title": "Bring It On",
+    "title": "Bring It On · ★ 6.2",
     "season": 1,
     "episode": 1,
     "released": "2000-08-25T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0334965",
-    "title": "Bring It On: Again",
+    "title": "Bring It On: Again · ★ 4.5",
     "season": 1,
     "episode": 2,
     "released": "2004-01-13T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0490822",
-    "title": "Bring It On: All or Nothing",
+    "title": "Bring It On: All or Nothing · ★ 5.6",
     "season": 1,
     "episode": 3,
     "released": "2006-08-08T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0972785",
-    "title": "Bring It On: In It to Win It",
+    "title": "Bring It On: In It to Win It · ★ 5.2",
     "season": 1,
     "episode": 4,
     "released": "2007-12-18T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt1349482",
-    "title": "Bring It On: Fight to the Finish",
+    "title": "Bring It On: Fight to the Finish · ★ 5.2",
     "season": 1,
     "episode": 5,
     "released": "2009-09-01T00:00:00.000Z",

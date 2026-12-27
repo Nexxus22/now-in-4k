@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 02m in total. When one ends, the next one starts.\nThe Hangover, The Hangover Part II, The Hangover Part III.",
+  "imdbRating": "6.7",
   "videos": [
    {
     "id": "tt1119646",
-    "title": "The Hangover",
+    "title": "The Hangover · ★ 7.7",
     "season": 1,
     "episode": 1,
     "released": "2009-06-05T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt1411697",
-    "title": "The Hangover Part II",
+    "title": "The Hangover Part II · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "2011-05-26T00:00:00.000Z",
@@ -34,7 +35,7 @@
    },
    {
     "id": "tt1951261",
-    "title": "The Hangover Part III",
+    "title": "The Hangover Part III · ★ 5.9",
     "season": 1,
     "episode": 3,
     "released": "2013-05-23T00:00:00.000Z",

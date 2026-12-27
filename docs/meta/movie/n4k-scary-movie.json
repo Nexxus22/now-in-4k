@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "6 movies · 8h 39m in total. When one ends, the next one starts.\nScary Movie, Scary Movie 2, Scary Movie 3, Scary Movie 4, Scary Movie 5, Scary Movie.",
+  "imdbRating": "5.1",
   "videos": [
    {
     "id": "tt0175142",
-    "title": "Scary Movie",
+    "title": "Scary Movie · ★ 6.3",
     "season": 1,
     "episode": 1,
     "released": "2000-07-07T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt0257106",
-    "title": "Scary Movie 2",
+    "title": "Scary Movie 2 · ★ 5.4",
     "season": 1,
     "episode": 2,
     "released": "2001-07-04T00:00:00.000Z",
@@ -34,7 +35,7 @@
    },
    {
     "id": "tt0306047",
-    "title": "Scary Movie 3",
+    "title": "Scary Movie 3 · ★ 5.6",
     "season": 1,
     "episode": 3,
     "released": "2003-10-24T00:00:00.000Z",
@@ -43,7 +44,7 @@
    },
    {
     "id": "tt0362120",
-    "title": "Scary Movie 4",
+    "title": "Scary Movie 4 · ★ 5.1",
     "season": 1,
     "episode": 4,
     "released": "2006-04-14T00:00:00.000Z",
@@ -52,7 +53,7 @@
    },
    {
     "id": "tt0795461",
-    "title": "Scary Movie 5",
+    "title": "Scary Movie 5 · ★ 3.6",
     "season": 1,
     "episode": 5,
     "released": "2013-04-12T00:00:00.000Z",
@@ -61,7 +62,7 @@
    },
    {
     "id": "tt32093575",
-    "title": "Scary Movie",
+    "title": "Scary Movie · ★ 4.8",
     "season": 1,
     "episode": 6,
     "released": "2026-06-05T00:00:00.000Z",

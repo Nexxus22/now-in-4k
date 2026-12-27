@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 14m in total. When one ends, the next one starts.\nThe Angry Birds Movie, The Angry Birds Movie 2.",
+  "imdbRating": "6.3",
   "videos": [
    {
     "id": "tt1985949",
-    "title": "The Angry Birds Movie",
+    "title": "The Angry Birds Movie · ★ 6.3",
     "season": 1,
     "episode": 1,
     "released": "2016-05-20T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt6095472",
-    "title": "The Angry Birds Movie 2",
+    "title": "The Angry Birds Movie 2 · ★ 6.4",
     "season": 1,
     "episode": 2,
     "released": "2019-08-14T00:00:00.000Z",

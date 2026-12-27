@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 53m in total. When one ends, the next one starts.\nThe Santa Clause, The Santa Clause 2, The Santa Clause 3: The Escape Clause.",
+  "imdbRating": "5.8",
   "videos": [
    {
     "id": "tt0111070",
-    "title": "The Santa Clause",
+    "title": "The Santa Clause · ★ 6.6",
     "season": 1,
     "episode": 1,
     "released": "1994-11-11T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0304669",
-    "title": "The Santa Clause 2",
+    "title": "The Santa Clause 2 · ★ 5.8",
     "season": 1,
     "episode": 2,
     "released": "2002-11-01T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0452681",
-    "title": "The Santa Clause 3: The Escape Clause",
+    "title": "The Santa Clause 3: The Escape Clause · ★ 4.9",
     "season": 1,
     "episode": 3,
     "released": "2006-11-03T00:00:00.000Z",

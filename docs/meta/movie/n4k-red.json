@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 47m in total. When one ends, the next one starts.\nRED, RED 2.",
+  "imdbRating": "6.8",
   "videos": [
    {
     "id": "tt1245526",
-    "title": "RED",
+    "title": "RED · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "2010-10-15T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1821694",
-    "title": "RED 2",
+    "title": "RED 2 · ★ 6.6",
     "season": 1,
     "episode": 2,
     "released": "2013-07-19T00:00:00.000Z",

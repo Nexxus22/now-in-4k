@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 09m in total. When one ends, the next one starts.\nPowaqqatsi, Naqoyqatsi.",
+  "imdbRating": "6.8",
   "videos": [
    {
     "id": "tt0095895",
-    "title": "Powaqqatsi",
+    "title": "Powaqqatsi · ★ 7.2",
     "season": 1,
     "episode": 1,
     "released": "1988-06-02T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0145937",
-    "title": "Naqoyqatsi",
+    "title": "Naqoyqatsi · ★ 6.4",
     "season": 1,
     "episode": 2,
     "released": "2003-01-21T00:00:00.000Z",

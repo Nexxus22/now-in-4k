@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 6h 32m in total. When one ends, the next one starts.\nA Fistful of Dollars, For a Few Dollars More, The Good, the Bad and the Ugly.",
+  "imdbRating": "8.3",
   "videos": [
    {
     "id": "tt0058461",
-    "title": "A Fistful of Dollars",
+    "title": "A Fistful of Dollars · ★ 7.9",
     "season": 1,
     "episode": 1,
     "released": "1967-01-18T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0059578",
-    "title": "For a Few Dollars More",
+    "title": "For a Few Dollars More · ★ 8.2",
     "season": 1,
     "episode": 2,
     "released": "1967-05-10T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0060196",
-    "title": "The Good, the Bad and the Ugly",
+    "title": "The Good, the Bad and the Ugly · ★ 8.8",
     "season": 1,
     "episode": 3,
     "released": "1967-12-29T00:00:00.000Z",

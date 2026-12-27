@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 8h 40m in total. When one ends, the next one starts.\nRise of the Planet of the Apes, Dawn of the Planet of the Apes, War for the Planet of the Apes, Kingdom of the Planet of the Apes.",
+  "imdbRating": "7.3",
   "videos": [
    {
     "id": "tt1318514",
-    "title": "Rise of the Planet of the Apes",
+    "title": "Rise of the Planet of the Apes · ★ 7.6",
     "season": 1,
     "episode": 1,
     "released": "2011-08-05T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt2103281",
-    "title": "Dawn of the Planet of the Apes",
+    "title": "Dawn of the Planet of the Apes · ★ 7.6",
     "season": 1,
     "episode": 2,
     "released": "2014-07-11T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt3450958",
-    "title": "War for the Planet of the Apes",
+    "title": "War for the Planet of the Apes · ★ 7.4",
     "season": 1,
     "episode": 3,
     "released": "2017-07-14T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt11389872",
-    "title": "Kingdom of the Planet of the Apes",
+    "title": "Kingdom of the Planet of the Apes · ★ 6.8",
     "season": 1,
     "episode": 4,
     "released": "2024-05-10T00:00:00.000Z",

@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 6h 35m in total. When one ends, the next one starts.\nUniversal Soldier, Universal Soldier: The Return, Universal Soldier: Regeneration, Universal Soldier: Day of Reckoning.",
+  "imdbRating": "5.2",
   "videos": [
    {
     "id": "tt0105698",
-    "title": "Universal Soldier",
+    "title": "Universal Soldier · ★ 6.1",
     "season": 1,
     "episode": 1,
     "released": "1992-07-10T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0176269",
-    "title": "Universal Soldier: The Return",
+    "title": "Universal Soldier: The Return · ★ 4.2",
     "season": 1,
     "episode": 2,
     "released": "1999-08-20T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt1288403",
-    "title": "Universal Soldier: Regeneration",
+    "title": "Universal Soldier: Regeneration · ★ 5.3",
     "season": 1,
     "episode": 3,
     "released": "2010-01-07T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt1659343",
-    "title": "Universal Soldier: Day of Reckoning",
+    "title": "Universal Soldier: Day of Reckoning · ★ 5.1",
     "season": 1,
     "episode": 4,
     "released": "2012-10-25T00:00:00.000Z",

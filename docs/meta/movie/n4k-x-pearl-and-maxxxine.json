@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 11m in total. When one ends, the next one starts.\nX, Pearl, MaXXXine.",
+  "imdbRating": "6.6",
   "videos": [
    {
     "id": "tt13560574",
-    "title": "X",
+    "title": "X · ★ 6.5",
     "season": 1,
     "episode": 1,
     "released": "2022-03-18T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt18925334",
-    "title": "Pearl",
+    "title": "Pearl · ★ 7.0",
     "season": 1,
     "episode": 2,
     "released": "2022-09-16T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt22048412",
-    "title": "MaXXXine",
+    "title": "MaXXXine · ★ 6.2",
     "season": 1,
     "episode": 3,
     "released": "2024-07-05T00:00:00.000Z",

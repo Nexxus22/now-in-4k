@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 5h 45m in total. When one ends, the next one starts.\nCritters, Critters 2: The Main Course, Critters 3, Critters 4.",
+  "imdbRating": "5.1",
   "videos": [
    {
     "id": "tt0090887",
-    "title": "Critters",
+    "title": "Critters · ★ 6.1",
     "season": 1,
     "episode": 1,
     "released": "1986-04-11T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0094919",
-    "title": "Critters 2: The Main Course",
+    "title": "Critters 2: The Main Course · ★ 5.6",
     "season": 1,
     "episode": 2,
     "released": "1988-04-29T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0101627",
-    "title": "Critters 3",
+    "title": "Critters 3 · ★ 4.5",
     "season": 1,
     "episode": 3,
     "released": "1992-01-24T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0101628",
-    "title": "Critters 4",
+    "title": "Critters 4 · ★ 4.1",
     "season": 1,
     "episode": 4,
     "released": "1992-10-14T00:00:00.000Z",

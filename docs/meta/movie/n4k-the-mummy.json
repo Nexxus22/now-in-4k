@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 6h 06m in total. When one ends, the next one starts.\nThe Mummy, The Mummy Returns, The Mummy: Tomb of the Dragon Emperor.",
+  "imdbRating": "6.3",
   "videos": [
    {
     "id": "tt0120616",
-    "title": "The Mummy",
+    "title": "The Mummy · ★ 7.1",
     "season": 1,
     "episode": 1,
     "released": "1999-05-07T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0209163",
-    "title": "The Mummy Returns",
+    "title": "The Mummy Returns · ★ 6.4",
     "season": 1,
     "episode": 2,
     "released": "2001-05-04T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0859163",
-    "title": "The Mummy: Tomb of the Dragon Emperor",
+    "title": "The Mummy: Tomb of the Dragon Emperor · ★ 5.3",
     "season": 1,
     "episode": 3,
     "released": "2008-08-01T00:00:00.000Z",

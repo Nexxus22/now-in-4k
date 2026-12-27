@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 6h 01m in total. When one ends, the next one starts.\nAnt-Man, Ant-Man and the Wasp, Ant-Man and the Wasp: Quantumania.",
+  "imdbRating": "6.7",
   "videos": [
    {
     "id": "tt0478970",
-    "title": "Ant-Man",
+    "title": "Ant-Man · ★ 7.2",
     "season": 1,
     "episode": 1,
     "released": "2015-07-17T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt5095030",
-    "title": "Ant-Man and the Wasp",
+    "title": "Ant-Man and the Wasp · ★ 7.0",
     "season": 1,
     "episode": 2,
     "released": "2018-07-06T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt10954600",
-    "title": "Ant-Man and the Wasp: Quantumania",
+    "title": "Ant-Man and the Wasp: Quantumania · ★ 6.0",
     "season": 1,
     "episode": 3,
     "released": "2023-02-17T00:00:00.000Z",

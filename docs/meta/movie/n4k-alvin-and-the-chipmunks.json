@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 6h 00m in total. When one ends, the next one starts.\nAlvin and the Chipmunks, Alvin and the Chipmunks: The Squeakquel, Alvin and the Chipmunks: Chipwrecked, Alvin and the Chipmunks: The Road Chip.",
+  "imdbRating": "4.8",
   "videos": [
    {
     "id": "tt0952640",
-    "title": "Alvin and the Chipmunks",
+    "title": "Alvin and the Chipmunks · ★ 5.3",
     "season": 1,
     "episode": 1,
     "released": "2007-12-14T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1231580",
-    "title": "Alvin and the Chipmunks: The Squeakquel",
+    "title": "Alvin and the Chipmunks: The Squeakquel · ★ 4.6",
     "season": 1,
     "episode": 2,
     "released": "2009-12-23T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1615918",
-    "title": "Alvin and the Chipmunks: Chipwrecked",
+    "title": "Alvin and the Chipmunks: Chipwrecked · ★ 4.5",
     "season": 1,
     "episode": 3,
     "released": "2011-12-16T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt2974918",
-    "title": "Alvin and the Chipmunks: The Road Chip",
+    "title": "Alvin and the Chipmunks: The Road Chip · ★ 5.0",
     "season": 1,
     "episode": 4,
     "released": "2015-12-18T00:00:00.000Z",

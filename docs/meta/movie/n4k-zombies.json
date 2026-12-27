@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nZombies, Zombies 2, Zombies 3.",
+  "imdbRating": "5.7",
   "videos": [
    {
     "id": "tt6878820",
-    "title": "Zombies",
+    "title": "Zombies · ★ 6.0",
     "season": 1,
     "episode": 1,
     "released": "2018-02-16T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt9766166",
-    "title": "Zombies 2",
+    "title": "Zombies 2 · ★ 5.8",
     "season": 1,
     "episode": 2,
     "released": "2020-02-14T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt14301252",
-    "title": "Zombies 3",
+    "title": "Zombies 3 · ★ 5.4",
     "season": 1,
     "episode": 3,
     "released": "2022-07-15T00:00:00.000Z",

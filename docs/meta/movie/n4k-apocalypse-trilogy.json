@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 06m in total. When one ends, the next one starts.\nThe Thing, Prince of Darkness, In the Mouth of Madness.",
+  "imdbRating": "7.3",
   "videos": [
    {
     "id": "tt0084787",
-    "title": "The Thing",
+    "title": "The Thing · ★ 8.2",
     "season": 1,
     "episode": 1,
     "released": "1982-06-25T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0093777",
-    "title": "Prince of Darkness",
+    "title": "Prince of Darkness · ★ 6.6",
     "season": 1,
     "episode": 2,
     "released": "1987-10-23T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0113409",
-    "title": "In the Mouth of Madness",
+    "title": "In the Mouth of Madness · ★ 7.1",
     "season": 1,
     "episode": 3,
     "released": "1995-02-03T00:00:00.000Z",

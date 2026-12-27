@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 8h 50m in total. When one ends, the next one starts.\nDirty Harry, Magnum Force, The Enforcer, Sudden Impact, The Dead Pool.",
+  "imdbRating": "6.9",
   "videos": [
    {
     "id": "tt0066999",
-    "title": "Dirty Harry",
+    "title": "Dirty Harry · ★ 7.7",
     "season": 1,
     "episode": 1,
     "released": "1971-12-23T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0070355",
-    "title": "Magnum Force",
+    "title": "Magnum Force · ★ 7.2",
     "season": 1,
     "episode": 2,
     "released": "1973-12-25T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0074483",
-    "title": "The Enforcer",
+    "title": "The Enforcer · ★ 6.7",
     "season": 1,
     "episode": 3,
     "released": "1976-12-22T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0086383",
-    "title": "Sudden Impact",
+    "title": "Sudden Impact · ★ 6.6",
     "season": 1,
     "episode": 4,
     "released": "1983-12-09T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt0094963",
-    "title": "The Dead Pool",
+    "title": "The Dead Pool · ★ 6.3",
     "season": 1,
     "episode": 5,
     "released": "1988-07-13T00:00:00.000Z",

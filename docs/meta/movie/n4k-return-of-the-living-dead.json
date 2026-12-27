@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 37m in total. When one ends, the next one starts.\nThe Return of the Living Dead, Return of the Living Dead II, Return of the Living Dead III.",
+  "imdbRating": "6.3",
   "videos": [
    {
     "id": "tt0089907",
-    "title": "The Return of the Living Dead",
+    "title": "The Return of the Living Dead · ★ 7.3",
     "season": 1,
     "episode": 1,
     "released": "1985-08-16T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0095990",
-    "title": "Return of the Living Dead II",
+    "title": "Return of the Living Dead II · ★ 5.7",
     "season": 1,
     "episode": 2,
     "released": "1988-01-15T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0107953",
-    "title": "Return of the Living Dead III",
+    "title": "Return of the Living Dead III · ★ 5.9",
     "season": 1,
     "episode": 3,
     "released": "1994-02-25T00:00:00.000Z",

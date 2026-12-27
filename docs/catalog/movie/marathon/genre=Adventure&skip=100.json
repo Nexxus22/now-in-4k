@@ -15,7 +15,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 2h 49m in total. When one ends, the next one starts.\nCats & Dogs, Cats & Dogs: The Revenge of Kitty Galore."
+   "description": "2 movies · 2h 49m in total. When one ends, the next one starts.\nCats & Dogs, Cats & Dogs: The Revenge of Kitty Galore.",
+   "imdbRating": "4.8"
   },
   {
    "id": "n4k-the-gods-must-be-crazy",
@@ -31,7 +32,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nThe Gods Must Be Crazy, The Gods Must Be Crazy II."
+   "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nThe Gods Must Be Crazy, The Gods Must Be Crazy II.",
+   "imdbRating": "7.0"
   },
   {
    "id": "n4k-beverly-hills-chihuahua",
@@ -48,7 +50,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 2h 55m in total. When one ends, the next one starts.\nBeverly Hills Chihuahua, Beverly Hills Chihuahua 2."
+   "description": "2 movies · 2h 55m in total. When one ends, the next one starts.\nBeverly Hills Chihuahua, Beverly Hills Chihuahua 2.",
+   "imdbRating": "4.1"
   },
   {
    "id": "n4k-teenage-mutant-ninja-turtles",
@@ -65,7 +68,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "10 movies · 15h 22m in total. When one ends, the next one starts.\nTeenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles II: The Secret of the Ooze, Teenage Mutant Ninja Turtles III, TMNT, Turtles Forever, Teenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles: Out of the Shadows, Batman vs Teenage Mutant Ninja Turtles, Rise of the Teenage Mutant Ninja Turtles: The Movie, Teenage Mutant Ninja Turtles: Mutant Mayhem."
+   "description": "10 movies · 15h 22m in total. When one ends, the next one starts.\nTeenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles II: The Secret of the Ooze, Teenage Mutant Ninja Turtles III, TMNT, Turtles Forever, Teenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles: Out of the Shadows, Batman vs Teenage Mutant Ninja Turtles, Rise of the Teenage Mutant Ninja Turtles: The Movie, Teenage Mutant Ninja Turtles: Mutant Mayhem.",
+   "imdbRating": "6.4"
   },
   {
    "id": "n4k-irish-folklore-trilogy",
@@ -82,7 +86,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nThe Secret of Kells, Song of the Sea, Wolfwalkers."
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nThe Secret of Kells, Song of the Sea, Wolfwalkers.",
+   "imdbRating": "7.8"
   },
   {
    "id": "n4k-anaconda",
@@ -99,7 +104,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 7h 38m in total. When one ends, the next one starts.\nAnaconda, Anacondas: The Hunt for the Blood Orchid, Anaconda 3: Offspring, Anacondas: Trail of Blood, Lake Placid vs. Anaconda."
+   "description": "5 movies · 7h 38m in total. When one ends, the next one starts.\nAnaconda, Anacondas: The Hunt for the Blood Orchid, Anaconda 3: Offspring, Anacondas: Trail of Blood, Lake Placid vs. Anaconda.",
+   "imdbRating": "3.7"
   },
   {
    "id": "n4k-descendants",
@@ -116,7 +122,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 7h 01m in total. When one ends, the next one starts.\nDescendants, Descendants 2, Descendants 3, Descendants: The Rise of Red."
+   "description": "4 movies · 7h 01m in total. When one ends, the next one starts.\nDescendants, Descendants 2, Descendants 3, Descendants: The Rise of Red.",
+   "imdbRating": "6.0"
   },
   {
    "id": "n4k-highlander",
@@ -133,7 +140,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 8h 08m in total. When one ends, the next one starts.\nHighlander, Highlander II: The Quickening, Highlander: The Final Dimension, Highlander: Endgame, Highlander: The Source."
+   "description": "5 movies · 8h 08m in total. When one ends, the next one starts.\nHighlander, Highlander II: The Quickening, Highlander: The Final Dimension, Highlander: Endgame, Highlander: The Source.",
+   "imdbRating": "4.7"
   },
   {
    "id": "n4k-tinker-bell",
@@ -151,7 +159,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nTinker Bell, Tinker Bell and the Lost Treasure, Secret of the Wings, Tinker Bell and the Legend of the NeverBeast."
+   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nTinker Bell, Tinker Bell and the Lost Treasure, Secret of the Wings, Tinker Bell and the Legend of the NeverBeast.",
+   "imdbRating": "6.9"
   },
   {
    "id": "n4k-delta-force",
@@ -168,7 +177,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 59m in total. When one ends, the next one starts.\nThe Delta Force, Delta Force 2: The Colombian Connection."
+   "description": "2 movies · 3h 59m in total. When one ends, the next one starts.\nThe Delta Force, Delta Force 2: The Colombian Connection.",
+   "imdbRating": "5.3"
   },
   {
    "id": "n4k-pokemon",
@@ -185,7 +195,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 2h 28m in total. When one ends, the next one starts.\nThe Mastermind of Mirage Pokémon, Pokémon: Detective Pikachu."
+   "description": "2 movies · 2h 28m in total. When one ends, the next one starts.\nThe Mastermind of Mirage Pokémon, Pokémon: Detective Pikachu.",
+   "imdbRating": "6.0"
   },
   {
    "id": "n4k-balto",
@@ -202,7 +213,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 3h 51m in total. When one ends, the next one starts.\nBalto, Balto: Wolf Quest, Balto III: Wings of Change."
+   "description": "3 movies · 3h 51m in total. When one ends, the next one starts.\nBalto, Balto: Wolf Quest, Balto III: Wings of Change.",
+   "imdbRating": "6.5"
   },
   {
    "id": "n4k-harold-and-kumar",
@@ -218,7 +230,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 39m in total. When one ends, the next one starts.\nHarold & Kumar Go to White Castle, Harold & Kumar Escape from Guantanamo Bay, A Very Harold & Kumar Christmas."
+   "description": "3 movies · 4h 39m in total. When one ends, the next one starts.\nHarold & Kumar Go to White Castle, Harold & Kumar Escape from Guantanamo Bay, A Very Harold & Kumar Christmas.",
+   "imdbRating": "6.6"
   },
   {
    "id": "n4k-the-musketeers",
@@ -235,7 +248,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nThe Three Musketeers, The Four Musketeers, The Return of the Musketeers."
+   "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nThe Three Musketeers, The Four Musketeers, The Return of the Musketeers.",
+   "imdbRating": "6.6"
   },
   {
    "id": "n4k-homeward-bound",
@@ -252,7 +266,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 2h 53m in total. When one ends, the next one starts.\nHomeward Bound: The Incredible Journey, Homeward Bound II: Lost in San Francisco."
+   "description": "2 movies · 2h 53m in total. When one ends, the next one starts.\nHomeward Bound: The Incredible Journey, Homeward Bound II: Lost in San Francisco.",
+   "imdbRating": "6.5"
   },
   {
    "id": "n4k-free-willy",
@@ -269,7 +284,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 6h 34m in total. When one ends, the next one starts.\nFree Willy, Free Willy 2: The Adventure Home, Free Willy 3: The Rescue, Free Willy: Escape from Pirate's Cove."
+   "description": "4 movies · 6h 34m in total. When one ends, the next one starts.\nFree Willy, Free Willy 2: The Adventure Home, Free Willy 3: The Rescue, Free Willy: Escape from Pirate's Cove.",
+   "imdbRating": "5.3"
   },
   {
    "id": "n4k-the-neverending-story",
@@ -286,7 +302,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 46m in total. When one ends, the next one starts.\nThe NeverEnding Story, The NeverEnding Story II: The Next Chapter, The NeverEnding Story III."
+   "description": "3 movies · 4h 46m in total. When one ends, the next one starts.\nThe NeverEnding Story, The NeverEnding Story II: The Next Chapter, The NeverEnding Story III.",
+   "imdbRating": "5.2"
   },
   {
    "id": "n4k-bill-and-ted",
@@ -303,7 +320,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nBill & Ted's Excellent Adventure, Bill & Ted's Bogus Journey, Bill & Ted Face the Music."
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nBill & Ted's Excellent Adventure, Bill & Ted's Bogus Journey, Bill & Ted Face the Music.",
+   "imdbRating": "6.4"
   },
   {
    "id": "n4k-the-christmas-chronicles",
@@ -320,7 +338,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 36m in total. When one ends, the next one starts.\nThe Christmas Chronicles, The Christmas Chronicles: Part Two."
+   "description": "2 movies · 3h 36m in total. When one ends, the next one starts.\nThe Christmas Chronicles, The Christmas Chronicles: Part Two.",
+   "imdbRating": "6.5"
   },
   {
    "id": "n4k-an-american-tail",
@@ -337,7 +356,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nAn American Tail, An American Tail: Fievel Goes West, An American Tail: The Treasure of Manhattan Island, An American Tail: The Mystery of the Night Monster."
+   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nAn American Tail, An American Tail: Fievel Goes West, An American Tail: The Treasure of Manhattan Island, An American Tail: The Mystery of the Night Monster.",
+   "imdbRating": "6.3"
   },
   {
    "id": "n4k-curious-george",
@@ -354,7 +374,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 09m in total. When one ends, the next one starts.\nCurious George, Curious George 2: Follow That Monkey!, Curious George 3: Back to the Jungle."
+   "description": "3 movies · 4h 09m in total. When one ends, the next one starts.\nCurious George, Curious George 2: Follow That Monkey!, Curious George 3: Back to the Jungle.",
+   "imdbRating": "5.9"
   },
   {
    "id": "n4k-in-the-name-of-the-king",
@@ -371,7 +392,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 08m in total. When one ends, the next one starts.\nIn the Name of the King: A Dungeon Siege Tale, In the Name of the King: Two Worlds, In the Name of the King: The Last Mission."
+   "description": "3 movies · 5h 08m in total. When one ends, the next one starts.\nIn the Name of the King: A Dungeon Siege Tale, In the Name of the King: Two Worlds, In the Name of the King: The Last Mission.",
+   "imdbRating": "3.3"
   },
   {
    "id": "n4k-the-land-before-time",
@@ -388,7 +410,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "13 movies · 16h 17m in total. When one ends, the next one starts.\nThe Land Before Time, The Land Before Time II: The Great Valley Adventure, The Land Before Time III: The Time of the Great Giving, The Land Before Time IV: Journey Through the Mists, The Land Before Time V: The Mysterious Island, The Land Before Time VI: The Secret of Saurus Rock, The Land Before Time VII: The Stone of Cold Fire, The Land Before Time VIII: The Big Freeze, The Land Before Time IX: Journey to Big Water, The Land Before Time X: The Great Longneck Migration, The Land Before Time XI: Invasion of the Tinysauruses, The Land Before Time XII: The Great Day of the Flyers, The Land Before Time XIII: The Wisdom of Friends."
+   "description": "13 movies · 16h 17m in total. When one ends, the next one starts.\nThe Land Before Time, The Land Before Time II: The Great Valley Adventure, The Land Before Time III: The Time of the Great Giving, The Land Before Time IV: Journey Through the Mists, The Land Before Time V: The Mysterious Island, The Land Before Time VI: The Secret of Saurus Rock, The Land Before Time VII: The Stone of Cold Fire, The Land Before Time VIII: The Big Freeze, The Land Before Time IX: Journey to Big Water, The Land Before Time X: The Great Longneck Migration, The Land Before Time XI: Invasion of the Tinysauruses, The Land Before Time XII: The Great Day of the Flyers, The Land Before Time XIII: The Wisdom of Friends.",
+   "imdbRating": "6.0"
   },
   {
    "id": "n4k-zombies",
@@ -405,7 +428,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nZombies, Zombies 2, Zombies 3."
+   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nZombies, Zombies 2, Zombies 3.",
+   "imdbRating": "5.7"
   },
   {
    "id": "n4k-sharknado",
@@ -422,7 +446,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "6 movies · 8h 55m in total. When one ends, the next one starts.\nSharknado, Sharknado 2: The Second One, Sharknado 3: Oh Hell No!, Sharknado 4: The 4th Awakens, Sharknado 5: Global Swarming, The Last Sharknado: It's About Time."
+   "description": "6 movies · 8h 55m in total. When one ends, the next one starts.\nSharknado, Sharknado 2: The Second One, Sharknado 3: Oh Hell No!, Sharknado 4: The 4th Awakens, Sharknado 5: Global Swarming, The Last Sharknado: It's About Time.",
+   "imdbRating": "3.8"
   },
   {
    "id": "n4k-halloweentown",
@@ -439,7 +464,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 2h 45m in total. When one ends, the next one starts.\nHalloweentown, Halloweentown II: Kalabar's Revenge."
+   "description": "2 movies · 2h 45m in total. When one ends, the next one starts.\nHalloweentown, Halloweentown II: Kalabar's Revenge.",
+   "imdbRating": "6.4"
   },
   {
    "id": "n4k-dc-animated-movie-universe",
@@ -458,7 +484,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "13 movies · 17h 18m in total. When one ends, the next one starts.\nJustice League: The Flashpoint Paradox, Justice League: War, Son of Batman, Justice League: Throne of Atlantis, Batman vs. Robin, Justice League vs. Teen Titans, Batman: Bad Blood, Justice League Dark, Teen Titans: The Judas Contract, The Death of Superman, Batman: Hush, Reign of the Supermen, Justice League Dark: Apokolips War."
+   "description": "13 movies · 17h 18m in total. When one ends, the next one starts.\nJustice League: The Flashpoint Paradox, Justice League: War, Son of Batman, Justice League: Throne of Atlantis, Batman vs. Robin, Justice League vs. Teen Titans, Batman: Bad Blood, Justice League Dark, Teen Titans: The Judas Contract, The Death of Superman, Batman: Hush, Reign of the Supermen, Justice League Dark: Apokolips War.",
+   "imdbRating": "7.1"
   },
   {
    "id": "n4k-the-loud-house",
@@ -475,7 +502,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 5h 14m in total. When one ends, the next one starts.\nThe Loud House Movie, A Loud House Christmas, The Casagrandes Movie, No Time to Spy: A Loud House Movie."
+   "description": "4 movies · 5h 14m in total. When one ends, the next one starts.\nThe Loud House Movie, A Loud House Christmas, The Casagrandes Movie, No Time to Spy: A Loud House Movie.",
+   "imdbRating": "5.6"
   },
   {
    "id": "n4k-mega-shark",
@@ -492,7 +520,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nMega Shark vs. Giant Octopus, Mega Shark vs. Crocosaurus, Mega Shark vs. Mecha Shark."
+   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nMega Shark vs. Giant Octopus, Mega Shark vs. Crocosaurus, Mega Shark vs. Mecha Shark.",
+   "imdbRating": "2.5"
   }
  ]
 }

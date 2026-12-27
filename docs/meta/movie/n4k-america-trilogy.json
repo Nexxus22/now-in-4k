@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 7h 42m in total. When one ends, the next one starts.\nOnce Upon a Time in the West, Duck, You Sucker!, Once Upon a Time in America.",
+  "imdbRating": "8.1",
   "videos": [
    {
     "id": "tt0064116",
-    "title": "Once Upon a Time in the West",
+    "title": "Once Upon a Time in the West · ★ 8.5",
     "season": 1,
     "episode": 1,
     "released": "1969-07-04T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0067140",
-    "title": "Duck, You Sucker!",
+    "title": "Duck, You Sucker! · ★ 7.5",
     "season": 1,
     "episode": 2,
     "released": "1972-07-07T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0087843",
-    "title": "Once Upon a Time in America",
+    "title": "Once Upon a Time in America · ★ 8.3",
     "season": 1,
     "episode": 3,
     "released": "1984-06-01T00:00:00.000Z",

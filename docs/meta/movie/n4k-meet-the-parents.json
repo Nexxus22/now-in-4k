@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 21m in total. When one ends, the next one starts.\nMeet the Parents, Meet the Fockers, Little Fockers.",
+  "imdbRating": "6.3",
   "videos": [
    {
     "id": "tt0212338",
-    "title": "Meet the Parents",
+    "title": "Meet the Parents · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "2000-10-06T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0290002",
-    "title": "Meet the Fockers",
+    "title": "Meet the Fockers · ★ 6.4",
     "season": 1,
     "episode": 2,
     "released": "2004-12-22T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0970866",
-    "title": "Little Fockers",
+    "title": "Little Fockers · ★ 5.5",
     "season": 1,
     "episode": 3,
     "released": "2010-12-22T00:00:00.000Z",

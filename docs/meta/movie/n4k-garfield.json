@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 2h 46m in total. When one ends, the next one starts.\nGarfield: The Movie, Garfield: A Tail of Two Kitties.",
+  "imdbRating": "5.0",
   "videos": [
    {
     "id": "tt0356634",
-    "title": "Garfield: The Movie",
+    "title": "Garfield: The Movie · ★ 5.1",
     "season": 1,
     "episode": 1,
     "released": "2004-06-11T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0455499",
-    "title": "Garfield: A Tail of Two Kitties",
+    "title": "Garfield: A Tail of Two Kitties · ★ 5.0",
     "season": 1,
     "episode": 2,
     "released": "2006-06-16T00:00:00.000Z",

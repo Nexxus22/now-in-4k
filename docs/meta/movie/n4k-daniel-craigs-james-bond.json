@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 11h 44m in total. When one ends, the next one starts.\nCasino Royale, Quantum of Solace, Skyfall, Spectre, No Time to Die.",
+  "imdbRating": "7.3",
   "videos": [
    {
     "id": "tt0381061",
-    "title": "Casino Royale",
+    "title": "Casino Royale · ★ 8.0",
     "season": 1,
     "episode": 1,
     "released": "2006-11-17T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0830515",
-    "title": "Quantum of Solace",
+    "title": "Quantum of Solace · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "2008-11-14T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1074638",
-    "title": "Skyfall",
+    "title": "Skyfall · ★ 7.8",
     "season": 1,
     "episode": 3,
     "released": "2012-11-09T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt2379713",
-    "title": "Spectre",
+    "title": "Spectre · ★ 6.8",
     "season": 1,
     "episode": 4,
     "released": "2015-11-06T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt2382320",
-    "title": "No Time to Die",
+    "title": "No Time to Die · ★ 7.3",
     "season": 1,
     "episode": 5,
     "released": "2021-10-08T00:00:00.000Z",

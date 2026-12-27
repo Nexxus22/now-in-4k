@@ -16,10 +16,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "20 movies · 26h 15m in total. When one ends, the next one starts.\nBarbie in the Nutcracker, Barbie as Rapunzel, Barbie of Swan Lake, Barbie: Fairytopia, Barbie as The Princess and the Pauper, Barbie and the Magic of Pegasus 3-D, Barbie Fairytopia: Mermaidia, Barbie Diaries, Barbie in the 12 Dancing Princesses, Barbie as the Island Princess, Barbie Mariposa and Her Butterfly Fairy Friends, Barbie in 'A Christmas Carol', Barbie and the Diamond Castle, Barbie Presents: Thumbelina, Barbie and the Three Musketeers, Barbie: A Fashion Fairytale, Barbie in a Mermaid Tale, Barbie: Princess Charm School, Barbie: A Fairy Secret, Barbie: The Princess & the Popstar.",
+  "imdbRating": "6.3",
   "videos": [
    {
     "id": "tt0288441",
-    "title": "Barbie in the Nutcracker",
+    "title": "Barbie in the Nutcracker · ★ 6.3",
     "season": 1,
     "episode": 1,
     "released": "2001-10-02T00:00:00.000Z",
@@ -28,7 +29,7 @@
    },
    {
     "id": "tt0313255",
-    "title": "Barbie as Rapunzel",
+    "title": "Barbie as Rapunzel · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "2002-10-01T00:00:00.000Z",
@@ -37,7 +38,7 @@
    },
    {
     "id": "tt0383206",
-    "title": "Barbie of Swan Lake",
+    "title": "Barbie of Swan Lake · ★ 6.5",
     "season": 1,
     "episode": 3,
     "released": "2003-09-30T00:00:00.000Z",
@@ -46,7 +47,7 @@
    },
    {
     "id": "tt0450982",
-    "title": "Barbie: Fairytopia",
+    "title": "Barbie: Fairytopia · ★ 6.0",
     "season": 1,
     "episode": 4,
     "released": "2005-03-08T00:00:00.000Z",
@@ -55,7 +56,7 @@
    },
    {
     "id": "tt0426955",
-    "title": "Barbie as The Princess and the Pauper",
+    "title": "Barbie as The Princess and the Pauper · ★ 6.9",
     "season": 1,
     "episode": 5,
     "released": "2004-09-28T00:00:00.000Z",
@@ -64,7 +65,7 @@
    },
    {
     "id": "tt0480345",
-    "title": "Barbie and the Magic of Pegasus 3-D",
+    "title": "Barbie and the Magic of Pegasus 3-D · ★ 6.5",
     "season": 1,
     "episode": 6,
     "released": "2005-09-30T00:00:00.000Z",
@@ -73,7 +74,7 @@
    },
    {
     "id": "tt0775425",
-    "title": "Barbie Fairytopia: Mermaidia",
+    "title": "Barbie Fairytopia: Mermaidia · ★ 6.2",
     "season": 1,
     "episode": 7,
     "released": "2006-03-14T00:00:00.000Z",
@@ -82,7 +83,7 @@
    },
    {
     "id": "tt0795338",
-    "title": "Barbie Diaries",
+    "title": "Barbie Diaries · ★ 5.6",
     "season": 1,
     "episode": 8,
     "released": "2006-05-09T00:00:00.000Z",
@@ -91,7 +92,7 @@
    },
    {
     "id": "tt0859594",
-    "title": "Barbie in the 12 Dancing Princesses",
+    "title": "Barbie in the 12 Dancing Princesses · ★ 6.8",
     "season": 1,
     "episode": 9,
     "released": "2006-09-19T00:00:00.000Z",
@@ -100,7 +101,7 @@
    },
    {
     "id": "tt1092053",
-    "title": "Barbie as the Island Princess",
+    "title": "Barbie as the Island Princess · ★ 6.5",
     "season": 1,
     "episode": 10,
     "released": "2007-09-18T00:00:00.000Z",
@@ -109,7 +110,7 @@
    },
    {
     "id": "tt1201561",
-    "title": "Barbie Mariposa and Her Butterfly Fairy Friends",
+    "title": "Barbie Mariposa and Her Butterfly Fairy Friends · ★ 6.0",
     "season": 1,
     "episode": 11,
     "released": "2008-02-26T00:00:00.000Z",
@@ -118,7 +119,7 @@
    },
    {
     "id": "tt1314715",
-    "title": "Barbie in 'A Christmas Carol'",
+    "title": "Barbie in 'A Christmas Carol' · ★ 6.3",
     "season": 1,
     "episode": 12,
     "released": "2008-11-04T00:00:00.000Z",
@@ -127,7 +128,7 @@
    },
    {
     "id": "tt1294138",
-    "title": "Barbie and the Diamond Castle",
+    "title": "Barbie and the Diamond Castle · ★ 6.4",
     "season": 1,
     "episode": 13,
     "released": "2008-09-09T00:00:00.000Z",
@@ -136,7 +137,7 @@
    },
    {
     "id": "tt1398940",
-    "title": "Barbie Presents: Thumbelina",
+    "title": "Barbie Presents: Thumbelina · ★ 5.8",
     "season": 1,
     "episode": 14,
     "released": "2009-03-17T00:00:00.000Z",
@@ -145,7 +146,7 @@
    },
    {
     "id": "tt1484922",
-    "title": "Barbie and the Three Musketeers",
+    "title": "Barbie and the Three Musketeers · ★ 6.2",
     "season": 1,
     "episode": 15,
     "released": "2009-09-15T00:00:00.000Z",
@@ -154,7 +155,7 @@
    },
    {
     "id": "tt1725929",
-    "title": "Barbie: A Fashion Fairytale",
+    "title": "Barbie: A Fashion Fairytale · ★ 6.3",
     "season": 1,
     "episode": 16,
     "released": "2010-09-14T00:00:00.000Z",
@@ -163,7 +164,7 @@
    },
    {
     "id": "tt1610301",
-    "title": "Barbie in a Mermaid Tale",
+    "title": "Barbie in a Mermaid Tale · ★ 6.3",
     "season": 1,
     "episode": 17,
     "released": "2010-03-09T00:00:00.000Z",
@@ -172,7 +173,7 @@
    },
    {
     "id": "tt2066832",
-    "title": "Barbie: Princess Charm School",
+    "title": "Barbie: Princess Charm School · ★ 6.9",
     "season": 1,
     "episode": 18,
     "released": "2011-09-13T00:00:00.000Z",
@@ -181,7 +182,7 @@
    },
    {
     "id": "tt1800254",
-    "title": "Barbie: A Fairy Secret",
+    "title": "Barbie: A Fairy Secret · ★ 5.8",
     "season": 1,
     "episode": 19,
     "released": "2011-03-15T00:00:00.000Z",
@@ -190,7 +191,7 @@
    },
    {
     "id": "tt2396690",
-    "title": "Barbie: The Princess & the Popstar",
+    "title": "Barbie: The Princess & the Popstar · ★ 6.0",
     "season": 1,
     "episode": 20,
     "released": "2012-09-11T00:00:00.000Z",

@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 00m in total. When one ends, the next one starts.\nBorat, Borat Subsequent Moviefilm.",
+  "imdbRating": "7.0",
   "videos": [
    {
     "id": "tt0443453",
-    "title": "Borat",
+    "title": "Borat · ★ 7.4",
     "season": 1,
     "episode": 1,
     "released": "2006-11-03T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt13143964",
-    "title": "Borat Subsequent Moviefilm",
+    "title": "Borat Subsequent Moviefilm · ★ 6.6",
     "season": 1,
     "episode": 2,
     "released": "2020-10-23T00:00:00.000Z",

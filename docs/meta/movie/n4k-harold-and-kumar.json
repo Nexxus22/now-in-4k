@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 39m in total. When one ends, the next one starts.\nHarold & Kumar Go to White Castle, Harold & Kumar Escape from Guantanamo Bay, A Very Harold & Kumar Christmas.",
+  "imdbRating": "6.6",
   "videos": [
    {
     "id": "tt0366551",
-    "title": "Harold & Kumar Go to White Castle",
+    "title": "Harold & Kumar Go to White Castle · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "2004-07-30T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0481536",
-    "title": "Harold & Kumar Escape from Guantanamo Bay",
+    "title": "Harold & Kumar Escape from Guantanamo Bay · ★ 6.5",
     "season": 1,
     "episode": 2,
     "released": "2008-04-25T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt1268799",
-    "title": "A Very Harold & Kumar Christmas",
+    "title": "A Very Harold & Kumar Christmas · ★ 6.2",
     "season": 1,
     "episode": 3,
     "released": "2011-11-04T00:00:00.000Z",

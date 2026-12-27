@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nMega Shark vs. Giant Octopus, Mega Shark vs. Crocosaurus, Mega Shark vs. Mecha Shark.",
+  "imdbRating": "2.5",
   "videos": [
    {
     "id": "tt1350498",
-    "title": "Mega Shark vs. Giant Octopus",
+    "title": "Mega Shark vs. Giant Octopus · ★ 2.5",
     "season": 1,
     "episode": 1,
     "released": "2009-05-26T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt1705773",
-    "title": "Mega Shark vs. Crocosaurus",
+    "title": "Mega Shark vs. Crocosaurus · ★ 2.4",
     "season": 1,
     "episode": 2,
     "released": "2010-12-21T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt3152098",
-    "title": "Mega Shark vs. Mecha Shark",
+    "title": "Mega Shark vs. Mecha Shark · ★ 2.6",
     "season": 1,
     "episode": 3,
     "released": "2014-01-28T00:00:00.000Z",

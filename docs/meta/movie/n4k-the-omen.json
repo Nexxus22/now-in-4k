@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 8h 53m in total. When one ends, the next one starts.\nThe Omen, Damien: Omen II, The Final Conflict, Omen IV: The Awakening, The Omen.",
+  "imdbRating": "5.7",
   "videos": [
    {
     "id": "tt0075005",
-    "title": "The Omen",
+    "title": "The Omen · ★ 7.5",
     "season": 1,
     "episode": 1,
     "released": "1976-06-25T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0077394",
-    "title": "Damien: Omen II",
+    "title": "Damien: Omen II · ★ 6.2",
     "season": 1,
     "episode": 2,
     "released": "1978-06-09T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0082377",
-    "title": "The Final Conflict",
+    "title": "The Final Conflict · ★ 5.5",
     "season": 1,
     "episode": 3,
     "released": "1981-03-20T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt0102585",
-    "title": "Omen IV: The Awakening",
+    "title": "Omen IV: The Awakening · ★ 3.9",
     "season": 1,
     "episode": 4,
     "released": "1991-05-20T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt0466909",
-    "title": "The Omen",
+    "title": "The Omen · ★ 5.5",
     "season": 1,
     "episode": 5,
     "released": "2006-06-06T00:00:00.000Z",

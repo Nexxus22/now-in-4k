@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 3h 39m in total. When one ends, the next one starts.\n300, 300: Rise of an Empire.",
+  "imdbRating": "6.9",
   "videos": [
    {
     "id": "tt0416449",
-    "title": "300",
+    "title": "300 · ★ 7.6",
     "season": 1,
     "episode": 1,
     "released": "2007-03-09T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt1253863",
-    "title": "300: Rise of an Empire",
+    "title": "300: Rise of an Empire · ★ 6.2",
     "season": 1,
     "episode": 2,
     "released": "2014-03-07T00:00:00.000Z",

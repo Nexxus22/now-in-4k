@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "7 movies · 10h 16m in total. When one ends, the next one starts.\nParanormal Activity, Paranormal Activity 2, Paranormal Activity 3, Paranormal Activity 4, Paranormal Activity: The Marked Ones, Paranormal Activity: The Ghost Dimension, Paranormal Activity: Next of Kin.",
+  "imdbRating": "5.4",
   "videos": [
    {
     "id": "tt1179904",
-    "title": "Paranormal Activity",
+    "title": "Paranormal Activity · ★ 6.3",
     "season": 1,
     "episode": 1,
     "released": "2009-10-16T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt1536044",
-    "title": "Paranormal Activity 2",
+    "title": "Paranormal Activity 2 · ★ 5.7",
     "season": 1,
     "episode": 2,
     "released": "2010-10-22T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt1778304",
-    "title": "Paranormal Activity 3",
+    "title": "Paranormal Activity 3 · ★ 5.8",
     "season": 1,
     "episode": 3,
     "released": "2011-10-21T00:00:00.000Z",
@@ -44,7 +45,7 @@
    },
    {
     "id": "tt2109184",
-    "title": "Paranormal Activity 4",
+    "title": "Paranormal Activity 4 · ★ 4.7",
     "season": 1,
     "episode": 4,
     "released": "2012-10-19T00:00:00.000Z",
@@ -53,7 +54,7 @@
    },
    {
     "id": "tt2473682",
-    "title": "Paranormal Activity: The Marked Ones",
+    "title": "Paranormal Activity: The Marked Ones · ★ 5.1",
     "season": 1,
     "episode": 5,
     "released": "2014-01-03T00:00:00.000Z",
@@ -62,7 +63,7 @@
    },
    {
     "id": "tt2473510",
-    "title": "Paranormal Activity: The Ghost Dimension",
+    "title": "Paranormal Activity: The Ghost Dimension · ★ 4.6",
     "season": 1,
     "episode": 6,
     "released": "2015-10-23T00:00:00.000Z",
@@ -71,7 +72,7 @@
    },
    {
     "id": "tt10515988",
-    "title": "Paranormal Activity: Next of Kin",
+    "title": "Paranormal Activity: Next of Kin · ★ 5.3",
     "season": 1,
     "episode": 7,
     "released": "2021-10-29T00:00:00.000Z",

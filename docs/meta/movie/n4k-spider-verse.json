@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 17m in total. When one ends, the next one starts.\nSpider-Man: Into the Spider-Verse, Spider-Man: Across the Spider-Verse.",
+  "imdbRating": "8.4",
   "videos": [
    {
     "id": "tt4633694",
-    "title": "Spider-Man: Into the Spider-Verse",
+    "title": "Spider-Man: Into the Spider-Verse · ★ 8.4",
     "season": 1,
     "episode": 1,
     "released": "2018-12-14T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt9362722",
-    "title": "Spider-Man: Across the Spider-Verse",
+    "title": "Spider-Man: Across the Spider-Verse · ★ 8.5",
     "season": 1,
     "episode": 2,
     "released": "2023-06-02T00:00:00.000Z",

@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nTo All the Boys I've Loved Before, To All the Boys: P.S. I Still Love You, To All the Boys: Always and Forever.",
+  "imdbRating": "6.5",
   "videos": [
    {
     "id": "tt3846674",
-    "title": "To All the Boys I've Loved Before",
+    "title": "To All the Boys I've Loved Before · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "2018-08-17T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt9354842",
-    "title": "To All the Boys: P.S. I Still Love You",
+    "title": "To All the Boys: P.S. I Still Love You · ★ 6.1",
     "season": 1,
     "episode": 2,
     "released": "2020-02-12T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt10676012",
-    "title": "To All the Boys: Always and Forever",
+    "title": "To All the Boys: Always and Forever · ★ 6.3",
     "season": 1,
     "episode": 3,
     "released": "2021-02-12T00:00:00.000Z",

@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 32m in total. When one ends, the next one starts.\nxXx, xXx: State of the Union, xXx: Return of Xander Cage.",
+  "imdbRating": "5.2",
   "videos": [
    {
     "id": "tt0295701",
-    "title": "xXx",
+    "title": "xXx · ★ 5.9",
     "season": 1,
     "episode": 1,
     "released": "2002-08-09T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0329774",
-    "title": "xXx: State of the Union",
+    "title": "xXx: State of the Union · ★ 4.5",
     "season": 1,
     "episode": 2,
     "released": "2005-04-29T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt1293847",
-    "title": "xXx: Return of Xander Cage",
+    "title": "xXx: Return of Xander Cage · ★ 5.2",
     "season": 1,
     "episode": 3,
     "released": "2017-01-20T00:00:00.000Z",

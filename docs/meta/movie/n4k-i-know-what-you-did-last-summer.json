@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 54m in total. When one ends, the next one starts.\nI Know What You Did Last Summer, I Still Know What You Did Last Summer, I'll Always Know What You Did Last Summer.",
+  "imdbRating": "4.7",
   "videos": [
    {
     "id": "tt0119345",
-    "title": "I Know What You Did Last Summer",
+    "title": "I Know What You Did Last Summer · ★ 5.9",
     "season": 1,
     "episode": 1,
     "released": "1997-10-17T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0130018",
-    "title": "I Still Know What You Did Last Summer",
+    "title": "I Still Know What You Did Last Summer · ★ 4.8",
     "season": 1,
     "episode": 2,
     "released": "1998-11-13T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0469111",
-    "title": "I'll Always Know What You Did Last Summer",
+    "title": "I'll Always Know What You Did Last Summer · ★ 3.4",
     "season": 1,
     "episode": 3,
     "released": "2006-08-22T00:00:00.000Z",

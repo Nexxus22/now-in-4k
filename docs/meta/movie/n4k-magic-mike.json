@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 37m in total. When one ends, the next one starts.\nMagic Mike, Magic Mike XXL, Magic Mike's Last Dance.",
+  "imdbRating": "5.6",
   "videos": [
    {
     "id": "tt1915581",
-    "title": "Magic Mike",
+    "title": "Magic Mike · ★ 6.1",
     "season": 1,
     "episode": 1,
     "released": "2012-06-29T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt2268016",
-    "title": "Magic Mike XXL",
+    "title": "Magic Mike XXL · ★ 5.6",
     "season": 1,
     "episode": 2,
     "released": "2015-07-01T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt16280138",
-    "title": "Magic Mike's Last Dance",
+    "title": "Magic Mike's Last Dance · ★ 5.2",
     "season": 1,
     "episode": 3,
     "released": "2023-02-10T00:00:00.000Z",

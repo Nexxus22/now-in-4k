@@ -17,10 +17,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "13 movies · 17h 18m in total. When one ends, the next one starts.\nJustice League: The Flashpoint Paradox, Justice League: War, Son of Batman, Justice League: Throne of Atlantis, Batman vs. Robin, Justice League vs. Teen Titans, Batman: Bad Blood, Justice League Dark, Teen Titans: The Judas Contract, The Death of Superman, Batman: Hush, Reign of the Supermen, Justice League Dark: Apokolips War.",
+  "imdbRating": "7.1",
   "videos": [
    {
     "id": "tt2820466",
-    "title": "Justice League: The Flashpoint Paradox",
+    "title": "Justice League: The Flashpoint Paradox · ★ 8.1",
     "season": 1,
     "episode": 1,
     "released": "2013-07-30T00:00:00.000Z",
@@ -29,7 +30,7 @@
    },
    {
     "id": "tt3060952",
-    "title": "Justice League: War",
+    "title": "Justice League: War · ★ 7.3",
     "season": 1,
     "episode": 2,
     "released": "2014-02-04T00:00:00.000Z",
@@ -38,7 +39,7 @@
    },
    {
     "id": "tt3139072",
-    "title": "Son of Batman",
+    "title": "Son of Batman · ★ 6.7",
     "season": 1,
     "episode": 3,
     "released": "2014-04-22T00:00:00.000Z",
@@ -47,7 +48,7 @@
    },
    {
     "id": "tt3878542",
-    "title": "Justice League: Throne of Atlantis",
+    "title": "Justice League: Throne of Atlantis · ★ 6.7",
     "season": 1,
     "episode": 4,
     "released": "2015-01-13T00:00:00.000Z",
@@ -56,7 +57,7 @@
    },
    {
     "id": "tt4324274",
-    "title": "Batman vs. Robin",
+    "title": "Batman vs. Robin · ★ 7.1",
     "season": 1,
     "episode": 5,
     "released": "2015-04-14T00:00:00.000Z",
@@ -65,7 +66,7 @@
    },
    {
     "id": "tt5091548",
-    "title": "Justice League vs. Teen Titans",
+    "title": "Justice League vs. Teen Titans · ★ 7.0",
     "season": 1,
     "episode": 6,
     "released": "2016-03-29T00:00:00.000Z",
@@ -74,7 +75,7 @@
    },
    {
     "id": "tt4870838",
-    "title": "Batman: Bad Blood",
+    "title": "Batman: Bad Blood · ★ 6.8",
     "season": 1,
     "episode": 7,
     "released": "2016-01-19T00:00:00.000Z",
@@ -83,7 +84,7 @@
    },
    {
     "id": "tt2494376",
-    "title": "Justice League Dark",
+    "title": "Justice League Dark · ★ 7.1",
     "season": 1,
     "episode": 8,
     "released": "2017-02-07T00:00:00.000Z",
@@ -92,7 +93,7 @@
    },
    {
     "id": "tt6315800",
-    "title": "Teen Titans: The Judas Contract",
+    "title": "Teen Titans: The Judas Contract · ★ 7.0",
     "season": 1,
     "episode": 9,
     "released": "2017-04-04T00:00:00.000Z",
@@ -101,7 +102,7 @@
    },
    {
     "id": "tt7167658",
-    "title": "The Death of Superman",
+    "title": "The Death of Superman · ★ 7.4",
     "season": 1,
     "episode": 10,
     "released": "2018-07-24T00:00:00.000Z",
@@ -110,7 +111,7 @@
    },
    {
     "id": "tt8752440",
-    "title": "Batman: Hush",
+    "title": "Batman: Hush · ★ 6.9",
     "season": 1,
     "episode": 11,
     "released": "2019-07-20T00:00:00.000Z",
@@ -119,7 +120,7 @@
    },
    {
     "id": "tt7167686",
-    "title": "Reign of the Supermen",
+    "title": "Reign of the Supermen · ★ 6.8",
     "season": 1,
     "episode": 12,
     "released": "2019-01-10T00:00:00.000Z",
@@ -128,7 +129,7 @@
    },
    {
     "id": "tt11079148",
-    "title": "Justice League Dark: Apokolips War",
+    "title": "Justice League Dark: Apokolips War · ★ 7.8",
     "season": 1,
     "episode": 13,
     "released": "2020-05-05T00:00:00.000Z",

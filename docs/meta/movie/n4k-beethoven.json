@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "6 movies · 9h 20m in total. When one ends, the next one starts.\nBeethoven, Beethoven's 2nd, Beethoven's 3rd, Beethoven's 4th, Beethoven's 5th, Beethoven's Big Break.",
+  "imdbRating": "4.6",
   "videos": [
    {
     "id": "tt0103786",
-    "title": "Beethoven",
+    "title": "Beethoven · ★ 5.8",
     "season": 1,
     "episode": 1,
     "released": "1992-04-03T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0106375",
-    "title": "Beethoven's 2nd",
+    "title": "Beethoven's 2nd · ★ 5.0",
     "season": 1,
     "episode": 2,
     "released": "1993-12-17T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0206588",
-    "title": "Beethoven's 3rd",
+    "title": "Beethoven's 3rd · ★ 4.2",
     "season": 1,
     "episode": 3,
     "released": "2000-07-25T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0294345",
-    "title": "Beethoven's 4th",
+    "title": "Beethoven's 4th · ★ 4.2",
     "season": 1,
     "episode": 4,
     "released": "2001-12-04T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt0342108",
-    "title": "Beethoven's 5th",
+    "title": "Beethoven's 5th · ★ 4.2",
     "season": 1,
     "episode": 5,
     "released": "2003-12-02T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt1176410",
-    "title": "Beethoven's Big Break",
+    "title": "Beethoven's Big Break · ★ 4.5",
     "season": 1,
     "episode": 6,
     "released": "2008-12-30T00:00:00.000Z",

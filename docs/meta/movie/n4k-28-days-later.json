@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "4 movies · 7h 16m in total. When one ends, the next one starts.\n28 Days Later, 28 Weeks Later, 28 Years Later, 28 Years Later: The Bone Temple.",
+  "imdbRating": "7.0",
   "videos": [
    {
     "id": "tt0289043",
-    "title": "28 Days Later",
+    "title": "28 Days Later · ★ 7.5",
     "season": 1,
     "episode": 1,
     "released": "2003-06-27T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0463854",
-    "title": "28 Weeks Later",
+    "title": "28 Weeks Later · ★ 6.8",
     "season": 1,
     "episode": 2,
     "released": "2007-05-11T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt10548174",
-    "title": "28 Years Later",
+    "title": "28 Years Later · ★ 6.6",
     "season": 1,
     "episode": 3,
     "released": "2025-06-20T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt32141377",
-    "title": "28 Years Later: The Bone Temple",
+    "title": "28 Years Later: The Bone Temple · ★ 7.2",
     "season": 1,
     "episode": 4,
     "released": "2026-01-16T00:00:00.000Z",

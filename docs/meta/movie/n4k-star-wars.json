@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "11 movies · 24h 53m in total. When one ends, the next one starts.\nStar Wars: Episode IV - A New Hope, Star Wars: Episode V - The Empire Strikes Back, Star Wars: Episode VI - Return of the Jedi, Star Wars: Episode I - The Phantom Menace, Star Wars: Episode II - Attack of the Clones, Star Wars: Episode III - Revenge of the Sith, Star Wars: Episode VII - The Force Awakens, Rogue One: A Star Wars Story, Star Wars: Episode VIII - The Last Jedi, Solo: A Star Wars Story, Star Wars: Episode IX - The Rise of Skywalker.",
+  "imdbRating": "7.4",
   "videos": [
    {
     "id": "tt0076759",
-    "title": "Star Wars: Episode IV - A New Hope",
+    "title": "Star Wars: Episode IV - A New Hope · ★ 8.6",
     "season": 1,
     "episode": 1,
     "released": "1977-05-25T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt0080684",
-    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "title": "Star Wars: Episode V - The Empire Strikes Back · ★ 8.7",
     "season": 1,
     "episode": 2,
     "released": "1980-06-18T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt0086190",
-    "title": "Star Wars: Episode VI - Return of the Jedi",
+    "title": "Star Wars: Episode VI - Return of the Jedi · ★ 8.3",
     "season": 1,
     "episode": 3,
     "released": "1983-05-25T00:00:00.000Z",
@@ -45,7 +46,7 @@
    },
    {
     "id": "tt0120915",
-    "title": "Star Wars: Episode I - The Phantom Menace",
+    "title": "Star Wars: Episode I - The Phantom Menace · ★ 6.5",
     "season": 1,
     "episode": 4,
     "released": "1999-05-19T00:00:00.000Z",
@@ -54,7 +55,7 @@
    },
    {
     "id": "tt0121765",
-    "title": "Star Wars: Episode II - Attack of the Clones",
+    "title": "Star Wars: Episode II - Attack of the Clones · ★ 6.6",
     "season": 1,
     "episode": 5,
     "released": "2002-05-16T00:00:00.000Z",
@@ -63,7 +64,7 @@
    },
    {
     "id": "tt0121766",
-    "title": "Star Wars: Episode III - Revenge of the Sith",
+    "title": "Star Wars: Episode III - Revenge of the Sith · ★ 7.7",
     "season": 1,
     "episode": 6,
     "released": "2005-05-19T00:00:00.000Z",
@@ -72,7 +73,7 @@
    },
    {
     "id": "tt2488496",
-    "title": "Star Wars: Episode VII - The Force Awakens",
+    "title": "Star Wars: Episode VII - The Force Awakens · ★ 7.7",
     "season": 1,
     "episode": 7,
     "released": "2015-12-18T00:00:00.000Z",
@@ -81,7 +82,7 @@
    },
    {
     "id": "tt3748528",
-    "title": "Rogue One: A Star Wars Story",
+    "title": "Rogue One: A Star Wars Story · ★ 7.8",
     "season": 1,
     "episode": 8,
     "released": "2016-12-16T00:00:00.000Z",
@@ -90,7 +91,7 @@
    },
    {
     "id": "tt2527336",
-    "title": "Star Wars: Episode VIII - The Last Jedi",
+    "title": "Star Wars: Episode VIII - The Last Jedi · ★ 6.8",
     "season": 1,
     "episode": 9,
     "released": "2017-12-15T00:00:00.000Z",
@@ -99,7 +100,7 @@
    },
    {
     "id": "tt3778644",
-    "title": "Solo: A Star Wars Story",
+    "title": "Solo: A Star Wars Story · ★ 6.9",
     "season": 1,
     "episode": 10,
     "released": "2018-05-25T00:00:00.000Z",
@@ -108,7 +109,7 @@
    },
    {
     "id": "tt2527338",
-    "title": "Star Wars: Episode IX - The Rise of Skywalker",
+    "title": "Star Wars: Episode IX - The Rise of Skywalker · ★ 6.3",
     "season": 1,
     "episode": 11,
     "released": "2019-12-20T00:00:00.000Z",

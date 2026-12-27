@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 5h 18m in total. When one ends, the next one starts.\nVenom, Venom: Let There Be Carnage, Venom: The Last Dance.",
+  "imdbRating": "6.2",
   "videos": [
    {
     "id": "tt1270797",
-    "title": "Venom",
+    "title": "Venom · ★ 6.6",
     "season": 1,
     "episode": 1,
     "released": "2018-10-05T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt7097896",
-    "title": "Venom: Let There Be Carnage",
+    "title": "Venom: Let There Be Carnage · ★ 5.9",
     "season": 1,
     "episode": 2,
     "released": "2021-10-01T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt16366836",
-    "title": "Venom: The Last Dance",
+    "title": "Venom: The Last Dance · ★ 6.0",
     "season": 1,
     "episode": 3,
     "released": "2024-10-25T00:00:00.000Z",

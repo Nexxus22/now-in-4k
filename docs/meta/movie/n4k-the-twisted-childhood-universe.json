@@ -13,10 +13,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "5 movies · 7h 08m in total. When one ends, the next one starts.\nWinnie-the-Pooh: Blood and Honey, Winnie-the-Pooh: Blood and Honey 2, Peter Pan's Neverland Nightmare, Bambi: The Reckoning, Pinocchio: Unstrung.",
+  "imdbRating": "4.5",
   "videos": [
    {
     "id": "tt19623240",
-    "title": "Winnie-the-Pooh: Blood and Honey",
+    "title": "Winnie-the-Pooh: Blood and Honey · ★ 2.9",
     "season": 1,
     "episode": 1,
     "released": "2023-03-17T00:00:00.000Z",
@@ -25,7 +26,7 @@
    },
    {
     "id": "tt23330554",
-    "title": "Winnie-the-Pooh: Blood and Honey 2",
+    "title": "Winnie-the-Pooh: Blood and Honey 2 · ★ 4.6",
     "season": 1,
     "episode": 2,
     "released": "2024-06-26T00:00:00.000Z",
@@ -34,7 +35,7 @@
    },
    {
     "id": "tt21955520",
-    "title": "Peter Pan's Neverland Nightmare",
+    "title": "Peter Pan's Neverland Nightmare · ★ 4.8",
     "season": 1,
     "episode": 3,
     "released": "2025-01-13T00:00:00.000Z",
@@ -43,7 +44,7 @@
    },
    {
     "id": "tt23621682",
-    "title": "Bambi: The Reckoning",
+    "title": "Bambi: The Reckoning · ★ 4.8",
     "season": 1,
     "episode": 4,
     "released": "2025-08-27T00:00:00.000Z",
@@ -52,7 +53,7 @@
    },
    {
     "id": "tt30887701",
-    "title": "Pinocchio: Unstrung",
+    "title": "Pinocchio: Unstrung · ★ 5.4",
     "season": 1,
     "episode": 5,
     "released": "2026-07-24T00:00:00.000Z",

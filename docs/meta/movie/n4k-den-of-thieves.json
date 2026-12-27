@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "2 movies · 4h 44m in total. When one ends, the next one starts.\nDen of Thieves, Den of Thieves: Pantera.",
+  "imdbRating": "6.7",
   "videos": [
    {
     "id": "tt1259528",
-    "title": "Den of Thieves",
+    "title": "Den of Thieves · ★ 7.0",
     "season": 1,
     "episode": 1,
     "released": "2018-01-19T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt8008948",
-    "title": "Den of Thieves: Pantera",
+    "title": "Den of Thieves: Pantera · ★ 6.3",
     "season": 1,
     "episode": 2,
     "released": "2025-01-10T00:00:00.000Z",

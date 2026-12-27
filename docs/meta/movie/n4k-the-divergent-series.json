@@ -15,10 +15,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 6h 19m in total. When one ends, the next one starts.\nDivergent, The Divergent Series: Insurgent, The Divergent Series: Allegiant.",
+  "imdbRating": "6.2",
   "videos": [
    {
     "id": "tt1840309",
-    "title": "Divergent",
+    "title": "Divergent · ★ 6.6",
     "season": 1,
     "episode": 1,
     "released": "2014-03-21T00:00:00.000Z",
@@ -27,7 +28,7 @@
    },
    {
     "id": "tt2908446",
-    "title": "The Divergent Series: Insurgent",
+    "title": "The Divergent Series: Insurgent · ★ 6.2",
     "season": 1,
     "episode": 2,
     "released": "2015-03-20T00:00:00.000Z",
@@ -36,7 +37,7 @@
    },
    {
     "id": "tt3410834",
-    "title": "The Divergent Series: Allegiant",
+    "title": "The Divergent Series: Allegiant · ★ 5.7",
     "season": 1,
     "episode": 3,
     "released": "2016-03-18T00:00:00.000Z",

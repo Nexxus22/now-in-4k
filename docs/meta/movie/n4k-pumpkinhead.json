@@ -14,10 +14,11 @@
   "type": "movie",
   "posterShape": "poster",
   "description": "3 movies · 4h 29m in total. When one ends, the next one starts.\nPumpkinhead, Pumpkinhead II: Blood Wings, Pumpkinhead: Ashes to Ashes.",
+  "imdbRating": "5.1",
   "videos": [
    {
     "id": "tt0095925",
-    "title": "Pumpkinhead",
+    "title": "Pumpkinhead · ★ 6.2",
     "season": 1,
     "episode": 1,
     "released": "1989-01-13T00:00:00.000Z",
@@ -26,7 +27,7 @@
    },
    {
     "id": "tt0110913",
-    "title": "Pumpkinhead II: Blood Wings",
+    "title": "Pumpkinhead II: Blood Wings · ★ 4.7",
     "season": 1,
     "episode": 2,
     "released": "1994-03-16T00:00:00.000Z",
@@ -35,7 +36,7 @@
    },
    {
     "id": "tt0780593",
-    "title": "Pumpkinhead: Ashes to Ashes",
+    "title": "Pumpkinhead: Ashes to Ashes · ★ 4.3",
     "season": 1,
     "episode": 3,
     "released": "2006-10-28T00:00:00.000Z",
