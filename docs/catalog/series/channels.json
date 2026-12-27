@@ -1,0 +1,128 @@
+{
+ "metas": [
+  {
+   "id": "n4k-tv-malcolm",
+   "type": "series",
+   "name": "Malcolm Shuffle",
+   "posterShape": "poster",
+   "poster": "https://images.metahub.space/poster/medium/tt0212671/img",
+   "background": "https://images.metahub.space/background/medium/tt0212671/img",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "description": "Random episodes of Malcolm in the Middle. Press play on the first one and the rest follow. New order every day.",
+   "logo": "https://images.metahub.space/logo/medium/tt0212671/img"
+  },
+  {
+   "id": "n4k-tv-sitcoms",
+   "type": "series",
+   "name": "Sitcom Channel",
+   "posterShape": "poster",
+   "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
+   "background": "https://images.metahub.space/background/medium/tt2467372/img",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Random episodes of Brooklyn Nine-Nine, It's Always Sunny in Philadelphia, Parks and Recreation, Seinfeld, Superstore, The Office, Malcolm in the Middle. Press play on the first one and the rest follow. New order every day."
+  },
+  {
+   "id": "n4k-tv-cartoons",
+   "type": "series",
+   "name": "Adult Cartoons",
+   "posterShape": "poster",
+   "poster": "https://images.metahub.space/poster/medium/tt2861424/img",
+   "background": "https://images.metahub.space/background/medium/tt2861424/img",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "Random episodes of Rick and Morty, American Dad!, King of the Hill, Futurama, South Park, The Simpsons, Family Guy. Press play on the first one and the rest follow. New order every day."
+  },
+  {
+   "id": "n4k-tv-crime",
+   "type": "series",
+   "name": "Case of the Night",
+   "posterShape": "poster",
+   "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
+   "background": "https://images.metahub.space/background/medium/tt1196946/img",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Random episodes of The Mentalist, House, Castle, Monk, Psych, Law & Order: Special Victims Unit, Elementary. Press play on the first one and the rest follow. New order every day."
+  },
+  {
+   "id": "n4k-tv-sketch",
+   "type": "series",
+   "name": "Quick Laughs",
+   "posterShape": "poster",
+   "poster": "https://images.metahub.space/poster/medium/tt0353049/img",
+   "background": "https://images.metahub.space/background/medium/tt0353049/img",
+   "genres": [
+    "Comedy",
+    "Music"
+   ],
+   "description": "Random episodes of Chappelle's Show, I Think You Should Leave with Tim Robinson, Mr. Bean. Press play on the first one and the rest follow. New order every day."
+  },
+  {
+   "id": "n4k-tv-dark",
+   "type": "series",
+   "name": "Twisted Tales",
+   "posterShape": "poster",
+   "poster": "https://images.metahub.space/poster/medium/tt2085059/img",
+   "background": "https://images.metahub.space/background/medium/tt2085059/img",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Random episodes of Black Mirror, Love, Death & Robots, The Twilight Zone, Guillermo del Toro's Cabinet of Curiosities. Press play on the first one and the rest follow. New order every day."
+  },
+  {
+   "id": "n4k-tv-simpsons",
+   "type": "series",
+   "name": "Classic Simpsons",
+   "posterShape": "poster",
+   "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+   "background": "https://images.metahub.space/background/medium/tt0096697/img",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Random episodes of The Simpsons. Press play on the first one and the rest follow. New order every day.",
+   "logo": "https://images.metahub.space/logo/medium/tt0096697/img"
+  },
+  {
+   "id": "n4k-tv-office",
+   "type": "series",
+   "name": "The Office Shuffle",
+   "posterShape": "poster",
+   "poster": "https://images.metahub.space/poster/medium/tt0386676/img",
+   "background": "https://images.metahub.space/background/medium/tt0386676/img",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Random episodes of The Office. Press play on the first one and the rest follow. New order every day.",
+   "logo": "https://images.metahub.space/logo/medium/tt0386676/img"
+  },
+  {
+   "id": "n4k-tv-southpark",
+   "type": "series",
+   "name": "South Park Shuffle",
+   "posterShape": "poster",
+   "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+   "background": "https://images.metahub.space/background/medium/tt0121955/img",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "description": "Random episodes of South Park. Press play on the first one and the rest follow. New order every day.",
+   "logo": "https://images.metahub.space/logo/medium/tt0121955/img"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
   "id": "community.now-in-4k",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "name": "Now in 4K",
   "description": "Rows that keep themselves fresh: new movies in real 4K, picks by mood, finished shows, movie series that play one after another, and more.",
   "resources": [
@@ -8,7 +8,8 @@
     {
       "name": "meta",
       "types": [
-        "movie"
+        "movie",
+        "series"
       ],
       "idPrefixes": [
         "n4k-"
@@ -156,6 +157,11 @@
           "name": "skip"
         }
       ]
+    },
+    {
+      "type": "series",
+      "id": "channels",
+      "name": "TV Channels"
     }
   ]
 }

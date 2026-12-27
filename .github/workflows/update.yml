@@ -60,6 +60,10 @@ jobs:
         id: foryou
         run: python foryou.py
         continue-on-error: true
+      - name: TV Channels
+        id: channels
+        run: python channels.py
+        continue-on-error: true
       - name: Everything
         id: everything
         run: python everything.py

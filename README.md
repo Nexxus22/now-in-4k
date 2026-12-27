@@ -31,6 +31,7 @@ How it works:
 | `posters.py` | Posters with ratings on them, from the free tier of [RatingPosterDB](https://ratingposterdb.com/) |
 | `everything.py` | One big list for Discover, with movies and shows from every service |
 | `series_posters.py` | Series posters with average scores. IMDb from Cinemeta, the rest from Wikidata |
+| `channels.py` | TV Channels: shuffled episodes that keep playing, from `channels.json` |
 | `marathon.py` | Movie Series, from the series in `marathons.json` |
 
 The settings are at the top of each file.
