@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-angry-birds",
+  "name": "Angry Birds",
+  "poster": "https://images.metahub.space/poster/small/tt1985949/img",
+  "background": "https://images.metahub.space/background/medium/tt1985949/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1985949/img",
+  "releaseInfo": "2016-2019",
+  "runtime": "194 min",
+  "genres": [
+   "Animation",
+   "Action",
+   "Adventure"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 14m in total. When one ends, the next one starts.\nThe Angry Birds Movie, The Angry Birds Movie 2.",
+  "videos": [
+   {
+    "id": "tt1985949",
+    "title": "The Angry Birds Movie",
+    "season": 1,
+    "episode": 1,
+    "released": "2016-05-20T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1985949/img",
+    "overview": "When an island populated by happy, flightless birds is visited by mysterious green pigs, it's up to three unlikely outcasts to figure out what the pigs are up to."
+   },
+   {
+    "id": "tt6095472",
+    "title": "The Angry Birds Movie 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2019-08-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt6095472/img",
+    "overview": "The flightless birds and scheming green pigs take their feud to the next level."
+   }
+  ]
+ }
+}

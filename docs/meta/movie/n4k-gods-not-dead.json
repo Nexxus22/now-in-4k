@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "id": "n4k-gods-not-dead",
+  "name": "God's Not Dead",
+  "poster": "https://images.metahub.space/poster/small/tt2528814/img",
+  "background": "https://images.metahub.space/background/medium/tt2528814/img",
+  "logo": "https://images.metahub.space/logo/medium/tt2528814/img",
+  "releaseInfo": "2014-2016",
+  "runtime": "234 min",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 54m in total. When one ends, the next one starts.\nGod's Not Dead, God's Not Dead 2.",
+  "videos": [
+   {
+    "id": "tt2528814",
+    "title": "God's Not Dead",
+    "season": 1,
+    "episode": 1,
+    "released": "2014-03-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2528814/img",
+    "overview": "College philosophy professor Mr. Radisson's curriculum is challenged by his new student, Josh, who believes God exists."
+   },
+   {
+    "id": "tt4824308",
+    "title": "God's Not Dead 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2016-04-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt4824308/img",
+    "overview": "When a high school teacher is asked a question in class about Jesus, her response lands her in deep trouble."
+   }
+  ]
+ }
+}

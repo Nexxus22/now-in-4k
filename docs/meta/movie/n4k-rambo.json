@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "id": "n4k-rambo",
+  "name": "Rambo",
+  "poster": "https://images.metahub.space/poster/small/tt0083944/img",
+  "background": "https://images.metahub.space/background/medium/tt0083944/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0083944/img",
+  "releaseInfo": "1982-2019",
+  "runtime": "472 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "5 movies · 7h 52m in total. When one ends, the next one starts.\nFirst Blood, Rambo: First Blood Part II, Rambo III, Rambo, Rambo: Last Blood.",
+  "videos": [
+   {
+    "id": "tt0083944",
+    "title": "First Blood",
+    "season": 1,
+    "episode": 1,
+    "released": "1982-10-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0083944/img",
+    "overview": "A drifting veteran must weaponize the wilderness to survive a relentless manhunt led by a small-town sheriff who pushed his fragile psyche past the point of no return."
+   },
+   {
+    "id": "tt0089880",
+    "title": "Rambo: First Blood Part II",
+    "season": 1,
+    "episode": 2,
+    "released": "1985-05-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0089880/img",
+    "overview": "Ex-Green Beret goes on a reconnaissance mission to spring MIAs from a Viet Cong prison."
+   },
+   {
+    "id": "tt0095956",
+    "title": "Rambo III",
+    "season": 1,
+    "episode": 3,
+    "released": "1988-05-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0095956/img",
+    "overview": "Loner Rambo leaves a Buddhist monastery to free his Green Beret mentor from Soviets in Afghanistan."
+   },
+   {
+    "id": "tt0462499",
+    "title": "Rambo",
+    "season": 1,
+    "episode": 4,
+    "released": "2008-01-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0462499/img",
+    "overview": "In Thailand, John Rambo joins a group of mercenaries to venture into war-torn Burma, and rescue a group of Christian aid workers who were kidnapped by the ruthless local infantry unit."
+   },
+   {
+    "id": "tt1206885",
+    "title": "Rambo: Last Blood",
+    "season": 1,
+    "episode": 5,
+    "released": "2019-09-20T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1206885/img",
+    "overview": "Rambo must confront his past and unearth his ruthless combat skills to exact revenge in a final mission."
+   }
+  ]
+ }
+}

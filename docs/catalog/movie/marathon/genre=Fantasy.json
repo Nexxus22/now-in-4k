@@ -1,0 +1,666 @@
+{
+ "metas": [
+  {
+   "id": "n4k-avatar",
+   "name": "Avatar",
+   "poster": "https://images.metahub.space/poster/small/tt0499549/img",
+   "background": "https://images.metahub.space/background/medium/tt0499549/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0499549/img",
+   "releaseInfo": "2009-2025",
+   "runtime": "552 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 9h 12m in total. When one ends, the next one starts.\nAvatar, Avatar: The Way of Water, Avatar: Fire and Ash."
+  },
+  {
+   "id": "n4k-pirates-of-the-caribbean",
+   "name": "Pirates of the Caribbean",
+   "poster": "https://images.metahub.space/poster/small/tt0325980/img",
+   "background": "https://images.metahub.space/background/medium/tt0325980/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0325980/img",
+   "releaseInfo": "2003-2017",
+   "runtime": "728 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 12h 08m in total. When one ends, the next one starts.\nPirates of the Caribbean: The Curse of the Black Pearl, Pirates of the Caribbean: Dead Man's Chest, Pirates of the Caribbean: At World's End, Pirates of the Caribbean: On Stranger Tides, Pirates of the Caribbean: Dead Men Tell No Tales."
+  },
+  {
+   "id": "n4k-the-lord-of-the-rings",
+   "name": "The Lord of the Rings",
+   "poster": "https://images.metahub.space/poster/small/tt0120737/img",
+   "background": "https://images.metahub.space/background/medium/tt0120737/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120737/img",
+   "releaseInfo": "2001-2003",
+   "runtime": "559 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 9h 19m in total. When one ends, the next one starts.\nThe Lord of the Rings: The Fellowship of the Ring, The Lord of the Rings: The Two Towers, The Lord of the Rings: The Return of the King."
+  },
+  {
+   "id": "n4k-the-hobbit",
+   "name": "The Hobbit",
+   "poster": "https://images.metahub.space/poster/small/tt0903624/img",
+   "background": "https://images.metahub.space/background/medium/tt0903624/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0903624/img",
+   "releaseInfo": "2012-2014",
+   "runtime": "474 min",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 7h 54m in total. When one ends, the next one starts.\nThe Hobbit: An Unexpected Journey, The Hobbit: The Desolation of Smaug, The Hobbit: The Battle of the Five Armies."
+  },
+  {
+   "id": "n4k-harry-potter",
+   "name": "Harry Potter",
+   "poster": "https://images.metahub.space/poster/small/tt0241527/img",
+   "background": "https://images.metahub.space/background/medium/tt0241527/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0241527/img",
+   "releaseInfo": "2001-2011",
+   "runtime": "1178 min",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "8 movies · 19h 38m in total. When one ends, the next one starts.\nHarry Potter and the Sorcerer's Stone, Harry Potter and the Chamber of Secrets, Harry Potter and the Prisoner of Azkaban, Harry Potter and the Goblet of Fire, Harry Potter and the Order of the Phoenix, Harry Potter and the Half-Blood Prince, Harry Potter and the Deathly Hallows: Part 1, Harry Potter and the Deathly Hallows: Part 2."
+  },
+  {
+   "id": "n4k-ghostbusters",
+   "name": "Ghostbusters",
+   "poster": "https://images.metahub.space/poster/small/tt0087332/img",
+   "background": "https://images.metahub.space/background/medium/tt0087332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0087332/img",
+   "releaseInfo": "1984-2024",
+   "runtime": "452 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 32m in total. When one ends, the next one starts.\nGhostbusters, Ghostbusters II, Ghostbusters: Afterlife, Ghostbusters: Frozen Empire."
+  },
+  {
+   "id": "n4k-aquaman",
+   "name": "Aquaman",
+   "poster": "https://images.metahub.space/poster/small/tt1477834/img",
+   "background": "https://images.metahub.space/background/medium/tt1477834/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1477834/img",
+   "releaseInfo": "2018-2023",
+   "runtime": "267 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 27m in total. When one ends, the next one starts.\nAquaman, Aquaman and the Lost Kingdom."
+  },
+  {
+   "id": "n4k-the-mummy",
+   "name": "The Mummy",
+   "poster": "https://images.metahub.space/poster/small/tt0120616/img",
+   "background": "https://images.metahub.space/background/medium/tt0120616/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120616/img",
+   "releaseInfo": "1999-2008",
+   "runtime": "366 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 06m in total. When one ends, the next one starts.\nThe Mummy, The Mummy Returns, The Mummy: Tomb of the Dragon Emperor."
+  },
+  {
+   "id": "n4k-star-wars",
+   "name": "Star Wars",
+   "poster": "https://images.metahub.space/poster/small/tt0076759/img",
+   "background": "https://images.metahub.space/background/medium/tt0076759/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0076759/img",
+   "releaseInfo": "1977-2019",
+   "runtime": "1493 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "11 movies · 24h 53m in total. When one ends, the next one starts.\nStar Wars: Episode IV - A New Hope, Star Wars: Episode V - The Empire Strikes Back, Star Wars: Episode VI - Return of the Jedi, Star Wars: Episode I - The Phantom Menace, Star Wars: Episode II - Attack of the Clones, Star Wars: Episode III - Revenge of the Sith, Star Wars: Episode VII - The Force Awakens, Rogue One: A Star Wars Story, Star Wars: Episode VIII - The Last Jedi, Solo: A Star Wars Story, Star Wars: Episode IX - The Rise of Skywalker."
+  },
+  {
+   "id": "n4k-wonder-woman",
+   "name": "Wonder Woman",
+   "poster": "https://images.metahub.space/poster/small/tt0451279/img",
+   "background": "https://images.metahub.space/background/medium/tt0451279/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0451279/img",
+   "releaseInfo": "2017-2020",
+   "runtime": "292 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 52m in total. When one ends, the next one starts.\nWonder Woman, Wonder Woman 1984."
+  },
+  {
+   "id": "n4k-thor",
+   "name": "Thor",
+   "poster": "https://images.metahub.space/poster/small/tt0800369/img",
+   "background": "https://images.metahub.space/background/medium/tt0800369/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0800369/img",
+   "releaseInfo": "2011-2022",
+   "runtime": "477 min",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 57m in total. When one ends, the next one starts.\nThor, Thor: The Dark World, Thor: Ragnarok, Thor: Love and Thunder."
+  },
+  {
+   "id": "n4k-doctor-strange",
+   "name": "Doctor Strange",
+   "poster": "https://images.metahub.space/poster/small/tt1211837/img",
+   "background": "https://images.metahub.space/background/medium/tt1211837/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1211837/img",
+   "releaseInfo": "2016-2022",
+   "runtime": "241 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 01m in total. When one ends, the next one starts.\nDoctor Strange, Doctor Strange in the Multiverse of Madness."
+  },
+  {
+   "id": "n4k-the-twilight-saga",
+   "name": "The Twilight Saga",
+   "poster": "https://images.metahub.space/poster/small/tt1099212/img",
+   "background": "https://images.metahub.space/background/medium/tt1099212/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1099212/img",
+   "releaseInfo": "2008-2012",
+   "runtime": "609 min",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 10h 09m in total. When one ends, the next one starts.\nTwilight, The Twilight Saga: New Moon, The Twilight Saga: Eclipse, The Twilight Saga: Breaking Dawn - Part 1, The Twilight Saga: Breaking Dawn - Part 2."
+  },
+  {
+   "id": "n4k-fantastic-beasts",
+   "name": "Fantastic Beasts",
+   "poster": "https://images.metahub.space/poster/small/tt3183660/img",
+   "background": "https://images.metahub.space/background/medium/tt3183660/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3183660/img",
+   "releaseInfo": "2016-2022",
+   "runtime": "409 min",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 49m in total. When one ends, the next one starts.\nFantastic Beasts and Where to Find Them, Fantastic Beasts: The Crimes of Grindelwald, Fantastic Beasts: The Secrets of Dumbledore."
+  },
+  {
+   "id": "n4k-mary-poppins",
+   "name": "Mary Poppins",
+   "poster": "https://images.metahub.space/poster/small/tt0058331/img",
+   "background": "https://images.metahub.space/background/medium/tt0058331/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0058331/img",
+   "releaseInfo": "1965-2018",
+   "runtime": "270 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 30m in total. When one ends, the next one starts.\nMary Poppins, Mary Poppins Returns."
+  },
+  {
+   "id": "n4k-fantastic-four",
+   "name": "Fantastic Four",
+   "poster": "https://images.metahub.space/poster/small/tt0120667/img",
+   "background": "https://images.metahub.space/background/medium/tt0120667/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120667/img",
+   "releaseInfo": "2005-2007",
+   "runtime": "217 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 37m in total. When one ends, the next one starts.\nFantastic Four, Fantastic Four: Rise of the Silver Surfer."
+  },
+  {
+   "id": "n4k-the-chronicles-of-narnia",
+   "name": "The Chronicles of Narnia",
+   "poster": "https://images.metahub.space/poster/small/tt0363771/img",
+   "background": "https://images.metahub.space/background/medium/tt0363771/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0363771/img",
+   "releaseInfo": "2005-2010",
+   "runtime": "406 min",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 46m in total. When one ends, the next one starts.\nThe Chronicles of Narnia: The Lion, the Witch and the Wardrobe, The Chronicles of Narnia: Prince Caspian, The Chronicles of Narnia: The Voyage of the Dawn Treader."
+  },
+  {
+   "id": "n4k-clash-of-the-titans",
+   "name": "Clash of the Titans",
+   "poster": "https://images.metahub.space/poster/small/tt0800320/img",
+   "background": "https://images.metahub.space/background/medium/tt0800320/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0800320/img",
+   "releaseInfo": "2010-2012",
+   "runtime": "205 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 25m in total. When one ends, the next one starts.\nClash of the Titans, Wrath of the Titans."
+  },
+  {
+   "id": "n4k-ghost-rider",
+   "name": "Ghost Rider",
+   "poster": "https://images.metahub.space/poster/small/tt0259324/img",
+   "background": "https://images.metahub.space/background/medium/tt0259324/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0259324/img",
+   "releaseInfo": "2007-2012",
+   "runtime": "210 min",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 30m in total. When one ends, the next one starts.\nGhost Rider, Ghost Rider: Spirit of Vengeance."
+  },
+  {
+   "id": "n4k-hellboy",
+   "name": "Hellboy",
+   "poster": "https://images.metahub.space/poster/small/tt0167190/img",
+   "background": "https://images.metahub.space/background/medium/tt0167190/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0167190/img",
+   "releaseInfo": "2004-2019",
+   "runtime": "363 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 03m in total. When one ends, the next one starts.\nHellboy, Hellboy II: The Golden Army, Hellboy."
+  },
+  {
+   "id": "n4k-wicked",
+   "name": "Wicked",
+   "poster": "https://images.metahub.space/poster/small/tt1262426/img",
+   "background": "https://images.metahub.space/background/medium/tt1262426/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1262426/img",
+   "releaseInfo": "2024-2025",
+   "runtime": "299 min",
+   "genres": [
+    "Fantasy",
+    "Musical",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 59m in total. When one ends, the next one starts.\nWicked, Wicked: For Good."
+  },
+  {
+   "id": "n4k-gremlins",
+   "name": "Gremlins",
+   "poster": "https://images.metahub.space/poster/small/tt0087363/img",
+   "background": "https://images.metahub.space/background/medium/tt0087363/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0087363/img",
+   "releaseInfo": "1984-1990",
+   "runtime": "212 min",
+   "genres": [
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 32m in total. When one ends, the next one starts.\nGremlins, Gremlins 2: The New Batch."
+  },
+  {
+   "id": "n4k-percy-jackson-and-the-olympians",
+   "name": "Percy Jackson & the Olympians",
+   "poster": "https://images.metahub.space/poster/small/tt0814255/img",
+   "background": "https://images.metahub.space/background/medium/tt0814255/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0814255/img",
+   "releaseInfo": "2010-2013",
+   "runtime": "224 min",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 44m in total. When one ends, the next one starts.\nPercy Jackson & the Olympians: The Lightning Thief, Percy Jackson: Sea of Monsters."
+  },
+  {
+   "id": "n4k-mortal-kombat",
+   "name": "Mortal Kombat",
+   "poster": "https://images.metahub.space/poster/small/tt0293429/img",
+   "background": "https://images.metahub.space/background/medium/tt0293429/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0293429/img",
+   "releaseInfo": "2021-2026",
+   "runtime": "226 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 46m in total. When one ends, the next one starts.\nMortal Kombat, Mortal Kombat II."
+  },
+  {
+   "id": "n4k-underworld",
+   "name": "Underworld",
+   "poster": "https://images.metahub.space/poster/small/tt0320691/img",
+   "background": "https://images.metahub.space/background/medium/tt0320691/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0320691/img",
+   "releaseInfo": "2003-2017",
+   "runtime": "301 min",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 01m in total. When one ends, the next one starts.\nUnderworld, Underworld: Awakening, Underworld: Blood Wars."
+  },
+  {
+   "id": "n4k-highlander",
+   "name": "Highlander",
+   "poster": "https://images.metahub.space/poster/small/tt0091203/img",
+   "background": "https://images.metahub.space/background/medium/tt0091203/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0091203/img",
+   "releaseInfo": "1986-2007",
+   "runtime": "488 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 08m in total. When one ends, the next one starts.\nHighlander, Highlander II: The Quickening, Highlander: The Final Dimension, Highlander: Endgame, Highlander: The Source."
+  },
+  {
+   "id": "n4k-tinker-bell",
+   "name": "Tinker Bell",
+   "poster": "https://images.metahub.space/poster/small/tt0823671/img",
+   "background": "https://images.metahub.space/background/medium/tt0823671/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0823671/img",
+   "releaseInfo": "2008-2014",
+   "runtime": "311 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nTinker Bell, Tinker Bell and the Lost Treasure, Secret of the Wings, Tinker Bell and the Legend of the NeverBeast."
+  },
+  {
+   "id": "n4k-dracula-2000",
+   "name": "Dracula 2000",
+   "poster": "https://images.metahub.space/poster/small/tt0219653/img",
+   "background": "https://images.metahub.space/background/medium/tt0219653/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0219653/img",
+   "releaseInfo": "2000-2003",
+   "runtime": "183 min",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 03m in total. When one ends, the next one starts.\nDracula 2000, Dracula II: Ascension."
+  },
+  {
+   "id": "n4k-the-craft",
+   "name": "The Craft",
+   "poster": "https://images.metahub.space/poster/small/tt0115963/img",
+   "background": "https://images.metahub.space/background/medium/tt0115963/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0115963/img",
+   "releaseInfo": "1996-2020",
+   "runtime": "195 min",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 15m in total. When one ends, the next one starts.\nThe Craft, The Craft: Legacy."
+  },
+  {
+   "id": "n4k-in-the-name-of-the-king",
+   "name": "In the Name of the King",
+   "poster": "https://images.metahub.space/poster/small/tt0460780/img",
+   "background": "https://images.metahub.space/background/medium/tt0460780/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0460780/img",
+   "releaseInfo": "2008-2014",
+   "runtime": "308 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 08m in total. When one ends, the next one starts.\nIn the Name of the King: A Dungeon Siege Tale, In the Name of the King: Two Worlds, In the Name of the King: The Last Mission."
+  },
+  {
+   "id": "n4k-wishmaster",
+   "name": "Wishmaster",
+   "poster": "https://images.metahub.space/poster/small/tt0120524/img",
+   "background": "https://images.metahub.space/background/medium/tt0120524/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120524/img",
+   "releaseInfo": "1997-1999",
+   "runtime": "186 min",
+   "genres": [
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 06m in total. When one ends, the next one starts.\nWishmaster, Wishmaster 2: Evil Never Dies."
+  },
+  {
+   "id": "n4k-ginger-snaps",
+   "name": "Ginger Snaps",
+   "poster": "https://images.metahub.space/poster/small/tt0210070/img",
+   "background": "https://images.metahub.space/background/medium/tt0210070/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0210070/img",
+   "releaseInfo": "2001-2004",
+   "runtime": "297 min",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 57m in total. When one ends, the next one starts.\nGinger Snaps, Ginger Snaps II: Unleashed, Ginger Snaps Back: The Beginning."
+  },
+  {
+   "id": "n4k-leprechaun",
+   "name": "Leprechaun",
+   "poster": "https://images.metahub.space/poster/small/tt0107387/img",
+   "background": "https://images.metahub.space/background/medium/tt0107387/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0107387/img",
+   "releaseInfo": "1993-2014",
+   "runtime": "637 min",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 10h 37m in total. When one ends, the next one starts.\nLeprechaun, Leprechaun 2, Leprechaun 3, Leprechaun 4: In Space, Leprechaun 5: In the Hood, Leprechaun 6: Back 2 Tha Hood, Leprechaun: Origins."
+  },
+  {
+   "id": "n4k-v-h-s",
+   "name": "V/H/S",
+   "poster": "https://images.metahub.space/poster/small/tt2105044/img",
+   "background": "https://images.metahub.space/background/medium/tt2105044/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2105044/img",
+   "releaseInfo": "2012-2021",
+   "runtime": "396 min",
+   "genres": [
+    "Fantasy",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 36m in total. When one ends, the next one starts.\nV/H/S, V/H/S/2, V/H/S Viral, V/H/S/94."
+  },
+  {
+   "id": "n4k-pumpkinhead",
+   "name": "Pumpkinhead",
+   "poster": "https://images.metahub.space/poster/small/tt0095925/img",
+   "background": "https://images.metahub.space/background/medium/tt0095925/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095925/img",
+   "releaseInfo": "1989-2006",
+   "runtime": "269 min",
+   "genres": [
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 29m in total. When one ends, the next one starts.\nPumpkinhead, Pumpkinhead II: Blood Wings, Pumpkinhead: Ashes to Ashes."
+  },
+  {
+   "id": "n4k-zombies",
+   "name": "Zombies",
+   "poster": "https://images.metahub.space/poster/small/tt6878820/img",
+   "background": "https://images.metahub.space/background/medium/tt6878820/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6878820/img",
+   "releaseInfo": "2018-2022",
+   "runtime": "266 min",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nZombies, Zombies 2, Zombies 3."
+  },
+  {
+   "id": "n4k-puppet-master",
+   "name": "Puppet Master",
+   "poster": "https://images.metahub.space/poster/small/tt0100438/img",
+   "background": "https://images.metahub.space/background/medium/tt0100438/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0100438/img",
+   "releaseInfo": "1990-1994",
+   "runtime": "252 min",
+   "genres": [
+    "Fantasy",
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 12m in total. When one ends, the next one starts.\nPuppet Master II, Puppet Master III: Toulon's Revenge, Puppet Master 5."
+  },
+  {
+   "id": "n4k-the-fairly-oddparents",
+   "name": "The Fairly OddParents",
+   "poster": "https://images.metahub.space/poster/small/tt1696192/img",
+   "background": "https://images.metahub.space/background/medium/tt1696192/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1696192/img",
+   "releaseInfo": "2011-2012",
+   "runtime": "122 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 02m in total. When one ends, the next one starts.\nA Fairly Odd Movie: Grow Up, Timmy Turner!, A Fairly Odd Christmas."
+  },
+  {
+   "id": "n4k-dc-animated-movie-universe",
+   "name": "DC Animated Movie Universe",
+   "poster": "https://images.metahub.space/poster/small/tt2820466/img",
+   "background": "https://images.metahub.space/background/medium/tt2820466/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2820466/img",
+   "releaseInfo": "2013-2020",
+   "runtime": "1038 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "13 movies · 17h 18m in total. When one ends, the next one starts.\nJustice League: The Flashpoint Paradox, Justice League: War, Son of Batman, Justice League: Throne of Atlantis, Batman vs. Robin, Justice League vs. Teen Titans, Batman: Bad Blood, Justice League Dark, Teen Titans: The Judas Contract, The Death of Superman, Batman: Hush, Reign of the Supermen, Justice League Dark: Apokolips War."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "meta": {
+  "id": "n4k-firefly",
+  "name": "Firefly",
+  "poster": "https://images.metahub.space/poster/small/tt0251736/img",
+  "background": "https://images.metahub.space/background/medium/tt0251736/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0251736/img",
+  "releaseInfo": "2003-2019",
+  "runtime": "315 min",
+  "genres": [
+   "Horror"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 15m in total. When one ends, the next one starts.\nHouse of 1000 Corpses, The Devil's Rejects, 3 from Hell.",
+  "videos": [
+   {
+    "id": "tt0251736",
+    "title": "House of 1000 Corpses",
+    "season": 1,
+    "episode": 1,
+    "released": "2003-04-11T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0251736/img",
+    "overview": "Two young couples traveling across the backwoods of Texas searching for urban legends of murder end up as prisoners of a bizarre and sadistic backwater family of serial killers."
+   },
+   {
+    "id": "tt0395584",
+    "title": "The Devil's Rejects",
+    "season": 1,
+    "episode": 2,
+    "released": "2005-07-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0395584/img",
+    "overview": "The murderous, backwoods Firefly family take to the road to escape the vengeful Sheriff Wydell, who is not afraid of being as ruthless as his target."
+   },
+   {
+    "id": "tt8134742",
+    "title": "3 from Hell",
+    "season": 1,
+    "episode": 3,
+    "released": "2019-09-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt8134742/img",
+    "overview": "After barely surviving prison, the demented Firefly clan go on the run, unleashing a whole new wave of murder, madness and mayhem."
+   }
+  ]
+ }
+}

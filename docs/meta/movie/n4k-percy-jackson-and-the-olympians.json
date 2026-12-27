@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-percy-jackson-and-the-olympians",
+  "name": "Percy Jackson & the Olympians",
+  "poster": "https://images.metahub.space/poster/small/tt0814255/img",
+  "background": "https://images.metahub.space/background/medium/tt0814255/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0814255/img",
+  "releaseInfo": "2010-2013",
+  "runtime": "224 min",
+  "genres": [
+   "Adventure",
+   "Family",
+   "Fantasy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 44m in total. When one ends, the next one starts.\nPercy Jackson & the Olympians: The Lightning Thief, Percy Jackson: Sea of Monsters.",
+  "videos": [
+   {
+    "id": "tt0814255",
+    "title": "Percy Jackson & the Olympians: The Lightning Thief",
+    "season": 1,
+    "episode": 1,
+    "released": "2010-02-12T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0814255/img",
+    "overview": "A troubled teen discovers he is the son of Poseidon and sets out with friends to recover Zeus's stolen lightning bolt before a war among the gods erupts."
+   },
+   {
+    "id": "tt1854564",
+    "title": "Percy Jackson: Sea of Monsters",
+    "season": 1,
+    "episode": 2,
+    "released": "2013-08-07T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1854564/img",
+    "overview": "In order to restore their dying safe haven, the son of Poseidon and his friends embark on a quest to the Sea of Monsters, to find the mythical Golden Fleece, all the while trying to stop an ancient evil from rising."
+   }
+  ]
+ }
+}

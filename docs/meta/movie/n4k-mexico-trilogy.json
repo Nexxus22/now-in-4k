@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-mexico-trilogy",
+  "name": "Mexico Trilogy",
+  "poster": "https://images.metahub.space/poster/small/tt0112851/img",
+  "background": "https://images.metahub.space/background/medium/tt0112851/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0112851/img",
+  "releaseInfo": "1995-2003",
+  "runtime": "206 min",
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 26m in total. When one ends, the next one starts.\nDesperado, Once Upon a Time in Mexico.",
+  "videos": [
+   {
+    "id": "tt0112851",
+    "title": "Desperado",
+    "season": 1,
+    "episode": 1,
+    "released": "1995-08-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0112851/img",
+    "overview": "El Mariachi returns to a Mexican border town, confronting Bucho and his men with calculated vengeance, finding sparse allies in Carolina, a bookstore owner, as past wounds fuel escalating violence."
+   },
+   {
+    "id": "tt0285823",
+    "title": "Once Upon a Time in Mexico",
+    "season": 1,
+    "episode": 2,
+    "released": "2003-09-12T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0285823/img",
+    "overview": "Hitman \"El Mariachi\" becomes involved in international espionage involving a psychotic CIA agent and a corrupt Mexican general."
+   }
+  ]
+ }
+}

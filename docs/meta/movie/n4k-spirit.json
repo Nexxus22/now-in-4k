@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-spirit",
+  "name": "Spirit",
+  "poster": "https://images.metahub.space/poster/small/tt0166813/img",
+  "background": "https://images.metahub.space/background/medium/tt0166813/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0166813/img",
+  "releaseInfo": "2002-2021",
+  "runtime": "171 min",
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Drama"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 2h 51m in total. When one ends, the next one starts.\nSpirit: Stallion of the Cimarron, Spirit Untamed.",
+  "videos": [
+   {
+    "id": "tt0166813",
+    "title": "Spirit: Stallion of the Cimarron",
+    "season": 1,
+    "episode": 1,
+    "released": "2002-05-24T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0166813/img",
+    "overview": "A captured mustang remains determined to return to his herd no matter what."
+   },
+   {
+    "id": "tt11084896",
+    "title": "Spirit Untamed",
+    "season": 1,
+    "episode": 2,
+    "released": "2021-06-04T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt11084896/img",
+    "overview": "Lucky Prescott's life is changed forever when she moves from her home in the city to a small frontier town and befriends a wild mustang named Spirit."
+   }
+  ]
+ }
+}

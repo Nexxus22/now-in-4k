@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "n4k-the-kissing-booth",
+  "name": "The Kissing Booth",
+  "poster": "https://images.metahub.space/poster/small/tt3799232/img",
+  "background": "https://images.metahub.space/background/medium/tt3799232/img",
+  "logo": "https://images.metahub.space/logo/medium/tt3799232/img",
+  "releaseInfo": "2018-2021",
+  "runtime": "349 min",
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 49m in total. When one ends, the next one starts.\nThe Kissing Booth, The Kissing Booth 2, The Kissing Booth 3.",
+  "videos": [
+   {
+    "id": "tt3799232",
+    "title": "The Kissing Booth",
+    "season": 1,
+    "episode": 1,
+    "released": "2018-05-11T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3799232/img",
+    "overview": "A high school student is forced to confront her secret crush at a kissing booth."
+   },
+   {
+    "id": "tt9784456",
+    "title": "The Kissing Booth 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2020-07-24T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt9784456/img",
+    "overview": "In the sequel to 2018's The Kissing Booth', high school senior Elle juggles a long-distance relationship with her dreamy boyfriend Noah, college applications, and a new friendship with a handsome classmate that could change everyt..."
+   },
+   {
+    "id": "tt12783454",
+    "title": "The Kissing Booth 3",
+    "season": 1,
+    "episode": 3,
+    "released": "2021-08-11T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt12783454/img",
+    "overview": "It's the summer before Elle Evans is set to head off to college, and she has a big decision to make."
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "id": "n4k-insidious",
+  "name": "Insidious",
+  "poster": "https://images.metahub.space/poster/small/tt1591095/img",
+  "background": "https://images.metahub.space/background/medium/tt1591095/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1591095/img",
+  "releaseInfo": "2011-2026",
+  "runtime": "621 min",
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "6 movies · 10h 21m in total. When one ends, the next one starts.\nInsidious, Insidious: Chapter 2, Insidious: Chapter 3, Insidious: The Last Key, Insidious: The Red Door, Insidious: Out of the Further.",
+  "videos": [
+   {
+    "id": "tt1591095",
+    "title": "Insidious",
+    "season": 1,
+    "episode": 1,
+    "released": "2011-04-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1591095/img",
+    "overview": "A family looks to prevent evil spirits from trapping their comatose child in a realm called The Further."
+   },
+   {
+    "id": "tt2226417",
+    "title": "Insidious: Chapter 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2013-09-13T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2226417/img",
+    "overview": "The Lamberts believe that they have defeated the spirits that have haunted their family, but they soon discover that evil is not beaten so easily."
+   },
+   {
+    "id": "tt3195644",
+    "title": "Insidious: Chapter 3",
+    "season": 1,
+    "episode": 3,
+    "released": "2015-06-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3195644/img",
+    "overview": "A prequel set before the haunting of the Lambert family that reveals how gifted psychic Elise Rainier reluctantly agrees to use her ability to contact the dead in order to help a teenage girl who has been targeted by a dangerous s..."
+   },
+   {
+    "id": "tt5726086",
+    "title": "Insidious: The Last Key",
+    "season": 1,
+    "episode": 4,
+    "released": "2018-01-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt5726086/img",
+    "overview": "Parapsychologist Dr. Elise Rainier faces her most fearsome and personal haunting yet, as she is drawn back to her ghostly childhood home where the terror began."
+   },
+   {
+    "id": "tt13405778",
+    "title": "Insidious: The Red Door",
+    "season": 1,
+    "episode": 5,
+    "released": "2023-07-07T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt13405778/img",
+    "overview": "The Lamberts must go deeper into The Further than ever before to put their demons to rest once and for all."
+   },
+   {
+    "id": "tt32393988",
+    "title": "Insidious: Out of the Further",
+    "season": 1,
+    "episode": 6,
+    "released": "2026-08-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt32393988/img",
+    "overview": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world."
+   }
+  ]
+ }
+}

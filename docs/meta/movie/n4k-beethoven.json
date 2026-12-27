@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "id": "n4k-beethoven",
+  "name": "Beethoven",
+  "poster": "https://images.metahub.space/poster/small/tt0103786/img",
+  "background": "https://images.metahub.space/background/medium/tt0103786/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0103786/img",
+  "releaseInfo": "1992-2008",
+  "runtime": "560 min",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Family"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "6 movies · 9h 20m in total. When one ends, the next one starts.\nBeethoven, Beethoven's 2nd, Beethoven's 3rd, Beethoven's 4th, Beethoven's 5th, Beethoven's Big Break.",
+  "videos": [
+   {
+    "id": "tt0103786",
+    "title": "Beethoven",
+    "season": 1,
+    "episode": 1,
+    "released": "1992-04-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0103786/img",
+    "overview": "A slobbering St. Bernard finds a home with a loving family before being targeted by a dognapping veterinarian and his henchmen."
+   },
+   {
+    "id": "tt0106375",
+    "title": "Beethoven's 2nd",
+    "season": 1,
+    "episode": 2,
+    "released": "1993-12-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0106375/img",
+    "overview": "Beethoven, the St. Bernard dog, becomes a father, but his girlfriend Missy is dognapped, and his puppies are in danger of the same fate."
+   },
+   {
+    "id": "tt0206588",
+    "title": "Beethoven's 3rd",
+    "season": 1,
+    "episode": 3,
+    "released": "2000-07-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0206588/img",
+    "overview": "The Newton family from the first two Beethoven movies are on vacation in Europe, but do plan to join a Newton family reunion, and to make sure one of their family members definitely makes ..."
+   },
+   {
+    "id": "tt0294345",
+    "title": "Beethoven's 4th",
+    "season": 1,
+    "episode": 4,
+    "released": "2001-12-04T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0294345/img",
+    "overview": "The family is pleasantly surprised and puzzled when Beethoven suddenly becomes obedient. Turns out it's a prince and the pauper scenario, with the real Beethoven now living with a pompous rich family."
+   },
+   {
+    "id": "tt0342108",
+    "title": "Beethoven's 5th",
+    "season": 1,
+    "episode": 5,
+    "released": "2003-12-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0342108/img",
+    "overview": "Sara Newton and Beethoven spends summer with Freddy Kablinski in Quicksilver, a weird town."
+   },
+   {
+    "id": "tt1176410",
+    "title": "Beethoven's Big Break",
+    "season": 1,
+    "episode": 6,
+    "released": "2008-12-30T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1176410/img",
+    "overview": "Eddie, a struggling animal trainer and single dad suddenly finds himself the personal wrangler for a large and lovable St. Bernard whose fabulous movie \"audition\" catapults the dog to ..."
+   }
+  ]
+ }
+}

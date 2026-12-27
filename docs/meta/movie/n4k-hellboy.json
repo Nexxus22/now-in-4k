@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-hellboy",
+  "name": "Hellboy",
+  "poster": "https://images.metahub.space/poster/small/tt0167190/img",
+  "background": "https://images.metahub.space/background/medium/tt0167190/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0167190/img",
+  "releaseInfo": "2004-2019",
+  "runtime": "363 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 6h 03m in total. When one ends, the next one starts.\nHellboy, Hellboy II: The Golden Army, Hellboy.",
+  "videos": [
+   {
+    "id": "tt0167190",
+    "title": "Hellboy",
+    "season": 1,
+    "episode": 1,
+    "released": "2004-04-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0167190/img",
+    "overview": "A demon raised from infancy after being conjured by and rescued from the Nazis, grows up to become a defender against the forces of darkness."
+   },
+   {
+    "id": "tt0411477",
+    "title": "Hellboy II: The Golden Army",
+    "season": 1,
+    "episode": 2,
+    "released": "2008-07-11T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0411477/img",
+    "overview": "A prince of the mythical world starts a rebellion against humanity in order to rule the Earth. Hellboy and his team must fight to stop him from locating the all-powerful Golden Army."
+   },
+   {
+    "id": "tt2274648",
+    "title": "Hellboy",
+    "season": 1,
+    "episode": 3,
+    "released": "2019-04-12T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2274648/img",
+    "overview": "Caught between the worlds of the supernatural and human, Hellboy battles an ancient sorceress bent on revenge."
+   }
+  ]
+ }
+}

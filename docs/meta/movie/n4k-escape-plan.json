@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "n4k-escape-plan",
+  "name": "Escape Plan",
+  "poster": "https://images.metahub.space/poster/small/tt1211956/img",
+  "background": "https://images.metahub.space/background/medium/tt1211956/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1211956/img",
+  "releaseInfo": "2013-2019",
+  "runtime": "305 min",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 05m in total. When one ends, the next one starts.\nEscape Plan, Escape Plan 2: Hades, Escape Plan: The Extractors.",
+  "videos": [
+   {
+    "id": "tt1211956",
+    "title": "Escape Plan",
+    "season": 1,
+    "episode": 1,
+    "released": "2013-10-18T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1211956/img",
+    "overview": "When a structural-security authority finds himself set up and incarcerated in the world's most secret and secure prison, he has to use his skills to escape with help from the inside."
+   },
+   {
+    "id": "tt6513656",
+    "title": "Escape Plan 2: Hades",
+    "season": 1,
+    "episode": 2,
+    "released": "2018-06-29T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt6513656/img",
+    "overview": "Years after he fought his way out of an inescapable prison, Ray Breslin has organized a new top-notch security force. But when one of his team members goes missing, Breslin must return to the hell he once escaped from."
+   },
+   {
+    "id": "tt6772804",
+    "title": "Escape Plan: The Extractors",
+    "season": 1,
+    "episode": 3,
+    "released": "2019-07-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt6772804/img",
+    "overview": "After security expert Ray Breslin is hired to rescue the kidnapped daughter of a Hong Kong tech mogul from a formidable Latvian prison, Breslin's girlfriend is also captured."
+   }
+  ]
+ }
+}

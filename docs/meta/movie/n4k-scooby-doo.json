@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-scooby-doo",
+  "name": "Scooby-Doo",
+  "poster": "https://images.metahub.space/poster/small/tt0267913/img",
+  "background": "https://images.metahub.space/background/medium/tt0267913/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0267913/img",
+  "releaseInfo": "2002-2004",
+  "runtime": "180 min",
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Family"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 00m in total. When one ends, the next one starts.\nScooby-Doo, Scooby-Doo 2: Monsters Unleashed.",
+  "videos": [
+   {
+    "id": "tt0267913",
+    "title": "Scooby-Doo",
+    "season": 1,
+    "episode": 1,
+    "released": "2002-06-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0267913/img",
+    "overview": "After an acrimonious break up, the Mystery Inc. gang are individually brought to an island resort to investigate strange goings on."
+   },
+   {
+    "id": "tt0331632",
+    "title": "Scooby-Doo 2: Monsters Unleashed",
+    "season": 1,
+    "episode": 2,
+    "released": "2004-03-26T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0331632/img",
+    "overview": "The Mystery Inc. gang must save Coolsville from an attack of their past monsters brought to life by an evil masked figure trying to take down the gang."
+   }
+  ]
+ }
+}

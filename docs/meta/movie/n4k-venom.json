@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-venom",
+  "name": "Venom",
+  "poster": "https://images.metahub.space/poster/small/tt1270797/img",
+  "background": "https://images.metahub.space/background/medium/tt1270797/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1270797/img",
+  "releaseInfo": "2018-2024",
+  "runtime": "318 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 18m in total. When one ends, the next one starts.\nVenom, Venom: Let There Be Carnage, Venom: The Last Dance.",
+  "videos": [
+   {
+    "id": "tt1270797",
+    "title": "Venom",
+    "season": 1,
+    "episode": 1,
+    "released": "2018-10-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1270797/img",
+    "overview": "A failed reporter is bonded to an alien entity, one of many symbiotes who have invaded Earth. But the being takes a liking to Earth and decides to protect it."
+   },
+   {
+    "id": "tt7097896",
+    "title": "Venom: Let There Be Carnage",
+    "season": 1,
+    "episode": 2,
+    "released": "2021-10-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt7097896/img",
+    "overview": "Eddie Brock attempts to reignite his career by interviewing serial killer Cletus Kasady, who becomes the host of the symbiote Carnage and escapes prison after a failed execution."
+   },
+   {
+    "id": "tt16366836",
+    "title": "Venom: The Last Dance",
+    "season": 1,
+    "episode": 3,
+    "released": "2024-10-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt16366836/img",
+    "overview": "Eddie Brock and Venom must make a devastating decision as they're pursued by a mysterious military man and alien monsters from Venom's home world."
+   }
+  ]
+ }
+}

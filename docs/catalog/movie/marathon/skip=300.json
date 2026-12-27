@@ -1,0 +1,672 @@
+{
+ "metas": [
+  {
+   "id": "n4k-children-of-the-corn",
+   "name": "Children of the Corn",
+   "poster": "https://images.metahub.space/poster/small/tt0087050/img",
+   "background": "https://images.metahub.space/background/medium/tt0087050/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0087050/img",
+   "releaseInfo": "1984-2012",
+   "runtime": "687 min",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "8 movies · 11h 27m in total. When one ends, the next one starts.\nChildren of the Corn, Children of the Corn II: The Final Sacrifice, Children of the Corn III: Urban Harvest, Children of the Corn: The Gathering, Children of the Corn V: Fields of Terror, Children of the Corn 666: Isaac's Return, Children of the Corn: Revelation, Children of the Corn: Genesis."
+  },
+  {
+   "id": "n4k-invisible-man",
+   "name": "Invisible Man",
+   "poster": "https://images.metahub.space/poster/small/tt0024184/img",
+   "background": "https://images.metahub.space/background/medium/tt0024184/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0024184/img",
+   "releaseInfo": "1933-1951",
+   "runtime": "466 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 7h 46m in total. When one ends, the next one starts.\nThe Invisible Man, The Invisible Man Returns, The Invisible Woman, Invisible Agent, The Invisible Man's Revenge, Bud Abbott and Lou Costello Meet the Invisible Man."
+  },
+  {
+   "id": "n4k-tremors",
+   "name": "Tremors",
+   "poster": "https://images.metahub.space/poster/small/tt0100814/img",
+   "background": "https://images.metahub.space/background/medium/tt0100814/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0100814/img",
+   "releaseInfo": "1990-2018",
+   "runtime": "598 min",
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 9h 58m in total. When one ends, the next one starts.\nTremors, Tremors II: Aftershocks, Tremors 3: Back to Perfection, Tremors 4: The Legend Begins, Tremors 5: Bloodlines, Tremors: A Cold Day in Hell."
+  },
+  {
+   "id": "n4k-the-marine",
+   "name": "The Marine",
+   "poster": "https://images.metahub.space/poster/small/tt0419946/img",
+   "background": "https://images.metahub.space/background/medium/tt0419946/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0419946/img",
+   "releaseInfo": "2006-2015",
+   "runtime": "363 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 03m in total. When one ends, the next one starts.\nThe Marine, The Marine 2, The Marine 3: Homefront, The Marine 4: Moving Target."
+  },
+  {
+   "id": "n4k-ginger-snaps",
+   "name": "Ginger Snaps",
+   "poster": "https://images.metahub.space/poster/small/tt0210070/img",
+   "background": "https://images.metahub.space/background/medium/tt0210070/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0210070/img",
+   "releaseInfo": "2001-2004",
+   "runtime": "297 min",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 57m in total. When one ends, the next one starts.\nGinger Snaps, Ginger Snaps II: Unleashed, Ginger Snaps Back: The Beginning."
+  },
+  {
+   "id": "n4k-maniac-cop",
+   "name": "Maniac Cop",
+   "poster": "https://images.metahub.space/poster/small/tt0095583/img",
+   "background": "https://images.metahub.space/background/medium/tt0095583/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095583/img",
+   "releaseInfo": "1988-1992",
+   "runtime": "257 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 17m in total. When one ends, the next one starts.\nManiac Cop, Maniac Cop 2, Maniac Cop 3: Badge of Silence."
+  },
+  {
+   "id": "n4k-mimic",
+   "name": "Mimic",
+   "poster": "https://images.metahub.space/poster/small/tt0119675/img",
+   "background": "https://images.metahub.space/background/medium/tt0119675/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0119675/img",
+   "releaseInfo": "1997-2003",
+   "runtime": "264 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 24m in total. When one ends, the next one starts.\nMimic, Mimic 2, Mimic: Sentinel."
+  },
+  {
+   "id": "n4k-the-cheetah-girls",
+   "name": "The Cheetah Girls",
+   "poster": "https://images.metahub.space/poster/small/tt0338852/img",
+   "background": "https://images.metahub.space/background/medium/tt0338852/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0338852/img",
+   "releaseInfo": "2003-2008",
+   "runtime": "275 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nThe Cheetah Girls, The Cheetah Girls 2, The Cheetah Girls: One World."
+  },
+  {
+   "id": "n4k-the-prophecy",
+   "name": "The Prophecy",
+   "poster": "https://images.metahub.space/poster/small/tt0114194/img",
+   "background": "https://images.metahub.space/background/medium/tt0114194/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0114194/img",
+   "releaseInfo": "1995-1998",
+   "runtime": "181 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 01m in total. When one ends, the next one starts.\nThe Prophecy, The Prophecy II."
+  },
+  {
+   "id": "n4k-barbie",
+   "name": "Barbie",
+   "poster": "https://images.metahub.space/poster/small/tt0288441/img",
+   "background": "https://images.metahub.space/background/medium/tt0288441/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0288441/img",
+   "releaseInfo": "2001-2012",
+   "runtime": "1575 min",
+   "genres": [
+    "Animation",
+    "Family",
+    "Musical",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "20 movies · 26h 15m in total. When one ends, the next one starts.\nBarbie in the Nutcracker, Barbie as Rapunzel, Barbie of Swan Lake, Barbie: Fairytopia, Barbie as The Princess and the Pauper, Barbie and the Magic of Pegasus 3-D, Barbie Fairytopia: Mermaidia, Barbie Diaries, Barbie in the 12 Dancing Princesses, Barbie as the Island Princess, Barbie Mariposa and Her Butterfly Fairy Friends, Barbie in 'A Christmas Carol', Barbie and the Diamond Castle, Barbie Presents: Thumbelina, Barbie and the Three Musketeers, Barbie: A Fashion Fairytale, Barbie in a Mermaid Tale, Barbie: Princess Charm School, Barbie: A Fairy Secret, Barbie: The Princess & the Popstar."
+  },
+  {
+   "id": "n4k-leprechaun",
+   "name": "Leprechaun",
+   "poster": "https://images.metahub.space/poster/small/tt0107387/img",
+   "background": "https://images.metahub.space/background/medium/tt0107387/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0107387/img",
+   "releaseInfo": "1993-2014",
+   "runtime": "637 min",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 10h 37m in total. When one ends, the next one starts.\nLeprechaun, Leprechaun 2, Leprechaun 3, Leprechaun 4: In Space, Leprechaun 5: In the Hood, Leprechaun 6: Back 2 Tha Hood, Leprechaun: Origins."
+  },
+  {
+   "id": "n4k-3-ninjas",
+   "name": "3 Ninjas",
+   "poster": "https://images.metahub.space/poster/small/tt0103596/img",
+   "background": "https://images.metahub.space/background/medium/tt0103596/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0103596/img",
+   "releaseInfo": "1992-1998",
+   "runtime": "367 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\n3 Ninjas, 3 Ninjas Kick Back, 3 Ninjas: Knuckle Up, 3 Ninjas: High Noon at Mega Mountain."
+  },
+  {
+   "id": "n4k-the-amityville-horror",
+   "name": "The Amityville Horror",
+   "poster": "https://images.metahub.space/poster/small/tt0078767/img",
+   "background": "https://images.metahub.space/background/medium/tt0078767/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0078767/img",
+   "releaseInfo": "1979-1990",
+   "runtime": "408 min",
+   "genres": [
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 48m in total. When one ends, the next one starts.\nThe Amityville Horror, Amityville II: The Possession, Amityville Horror: The Evil Escapes, The Amityville Curse."
+  },
+  {
+   "id": "n4k-return-of-the-living-dead",
+   "name": "Return of the Living Dead",
+   "poster": "https://images.metahub.space/poster/small/tt0089907/img",
+   "background": "https://images.metahub.space/background/medium/tt0089907/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0089907/img",
+   "releaseInfo": "1985-1994",
+   "runtime": "277 min",
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 37m in total. When one ends, the next one starts.\nThe Return of the Living Dead, Return of the Living Dead II, Return of the Living Dead III."
+  },
+  {
+   "id": "n4k-gods-not-dead",
+   "name": "God's Not Dead",
+   "poster": "https://images.metahub.space/poster/small/tt2528814/img",
+   "background": "https://images.metahub.space/background/medium/tt2528814/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2528814/img",
+   "releaseInfo": "2014-2016",
+   "runtime": "234 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 54m in total. When one ends, the next one starts.\nGod's Not Dead, God's Not Dead 2."
+  },
+  {
+   "id": "n4k-tall-girl",
+   "name": "Tall Girl",
+   "poster": "https://images.metahub.space/poster/small/tt9252508/img",
+   "background": "https://images.metahub.space/background/medium/tt9252508/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9252508/img",
+   "releaseInfo": "2019-2022",
+   "runtime": "198 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 18m in total. When one ends, the next one starts.\nTall Girl, Tall Girl 2."
+  },
+  {
+   "id": "n4k-kickboxer",
+   "name": "Kickboxer",
+   "poster": "https://images.metahub.space/poster/small/tt0097659/img",
+   "background": "https://images.metahub.space/background/medium/tt0097659/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0097659/img",
+   "releaseInfo": "1989-2018",
+   "runtime": "658 min",
+   "genres": [
+    "Action",
+    "Sport",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 10h 58m in total. When one ends, the next one starts.\nKickboxer, Kickboxer 2: The Road Back, Kickboxer 3: The Art of War, Kickboxer 4: The Aggressor, The Redemption: Kickboxer 5, Kickboxer: Vengeance, Kickboxer: Retaliation."
+  },
+  {
+   "id": "n4k-road-to",
+   "name": "Road to …",
+   "poster": "https://images.metahub.space/poster/small/tt0032993/img",
+   "background": "https://images.metahub.space/background/medium/tt0032993/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0032993/img",
+   "releaseInfo": "1940-1952",
+   "runtime": "449 min",
+   "genres": [
+    "Comedy",
+    "Musical",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 7h 29m in total. When one ends, the next one starts.\nRoad to Singapore, Road to Zanzibar, Road to Morocco, Road to Rio, Road to Bali."
+  },
+  {
+   "id": "n4k-v-h-s",
+   "name": "V/H/S",
+   "poster": "https://images.metahub.space/poster/small/tt2105044/img",
+   "background": "https://images.metahub.space/background/medium/tt2105044/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2105044/img",
+   "releaseInfo": "2012-2021",
+   "runtime": "396 min",
+   "genres": [
+    "Fantasy",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 36m in total. When one ends, the next one starts.\nV/H/S, V/H/S/2, V/H/S Viral, V/H/S/94."
+  },
+  {
+   "id": "n4k-darkman",
+   "name": "Darkman",
+   "poster": "https://images.metahub.space/poster/small/tt0099365/img",
+   "background": "https://images.metahub.space/background/medium/tt0099365/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099365/img",
+   "releaseInfo": "1990-1996",
+   "runtime": "275 min",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nDarkman, Darkman II: The Return of Durant, Darkman III: Die Darkman Die."
+  },
+  {
+   "id": "n4k-pumpkinhead",
+   "name": "Pumpkinhead",
+   "poster": "https://images.metahub.space/poster/small/tt0095925/img",
+   "background": "https://images.metahub.space/background/medium/tt0095925/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095925/img",
+   "releaseInfo": "1989-2006",
+   "runtime": "269 min",
+   "genres": [
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 29m in total. When one ends, the next one starts.\nPumpkinhead, Pumpkinhead II: Blood Wings, Pumpkinhead: Ashes to Ashes."
+  },
+  {
+   "id": "n4k-zombies",
+   "name": "Zombies",
+   "poster": "https://images.metahub.space/poster/small/tt6878820/img",
+   "background": "https://images.metahub.space/background/medium/tt6878820/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6878820/img",
+   "releaseInfo": "2018-2022",
+   "runtime": "266 min",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nZombies, Zombies 2, Zombies 3."
+  },
+  {
+   "id": "n4k-silent-night-deadly-night",
+   "name": "Silent Night, Deadly Night",
+   "poster": "https://images.metahub.space/poster/small/tt0088117/img",
+   "background": "https://images.metahub.space/background/medium/tt0088117/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0088117/img",
+   "releaseInfo": "1984-1987",
+   "runtime": "167 min",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 47m in total. When one ends, the next one starts.\nSilent Night, Deadly Night, Silent Night, Deadly Night Part 2."
+  },
+  {
+   "id": "n4k-sharknado",
+   "name": "Sharknado",
+   "poster": "https://images.metahub.space/poster/small/tt2724064/img",
+   "background": "https://images.metahub.space/background/medium/tt2724064/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2724064/img",
+   "releaseInfo": "2013-2018",
+   "runtime": "535 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 8h 55m in total. When one ends, the next one starts.\nSharknado, Sharknado 2: The Second One, Sharknado 3: Oh Hell No!, Sharknado 4: The 4th Awakens, Sharknado 5: Global Swarming, The Last Sharknado: It's About Time."
+  },
+  {
+   "id": "n4k-sniper",
+   "name": "Sniper",
+   "poster": "https://images.metahub.space/poster/small/tt0108171/img",
+   "background": "https://images.metahub.space/background/medium/tt0108171/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0108171/img",
+   "releaseInfo": "1993-2016",
+   "runtime": "478 min",
+   "genres": [
+    "Action",
+    "Thriller",
+    "War"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 7h 58m in total. When one ends, the next one starts.\nSniper, Sniper 2, Sniper: Reloaded, Sniper: Legacy, Sniper: Ghost Shooter."
+  },
+  {
+   "id": "n4k-lake-placid",
+   "name": "Lake Placid",
+   "poster": "https://images.metahub.space/poster/small/tt0139414/img",
+   "background": "https://images.metahub.space/background/medium/tt0139414/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0139414/img",
+   "releaseInfo": "1999-2015",
+   "runtime": "355 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 55m in total. When one ends, the next one starts.\nLake Placid, Lake Placid 2, Lake Placid 3, Lake Placid vs. Anaconda."
+  },
+  {
+   "id": "n4k-the-toxic-avenger",
+   "name": "The Toxic Avenger",
+   "poster": "https://images.metahub.space/poster/small/tt0090190/img",
+   "background": "https://images.metahub.space/background/medium/tt0090190/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090190/img",
+   "releaseInfo": "1984-2008",
+   "runtime": "416 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 56m in total. When one ends, the next one starts.\nThe Toxic Avenger, The Toxic Avenger Part II, The Toxic Avenger Part III: The Last Temptation of Toxie, Citizen Toxie: The Toxic Avenger IV."
+  },
+  {
+   "id": "n4k-best-of-the-best",
+   "name": "Best of the Best",
+   "poster": "https://images.metahub.space/poster/small/tt0096913/img",
+   "background": "https://images.metahub.space/background/medium/tt0096913/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096913/img",
+   "releaseInfo": "1989-1995",
+   "runtime": "288 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 48m in total. When one ends, the next one starts.\nBest of the Best, Best of the Best II, Best of the Best 3: No Turning Back."
+  },
+  {
+   "id": "n4k-teenage-apocalypse-trilogy",
+   "name": "Teenage Apocalypse trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0108366/img",
+   "background": "https://images.metahub.space/background/medium/tt0108366/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0108366/img",
+   "releaseInfo": "1993-1997",
+   "runtime": "247 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 07m in total. When one ends, the next one starts.\nTotally F***ed Up, The Doom Generation, Nowhere."
+  },
+  {
+   "id": "n4k-the-karnstein-trilogy",
+   "name": "The Karnstein Trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0066518/img",
+   "background": "https://images.metahub.space/background/medium/tt0066518/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0066518/img",
+   "releaseInfo": "1970-1971",
+   "runtime": "269 min",
+   "genres": [
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 29m in total. When one ends, the next one starts.\nThe Vampire Lovers, Lust for a Vampire, Twins of Evil."
+  },
+  {
+   "id": "n4k-halloweentown",
+   "name": "Halloweentown",
+   "poster": "https://images.metahub.space/poster/small/tt0173886/img",
+   "background": "https://images.metahub.space/background/medium/tt0173886/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0173886/img",
+   "releaseInfo": "1998-2001",
+   "runtime": "165 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 45m in total. When one ends, the next one starts.\nHalloweentown, Halloweentown II: Kalabar's Revenge."
+  },
+  {
+   "id": "n4k-paradise-trilogy",
+   "name": "Paradise trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt1403214/img",
+   "background": "https://images.metahub.space/background/medium/tt1403214/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1403214/img",
+   "releaseInfo": "2012-2013",
+   "runtime": "213 min",
+   "genres": [
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 33m in total. When one ends, the next one starts.\nParadise: Love, Paradise: Hope."
+  },
+  {
+   "id": "n4k-qatsi-trilogy",
+   "name": "Qatsi trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0095895/img",
+   "background": "https://images.metahub.space/background/medium/tt0095895/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095895/img",
+   "releaseInfo": "1988-2003",
+   "runtime": "189 min",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 09m in total. When one ends, the next one starts.\nPowaqqatsi, Naqoyqatsi."
+  },
+  {
+   "id": "n4k-eating-out",
+   "name": "Eating Out",
+   "poster": "https://images.metahub.space/poster/small/tt0372884/img",
+   "background": "https://images.metahub.space/background/medium/tt0372884/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0372884/img",
+   "releaseInfo": "2004-2011",
+   "runtime": "334 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 34m in total. When one ends, the next one starts.\nEating Out, Eating Out 2: Sloppy Seconds, Eating Out: All You Can Eat, Eating Out: Drama Camp."
+  },
+  {
+   "id": "n4k-puppet-master",
+   "name": "Puppet Master",
+   "poster": "https://images.metahub.space/poster/small/tt0100438/img",
+   "background": "https://images.metahub.space/background/medium/tt0100438/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0100438/img",
+   "releaseInfo": "1990-1994",
+   "runtime": "252 min",
+   "genres": [
+    "Fantasy",
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 12m in total. When one ends, the next one starts.\nPuppet Master II, Puppet Master III: Toulon's Revenge, Puppet Master 5."
+  },
+  {
+   "id": "n4k-the-fairly-oddparents",
+   "name": "The Fairly OddParents",
+   "poster": "https://images.metahub.space/poster/small/tt1696192/img",
+   "background": "https://images.metahub.space/background/medium/tt1696192/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1696192/img",
+   "releaseInfo": "2011-2012",
+   "runtime": "122 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 02m in total. When one ends, the next one starts.\nA Fairly Odd Movie: Grow Up, Timmy Turner!, A Fairly Odd Christmas."
+  },
+  {
+   "id": "n4k-dc-animated-movie-universe",
+   "name": "DC Animated Movie Universe",
+   "poster": "https://images.metahub.space/poster/small/tt2820466/img",
+   "background": "https://images.metahub.space/background/medium/tt2820466/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2820466/img",
+   "releaseInfo": "2013-2020",
+   "runtime": "1038 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "13 movies · 17h 18m in total. When one ends, the next one starts.\nJustice League: The Flashpoint Paradox, Justice League: War, Son of Batman, Justice League: Throne of Atlantis, Batman vs. Robin, Justice League vs. Teen Titans, Batman: Bad Blood, Justice League Dark, Teen Titans: The Judas Contract, The Death of Superman, Batman: Hush, Reign of the Supermen, Justice League Dark: Apokolips War."
+  },
+  {
+   "id": "n4k-sleepaway-camp",
+   "name": "Sleepaway Camp",
+   "poster": "https://images.metahub.space/poster/small/tt0086320/img",
+   "background": "https://images.metahub.space/background/medium/tt0086320/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0086320/img",
+   "releaseInfo": "1983-2008",
+   "runtime": "330 min",
+   "genres": [
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 30m in total. When one ends, the next one starts.\nSleepaway Camp, Sleepaway Camp II: Unhappy Campers, Sleepaway Camp III: Teenage Wasteland, Return to Sleepaway Camp."
+  },
+  {
+   "id": "n4k-the-loud-house",
+   "name": "The Loud House",
+   "poster": "https://images.metahub.space/poster/small/tt6714432/img",
+   "background": "https://images.metahub.space/background/medium/tt6714432/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6714432/img",
+   "releaseInfo": "2021-2024",
+   "runtime": "314 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 14m in total. When one ends, the next one starts.\nThe Loud House Movie, A Loud House Christmas, The Casagrandes Movie, No Time to Spy: A Loud House Movie."
+  },
+  {
+   "id": "n4k-mega-shark",
+   "name": "Mega Shark",
+   "poster": "https://images.metahub.space/poster/small/tt1350498/img",
+   "background": "https://images.metahub.space/background/medium/tt1350498/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1350498/img",
+   "releaseInfo": "2009-2014",
+   "runtime": "266 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nMega Shark vs. Giant Octopus, Mega Shark vs. Crocosaurus, Mega Shark vs. Mecha Shark."
+  }
+ ]
+}

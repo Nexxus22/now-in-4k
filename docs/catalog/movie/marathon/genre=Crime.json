@@ -1,0 +1,775 @@
+{
+ "metas": [
+  {
+   "id": "n4k-trainspotting",
+   "name": "Trainspotting",
+   "poster": "https://images.metahub.space/poster/small/tt0117951/img",
+   "background": "https://images.metahub.space/background/medium/tt0117951/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0117951/img",
+   "releaseInfo": "1996-2017",
+   "runtime": "211 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 31m in total. When one ends, the next one starts.\nTrainspotting, T2 Trainspotting."
+  },
+  {
+   "id": "n4k-batman-1989-to-1997",
+   "name": "Batman (1989 to 1997)",
+   "poster": "https://images.metahub.space/poster/small/tt0096895/img",
+   "background": "https://images.metahub.space/background/medium/tt0096895/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096895/img",
+   "releaseInfo": "1989-1997",
+   "runtime": "498 min",
+   "genres": [
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 8h 18m in total. When one ends, the next one starts.\nBatman, Batman Returns, Batman Forever, Batman & Robin."
+  },
+  {
+   "id": "n4k-the-accountant",
+   "name": "The Accountant",
+   "poster": "https://images.metahub.space/poster/small/tt2140479/img",
+   "background": "https://images.metahub.space/background/medium/tt2140479/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2140479/img",
+   "releaseInfo": "2016-2025",
+   "runtime": "261 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 21m in total. When one ends, the next one starts.\nThe Accountant, The Accountant 2."
+  },
+  {
+   "id": "n4k-den-of-thieves",
+   "name": "Den of Thieves",
+   "poster": "https://images.metahub.space/poster/small/tt1259528/img",
+   "background": "https://images.metahub.space/background/medium/tt1259528/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1259528/img",
+   "releaseInfo": "2018-2025",
+   "runtime": "284 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 44m in total. When one ends, the next one starts.\nDen of Thieves, Den of Thieves: Pantera."
+  },
+  {
+   "id": "n4k-the-dark-knight",
+   "name": "The Dark Knight",
+   "poster": "https://images.metahub.space/poster/small/tt0372784/img",
+   "background": "https://images.metahub.space/background/medium/tt0372784/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0372784/img",
+   "releaseInfo": "2005-2012",
+   "runtime": "457 min",
+   "genres": [
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 7h 37m in total. When one ends, the next one starts.\nBatman Begins, The Dark Knight, The Dark Knight Rises."
+  },
+  {
+   "id": "n4k-nobody",
+   "name": "Nobody",
+   "poster": "https://images.metahub.space/poster/small/tt7888964/img",
+   "background": "https://images.metahub.space/background/medium/tt7888964/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7888964/img",
+   "releaseInfo": "2021-2025",
+   "runtime": "180 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 00m in total. When one ends, the next one starts.\nNobody, Nobody 2."
+  },
+  {
+   "id": "n4k-hannibal-lecter",
+   "name": "Hannibal Lecter",
+   "poster": "https://images.metahub.space/poster/small/tt0102926/img",
+   "background": "https://images.metahub.space/background/medium/tt0102926/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0102926/img",
+   "releaseInfo": "1991-2007",
+   "runtime": "495 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 8h 15m in total. When one ends, the next one starts.\nThe Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising."
+  },
+  {
+   "id": "n4k-enola-holmes",
+   "name": "Enola Holmes",
+   "poster": "https://images.metahub.space/poster/small/tt7846844/img",
+   "background": "https://images.metahub.space/background/medium/tt7846844/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7846844/img",
+   "releaseInfo": "2020-2022",
+   "runtime": "255 min",
+   "genres": [
+    "Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 15m in total. When one ends, the next one starts.\nEnola Holmes, Enola Holmes 2."
+  },
+  {
+   "id": "n4k-extraction",
+   "name": "Extraction",
+   "poster": "https://images.metahub.space/poster/small/tt8936646/img",
+   "background": "https://images.metahub.space/background/medium/tt8936646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8936646/img",
+   "releaseInfo": "2020-2023",
+   "runtime": "238 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 58m in total. When one ends, the next one starts.\nExtraction, Extraction II."
+  },
+  {
+   "id": "n4k-knives-out",
+   "name": "Knives Out",
+   "poster": "https://images.metahub.space/poster/small/tt8946378/img",
+   "background": "https://images.metahub.space/background/medium/tt8946378/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8946378/img",
+   "releaseInfo": "2019-2025",
+   "runtime": "416 min",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 56m in total. When one ends, the next one starts.\nKnives Out, Glass Onion, Wake Up Dead Man."
+  },
+  {
+   "id": "n4k-the-equalizer",
+   "name": "The Equalizer",
+   "poster": "https://images.metahub.space/poster/small/tt0455944/img",
+   "background": "https://images.metahub.space/background/medium/tt0455944/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0455944/img",
+   "releaseInfo": "2014-2023",
+   "runtime": "362 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 02m in total. When one ends, the next one starts.\nThe Equalizer, The Equalizer 2, The Equalizer 3."
+  },
+  {
+   "id": "n4k-fast-and-furious",
+   "name": "Fast & Furious",
+   "poster": "https://images.metahub.space/poster/small/tt0232500/img",
+   "background": "https://images.metahub.space/background/medium/tt0232500/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0232500/img",
+   "releaseInfo": "2001-2023",
+   "runtime": "1245 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "10 movies · 20h 45m in total. When one ends, the next one starts.\nThe Fast and the Furious, 2 Fast 2 Furious, The Fast and the Furious: Tokyo Drift, Fast & Furious, Fast Five, Fast & Furious 6, Furious 7, The Fate of the Furious, F9: The Fast Saga, Fast X."
+  },
+  {
+   "id": "n4k-bad-boys",
+   "name": "Bad Boys",
+   "poster": "https://images.metahub.space/poster/small/tt0112442/img",
+   "background": "https://images.metahub.space/background/medium/tt0112442/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0112442/img",
+   "releaseInfo": "1995-2024",
+   "runtime": "389 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 29m in total. When one ends, the next one starts.\nBad Boys, Bad Boys II, Bad Boys for Life, Bad Boys: Ride or Die."
+  },
+  {
+   "id": "n4k-the-hitmans-bodyguard",
+   "name": "The Hitman's Bodyguard",
+   "poster": "https://images.metahub.space/poster/small/tt1959563/img",
+   "background": "https://images.metahub.space/background/medium/tt1959563/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1959563/img",
+   "releaseInfo": "2017-2021",
+   "runtime": "235 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 55m in total. When one ends, the next one starts.\nThe Hitman's Bodyguard, Hitman's Wife's Bodyguard."
+  },
+  {
+   "id": "n4k-sin-city",
+   "name": "Sin City",
+   "poster": "https://images.metahub.space/poster/small/tt0401792/img",
+   "background": "https://images.metahub.space/background/medium/tt0401792/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0401792/img",
+   "releaseInfo": "2005-2014",
+   "runtime": "226 min",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 46m in total. When one ends, the next one starts.\nSin City, Sin City: A Dame to Kill For."
+  },
+  {
+   "id": "n4k-kill-bill",
+   "name": "Kill Bill",
+   "poster": "https://images.metahub.space/poster/small/tt0266697/img",
+   "background": "https://images.metahub.space/background/medium/tt0266697/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0266697/img",
+   "releaseInfo": "2003-2004",
+   "runtime": "247 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 07m in total. When one ends, the next one starts.\nKill Bill: Vol. 1, Kill Bill: Vol. 2."
+  },
+  {
+   "id": "n4k-the-godfather",
+   "name": "The Godfather",
+   "poster": "https://images.metahub.space/poster/small/tt0068646/img",
+   "background": "https://images.metahub.space/background/medium/tt0068646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0068646/img",
+   "releaseInfo": "1972-1990",
+   "runtime": "539 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 8h 59m in total. When one ends, the next one starts.\nThe Godfather, The Godfather Part II, The Godfather Part III."
+  },
+  {
+   "id": "n4k-oceans",
+   "name": "Ocean's",
+   "poster": "https://images.metahub.space/poster/small/tt0240772/img",
+   "background": "https://images.metahub.space/background/medium/tt0240772/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0240772/img",
+   "releaseInfo": "2001-2018",
+   "runtime": "474 min",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 54m in total. When one ends, the next one starts.\nOcean's Eleven, Ocean's Twelve, Ocean's Thirteen, Ocean's Eight."
+  },
+  {
+   "id": "n4k-john-wick",
+   "name": "John Wick",
+   "poster": "https://images.metahub.space/poster/small/tt2911666/img",
+   "background": "https://images.metahub.space/background/medium/tt2911666/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2911666/img",
+   "releaseInfo": "2014-2025",
+   "runtime": "649 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 10h 49m in total. When one ends, the next one starts.\nJohn Wick, John Wick: Chapter 2, John Wick: Chapter 3 - Parabellum, John Wick: Chapter 4, Ballerina."
+  },
+  {
+   "id": "n4k-kick-ass",
+   "name": "Kick-Ass",
+   "poster": "https://images.metahub.space/poster/small/tt1250777/img",
+   "background": "https://images.metahub.space/background/medium/tt1250777/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1250777/img",
+   "releaseInfo": "2010-2013",
+   "runtime": "221 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 41m in total. When one ends, the next one starts.\nKick-Ass, Kick-Ass 2."
+  },
+  {
+   "id": "n4k-now-you-see-me",
+   "name": "Now You See Me",
+   "poster": "https://images.metahub.space/poster/small/tt1670345/img",
+   "background": "https://images.metahub.space/background/medium/tt1670345/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1670345/img",
+   "releaseInfo": "2013-2025",
+   "runtime": "357 min",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 57m in total. When one ends, the next one starts.\nNow You See Me, Now You See Me 2, Now You See Me: Now You Don't."
+  },
+  {
+   "id": "n4k-sicario",
+   "name": "Sicario",
+   "poster": "https://images.metahub.space/poster/small/tt3397884/img",
+   "background": "https://images.metahub.space/background/medium/tt3397884/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3397884/img",
+   "releaseInfo": "2015-2018",
+   "runtime": "244 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 04m in total. When one ends, the next one starts.\nSicario, Sicario: Day of the Soldado."
+  },
+  {
+   "id": "n4k-lethal-weapon",
+   "name": "Lethal Weapon",
+   "poster": "https://images.metahub.space/poster/small/tt0093409/img",
+   "background": "https://images.metahub.space/background/medium/tt0093409/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0093409/img",
+   "releaseInfo": "1987-1998",
+   "runtime": "469 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 49m in total. When one ends, the next one starts.\nLethal Weapon, Lethal Weapon 2, Lethal Weapon 3, Lethal Weapon 4."
+  },
+  {
+   "id": "n4k-21-jump-street",
+   "name": "21 Jump Street",
+   "poster": "https://images.metahub.space/poster/small/tt1232829/img",
+   "background": "https://images.metahub.space/background/medium/tt1232829/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1232829/img",
+   "releaseInfo": "2012-2014",
+   "runtime": "221 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 41m in total. When one ends, the next one starts.\n21 Jump Street, 22 Jump Street."
+  },
+  {
+   "id": "n4k-death-trilogy",
+   "name": "Death trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0315733/img",
+   "background": "https://images.metahub.space/background/medium/tt0315733/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0315733/img",
+   "releaseInfo": "2004-2006",
+   "runtime": "267 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 27m in total. When one ends, the next one starts.\n21 Grams, Babel."
+  },
+  {
+   "id": "n4k-rush-hour",
+   "name": "Rush Hour",
+   "poster": "https://images.metahub.space/poster/small/tt0120812/img",
+   "background": "https://images.metahub.space/background/medium/tt0120812/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120812/img",
+   "releaseInfo": "1998-2007",
+   "runtime": "277 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 37m in total. When one ends, the next one starts.\nRush Hour, Rush Hour 2, Rush Hour 3."
+  },
+  {
+   "id": "n4k-mexico-trilogy",
+   "name": "Mexico Trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0112851/img",
+   "background": "https://images.metahub.space/background/medium/tt0112851/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0112851/img",
+   "releaseInfo": "1995-2003",
+   "runtime": "206 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 26m in total. When one ends, the next one starts.\nDesperado, Once Upon a Time in Mexico."
+  },
+  {
+   "id": "n4k-red",
+   "name": "Red",
+   "poster": "https://images.metahub.space/poster/small/tt1245526/img",
+   "background": "https://images.metahub.space/background/medium/tt1245526/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1245526/img",
+   "releaseInfo": "2010-2013",
+   "runtime": "227 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 47m in total. When one ends, the next one starts.\nRED, RED 2."
+  },
+  {
+   "id": "n4k-robocop",
+   "name": "RoboCop",
+   "poster": "https://images.metahub.space/poster/small/tt0093870/img",
+   "background": "https://images.metahub.space/background/medium/tt0093870/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0093870/img",
+   "releaseInfo": "1987-2014",
+   "runtime": "442 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 22m in total. When one ends, the next one starts.\nRoboCop, RoboCop 2, RoboCop 3, RoboCop."
+  },
+  {
+   "id": "n4k-dirty-harry",
+   "name": "Dirty Harry",
+   "poster": "https://images.metahub.space/poster/small/tt0066999/img",
+   "background": "https://images.metahub.space/background/medium/tt0066999/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0066999/img",
+   "releaseInfo": "1971-1988",
+   "runtime": "530 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 50m in total. When one ends, the next one starts.\nDirty Harry, Magnum Force, The Enforcer, Sudden Impact, The Dead Pool."
+  },
+  {
+   "id": "n4k-taken",
+   "name": "Taken",
+   "poster": "https://images.metahub.space/poster/small/tt0936501/img",
+   "background": "https://images.metahub.space/background/medium/tt0936501/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0936501/img",
+   "releaseInfo": "2009-2015",
+   "runtime": "294 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 54m in total. When one ends, the next one starts.\nTaken, Taken 2, Taken 3."
+  },
+  {
+   "id": "n4k-the-transporter",
+   "name": "The Transporter",
+   "poster": "https://images.metahub.space/poster/small/tt0293662/img",
+   "background": "https://images.metahub.space/background/medium/tt0293662/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0293662/img",
+   "releaseInfo": "2002-2015",
+   "runtime": "379 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 19m in total. When one ends, the next one starts.\nThe Transporter, Transporter 2, Transporter 3, The Transporter Refueled."
+  },
+  {
+   "id": "n4k-hercule-poirot",
+   "name": "Hercule Poirot",
+   "poster": "https://images.metahub.space/poster/small/tt3402236/img",
+   "background": "https://images.metahub.space/background/medium/tt3402236/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3402236/img",
+   "releaseInfo": "2017-2023",
+   "runtime": "345 min",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 45m in total. When one ends, the next one starts.\nMurder on the Orient Express, Death on the Nile, A Haunting in Venice."
+  },
+  {
+   "id": "n4k-horrible-bosses",
+   "name": "Horrible Bosses",
+   "poster": "https://images.metahub.space/poster/small/tt1499658/img",
+   "background": "https://images.metahub.space/background/medium/tt1499658/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1499658/img",
+   "releaseInfo": "2011-2014",
+   "runtime": "206 min",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 26m in total. When one ends, the next one starts.\nHorrible Bosses, Horrible Bosses 2."
+  },
+  {
+   "id": "n4k-beverly-hills-cop",
+   "name": "Beverly Hills Cop",
+   "poster": "https://images.metahub.space/poster/small/tt0086960/img",
+   "background": "https://images.metahub.space/background/medium/tt0086960/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0086960/img",
+   "releaseInfo": "1984-2024",
+   "runtime": "431 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 11m in total. When one ends, the next one starts.\nBeverly Hills Cop, Beverly Hills Cop II, Beverly Hills Cop III, Beverly Hills Cop: Axel F."
+  },
+  {
+   "id": "n4k-the-naked-gun",
+   "name": "The Naked Gun",
+   "poster": "https://images.metahub.space/poster/small/tt0095705/img",
+   "background": "https://images.metahub.space/background/medium/tt0095705/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095705/img",
+   "releaseInfo": "1988-2025",
+   "runtime": "339 min",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 39m in total. When one ends, the next one starts.\nThe Naked Gun: From the Files of Police Squad!, The Naked Gun 2½: The Smell of Fear, Naked Gun 33 1/3: The Final Insult, The Naked Gun."
+  },
+  {
+   "id": "n4k-the-pink-panther",
+   "name": "The Pink Panther",
+   "poster": "https://images.metahub.space/poster/small/tt0057413/img",
+   "background": "https://images.metahub.space/background/medium/tt0057413/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0057413/img",
+   "releaseInfo": "1964-2009",
+   "runtime": "1111 min",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "11 movies · 18h 31m in total. When one ends, the next one starts.\nThe Pink Panther, A Shot in the Dark, Inspector Clouseau, The Return of the Pink Panther, The Pink Panther Strikes Again, Revenge of the Pink Panther, Trail of the Pink Panther, Curse of the Pink Panther, Son of the Pink Panther, The Pink Panther, The Pink Panther 2."
+  },
+  {
+   "id": "n4k-psycho",
+   "name": "Psycho",
+   "poster": "https://images.metahub.space/poster/small/tt0086154/img",
+   "background": "https://images.metahub.space/background/medium/tt0086154/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0086154/img",
+   "releaseInfo": "1983-1998",
+   "runtime": "406 min",
+   "genres": [
+    "Crime",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 46m in total. When one ends, the next one starts.\nPsycho II, Psycho III, Psycho IV: The Beginning, Psycho."
+  },
+  {
+   "id": "n4k-elements-trilogy",
+   "name": "Elements trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0116308/img",
+   "background": "https://images.metahub.space/background/medium/tt0116308/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0116308/img",
+   "releaseInfo": "1997-2006",
+   "runtime": "324 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nFire, Earth, Water."
+  },
+  {
+   "id": "n4k-paul-blart-mall-cop",
+   "name": "Paul Blart: Mall Cop",
+   "poster": "https://images.metahub.space/poster/small/tt1114740/img",
+   "background": "https://images.metahub.space/background/medium/tt1114740/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1114740/img",
+   "releaseInfo": "2009-2015",
+   "runtime": "185 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 05m in total. When one ends, the next one starts.\nPaul Blart: Mall Cop, Paul Blart: Mall Cop 2."
+  },
+  {
+   "id": "n4k-mick-travis-trilogy",
+   "name": "Mick Travis trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0063850/img",
+   "background": "https://images.metahub.space/background/medium/tt0063850/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0063850/img",
+   "releaseInfo": "1969-1982",
+   "runtime": "412 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 52m in total. When one ends, the next one starts.\nIf...., O Lucky Man!, Britannia Hospital."
+  },
+  {
+   "id": "n4k-europa-trilogy",
+   "name": "Europa trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0087280/img",
+   "background": "https://images.metahub.space/background/medium/tt0087280/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0087280/img",
+   "releaseInfo": "1984-1991",
+   "runtime": "323 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 23m in total. When one ends, the next one starts.\nThe Element of Crime, Epidemic, Europa."
+  },
+  {
+   "id": "n4k-wild-things",
+   "name": "Wild Things",
+   "poster": "https://images.metahub.space/poster/small/tt0120890/img",
+   "background": "https://images.metahub.space/background/medium/tt0120890/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120890/img",
+   "releaseInfo": "1998-2005",
+   "runtime": "290 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 50m in total. When one ends, the next one starts.\nWild Things, Wild Things 2, Wild Things: Diamonds in the Rough."
+  },
+  {
+   "id": "n4k-the-thin-man",
+   "name": "The Thin Man",
+   "poster": "https://images.metahub.space/poster/small/tt0025878/img",
+   "background": "https://images.metahub.space/background/medium/tt0025878/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0025878/img",
+   "releaseInfo": "1934-1947",
+   "runtime": "590 min",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 9h 50m in total. When one ends, the next one starts.\nThe Thin Man, After the Thin Man, Another Thin Man, Shadow of the Thin Man, The Thin Man Goes Home, Song of the Thin Man."
+  },
+  {
+   "id": "n4k-maniac-cop",
+   "name": "Maniac Cop",
+   "poster": "https://images.metahub.space/poster/small/tt0095583/img",
+   "background": "https://images.metahub.space/background/medium/tt0095583/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095583/img",
+   "releaseInfo": "1988-1992",
+   "runtime": "257 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 17m in total. When one ends, the next one starts.\nManiac Cop, Maniac Cop 2, Maniac Cop 3: Badge of Silence."
+  },
+  {
+   "id": "n4k-the-prophecy",
+   "name": "The Prophecy",
+   "poster": "https://images.metahub.space/poster/small/tt0114194/img",
+   "background": "https://images.metahub.space/background/medium/tt0114194/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0114194/img",
+   "releaseInfo": "1995-1998",
+   "runtime": "181 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 01m in total. When one ends, the next one starts.\nThe Prophecy, The Prophecy II."
+  }
+ ]
+}

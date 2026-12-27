@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-monsters-inc",
+  "name": "Monsters, Inc.",
+  "poster": "https://images.metahub.space/poster/small/tt0198781/img",
+  "background": "https://images.metahub.space/background/medium/tt0198781/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0198781/img",
+  "releaseInfo": "2001-2013",
+  "runtime": "196 min",
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Comedy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 16m in total. When one ends, the next one starts.\nMonsters, Inc., Monsters University.",
+  "videos": [
+   {
+    "id": "tt0198781",
+    "title": "Monsters, Inc.",
+    "season": 1,
+    "episode": 1,
+    "released": "2001-11-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0198781/img",
+    "overview": "Two monsters whose job is to make human children scream accidentally let a little girl into their world and must now protect her from their own kind to return her home unscathed."
+   },
+   {
+    "id": "tt1453405",
+    "title": "Monsters University",
+    "season": 1,
+    "episode": 2,
+    "released": "2013-06-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1453405/img",
+    "overview": "A look at the relationship between Mike Wazowski and James P. \"Sully\" Sullivan during their days at Monsters University, when they weren't necessarily the best of friends."
+   }
+  ]
+ }
+}

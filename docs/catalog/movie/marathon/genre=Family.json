@@ -1,0 +1,616 @@
+{
+ "metas": [
+  {
+   "id": "n4k-harry-potter",
+   "name": "Harry Potter",
+   "poster": "https://images.metahub.space/poster/small/tt0241527/img",
+   "background": "https://images.metahub.space/background/medium/tt0241527/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0241527/img",
+   "releaseInfo": "2001-2011",
+   "runtime": "1178 min",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "8 movies · 19h 38m in total. When one ends, the next one starts.\nHarry Potter and the Sorcerer's Stone, Harry Potter and the Chamber of Secrets, Harry Potter and the Prisoner of Azkaban, Harry Potter and the Goblet of Fire, Harry Potter and the Order of the Phoenix, Harry Potter and the Half-Blood Prince, Harry Potter and the Deathly Hallows: Part 1, Harry Potter and the Deathly Hallows: Part 2."
+  },
+  {
+   "id": "n4k-night-at-the-museum",
+   "name": "Night at the Museum",
+   "poster": "https://images.metahub.space/poster/small/tt0477347/img",
+   "background": "https://images.metahub.space/background/medium/tt0477347/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0477347/img",
+   "releaseInfo": "2006-2014",
+   "runtime": "311 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 11m in total. When one ends, the next one starts.\nNight at the Museum, Night at the Museum: Battle of the Smithsonian, Night at the Museum: Secret of the Tomb."
+  },
+  {
+   "id": "n4k-fantastic-beasts",
+   "name": "Fantastic Beasts",
+   "poster": "https://images.metahub.space/poster/small/tt3183660/img",
+   "background": "https://images.metahub.space/background/medium/tt3183660/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3183660/img",
+   "releaseInfo": "2016-2022",
+   "runtime": "409 min",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 49m in total. When one ends, the next one starts.\nFantastic Beasts and Where to Find Them, Fantastic Beasts: The Crimes of Grindelwald, Fantastic Beasts: The Secrets of Dumbledore."
+  },
+  {
+   "id": "n4k-mary-poppins",
+   "name": "Mary Poppins",
+   "poster": "https://images.metahub.space/poster/small/tt0058331/img",
+   "background": "https://images.metahub.space/background/medium/tt0058331/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0058331/img",
+   "releaseInfo": "1965-2018",
+   "runtime": "270 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 30m in total. When one ends, the next one starts.\nMary Poppins, Mary Poppins Returns."
+  },
+  {
+   "id": "n4k-home-alone",
+   "name": "Home Alone",
+   "poster": "https://images.metahub.space/poster/small/tt0099785/img",
+   "background": "https://images.metahub.space/background/medium/tt0099785/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099785/img",
+   "releaseInfo": "1990-2012",
+   "runtime": "499 min",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 19m in total. When one ends, the next one starts.\nHome Alone, Home Alone 2: Lost in New York, Home Alone 3, Home Alone 4: Taking Back the House, Home Alone: The Holiday Heist."
+  },
+  {
+   "id": "n4k-the-chronicles-of-narnia",
+   "name": "The Chronicles of Narnia",
+   "poster": "https://images.metahub.space/poster/small/tt0363771/img",
+   "background": "https://images.metahub.space/background/medium/tt0363771/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0363771/img",
+   "releaseInfo": "2005-2010",
+   "runtime": "406 min",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 46m in total. When one ends, the next one starts.\nThe Chronicles of Narnia: The Lion, the Witch and the Wardrobe, The Chronicles of Narnia: Prince Caspian, The Chronicles of Narnia: The Voyage of the Dawn Treader."
+  },
+  {
+   "id": "n4k-hotel-transylvania",
+   "name": "Hotel Transylvania",
+   "poster": "https://images.metahub.space/poster/small/tt0837562/img",
+   "background": "https://images.metahub.space/background/medium/tt0837562/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0837562/img",
+   "releaseInfo": "2012-2022",
+   "runtime": "369 min",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 09m in total. When one ends, the next one starts.\nHotel Transylvania, Hotel Transylvania 2, Hotel Transylvania 3: Summer Vacation, Hotel Transylvania 4: Transformania."
+  },
+  {
+   "id": "n4k-high-school-musical",
+   "name": "High School Musical",
+   "poster": "https://images.metahub.space/poster/small/tt0475293/img",
+   "background": "https://images.metahub.space/background/medium/tt0475293/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0475293/img",
+   "releaseInfo": "2006-2011",
+   "runtime": "299 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 59m in total. When one ends, the next one starts.\nHigh School Musical, High School Musical 2, Sharpay's Fabulous Adventure."
+  },
+  {
+   "id": "n4k-garfield",
+   "name": "Garfield",
+   "poster": "https://images.metahub.space/poster/small/tt0356634/img",
+   "background": "https://images.metahub.space/background/medium/tt0356634/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0356634/img",
+   "releaseInfo": "2004-2006",
+   "runtime": "166 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 46m in total. When one ends, the next one starts.\nGarfield: The Movie, Garfield: A Tail of Two Kitties."
+  },
+  {
+   "id": "n4k-the-karate-kid",
+   "name": "The Karate Kid",
+   "poster": "https://images.metahub.space/poster/small/tt0087538/img",
+   "background": "https://images.metahub.space/background/medium/tt0087538/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0087538/img",
+   "releaseInfo": "1984-2010",
+   "runtime": "599 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 9h 59m in total. When one ends, the next one starts.\nThe Karate Kid, The Karate Kid Part II, The Karate Kid Part III, The Next Karate Kid, The Karate Kid."
+  },
+  {
+   "id": "n4k-journey",
+   "name": "Journey",
+   "poster": "https://images.metahub.space/poster/small/tt0373051/img",
+   "background": "https://images.metahub.space/background/medium/tt0373051/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0373051/img",
+   "releaseInfo": "2008-2012",
+   "runtime": "187 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 07m in total. When one ends, the next one starts.\nJourney to the Center of the Earth, Journey 2: The Mysterious Island."
+  },
+  {
+   "id": "n4k-percy-jackson-and-the-olympians",
+   "name": "Percy Jackson & the Olympians",
+   "poster": "https://images.metahub.space/poster/small/tt0814255/img",
+   "background": "https://images.metahub.space/background/medium/tt0814255/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0814255/img",
+   "releaseInfo": "2010-2013",
+   "runtime": "224 min",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 44m in total. When one ends, the next one starts.\nPercy Jackson & the Olympians: The Lightning Thief, Percy Jackson: Sea of Monsters."
+  },
+  {
+   "id": "n4k-paddington",
+   "name": "Paddington",
+   "poster": "https://images.metahub.space/poster/small/tt1109624/img",
+   "background": "https://images.metahub.space/background/medium/tt1109624/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1109624/img",
+   "releaseInfo": "2015-2025",
+   "runtime": "305 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 05m in total. When one ends, the next one starts.\nPaddington, Paddington 2, Paddington in Peru."
+  },
+  {
+   "id": "n4k-scooby-doo",
+   "name": "Scooby-Doo",
+   "poster": "https://images.metahub.space/poster/small/tt0267913/img",
+   "background": "https://images.metahub.space/background/medium/tt0267913/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0267913/img",
+   "releaseInfo": "2002-2004",
+   "runtime": "180 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 00m in total. When one ends, the next one starts.\nScooby-Doo, Scooby-Doo 2: Monsters Unleashed."
+  },
+  {
+   "id": "n4k-stuart-little",
+   "name": "Stuart Little",
+   "poster": "https://images.metahub.space/poster/small/tt0164912/img",
+   "background": "https://images.metahub.space/background/medium/tt0164912/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0164912/img",
+   "releaseInfo": "1999-2002",
+   "runtime": "162 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 42m in total. When one ends, the next one starts.\nStuart Little, Stuart Little 2."
+  },
+  {
+   "id": "n4k-sister-act",
+   "name": "Sister Act",
+   "poster": "https://images.metahub.space/poster/small/tt0105417/img",
+   "background": "https://images.metahub.space/background/medium/tt0105417/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0105417/img",
+   "releaseInfo": "1992-1993",
+   "runtime": "207 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nSister Act, Sister Act 2: Back in the Habit."
+  },
+  {
+   "id": "n4k-a-cinderella-story",
+   "name": "A Cinderella Story",
+   "poster": "https://images.metahub.space/poster/small/tt0356470/img",
+   "background": "https://images.metahub.space/background/medium/tt0356470/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0356470/img",
+   "releaseInfo": "2004-2016",
+   "runtime": "367 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\nA Cinderella Story, Another Cinderella Story, A Cinderella Story: Once Upon a Song, A Cinderella Story: If the Shoe Fits."
+  },
+  {
+   "id": "n4k-camp-rock",
+   "name": "Camp Rock",
+   "poster": "https://images.metahub.space/poster/small/tt1055366/img",
+   "background": "https://images.metahub.space/background/medium/tt1055366/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1055366/img",
+   "releaseInfo": "2008-2026",
+   "runtime": "291 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 51m in total. When one ends, the next one starts.\nCamp Rock, Camp Rock 2: The Final Jam, Camp Rock 3."
+  },
+  {
+   "id": "n4k-winnie-the-pooh",
+   "name": "Winnie the Pooh",
+   "poster": "https://images.metahub.space/poster/small/tt0076363/img",
+   "background": "https://images.metahub.space/background/medium/tt0076363/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0076363/img",
+   "releaseInfo": "1977-2018",
+   "runtime": "673 min",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "9 movies · 11h 13m in total. When one ends, the next one starts.\nThe Many Adventures of Winnie the Pooh, Pooh's Grand Adventure: The Search for Christopher Robin, The Tigger Movie, Piglet's Big Movie, Winnie the Pooh: Springtime with Roo, Pooh's Heffalump Movie, Pooh's Heffalump Halloween Movie, Winnie the Pooh, Christopher Robin."
+  },
+  {
+   "id": "n4k-irish-folklore-trilogy",
+   "name": "Irish Folklore Trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0485601/img",
+   "background": "https://images.metahub.space/background/medium/tt0485601/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0485601/img",
+   "releaseInfo": "2015-2020",
+   "runtime": "275 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nThe Secret of Kells, Song of the Sea, Wolfwalkers."
+  },
+  {
+   "id": "n4k-the-santa-clause",
+   "name": "The Santa Clause",
+   "poster": "https://images.metahub.space/poster/small/tt0111070/img",
+   "background": "https://images.metahub.space/background/medium/tt0111070/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0111070/img",
+   "releaseInfo": "1994-2006",
+   "runtime": "293 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 53m in total. When one ends, the next one starts.\nThe Santa Clause, The Santa Clause 2, The Santa Clause 3: The Escape Clause."
+  },
+  {
+   "id": "n4k-tinker-bell",
+   "name": "Tinker Bell",
+   "poster": "https://images.metahub.space/poster/small/tt0823671/img",
+   "background": "https://images.metahub.space/background/medium/tt0823671/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0823671/img",
+   "releaseInfo": "2008-2014",
+   "runtime": "311 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nTinker Bell, Tinker Bell and the Lost Treasure, Secret of the Wings, Tinker Bell and the Legend of the NeverBeast."
+  },
+  {
+   "id": "n4k-free-willy",
+   "name": "Free Willy",
+   "poster": "https://images.metahub.space/poster/small/tt0106965/img",
+   "background": "https://images.metahub.space/background/medium/tt0106965/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0106965/img",
+   "releaseInfo": "1993-2010",
+   "runtime": "394 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 34m in total. When one ends, the next one starts.\nFree Willy, Free Willy 2: The Adventure Home, Free Willy 3: The Rescue, Free Willy: Escape from Pirate's Cove."
+  },
+  {
+   "id": "n4k-the-neverending-story",
+   "name": "The NeverEnding Story",
+   "poster": "https://images.metahub.space/poster/small/tt0088323/img",
+   "background": "https://images.metahub.space/background/medium/tt0088323/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0088323/img",
+   "releaseInfo": "1984-1996",
+   "runtime": "286 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 46m in total. When one ends, the next one starts.\nThe NeverEnding Story, The NeverEnding Story II: The Next Chapter, The NeverEnding Story III."
+  },
+  {
+   "id": "n4k-daddy-day-care",
+   "name": "Daddy Day Care",
+   "poster": "https://images.metahub.space/poster/small/tt0317303/img",
+   "background": "https://images.metahub.space/background/medium/tt0317303/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0317303/img",
+   "releaseInfo": "2003-2007",
+   "runtime": "181 min",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 01m in total. When one ends, the next one starts.\nDaddy Day Care, Daddy Day Camp."
+  },
+  {
+   "id": "n4k-the-christmas-chronicles",
+   "name": "The Christmas Chronicles",
+   "poster": "https://images.metahub.space/poster/small/tt2990140/img",
+   "background": "https://images.metahub.space/background/medium/tt2990140/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2990140/img",
+   "releaseInfo": "2018-2020",
+   "runtime": "216 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 36m in total. When one ends, the next one starts.\nThe Christmas Chronicles, The Christmas Chronicles: Part Two."
+  },
+  {
+   "id": "n4k-beethoven",
+   "name": "Beethoven",
+   "poster": "https://images.metahub.space/poster/small/tt0103786/img",
+   "background": "https://images.metahub.space/background/medium/tt0103786/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0103786/img",
+   "releaseInfo": "1992-2008",
+   "runtime": "560 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 9h 20m in total. When one ends, the next one starts.\nBeethoven, Beethoven's 2nd, Beethoven's 3rd, Beethoven's 4th, Beethoven's 5th, Beethoven's Big Break."
+  },
+  {
+   "id": "n4k-herbie",
+   "name": "Herbie",
+   "poster": "https://images.metahub.space/poster/small/tt0064603/img",
+   "background": "https://images.metahub.space/background/medium/tt0064603/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0064603/img",
+   "releaseInfo": "1969-2005",
+   "runtime": "495 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 15m in total. When one ends, the next one starts.\nThe Love Bug, Herbie Rides Again, Herbie Goes to Monte Carlo, Herbie Goes Bananas, Herbie: Fully Loaded."
+  },
+  {
+   "id": "n4k-the-princess-switch",
+   "name": "The Princess Switch",
+   "poster": "https://images.metahub.space/poster/small/tt8954732/img",
+   "background": "https://images.metahub.space/background/medium/tt8954732/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8954732/img",
+   "releaseInfo": "2018-2020",
+   "runtime": "198 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 18m in total. When one ends, the next one starts.\nThe Princess Switch, The Princess Switch: Switched Again."
+  },
+  {
+   "id": "n4k-the-cheetah-girls",
+   "name": "The Cheetah Girls",
+   "poster": "https://images.metahub.space/poster/small/tt0338852/img",
+   "background": "https://images.metahub.space/background/medium/tt0338852/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0338852/img",
+   "releaseInfo": "2003-2008",
+   "runtime": "275 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nThe Cheetah Girls, The Cheetah Girls 2, The Cheetah Girls: One World."
+  },
+  {
+   "id": "n4k-barbie",
+   "name": "Barbie",
+   "poster": "https://images.metahub.space/poster/small/tt0288441/img",
+   "background": "https://images.metahub.space/background/medium/tt0288441/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0288441/img",
+   "releaseInfo": "2001-2012",
+   "runtime": "1575 min",
+   "genres": [
+    "Animation",
+    "Family",
+    "Musical",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "20 movies · 26h 15m in total. When one ends, the next one starts.\nBarbie in the Nutcracker, Barbie as Rapunzel, Barbie of Swan Lake, Barbie: Fairytopia, Barbie as The Princess and the Pauper, Barbie and the Magic of Pegasus 3-D, Barbie Fairytopia: Mermaidia, Barbie Diaries, Barbie in the 12 Dancing Princesses, Barbie as the Island Princess, Barbie Mariposa and Her Butterfly Fairy Friends, Barbie in 'A Christmas Carol', Barbie and the Diamond Castle, Barbie Presents: Thumbelina, Barbie and the Three Musketeers, Barbie: A Fashion Fairytale, Barbie in a Mermaid Tale, Barbie: Princess Charm School, Barbie: A Fairy Secret, Barbie: The Princess & the Popstar."
+  },
+  {
+   "id": "n4k-3-ninjas",
+   "name": "3 Ninjas",
+   "poster": "https://images.metahub.space/poster/small/tt0103596/img",
+   "background": "https://images.metahub.space/background/medium/tt0103596/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0103596/img",
+   "releaseInfo": "1992-1998",
+   "runtime": "367 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\n3 Ninjas, 3 Ninjas Kick Back, 3 Ninjas: Knuckle Up, 3 Ninjas: High Noon at Mega Mountain."
+  },
+  {
+   "id": "n4k-tall-girl",
+   "name": "Tall Girl",
+   "poster": "https://images.metahub.space/poster/small/tt9252508/img",
+   "background": "https://images.metahub.space/background/medium/tt9252508/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9252508/img",
+   "releaseInfo": "2019-2022",
+   "runtime": "198 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 18m in total. When one ends, the next one starts.\nTall Girl, Tall Girl 2."
+  },
+  {
+   "id": "n4k-zombies",
+   "name": "Zombies",
+   "poster": "https://images.metahub.space/poster/small/tt6878820/img",
+   "background": "https://images.metahub.space/background/medium/tt6878820/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6878820/img",
+   "releaseInfo": "2018-2022",
+   "runtime": "266 min",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nZombies, Zombies 2, Zombies 3."
+  },
+  {
+   "id": "n4k-halloweentown",
+   "name": "Halloweentown",
+   "poster": "https://images.metahub.space/poster/small/tt0173886/img",
+   "background": "https://images.metahub.space/background/medium/tt0173886/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0173886/img",
+   "releaseInfo": "1998-2001",
+   "runtime": "165 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 45m in total. When one ends, the next one starts.\nHalloweentown, Halloweentown II: Kalabar's Revenge."
+  },
+  {
+   "id": "n4k-the-fairly-oddparents",
+   "name": "The Fairly OddParents",
+   "poster": "https://images.metahub.space/poster/small/tt1696192/img",
+   "background": "https://images.metahub.space/background/medium/tt1696192/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1696192/img",
+   "releaseInfo": "2011-2012",
+   "runtime": "122 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 02m in total. When one ends, the next one starts.\nA Fairly Odd Movie: Grow Up, Timmy Turner!, A Fairly Odd Christmas."
+  }
+ ]
+}

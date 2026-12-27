@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-journey",
+  "name": "Journey",
+  "poster": "https://images.metahub.space/poster/small/tt0373051/img",
+  "background": "https://images.metahub.space/background/medium/tt0373051/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0373051/img",
+  "releaseInfo": "2008-2012",
+  "runtime": "187 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Family"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 07m in total. When one ends, the next one starts.\nJourney to the Center of the Earth, Journey 2: The Mysterious Island.",
+  "videos": [
+   {
+    "id": "tt0373051",
+    "title": "Journey to the Center of the Earth",
+    "season": 1,
+    "episode": 1,
+    "released": "2008-07-11T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0373051/img",
+    "overview": "On a quest to find out what happened to his missing brother, a scientist, his nephew and their mountain guide discover a fantastic and dangerous lost world in the center of the earth."
+   },
+   {
+    "id": "tt1397514",
+    "title": "Journey 2: The Mysterious Island",
+    "season": 1,
+    "episode": 2,
+    "released": "2012-02-10T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1397514/img",
+    "overview": "Sean Anderson partners with his mom's husband on a mission to find his grandfather, who is thought to be missing on a mythical island."
+   }
+  ]
+ }
+}

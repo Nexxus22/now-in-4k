@@ -1,0 +1,122 @@
+{
+ "metas": [
+  {
+   "id": "n4k-magic-mike",
+   "name": "Magic Mike",
+   "poster": "https://images.metahub.space/poster/small/tt1915581/img",
+   "background": "https://images.metahub.space/background/medium/tt1915581/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1915581/img",
+   "releaseInfo": "2012-2023",
+   "runtime": "337 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 37m in total. When one ends, the next one starts.\nMagic Mike, Magic Mike XXL, Magic Mike's Last Dance."
+  },
+  {
+   "id": "n4k-the-red-curtain-trilogy",
+   "name": "The Red Curtain Trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0105488/img",
+   "background": "https://images.metahub.space/background/medium/tt0105488/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0105488/img",
+   "releaseInfo": "1993-2001",
+   "runtime": "342 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 42m in total. When one ends, the next one starts.\nStrictly Ballroom, Romeo + Juliet, Moulin Rouge!."
+  },
+  {
+   "id": "n4k-pitch-perfect",
+   "name": "Pitch Perfect",
+   "poster": "https://images.metahub.space/poster/small/tt1981677/img",
+   "background": "https://images.metahub.space/background/medium/tt1981677/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1981677/img",
+   "releaseInfo": "2012-2017",
+   "runtime": "320 min",
+   "genres": [
+    "Comedy",
+    "Music",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 20m in total. When one ends, the next one starts.\nPitch Perfect, Pitch Perfect 2, Pitch Perfect 3."
+  },
+  {
+   "id": "n4k-sister-act",
+   "name": "Sister Act",
+   "poster": "https://images.metahub.space/poster/small/tt0105417/img",
+   "background": "https://images.metahub.space/background/medium/tt0105417/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0105417/img",
+   "releaseInfo": "1992-1993",
+   "runtime": "207 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nSister Act, Sister Act 2: Back in the Habit."
+  },
+  {
+   "id": "n4k-camp-rock",
+   "name": "Camp Rock",
+   "poster": "https://images.metahub.space/poster/small/tt1055366/img",
+   "background": "https://images.metahub.space/background/medium/tt1055366/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1055366/img",
+   "releaseInfo": "2008-2026",
+   "runtime": "291 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 51m in total. When one ends, the next one starts.\nCamp Rock, Camp Rock 2: The Final Jam, Camp Rock 3."
+  },
+  {
+   "id": "n4k-bill-and-ted",
+   "name": "Bill & Ted",
+   "poster": "https://images.metahub.space/poster/small/tt0096928/img",
+   "background": "https://images.metahub.space/background/medium/tt0096928/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096928/img",
+   "releaseInfo": "1989-2020",
+   "runtime": "275 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nBill & Ted's Excellent Adventure, Bill & Ted's Bogus Journey, Bill & Ted Face the Music."
+  },
+  {
+   "id": "n4k-qatsi-trilogy",
+   "name": "Qatsi trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0095895/img",
+   "background": "https://images.metahub.space/background/medium/tt0095895/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095895/img",
+   "releaseInfo": "1988-2003",
+   "runtime": "189 min",
+   "genres": [
+    "Documentary",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 09m in total. When one ends, the next one starts.\nPowaqqatsi, Naqoyqatsi."
+  }
+ ]
+}

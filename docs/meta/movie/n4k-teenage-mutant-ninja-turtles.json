@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "id": "n4k-teenage-mutant-ninja-turtles",
+  "name": "Teenage Mutant Ninja Turtles",
+  "poster": "https://images.metahub.space/poster/small/tt0100758/img",
+  "background": "https://images.metahub.space/background/medium/tt0100758/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0100758/img",
+  "releaseInfo": "1990-2023",
+  "runtime": "922 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Comedy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "10 movies · 15h 22m in total. When one ends, the next one starts.\nTeenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles II: The Secret of the Ooze, Teenage Mutant Ninja Turtles III, TMNT, Turtles Forever, Teenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles: Out of the Shadows, Batman vs Teenage Mutant Ninja Turtles, Rise of the Teenage Mutant Ninja Turtles: The Movie, Teenage Mutant Ninja Turtles: Mutant Mayhem.",
+  "videos": [
+   {
+    "id": "tt0100758",
+    "title": "Teenage Mutant Ninja Turtles",
+    "season": 1,
+    "episode": 1,
+    "released": "1990-03-30T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0100758/img",
+    "overview": "Four humanoid turtles emerge from the sewers of New York City to fight a gang of teenage ninjas, lead by a mysterious Japanese martial artist."
+   },
+   {
+    "id": "tt0103060",
+    "title": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+    "season": 1,
+    "episode": 2,
+    "released": "1991-03-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0103060/img",
+    "overview": "The Turtles find out where the substance which made them mutate came from. Unfortunately, Shredder learns about it too, and uses it to his advantage, so the Turtles have to prove again who's the better ninja fighter."
+   },
+   {
+    "id": "tt0108308",
+    "title": "Teenage Mutant Ninja Turtles III",
+    "season": 1,
+    "episode": 3,
+    "released": "1993-03-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0108308/img",
+    "overview": "When journalist April O'Neil is transported to 17th century feudal Japan through an ancient scepter with magical powers, the Turtles must follow her there and rescue her from the evil clutches of Lord Norinaga."
+   },
+   {
+    "id": "tt0453556",
+    "title": "TMNT",
+    "season": 1,
+    "episode": 4,
+    "released": "2007-03-23T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0453556/img",
+    "overview": "When the world is threatened by an ancient evil, the Ninja Turtles must reunite and overcome their faults in order to stand against it."
+   },
+   {
+    "id": "tt1543920",
+    "title": "Turtles Forever",
+    "season": 1,
+    "episode": 5,
+    "released": "2009-11-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1543920/img",
+    "overview": "The Teenage Mutant Ninja Turtles meet their match -- Literally! The modern, gritty Ninja Turtles must team up with their classic cartoon counterparts to stop two Shredders and their plans of multi-dimensional scale."
+   },
+   {
+    "id": "tt1291150",
+    "title": "Teenage Mutant Ninja Turtles",
+    "season": 1,
+    "episode": 6,
+    "released": "2014-08-08T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1291150/img",
+    "overview": "When a kingpin threatens New York City, a group of mutated turtle warriors must emerge from the shadows to protect their home."
+   },
+   {
+    "id": "tt3949660",
+    "title": "Teenage Mutant Ninja Turtles: Out of the Shadows",
+    "season": 1,
+    "episode": 7,
+    "released": "2016-06-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3949660/img",
+    "overview": "The Turtles get into another battle with their enemy the Shredder, who has acquired new allies: the mutant thugs Bebop and Rocksteady and the alien being Krang."
+   },
+   {
+    "id": "tt9775360",
+    "title": "Batman vs Teenage Mutant Ninja Turtles",
+    "season": 1,
+    "episode": 8,
+    "released": "2019-05-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt9775360/img",
+    "overview": "Batman, Batgirl and Robin forge an alliance with The Teenage Mutant Ninja Turtles to fight against the Turtles' sworn enemy, The Shredder, who has teamed up with Ra's Al Ghul and The League Of Assassins."
+   },
+   {
+    "id": "tt9784708",
+    "title": "Rise of the Teenage Mutant Ninja Turtles: The Movie",
+    "season": 1,
+    "episode": 9,
+    "released": "2022-08-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt9784708/img",
+    "overview": "When a mysterious stranger arrives from the future with a dire warning, Leo is forced to rise and lead his brothers, Raph, Donnie, and Mikey in a fight to save the world from a terrifying alien species."
+   },
+   {
+    "id": "tt8589698",
+    "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+    "season": 1,
+    "episode": 10,
+    "released": "2023-08-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt8589698/img",
+    "overview": "The Turtle brothers work to earn the love of New York City while facing down an army of mutants."
+   }
+  ]
+ }
+}

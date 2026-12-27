@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-the-craft",
+  "name": "The Craft",
+  "poster": "https://images.metahub.space/poster/small/tt0115963/img",
+  "background": "https://images.metahub.space/background/medium/tt0115963/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0115963/img",
+  "releaseInfo": "1996-2020",
+  "runtime": "195 min",
+  "genres": [
+   "Drama",
+   "Fantasy",
+   "Horror"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 15m in total. When one ends, the next one starts.\nThe Craft, The Craft: Legacy.",
+  "videos": [
+   {
+    "id": "tt0115963",
+    "title": "The Craft",
+    "season": 1,
+    "episode": 1,
+    "released": "1996-05-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0115963/img",
+    "overview": "A young girl new to a Catholic school befriends a coven of witches whom the other students either shun or fear. But when a powerful invocation goes wrong, the consequences could endanger their lives."
+   },
+   {
+    "id": "tt4685762",
+    "title": "The Craft: Legacy",
+    "season": 1,
+    "episode": 2,
+    "released": "2020-10-28T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt4685762/img",
+    "overview": "A group of high school students form a coven of witches."
+   }
+  ]
+ }
+}

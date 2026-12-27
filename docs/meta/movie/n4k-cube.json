@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-cube",
+  "name": "Cube",
+  "poster": "https://images.metahub.space/poster/small/tt0123755/img",
+  "background": "https://images.metahub.space/background/medium/tt0123755/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0123755/img",
+  "releaseInfo": "1997-2005",
+  "runtime": "281 min",
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 41m in total. When one ends, the next one starts.\nCube, Cube²: Hypercube, Cube Zero.",
+  "videos": [
+   {
+    "id": "tt0123755",
+    "title": "Cube",
+    "season": 1,
+    "episode": 1,
+    "released": "1997-12-10T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0123755/img",
+    "overview": "A group of strangers awaken to find themselves placed in a giant cube. Each one of them is gifted with a special skill and they must work together to escape an endless maze of deadly traps."
+   },
+   {
+    "id": "tt0285492",
+    "title": "Cube²: Hypercube",
+    "season": 1,
+    "episode": 2,
+    "released": "2003-04-15T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0285492/img",
+    "overview": "Eight strangers awaken with no memory, in a puzzling cube-shaped room where the laws of physics do not always apply."
+   },
+   {
+    "id": "tt0377713",
+    "title": "Cube Zero",
+    "season": 1,
+    "episode": 3,
+    "released": "2005-02-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0377713/img",
+    "overview": "A young programmer whose job is to watch over the reality-warping Cube defies orders to rescue an innocent mother trapped in one of its rooms."
+   }
+  ]
+ }
+}

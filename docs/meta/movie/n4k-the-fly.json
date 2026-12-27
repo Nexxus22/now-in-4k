@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "id": "n4k-the-fly",
+  "name": "The Fly",
+  "poster": "https://images.metahub.space/poster/small/tt0051622/img",
+  "background": "https://images.metahub.space/background/medium/tt0051622/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0051622/img",
+  "releaseInfo": "1958-1989",
+  "runtime": "375 min",
+  "genres": [
+   "Drama",
+   "Horror",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "4 movies · 6h 15m in total. When one ends, the next one starts.\nThe Fly, Return of the Fly, The Fly, The Fly II.",
+  "videos": [
+   {
+    "id": "tt0051622",
+    "title": "The Fly",
+    "season": 1,
+    "episode": 1,
+    "released": "1958-07-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0051622/img",
+    "overview": "A scientist has a horrific accident when he tries to use his newly invented teleportation device."
+   },
+   {
+    "id": "tt0053219",
+    "title": "Return of the Fly",
+    "season": 1,
+    "episode": 2,
+    "released": "1959-07-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0053219/img",
+    "overview": "Philippe Delambre, the now-adult son of \"The Fly\", does some transportation experimentation of his own."
+   },
+   {
+    "id": "tt0091064",
+    "title": "The Fly",
+    "season": 1,
+    "episode": 3,
+    "released": "1986-08-15T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0091064/img",
+    "overview": "A botched experiment transmutes a man into a monstrous insect."
+   },
+   {
+    "id": "tt0097368",
+    "title": "The Fly II",
+    "season": 1,
+    "episode": 4,
+    "released": "1989-02-10T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0097368/img",
+    "overview": "The almost-human son of \"Brundlefly\" searches for a cure to his mutated genes while being monitored by a nefarious corporation that wishes to continue his father's experiments."
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "id": "n4k-wishmaster",
+  "name": "Wishmaster",
+  "poster": "https://images.metahub.space/poster/small/tt0120524/img",
+  "background": "https://images.metahub.space/background/medium/tt0120524/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0120524/img",
+  "releaseInfo": "1997-1999",
+  "runtime": "186 min",
+  "genres": [
+   "Fantasy",
+   "Horror"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 06m in total. When one ends, the next one starts.\nWishmaster, Wishmaster 2: Evil Never Dies.",
+  "videos": [
+   {
+    "id": "tt0120524",
+    "title": "Wishmaster",
+    "season": 1,
+    "episode": 1,
+    "released": "1997-09-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0120524/img",
+    "overview": "A demonic djinn attempts to grant its owner three wishes, which will allow him to summon his brethren to Earth."
+   },
+   {
+    "id": "tt0156182",
+    "title": "Wishmaster 2: Evil Never Dies",
+    "season": 1,
+    "episode": 2,
+    "released": "1999-09-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0156182/img",
+    "overview": "The evil Djinn is awakened once more, and must collect 1001 souls to begin the Apocalypse."
+   }
+  ]
+ }
+}

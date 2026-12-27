@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "n4k-i-know-what-you-did-last-summer",
+  "name": "I Know What You Did Last Summer",
+  "poster": "https://images.metahub.space/poster/small/tt0119345/img",
+  "background": "https://images.metahub.space/background/medium/tt0119345/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0119345/img",
+  "releaseInfo": "1997-2006",
+  "runtime": "294 min",
+  "genres": [
+   "Horror",
+   "Mystery"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 54m in total. When one ends, the next one starts.\nI Know What You Did Last Summer, I Still Know What You Did Last Summer, I'll Always Know What You Did Last Summer.",
+  "videos": [
+   {
+    "id": "tt0119345",
+    "title": "I Know What You Did Last Summer",
+    "season": 1,
+    "episode": 1,
+    "released": "1997-10-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0119345/img",
+    "overview": "Four young friends bound by a tragic accident are reunited when they find themselves being stalked by a hook-wielding maniac in their small seaside town."
+   },
+   {
+    "id": "tt0130018",
+    "title": "I Still Know What You Did Last Summer",
+    "season": 1,
+    "episode": 2,
+    "released": "1998-11-13T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0130018/img",
+    "overview": "The murderous fisherman with a hook is back to once again stalk the two surviving teens, Julie and Ray, who had left him for dead, as well as cause even more murder and mayhem, this time at a posh island resort."
+   },
+   {
+    "id": "tt0469111",
+    "title": "I'll Always Know What You Did Last Summer",
+    "season": 1,
+    "episode": 3,
+    "released": "2006-08-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0469111/img",
+    "overview": "A group of teenagers in Colorado find themselves being stalked and killed one by one by a mysterious figure with a hook, exactly one year after they covered up a friend's accidental death."
+   }
+  ]
+ }
+}

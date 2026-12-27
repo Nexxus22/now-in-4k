@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-mary-poppins",
+  "name": "Mary Poppins",
+  "poster": "https://images.metahub.space/poster/small/tt0058331/img",
+  "background": "https://images.metahub.space/background/medium/tt0058331/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0058331/img",
+  "releaseInfo": "1965-2018",
+  "runtime": "270 min",
+  "genres": [
+   "Comedy",
+   "Family",
+   "Fantasy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 4h 30m in total. When one ends, the next one starts.\nMary Poppins, Mary Poppins Returns.",
+  "videos": [
+   {
+    "id": "tt0058331",
+    "title": "Mary Poppins",
+    "season": 1,
+    "episode": 1,
+    "released": "1965-06-18T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0058331/img",
+    "overview": "In turn of the century London, a magical nanny employs music and adventure to help two neglected children become closer to their father."
+   },
+   {
+    "id": "tt5028340",
+    "title": "Mary Poppins Returns",
+    "season": 1,
+    "episode": 2,
+    "released": "2018-12-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt5028340/img",
+    "overview": "A few decades after her original visit, Mary Poppins, the magical nanny, returns to help the Banks siblings and Michael's children through a difficult time in their lives."
+   }
+  ]
+ }
+}

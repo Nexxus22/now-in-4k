@@ -1,0 +1,377 @@
+{
+ "metas": [
+  {
+   "id": "n4k-herbie",
+   "name": "Herbie",
+   "poster": "https://images.metahub.space/poster/small/tt0064603/img",
+   "background": "https://images.metahub.space/background/medium/tt0064603/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0064603/img",
+   "releaseInfo": "1969-2005",
+   "runtime": "495 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 15m in total. When one ends, the next one starts.\nThe Love Bug, Herbie Rides Again, Herbie Goes to Monte Carlo, Herbie Goes Bananas, Herbie: Fully Loaded."
+  },
+  {
+   "id": "n4k-an-american-tail",
+   "name": "An American Tail",
+   "poster": "https://images.metahub.space/poster/small/tt0090633/img",
+   "background": "https://images.metahub.space/background/medium/tt0090633/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090633/img",
+   "releaseInfo": "1986-1999",
+   "runtime": "311 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nAn American Tail, An American Tail: Fievel Goes West, An American Tail: The Treasure of Manhattan Island, An American Tail: The Mystery of the Night Monster."
+  },
+  {
+   "id": "n4k-curious-george",
+   "name": "Curious George",
+   "poster": "https://images.metahub.space/poster/small/tt0381971/img",
+   "background": "https://images.metahub.space/background/medium/tt0381971/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0381971/img",
+   "releaseInfo": "2006-2015",
+   "runtime": "249 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 09m in total. When one ends, the next one starts.\nCurious George, Curious George 2: Follow That Monkey!, Curious George 3: Back to the Jungle."
+  },
+  {
+   "id": "n4k-the-thin-man",
+   "name": "The Thin Man",
+   "poster": "https://images.metahub.space/poster/small/tt0025878/img",
+   "background": "https://images.metahub.space/background/medium/tt0025878/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0025878/img",
+   "releaseInfo": "1934-1947",
+   "runtime": "590 min",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 9h 50m in total. When one ends, the next one starts.\nThe Thin Man, After the Thin Man, Another Thin Man, Shadow of the Thin Man, The Thin Man Goes Home, Song of the Thin Man."
+  },
+  {
+   "id": "n4k-the-princess-switch",
+   "name": "The Princess Switch",
+   "poster": "https://images.metahub.space/poster/small/tt8954732/img",
+   "background": "https://images.metahub.space/background/medium/tt8954732/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8954732/img",
+   "releaseInfo": "2018-2020",
+   "runtime": "198 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 18m in total. When one ends, the next one starts.\nThe Princess Switch, The Princess Switch: Switched Again."
+  },
+  {
+   "id": "n4k-tremors",
+   "name": "Tremors",
+   "poster": "https://images.metahub.space/poster/small/tt0100814/img",
+   "background": "https://images.metahub.space/background/medium/tt0100814/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0100814/img",
+   "releaseInfo": "1990-2018",
+   "runtime": "598 min",
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 9h 58m in total. When one ends, the next one starts.\nTremors, Tremors II: Aftershocks, Tremors 3: Back to Perfection, Tremors 4: The Legend Begins, Tremors 5: Bloodlines, Tremors: A Cold Day in Hell."
+  },
+  {
+   "id": "n4k-the-marine",
+   "name": "The Marine",
+   "poster": "https://images.metahub.space/poster/small/tt0419946/img",
+   "background": "https://images.metahub.space/background/medium/tt0419946/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0419946/img",
+   "releaseInfo": "2006-2015",
+   "runtime": "363 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 03m in total. When one ends, the next one starts.\nThe Marine, The Marine 2, The Marine 3: Homefront, The Marine 4: Moving Target."
+  },
+  {
+   "id": "n4k-the-cheetah-girls",
+   "name": "The Cheetah Girls",
+   "poster": "https://images.metahub.space/poster/small/tt0338852/img",
+   "background": "https://images.metahub.space/background/medium/tt0338852/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0338852/img",
+   "releaseInfo": "2003-2008",
+   "runtime": "275 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nThe Cheetah Girls, The Cheetah Girls 2, The Cheetah Girls: One World."
+  },
+  {
+   "id": "n4k-leprechaun",
+   "name": "Leprechaun",
+   "poster": "https://images.metahub.space/poster/small/tt0107387/img",
+   "background": "https://images.metahub.space/background/medium/tt0107387/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0107387/img",
+   "releaseInfo": "1993-2014",
+   "runtime": "637 min",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 10h 37m in total. When one ends, the next one starts.\nLeprechaun, Leprechaun 2, Leprechaun 3, Leprechaun 4: In Space, Leprechaun 5: In the Hood, Leprechaun 6: Back 2 Tha Hood, Leprechaun: Origins."
+  },
+  {
+   "id": "n4k-3-ninjas",
+   "name": "3 Ninjas",
+   "poster": "https://images.metahub.space/poster/small/tt0103596/img",
+   "background": "https://images.metahub.space/background/medium/tt0103596/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0103596/img",
+   "releaseInfo": "1992-1998",
+   "runtime": "367 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\n3 Ninjas, 3 Ninjas Kick Back, 3 Ninjas: Knuckle Up, 3 Ninjas: High Noon at Mega Mountain."
+  },
+  {
+   "id": "n4k-return-of-the-living-dead",
+   "name": "Return of the Living Dead",
+   "poster": "https://images.metahub.space/poster/small/tt0089907/img",
+   "background": "https://images.metahub.space/background/medium/tt0089907/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0089907/img",
+   "releaseInfo": "1985-1994",
+   "runtime": "277 min",
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 37m in total. When one ends, the next one starts.\nThe Return of the Living Dead, Return of the Living Dead II, Return of the Living Dead III."
+  },
+  {
+   "id": "n4k-tall-girl",
+   "name": "Tall Girl",
+   "poster": "https://images.metahub.space/poster/small/tt9252508/img",
+   "background": "https://images.metahub.space/background/medium/tt9252508/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9252508/img",
+   "releaseInfo": "2019-2022",
+   "runtime": "198 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 18m in total. When one ends, the next one starts.\nTall Girl, Tall Girl 2."
+  },
+  {
+   "id": "n4k-road-to",
+   "name": "Road to …",
+   "poster": "https://images.metahub.space/poster/small/tt0032993/img",
+   "background": "https://images.metahub.space/background/medium/tt0032993/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0032993/img",
+   "releaseInfo": "1940-1952",
+   "runtime": "449 min",
+   "genres": [
+    "Comedy",
+    "Musical",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 7h 29m in total. When one ends, the next one starts.\nRoad to Singapore, Road to Zanzibar, Road to Morocco, Road to Rio, Road to Bali."
+  },
+  {
+   "id": "n4k-sharknado",
+   "name": "Sharknado",
+   "poster": "https://images.metahub.space/poster/small/tt2724064/img",
+   "background": "https://images.metahub.space/background/medium/tt2724064/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2724064/img",
+   "releaseInfo": "2013-2018",
+   "runtime": "535 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 8h 55m in total. When one ends, the next one starts.\nSharknado, Sharknado 2: The Second One, Sharknado 3: Oh Hell No!, Sharknado 4: The 4th Awakens, Sharknado 5: Global Swarming, The Last Sharknado: It's About Time."
+  },
+  {
+   "id": "n4k-lake-placid",
+   "name": "Lake Placid",
+   "poster": "https://images.metahub.space/poster/small/tt0139414/img",
+   "background": "https://images.metahub.space/background/medium/tt0139414/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0139414/img",
+   "releaseInfo": "1999-2015",
+   "runtime": "355 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 55m in total. When one ends, the next one starts.\nLake Placid, Lake Placid 2, Lake Placid 3, Lake Placid vs. Anaconda."
+  },
+  {
+   "id": "n4k-the-toxic-avenger",
+   "name": "The Toxic Avenger",
+   "poster": "https://images.metahub.space/poster/small/tt0090190/img",
+   "background": "https://images.metahub.space/background/medium/tt0090190/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090190/img",
+   "releaseInfo": "1984-2008",
+   "runtime": "416 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 56m in total. When one ends, the next one starts.\nThe Toxic Avenger, The Toxic Avenger Part II, The Toxic Avenger Part III: The Last Temptation of Toxie, Citizen Toxie: The Toxic Avenger IV."
+  },
+  {
+   "id": "n4k-teenage-apocalypse-trilogy",
+   "name": "Teenage Apocalypse trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0108366/img",
+   "background": "https://images.metahub.space/background/medium/tt0108366/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0108366/img",
+   "releaseInfo": "1993-1997",
+   "runtime": "247 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 07m in total. When one ends, the next one starts.\nTotally F***ed Up, The Doom Generation, Nowhere."
+  },
+  {
+   "id": "n4k-halloweentown",
+   "name": "Halloweentown",
+   "poster": "https://images.metahub.space/poster/small/tt0173886/img",
+   "background": "https://images.metahub.space/background/medium/tt0173886/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0173886/img",
+   "releaseInfo": "1998-2001",
+   "runtime": "165 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 45m in total. When one ends, the next one starts.\nHalloweentown, Halloweentown II: Kalabar's Revenge."
+  },
+  {
+   "id": "n4k-eating-out",
+   "name": "Eating Out",
+   "poster": "https://images.metahub.space/poster/small/tt0372884/img",
+   "background": "https://images.metahub.space/background/medium/tt0372884/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0372884/img",
+   "releaseInfo": "2004-2011",
+   "runtime": "334 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 34m in total. When one ends, the next one starts.\nEating Out, Eating Out 2: Sloppy Seconds, Eating Out: All You Can Eat, Eating Out: Drama Camp."
+  },
+  {
+   "id": "n4k-the-fairly-oddparents",
+   "name": "The Fairly OddParents",
+   "poster": "https://images.metahub.space/poster/small/tt1696192/img",
+   "background": "https://images.metahub.space/background/medium/tt1696192/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1696192/img",
+   "releaseInfo": "2011-2012",
+   "runtime": "122 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 02m in total. When one ends, the next one starts.\nA Fairly Odd Movie: Grow Up, Timmy Turner!, A Fairly Odd Christmas."
+  },
+  {
+   "id": "n4k-the-loud-house",
+   "name": "The Loud House",
+   "poster": "https://images.metahub.space/poster/small/tt6714432/img",
+   "background": "https://images.metahub.space/background/medium/tt6714432/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6714432/img",
+   "releaseInfo": "2021-2024",
+   "runtime": "314 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 14m in total. When one ends, the next one starts.\nThe Loud House Movie, A Loud House Christmas, The Casagrandes Movie, No Time to Spy: A Loud House Movie."
+  },
+  {
+   "id": "n4k-mega-shark",
+   "name": "Mega Shark",
+   "poster": "https://images.metahub.space/poster/small/tt1350498/img",
+   "background": "https://images.metahub.space/background/medium/tt1350498/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1350498/img",
+   "releaseInfo": "2009-2014",
+   "runtime": "266 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nMega Shark vs. Giant Octopus, Mega Shark vs. Crocosaurus, Mega Shark vs. Mecha Shark."
+  }
+ ]
+}

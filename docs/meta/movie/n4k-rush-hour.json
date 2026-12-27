@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-rush-hour",
+  "name": "Rush Hour",
+  "poster": "https://images.metahub.space/poster/small/tt0120812/img",
+  "background": "https://images.metahub.space/background/medium/tt0120812/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0120812/img",
+  "releaseInfo": "1998-2007",
+  "runtime": "277 min",
+  "genres": [
+   "Action",
+   "Comedy",
+   "Crime"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 37m in total. When one ends, the next one starts.\nRush Hour, Rush Hour 2, Rush Hour 3.",
+  "videos": [
+   {
+    "id": "tt0120812",
+    "title": "Rush Hour",
+    "season": 1,
+    "episode": 1,
+    "released": "1998-09-18T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0120812/img",
+    "overview": "A loyal and dedicated Hong Kong Inspector teams up with a reckless and loudmouthed L.A.P.D. detective to rescue the Chinese Consul's kidnapped daughter, while trying to arrest a dangerous crime lord along the way."
+   },
+   {
+    "id": "tt0266915",
+    "title": "Rush Hour 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2001-08-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0266915/img",
+    "overview": "Carter and Lee head to Hong Kong for a vacation, but become embroiled in a counterfeit money scam."
+   },
+   {
+    "id": "tt0293564",
+    "title": "Rush Hour 3",
+    "season": 1,
+    "episode": 3,
+    "released": "2007-08-10T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0293564/img",
+    "overview": "After an attempted assassination on Ambassador Han, Lee and Carter head to Paris to protect a French woman with knowledge of the Triads' secret leaders."
+   }
+  ]
+ }
+}

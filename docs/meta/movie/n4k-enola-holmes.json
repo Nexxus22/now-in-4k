@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-enola-holmes",
+  "name": "Enola Holmes",
+  "poster": "https://images.metahub.space/poster/small/tt7846844/img",
+  "background": "https://images.metahub.space/background/medium/tt7846844/img",
+  "logo": "https://images.metahub.space/logo/medium/tt7846844/img",
+  "releaseInfo": "2020-2022",
+  "runtime": "255 min",
+  "genres": [
+   "Adventure",
+   "Crime",
+   "Drama"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 4h 15m in total. When one ends, the next one starts.\nEnola Holmes, Enola Holmes 2.",
+  "videos": [
+   {
+    "id": "tt7846844",
+    "title": "Enola Holmes",
+    "season": 1,
+    "episode": 1,
+    "released": "2020-09-23T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt7846844/img",
+    "overview": "When Enola Holmes, Sherlock's sister, discovers her mother is missing, she endeavors to find her, becoming a super-sleuth in her own right as she outwits her famous brother and unravels a dangerous conspiracy."
+   },
+   {
+    "id": "tt14641788",
+    "title": "Enola Holmes 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2022-11-04T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt14641788/img",
+    "overview": "Now a detective-for-hire, Enola Holmes takes on her first official case to find a missing girl as the sparks of a dangerous conspiracy ignite a mystery that requires the help of friends - and Sherlock himself - to unravel."
+   }
+  ]
+ }
+}

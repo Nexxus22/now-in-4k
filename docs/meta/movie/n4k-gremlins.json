@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "id": "n4k-gremlins",
+  "name": "Gremlins",
+  "poster": "https://images.metahub.space/poster/small/tt0087363/img",
+  "background": "https://images.metahub.space/background/medium/tt0087363/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0087363/img",
+  "releaseInfo": "1984-1990",
+  "runtime": "212 min",
+  "genres": [
+   "Fantasy",
+   "Horror"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 32m in total. When one ends, the next one starts.\nGremlins, Gremlins 2: The New Batch.",
+  "videos": [
+   {
+    "id": "tt0087363",
+    "title": "Gremlins",
+    "season": 1,
+    "episode": 1,
+    "released": "1984-06-08T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0087363/img",
+    "overview": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town."
+   },
+   {
+    "id": "tt0099700",
+    "title": "Gremlins 2: The New Batch",
+    "season": 1,
+    "episode": 2,
+    "released": "1990-06-15T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0099700/img",
+    "overview": "The Gremlins are back, and this time, they've taken control of a New York City media mogul's high-tech skyscraper."
+   }
+  ]
+ }
+}

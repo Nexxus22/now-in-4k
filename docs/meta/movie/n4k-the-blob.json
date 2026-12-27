@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "n4k-the-blob",
+  "name": "The Blob",
+  "poster": "https://images.metahub.space/poster/small/tt0051418/img",
+  "background": "https://images.metahub.space/background/medium/tt0051418/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0051418/img",
+  "releaseInfo": "1958-1988",
+  "runtime": "264 min",
+  "genres": [
+   "Horror",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 24m in total. When one ends, the next one starts.\nThe Blob, Son of Blob, The Blob.",
+  "videos": [
+   {
+    "id": "tt0051418",
+    "title": "The Blob",
+    "season": 1,
+    "episode": 1,
+    "released": "1958-09-10T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0051418/img",
+    "overview": "An alien lifeform consumes everything in its path as it grows and grows."
+   },
+   {
+    "id": "tt0068271",
+    "title": "Son of Blob",
+    "season": 1,
+    "episode": 2,
+    "released": "1972-06-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0068271/img",
+    "overview": "A technician brings a frozen specimen of the original Blob back from the North Pole. When his wife accidentally defrosts the thing, it terrorizes the populace, including the local hippies, kittens, and bowlers."
+   },
+   {
+    "id": "tt0094761",
+    "title": "The Blob",
+    "season": 1,
+    "episode": 3,
+    "released": "1988-08-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0094761/img",
+    "overview": "A deadly entity from space crash-lands near a small town, and begins consuming anyone in its path. Panic ensues, as shady government scientists try to contain the horrific creature."
+   }
+  ]
+ }
+}

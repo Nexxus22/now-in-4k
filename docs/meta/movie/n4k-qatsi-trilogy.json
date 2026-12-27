@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "id": "n4k-qatsi-trilogy",
+  "name": "Qatsi trilogy",
+  "poster": "https://images.metahub.space/poster/small/tt0095895/img",
+  "background": "https://images.metahub.space/background/medium/tt0095895/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0095895/img",
+  "releaseInfo": "1988-2003",
+  "runtime": "189 min",
+  "genres": [
+   "Documentary",
+   "Music"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 09m in total. When one ends, the next one starts.\nPowaqqatsi, Naqoyqatsi.",
+  "videos": [
+   {
+    "id": "tt0095895",
+    "title": "Powaqqatsi",
+    "season": 1,
+    "episode": 1,
+    "released": "1988-06-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0095895/img",
+    "overview": "An exploration of technologically developing nations and the effect the transition to Western-style modernization has had on them."
+   },
+   {
+    "id": "tt0145937",
+    "title": "Naqoyqatsi",
+    "season": 1,
+    "episode": 2,
+    "released": "2003-01-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0145937/img",
+    "overview": "A visual montage portrait of our contemporary world dominated by globalized technology and violence."
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "id": "n4k-the-devil-wears-prada",
+  "name": "The Devil Wears Prada",
+  "poster": "https://images.metahub.space/poster/small/tt0458352/img",
+  "background": "https://images.metahub.space/background/medium/tt0458352/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0458352/img",
+  "releaseInfo": "2006-2026",
+  "runtime": "228 min",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 48m in total. When one ends, the next one starts.\nThe Devil Wears Prada, The Devil Wears Prada 2.",
+  "videos": [
+   {
+    "id": "tt0458352",
+    "title": "The Devil Wears Prada",
+    "season": 1,
+    "episode": 1,
+    "released": "2006-06-30T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0458352/img",
+    "overview": "An aspiring journalist starts working as an assistant to the cruel editor-in-chief of a high-fashion magazine."
+   },
+   {
+    "id": "tt33612209",
+    "title": "The Devil Wears Prada 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2026-05-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt33612209/img",
+    "overview": "Andy Sachs reunites with Miranda Priestly as they navigate their careers amid the decline of traditional magazine publishing."
+   }
+  ]
+ }
+}

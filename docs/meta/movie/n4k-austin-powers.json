@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "n4k-austin-powers",
+  "name": "Austin Powers",
+  "poster": "https://images.metahub.space/poster/small/tt0118655/img",
+  "background": "https://images.metahub.space/background/medium/tt0118655/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0118655/img",
+  "releaseInfo": "1997-2002",
+  "runtime": "278 min",
+  "genres": [
+   "Adventure",
+   "Comedy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 38m in total. When one ends, the next one starts.\nAustin Powers: International Man of Mystery, Austin Powers: The Spy Who Shagged Me, Austin Powers in Goldmember.",
+  "videos": [
+   {
+    "id": "tt0118655",
+    "title": "Austin Powers: International Man of Mystery",
+    "season": 1,
+    "episode": 1,
+    "released": "1997-05-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0118655/img",
+    "overview": "A world-class playboy and part-time secret agent from the 1960s emerges after thirty years in a cryogenic state to battle with his nemesis Dr. Evil."
+   },
+   {
+    "id": "tt0145660",
+    "title": "Austin Powers: The Spy Who Shagged Me",
+    "season": 1,
+    "episode": 2,
+    "released": "1999-06-11T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0145660/img",
+    "overview": "Dr. Evil is back and has invented a new time machine that allows him to go back to the 1960s and steal Austin Powers' mojo, inadvertently leaving him \"shagless\"."
+   },
+   {
+    "id": "tt0295178",
+    "title": "Austin Powers in Goldmember",
+    "season": 1,
+    "episode": 3,
+    "released": "2002-07-26T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0295178/img",
+    "overview": "Upon learning that his father has been kidnapped, Austin Powers must travel to 1975 and defeat the aptly named villain Goldmember, who is working with Dr. Evil."
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-annabelle",
+  "name": "Annabelle",
+  "poster": "https://images.metahub.space/poster/small/tt3322940/img",
+  "background": "https://images.metahub.space/background/medium/tt3322940/img",
+  "logo": "https://images.metahub.space/logo/medium/tt3322940/img",
+  "releaseInfo": "2014-2019",
+  "runtime": "315 min",
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 15m in total. When one ends, the next one starts.\nAnnabelle, Annabelle: Creation, Annabelle Comes Home.",
+  "videos": [
+   {
+    "id": "tt3322940",
+    "title": "Annabelle",
+    "season": 1,
+    "episode": 1,
+    "released": "2014-10-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3322940/img",
+    "overview": "A couple begins to experience terrifying supernatural occurrences involving a vintage doll shortly after their home is invaded by satanic cultists."
+   },
+   {
+    "id": "tt5140878",
+    "title": "Annabelle: Creation",
+    "season": 1,
+    "episode": 2,
+    "released": "2017-08-11T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt5140878/img",
+    "overview": "Twelve years after the tragic death of their little girl, a doll-maker and his wife welcome a nun and several girls from a shuttered orphanage into their home, where they become the target of the doll-maker's possessed creation, A..."
+   },
+   {
+    "id": "tt8350360",
+    "title": "Annabelle Comes Home",
+    "season": 1,
+    "episode": 3,
+    "released": "2019-06-26T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt8350360/img",
+    "overview": "While babysitting the daughter of Ed and Lorraine Warren, a teenager and her friend unknowingly awaken an evil spirit trapped in a doll."
+   }
+  ]
+ }
+}

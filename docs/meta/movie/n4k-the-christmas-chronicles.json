@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-the-christmas-chronicles",
+  "name": "The Christmas Chronicles",
+  "poster": "https://images.metahub.space/poster/small/tt2990140/img",
+  "background": "https://images.metahub.space/background/medium/tt2990140/img",
+  "logo": "https://images.metahub.space/logo/medium/tt2990140/img",
+  "releaseInfo": "2018-2020",
+  "runtime": "216 min",
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Family"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 36m in total. When one ends, the next one starts.\nThe Christmas Chronicles, The Christmas Chronicles: Part Two.",
+  "videos": [
+   {
+    "id": "tt2990140",
+    "title": "The Christmas Chronicles",
+    "season": 1,
+    "episode": 1,
+    "released": "2018-11-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2990140/img",
+    "overview": "The story of sister and brother, Kate and Teddy Pierce, whose Christmas Eve plan to catch Santa Claus on camera turns into an unexpected journey that most kids could only dream about."
+   },
+   {
+    "id": "tt11057644",
+    "title": "The Christmas Chronicles: Part Two",
+    "season": 1,
+    "episode": 2,
+    "released": "2020-11-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt11057644/img",
+    "overview": "Kate Pierce, now a cynical teen, is unexpectedly reunited with Santa Claus when a mysterious troublemaker threatens to cancel Christmas--forever."
+   }
+  ]
+ }
+}

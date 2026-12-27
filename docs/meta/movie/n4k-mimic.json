@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "n4k-mimic",
+  "name": "Mimic",
+  "poster": "https://images.metahub.space/poster/small/tt0119675/img",
+  "background": "https://images.metahub.space/background/medium/tt0119675/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0119675/img",
+  "releaseInfo": "1997-2003",
+  "runtime": "264 min",
+  "genres": [
+   "Horror",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 24m in total. When one ends, the next one starts.\nMimic, Mimic 2, Mimic: Sentinel.",
+  "videos": [
+   {
+    "id": "tt0119675",
+    "title": "Mimic",
+    "season": 1,
+    "episode": 1,
+    "released": "1997-08-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0119675/img",
+    "overview": "A genetically engineered insect designed to eradicate a deadly disease evolves into a predatory threat, forcing its creator to confront the monstrous consequences of her scientific ambition in the dark tunnels beneath New York City."
+   },
+   {
+    "id": "tt0239641",
+    "title": "Mimic 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2001-07-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0239641/img",
+    "overview": "A human mimicking giant bug survived Mimic (1997) and is killing humans and stalking a woman, who's bug/biology school teacher in NYC."
+   },
+   {
+    "id": "tt0330634",
+    "title": "Mimic: Sentinel",
+    "season": 1,
+    "episode": 3,
+    "released": "2003-10-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0330634/img",
+    "overview": "A man enclosed in a plastic bubble, his sister, and their best friend must defend an apartment complex from the mutant Judas Breed insects."
+   }
+  ]
+ }
+}

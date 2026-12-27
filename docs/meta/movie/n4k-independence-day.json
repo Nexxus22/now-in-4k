@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-independence-day",
+  "name": "Independence Day",
+  "poster": "https://images.metahub.space/poster/small/tt0116629/img",
+  "background": "https://images.metahub.space/background/medium/tt0116629/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0116629/img",
+  "releaseInfo": "1996-2016",
+  "runtime": "265 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 4h 25m in total. When one ends, the next one starts.\nIndependence Day, Independence Day: Resurgence.",
+  "videos": [
+   {
+    "id": "tt0116629",
+    "title": "Independence Day",
+    "season": 1,
+    "episode": 1,
+    "released": "1996-07-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0116629/img",
+    "overview": "The aliens are coming and their goal is to invade and destroy Earth. Fighting superior technology, mankind's best weapon is the will to survive."
+   },
+   {
+    "id": "tt1628841",
+    "title": "Independence Day: Resurgence",
+    "season": 1,
+    "episode": 2,
+    "released": "2016-06-24T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1628841/img",
+    "overview": "Two decades after the first Independence Day invasion, Earth is faced with a new extra-Solar threat. But will mankind's new space defenses be enough?"
+   }
+  ]
+ }
+}

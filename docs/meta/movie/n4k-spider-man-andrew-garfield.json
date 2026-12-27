@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "id": "n4k-spider-man-andrew-garfield",
+  "name": "Spider-Man (Andrew Garfield)",
+  "poster": "https://images.metahub.space/poster/small/tt0948470/img",
+  "background": "https://images.metahub.space/background/medium/tt0948470/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0948470/img",
+  "releaseInfo": "2012-2014",
+  "runtime": "277 min",
+  "genres": [
+   "Action",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 4h 37m in total. When one ends, the next one starts.\nThe Amazing Spider-Man, The Amazing Spider-Man 2.",
+  "videos": [
+   {
+    "id": "tt0948470",
+    "title": "The Amazing Spider-Man",
+    "season": 1,
+    "episode": 1,
+    "released": "2012-07-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0948470/img",
+    "overview": "After Peter Parker is bitten by a genetically altered spider, he gains newfound, spider-like powers and ventures out to save the city from the machinations of a mysterious reptilian foe."
+   },
+   {
+    "id": "tt1872181",
+    "title": "The Amazing Spider-Man 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2014-05-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1872181/img",
+    "overview": "When New York is put under siege by Oscorp, it is up to Spider-Man to save the city he swore to protect as well as his loved ones."
+   }
+  ]
+ }
+}

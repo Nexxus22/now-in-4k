@@ -1,0 +1,37 @@
+{
+ "meta": {
+  "id": "n4k-mean-girls",
+  "name": "Mean Girls",
+  "poster": "https://images.metahub.space/poster/small/tt0377092/img",
+  "background": "https://images.metahub.space/background/medium/tt0377092/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0377092/img",
+  "releaseInfo": "2004-2011",
+  "runtime": "193 min",
+  "genres": [
+   "Comedy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 13m in total. When one ends, the next one starts.\nMean Girls, Mean Girls 2.",
+  "videos": [
+   {
+    "id": "tt0377092",
+    "title": "Mean Girls",
+    "season": 1,
+    "episode": 1,
+    "released": "2004-04-30T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0377092/img",
+    "overview": "Cady Heron is a hit with The Plastics, the A-list girl clique at her new school, until she makes the mistake of falling for Aaron Samuels, the ex-boyfriend of alpha Plastic Regina George."
+   },
+   {
+    "id": "tt1679235",
+    "title": "Mean Girls 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2011-01-23T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1679235/img",
+    "overview": "The Plastics are back in the long-awaited follow-up to the smash hit Mean Girls - and now the clique is more fashionable, funny and ferocious than ever."
+   }
+  ]
+ }
+}

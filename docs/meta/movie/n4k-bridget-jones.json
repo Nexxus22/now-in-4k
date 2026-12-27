@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "id": "n4k-bridget-jones",
+  "name": "Bridget Jones",
+  "poster": "https://images.metahub.space/poster/small/tt0243155/img",
+  "background": "https://images.metahub.space/background/medium/tt0243155/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0243155/img",
+  "releaseInfo": "2001-2025",
+  "runtime": "452 min",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "4 movies · 7h 32m in total. When one ends, the next one starts.\nBridget Jones's Diary, Bridget Jones: The Edge of Reason, Bridget Jones's Baby, Bridget Jones: Mad About the Boy.",
+  "videos": [
+   {
+    "id": "tt0243155",
+    "title": "Bridget Jones's Diary",
+    "season": 1,
+    "episode": 1,
+    "released": "2001-04-13T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0243155/img",
+    "overview": "Bridget Jones is determined to improve herself while she looks for love in a year in which she keeps a personal diary."
+   },
+   {
+    "id": "tt0317198",
+    "title": "Bridget Jones: The Edge of Reason",
+    "season": 1,
+    "episode": 2,
+    "released": "2004-11-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0317198/img",
+    "overview": "After finding love, Bridget Jones questions if she really has everything she'd ever dreamed of having."
+   },
+   {
+    "id": "tt1473832",
+    "title": "Bridget Jones's Baby",
+    "season": 1,
+    "episode": 3,
+    "released": "2016-09-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1473832/img",
+    "overview": "Bridget Jones' focus on her single and professional life is interrupted when she discovers she is pregnant, but is unsure of the identity of the father."
+   },
+   {
+    "id": "tt32063050",
+    "title": "Bridget Jones: Mad About the Boy",
+    "season": 1,
+    "episode": 4,
+    "released": "2025-02-13T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt32063050/img",
+    "overview": "After jumping back into the dating pool, single mother Bridget Jones finds herself caught between a younger man and her son's science teacher."
+   }
+  ]
+ }
+}

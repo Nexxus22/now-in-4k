@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-deadpool",
+  "name": "Deadpool",
+  "poster": "https://images.metahub.space/poster/small/tt1431045/img",
+  "background": "https://images.metahub.space/background/medium/tt1431045/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1431045/img",
+  "releaseInfo": "2016-2024",
+  "runtime": "356 min",
+  "genres": [
+   "Action",
+   "Comedy",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 56m in total. When one ends, the next one starts.\nDeadpool, Deadpool 2, Deadpool & Wolverine.",
+  "videos": [
+   {
+    "id": "tt1431045",
+    "title": "Deadpool",
+    "season": 1,
+    "episode": 1,
+    "released": "2016-02-12T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1431045/img",
+    "overview": "A wisecracking mercenary gets experimented on and becomes immortal yet hideously scarred, and sets out to track down the man who ruined his looks."
+   },
+   {
+    "id": "tt5463162",
+    "title": "Deadpool 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2018-05-18T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt5463162/img",
+    "overview": "Foul-mouthed mutant mercenary Wade Wilson (a.k.a. Deadpool) assembles a team of fellow mutant rogues to protect a young boy with abilities from the brutal, time-traveling cyborg Cable."
+   },
+   {
+    "id": "tt6263850",
+    "title": "Deadpool & Wolverine",
+    "season": 1,
+    "episode": 3,
+    "released": "2024-07-26T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt6263850/img",
+    "overview": "Deadpool is offered a place in the Marvel Cinematic Universe by the Time Variance Authority, but instead recruits a variant of Wolverine to save his universe from extinction."
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-moana",
+  "name": "Moana",
+  "poster": "https://images.metahub.space/poster/small/tt3521164/img",
+  "background": "https://images.metahub.space/background/medium/tt3521164/img",
+  "logo": "https://images.metahub.space/logo/medium/tt3521164/img",
+  "releaseInfo": "2016-2024",
+  "runtime": "207 min",
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Comedy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nMoana, Moana 2.",
+  "videos": [
+   {
+    "id": "tt3521164",
+    "title": "Moana",
+    "season": 1,
+    "episode": 1,
+    "released": "2016-11-23T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3521164/img",
+    "overview": "In ancient Polynesia, when a terrible curse incurred by the demigod Maui reaches Moana's island, she answers the Ocean's call to seek out Maui to set things right."
+   },
+   {
+    "id": "tt13622970",
+    "title": "Moana 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2024-11-27T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt13622970/img",
+    "overview": "After receiving an unexpected call from her wayfinding ancestors, Moana must journey to the far seas of Oceania and into dangerous, long-lost waters for an adventure unlike anything she's ever faced."
+   }
+  ]
+ }
+}

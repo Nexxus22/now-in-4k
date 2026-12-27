@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "n4k-america-trilogy",
+  "name": "America trilogy",
+  "poster": "https://images.metahub.space/poster/small/tt0064116/img",
+  "background": "https://images.metahub.space/background/medium/tt0064116/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0064116/img",
+  "releaseInfo": "1969-1984",
+  "runtime": "462 min",
+  "genres": [
+   "Drama",
+   "Western"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 7h 42m in total. When one ends, the next one starts.\nOnce Upon a Time in the West, Duck, You Sucker!, Once Upon a Time in America.",
+  "videos": [
+   {
+    "id": "tt0064116",
+    "title": "Once Upon a Time in the West",
+    "season": 1,
+    "episode": 1,
+    "released": "1969-07-04T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0064116/img",
+    "overview": "A mysterious stranger with a harmonica teams up with a notorious desperado to protect a beautiful widow and her land from a ruthless assassin in the employ of a railroad tycoon."
+   },
+   {
+    "id": "tt0067140",
+    "title": "Duck, You Sucker!",
+    "season": 1,
+    "episode": 2,
+    "released": "1972-07-07T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0067140/img",
+    "overview": "A low-life bandit and an I.R.A. explosives expert rebel against the government and become heroes of the Mexican Revolution."
+   },
+   {
+    "id": "tt0087843",
+    "title": "Once Upon a Time in America",
+    "season": 1,
+    "episode": 3,
+    "released": "1984-06-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0087843/img",
+    "overview": "A former New York gangster returns after decades in exile, confronting the friendships, dreams, and regrets that shaped his rise from street kid to Prohibition-era mobster."
+   }
+  ]
+ }
+}

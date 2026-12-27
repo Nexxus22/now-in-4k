@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "n4k-harold-and-kumar",
+  "name": "Harold & Kumar",
+  "poster": "https://images.metahub.space/poster/small/tt0366551/img",
+  "background": "https://images.metahub.space/background/medium/tt0366551/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0366551/img",
+  "releaseInfo": "2004-2011",
+  "runtime": "279 min",
+  "genres": [
+   "Adventure",
+   "Comedy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 39m in total. When one ends, the next one starts.\nHarold & Kumar Go to White Castle, Harold & Kumar Escape from Guantanamo Bay, A Very Harold & Kumar Christmas.",
+  "videos": [
+   {
+    "id": "tt0366551",
+    "title": "Harold & Kumar Go to White Castle",
+    "season": 1,
+    "episode": 1,
+    "released": "2004-07-30T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0366551/img",
+    "overview": "A Korean-American office worker and his Indian-American stoner friend embark on a quest to satisfy their desire for White Castle burgers."
+   },
+   {
+    "id": "tt0481536",
+    "title": "Harold & Kumar Escape from Guantanamo Bay",
+    "season": 1,
+    "episode": 2,
+    "released": "2008-04-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0481536/img",
+    "overview": "After being mistaken for terrorists and thrown into Guantánamo Bay, stoners Harold and Kumar escape and return to the U.S., where they proceed to flee across the country with federal agents in hot pursuit."
+   },
+   {
+    "id": "tt1268799",
+    "title": "A Very Harold & Kumar Christmas",
+    "season": 1,
+    "episode": 3,
+    "released": "2011-11-04T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1268799/img",
+    "overview": "Six years after their Guantanamo Bay adventure, stoner buds Harold Lee and Kumar Patel cause a holiday fracas by inadvertently burning down Harold's father-in-law's prize Christmas tree."
+   }
+  ]
+ }
+}

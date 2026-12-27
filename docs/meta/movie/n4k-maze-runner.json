@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-maze-runner",
+  "name": "Maze Runner",
+  "poster": "https://images.metahub.space/poster/small/tt1790864/img",
+  "background": "https://images.metahub.space/background/medium/tt1790864/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1790864/img",
+  "releaseInfo": "2014-2018",
+  "runtime": "387 min",
+  "genres": [
+   "Action",
+   "Mystery",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 6h 27m in total. When one ends, the next one starts.\nThe Maze Runner, Maze Runner: The Scorch Trials, Maze Runner: The Death Cure.",
+  "videos": [
+   {
+    "id": "tt1790864",
+    "title": "The Maze Runner",
+    "season": 1,
+    "episode": 1,
+    "released": "2014-09-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1790864/img",
+    "overview": "A teen with no memory of the outside world awakens in a gigantic maze guarded by deadly creatures, and plots a daring escape."
+   },
+   {
+    "id": "tt4046784",
+    "title": "Maze Runner: The Scorch Trials",
+    "season": 1,
+    "episode": 2,
+    "released": "2015-09-18T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt4046784/img",
+    "overview": "After having escaped the Maze, the Gladers face a new set of challenges on the open roads of a desolate landscape filled with unimaginable obstacles."
+   },
+   {
+    "id": "tt4500922",
+    "title": "Maze Runner: The Death Cure",
+    "season": 1,
+    "episode": 3,
+    "released": "2018-01-26T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt4500922/img",
+    "overview": "In a desperate attempt to save their friends, the Gladers try to infiltrate a fortified city and make it out alive."
+   }
+  ]
+ }
+}

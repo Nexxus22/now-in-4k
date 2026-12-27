@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "id": "n4k-shrek",
+  "name": "Shrek",
+  "poster": "https://images.metahub.space/poster/small/tt0126029/img",
+  "background": "https://images.metahub.space/background/medium/tt0126029/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0126029/img",
+  "releaseInfo": "2001-2011",
+  "runtime": "458 min",
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Comedy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "5 movies · 7h 38m in total. When one ends, the next one starts.\nShrek, Shrek 2, Shrek the Third, Shrek Forever After, Puss in Boots.",
+  "videos": [
+   {
+    "id": "tt0126029",
+    "title": "Shrek",
+    "season": 1,
+    "episode": 1,
+    "released": "2001-05-18T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0126029/img",
+    "overview": "A mean lord exiles fairytale creatures to the swamp of a grumpy ogre, who must go on a quest and rescue a princess for the lord in order to get his land back."
+   },
+   {
+    "id": "tt0298148",
+    "title": "Shrek 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2004-05-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0298148/img",
+    "overview": "Shrek and Fiona travel to the Kingdom of Far Far Away, where Fiona's parents are King and Queen, to celebrate their marriage. When they arrive, they find they are not as welcome as they thought they would be."
+   },
+   {
+    "id": "tt0413267",
+    "title": "Shrek the Third",
+    "season": 1,
+    "episode": 3,
+    "released": "2007-05-18T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0413267/img",
+    "overview": "Reluctantly designated as the heir to the land of Far, Far Away, Shrek hatches a plan to install the rebellious Artie as the new king while Princess Fiona tries to fend off a coup d'état by the jilted Prince Charming."
+   },
+   {
+    "id": "tt0892791",
+    "title": "Shrek Forever After",
+    "season": 1,
+    "episode": 4,
+    "released": "2010-05-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0892791/img",
+    "overview": "Rumpelstiltskin tricks a mid-life crisis burdened Shrek into allowing himself to be erased from existence and cast in a dark alternate timeline where Rumpelstiltskin rules supreme."
+   },
+   {
+    "id": "tt0448694",
+    "title": "Puss in Boots",
+    "season": 1,
+    "episode": 5,
+    "released": "2011-11-15T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0448694/img",
+    "overview": "An outlaw cat, his childhood egg-friend, and a seductive thief kitty set out in search for the eggs of the fabled Golden Goose to clear his name, restore his lost honor, and regain the trust of his mother and town."
+   }
+  ]
+ }
+}

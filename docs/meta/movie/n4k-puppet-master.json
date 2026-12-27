@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "id": "n4k-puppet-master",
+  "name": "Puppet Master",
+  "poster": "https://images.metahub.space/poster/small/tt0100438/img",
+  "background": "https://images.metahub.space/background/medium/tt0100438/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0100438/img",
+  "releaseInfo": "1990-1994",
+  "runtime": "252 min",
+  "genres": [
+   "Fantasy",
+   "Horror",
+   "Sci-Fi",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 12m in total. When one ends, the next one starts.\nPuppet Master II, Puppet Master III: Toulon's Revenge, Puppet Master 5.",
+  "videos": [
+   {
+    "id": "tt0100438",
+    "title": "Puppet Master II",
+    "season": 1,
+    "episode": 1,
+    "released": "1991-02-07T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0100438/img",
+    "overview": "The puppets return and hunt paranormal researchers in an attempt to take their brain fluid for their master, Andre Toulon."
+   },
+   {
+    "id": "tt0102728",
+    "title": "Puppet Master III: Toulon's Revenge",
+    "season": 1,
+    "episode": 2,
+    "released": "1992-05-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0102728/img",
+    "overview": "A puppeteer's ability to bring inanimate objects to life attracts the attention of the Nazis during World War II."
+   },
+   {
+    "id": "tt0110916",
+    "title": "Puppet Master 5",
+    "season": 1,
+    "episode": 3,
+    "released": "1995-09-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0110916/img",
+    "overview": "The puppets battle their most powerful enemy yet as they protect their new master from the demon God that created the Secret of Life."
+   }
+  ]
+ }
+}

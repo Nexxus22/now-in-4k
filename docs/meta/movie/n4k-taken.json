@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-taken",
+  "name": "Taken",
+  "poster": "https://images.metahub.space/poster/small/tt0936501/img",
+  "background": "https://images.metahub.space/background/medium/tt0936501/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0936501/img",
+  "releaseInfo": "2009-2015",
+  "runtime": "294 min",
+  "genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 54m in total. When one ends, the next one starts.\nTaken, Taken 2, Taken 3.",
+  "videos": [
+   {
+    "id": "tt0936501",
+    "title": "Taken",
+    "season": 1,
+    "episode": 1,
+    "released": "2009-01-30T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0936501/img",
+    "overview": "A retired CIA agent travels across Europe and relies on his old skills to save his estranged daughter, who has been kidnapped while on a trip to Paris."
+   },
+   {
+    "id": "tt1397280",
+    "title": "Taken 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2012-10-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1397280/img",
+    "overview": "In Istanbul, retired CIA operative Bryan Mills and his wife are taken hostage by the father of a kidnapper Mills killed while rescuing his daughter."
+   },
+   {
+    "id": "tt2446042",
+    "title": "Taken 3",
+    "season": 1,
+    "episode": 3,
+    "released": "2015-01-09T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2446042/img",
+    "overview": "Framed for his ex-Wife's murder, Bryan Mills sets out to take revenge on the real killers."
+   }
+  ]
+ }
+}

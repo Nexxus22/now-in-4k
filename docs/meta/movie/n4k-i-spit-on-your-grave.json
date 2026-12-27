@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "id": "n4k-i-spit-on-your-grave",
+  "name": "I Spit on Your Grave",
+  "poster": "https://images.metahub.space/poster/small/tt0077713/img",
+  "background": "https://images.metahub.space/background/medium/tt0077713/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0077713/img",
+  "releaseInfo": "1978-2015",
+  "runtime": "406 min",
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "4 movies · 6h 46m in total. When one ends, the next one starts.\nI Spit on Your Grave, I Spit on Your Grave, I Spit on Your Grave 2, I Spit on Your Grave: Vengeance Is Mine.",
+  "videos": [
+   {
+    "id": "tt0077713",
+    "title": "I Spit on Your Grave",
+    "season": 1,
+    "episode": 1,
+    "released": "1978-11-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0077713/img",
+    "overview": "An aspiring writer is repeatedly assaulted, humiliated, and left for dead by four men she systematically hunts down to seek revenge."
+   },
+   {
+    "id": "tt1242432",
+    "title": "I Spit on Your Grave",
+    "season": 1,
+    "episode": 2,
+    "released": "2010-06-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1242432/img",
+    "overview": "A writer who is brutalized during her cabin retreat seeks revenge on her attackers, who left her for dead."
+   },
+   {
+    "id": "tt2537176",
+    "title": "I Spit on Your Grave 2",
+    "season": 1,
+    "episode": 3,
+    "released": "2013-09-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2537176/img",
+    "overview": "When Katie innocently accepts an offer to have new photos taken for her portfolio, the experience quickly turns into a nightmare of rape, torture and kidnapping. Now, she will have to find the strength to exact her brutal revenge."
+   },
+   {
+    "id": "tt4530884",
+    "title": "I Spit on Your Grave: Vengeance Is Mine",
+    "season": 1,
+    "episode": 4,
+    "released": "2015-11-29T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt4530884/img",
+    "overview": "Jennifer is still haunted by the memory of being gang raped and almost killed years ago. At her therapist's advice, she joins group therapy and meets similar women. She befriends one and they want more than just talk - justice/ven..."
+   }
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "id": "n4k-home-alone",
+  "name": "Home Alone",
+  "poster": "https://images.metahub.space/poster/small/tt0099785/img",
+  "background": "https://images.metahub.space/background/medium/tt0099785/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0099785/img",
+  "releaseInfo": "1990-2012",
+  "runtime": "499 min",
+  "genres": [
+   "Comedy",
+   "Family"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "5 movies · 8h 19m in total. When one ends, the next one starts.\nHome Alone, Home Alone 2: Lost in New York, Home Alone 3, Home Alone 4: Taking Back the House, Home Alone: The Holiday Heist.",
+  "videos": [
+   {
+    "id": "tt0099785",
+    "title": "Home Alone",
+    "season": 1,
+    "episode": 1,
+    "released": "1990-11-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0099785/img",
+    "overview": "An eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve."
+   },
+   {
+    "id": "tt0104431",
+    "title": "Home Alone 2: Lost in New York",
+    "season": 1,
+    "episode": 2,
+    "released": "1992-11-20T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0104431/img",
+    "overview": "Kevin is separated from his family again when he accidentally boards a flight to New York City during a Christmas trip to Miami. However he crosses paths with the same burglars, who now plan to rob a toy store on Christmas Eve."
+   },
+   {
+    "id": "tt0119303",
+    "title": "Home Alone 3",
+    "season": 1,
+    "episode": 3,
+    "released": "1997-12-12T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0119303/img",
+    "overview": "Alex Pruitt, an 8-year-old boy living in Chicago, must fend off four international criminals who are seeking a top-secret microchip in his toy car."
+   },
+   {
+    "id": "tt0329200",
+    "title": "Home Alone 4: Taking Back the House",
+    "season": 1,
+    "episode": 4,
+    "released": "2002-11-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0329200/img",
+    "overview": "Amidst his parents' impending divorce, Kevin McCallister must foil his old nemesis Marv and his wife Vera's plot to kidnap a Crown Prince."
+   },
+   {
+    "id": "tt2308733",
+    "title": "Home Alone: The Holiday Heist",
+    "season": 1,
+    "episode": 5,
+    "released": "2012-11-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2308733/img",
+    "overview": "Finn Baxter sets up booby traps to catch the ghost of his new home's former occupant, then discovers that he must protect the house and his sister from three bumbling art thieves."
+   }
+  ]
+ }
+}

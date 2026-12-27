@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-teenage-apocalypse-trilogy",
+  "name": "Teenage Apocalypse trilogy",
+  "poster": "https://images.metahub.space/poster/small/tt0108366/img",
+  "background": "https://images.metahub.space/background/medium/tt0108366/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0108366/img",
+  "releaseInfo": "1993-1997",
+  "runtime": "247 min",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 07m in total. When one ends, the next one starts.\nTotally F***ed Up, The Doom Generation, Nowhere.",
+  "videos": [
+   {
+    "id": "tt0108366",
+    "title": "Totally F***ed Up",
+    "season": 1,
+    "episode": 1,
+    "released": "1995-01-13T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0108366/img",
+    "overview": "Six queer teenagers struggle to get along with each other and with life in the face of varying obstacles."
+   },
+   {
+    "id": "tt0112887",
+    "title": "The Doom Generation",
+    "season": 1,
+    "episode": 2,
+    "released": "1995-10-27T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0112887/img",
+    "overview": "Jordan White and Amy Blue, two troubled teens, pick up an adolescent drifter, Xavier Red. Together, the threesome embark on a sex-and-violence-filled journey through an America of psychos and quickie marts."
+   },
+   {
+    "id": "tt0119809",
+    "title": "Nowhere",
+    "season": 1,
+    "episode": 3,
+    "released": "1997-05-09T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0119809/img",
+    "overview": "Follows a day in the lives of a group of Los Angeles high school students and the strange lives they lead."
+   }
+  ]
+ }
+}

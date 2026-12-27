@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-ouija",
+  "name": "Ouija",
+  "poster": "https://images.metahub.space/poster/small/tt1204977/img",
+  "background": "https://images.metahub.space/background/medium/tt1204977/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1204977/img",
+  "releaseInfo": "2014-2016",
+  "runtime": "188 min",
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 08m in total. When one ends, the next one starts.\nOuija, Ouija: Origin of Evil.",
+  "videos": [
+   {
+    "id": "tt1204977",
+    "title": "Ouija",
+    "season": 1,
+    "episode": 1,
+    "released": "2014-10-24T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1204977/img",
+    "overview": "Terror awaits five friends who unwittingly awaken a dark power by using an antique Ouija board."
+   },
+   {
+    "id": "tt4361050",
+    "title": "Ouija: Origin of Evil",
+    "season": 1,
+    "episode": 2,
+    "released": "2016-10-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt4361050/img",
+    "overview": "In 1967 Los Angeles, a widowed mother's daughter tries to communicate with her late father through a Ouija board, but unleashes a demon instead."
+   }
+  ]
+ }
+}

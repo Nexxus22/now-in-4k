@@ -1,0 +1,3260 @@
+{
+ "made": "2026-12-26",
+ "series": [
+  {
+   "name": "Madagascar",
+   "fame": 101,
+   "movies": [
+    "tt0351283 Madagascar 2005",
+    "tt0479952 Madagascar: Escape 2 Africa 2008",
+    "tt1277953 Madagascar 3: Europe's Most Wanted 2012"
+   ]
+  },
+  {
+   "name": "The Godfather",
+   "fame": 98,
+   "movies": [
+    "tt0068646 The Godfather 1972",
+    "tt0071562 The Godfather Part II 1974",
+    "tt0099674 The Godfather Part III 1990"
+   ]
+  },
+  {
+   "name": "Harry Potter",
+   "fame": 89,
+   "movies": [
+    "tt0241527 Harry Potter and the Philosopher's Stone 2001",
+    "tt0295297 Harry Potter and the Chamber of Secrets 2002",
+    "tt0304141 Harry Potter and the Prisoner of Azkaban 2004",
+    "tt0330373 Harry Potter and the Goblet of Fire 2005",
+    "tt0373889 Harry Potter and the Order of the Phoenix 2007",
+    "tt0417741 Harry Potter and the Half-Blood Prince 2009",
+    "tt0926084 Harry Potter and the Deathly Hallows – Part 1 2010",
+    "tt1201607 Harry Potter and the Deathly Hallows – Part 2 2011"
+   ]
+  },
+  {
+   "name": "Star Wars original trilogy",
+   "fame": 88,
+   "movies": [
+    "tt0076759 Star Wars: Episode IV – A New Hope 1977",
+    "tt0080684 Star Wars: Episode V – The Empire Strikes Back 1980",
+    "tt0086190 Star Wars: Episode VI – Return of the Jedi 1983"
+   ]
+  },
+  {
+   "name": "The Dark Knight trilogy",
+   "fame": 88,
+   "movies": [
+    "tt0372784 Batman Begins 2005",
+    "tt0468569 The Dark Knight 2008",
+    "tt1345836 The Dark Knight Rises 2012"
+   ]
+  },
+  {
+   "name": "Star Wars prequel trilogy",
+   "fame": 86,
+   "movies": [
+    "tt0120915 Star Wars: Episode I – The Phantom Menace 1999",
+    "tt0121765 Star Wars: Episode II – Attack of the Clones 2002",
+    "tt0121766 Star Wars: Episode III – Revenge of the Sith 2005"
+   ]
+  },
+  {
+   "name": "Peter Jackson's Middle-earth",
+   "fame": 82,
+   "movies": [
+    "tt0120737 The Lord of the Rings: The Fellowship of the Ring 2001",
+    "tt0167261 The Lord of the Rings: The Two Towers 2002",
+    "tt0167260 The Lord of the Rings: The Return of the King 2003",
+    "tt0903624 The Hobbit: An Unexpected Journey 2012",
+    "tt1170358 The Hobbit: The Desolation of Smaug 2013",
+    "tt2310332 The Hobbit: The Battle of the Five Armies 2014"
+   ]
+  },
+  {
+   "name": "Zootopia",
+   "fame": 81,
+   "movies": [
+    "tt2948356 Zootopia 2016",
+    "tt26443597 Zootopia 2 2025"
+   ]
+  },
+  {
+   "name": "Back to the Future",
+   "fame": 80,
+   "movies": [
+    "tt0088763 Back to the Future 1985",
+    "tt0096874 Back to the Future Part II 1989",
+    "tt0099088 Back to the Future Part III 1990"
+   ]
+  },
+  {
+   "name": "Finding Nemo",
+   "fame": 80,
+   "movies": [
+    "tt0266543 Finding Nemo 2003",
+    "tt2277860 Finding Dory 2016"
+   ]
+  },
+  {
+   "name": "Pirates of the Caribbean",
+   "fame": 80,
+   "movies": [
+    "tt0325980 Pirates of the Caribbean: The Curse of the Black Pearl 2003",
+    "tt0383574 Pirates of the Caribbean: Dead Man's Chest 2006",
+    "tt0449088 Pirates of the Caribbean: At World's End 2007",
+    "tt1298650 Pirates of the Caribbean: On Stranger Tides 2011",
+    "tt1790809 Pirates of the Caribbean: Dead Men Tell no Tales 2017"
+   ]
+  },
+  {
+   "name": "Star Wars",
+   "fame": 80,
+   "movies": [
+    "tt0076759 Star Wars: Episode IV – A New Hope 1977",
+    "tt0080684 Star Wars: Episode V – The Empire Strikes Back 1980",
+    "tt0086190 Star Wars: Episode VI – Return of the Jedi 1983",
+    "tt0120915 Star Wars: Episode I – The Phantom Menace 1999",
+    "tt0121765 Star Wars: Episode II – Attack of the Clones 2002",
+    "tt0121766 Star Wars: Episode III – Revenge of the Sith 2005",
+    "tt2488496 Star Wars: Episode VII – The Force Awakens 2015",
+    "tt2527336 Star Wars: Episode VIII – The Last Jedi 2017",
+    "tt2527338 Star Wars: Episode IX – The Rise of Skywalker 2019"
+   ]
+  },
+  {
+   "name": "Lady and the Tramp",
+   "fame": 78,
+   "movies": [
+    "tt0048280 Lady and the Tramp 1955",
+    "tt0249677 Lady and the Tramp II: Scamp's Adventure 2001"
+   ]
+  },
+  {
+   "name": "Iron Man",
+   "fame": 76,
+   "movies": [
+    "tt0371746 Iron Man 2008",
+    "tt1228705 Iron Man 2 2010",
+    "tt1300854 Iron Man 3 2013"
+   ]
+  },
+  {
+   "name": "Spider-Man (Tobey Maguire)",
+   "fame": 74,
+   "movies": [
+    "tt0145487 Spider-Man 2002",
+    "tt0316654 Spider-Man 2 2004",
+    "tt0413300 Spider-Man 3 2007"
+   ]
+  },
+  {
+   "name": "The Matrix",
+   "fame": 74,
+   "movies": [
+    "tt0133093 The Matrix 1999",
+    "tt0234215 The Matrix Reloaded 2003",
+    "tt0242653 The Matrix Revolutions 2003",
+    "tt10838180 The Matrix Resurrections 2021"
+   ]
+  },
+  {
+   "name": "Avengers",
+   "fame": 73,
+   "movies": [
+    "tt0848228 The Avengers 2012",
+    "tt2395427 Avengers: Age of Ultron 2015",
+    "tt4154756 Avengers: Infinity War 2018",
+    "tt4154796 Avengers: Endgame 2019",
+    "tt21357150 Avengers: Doomsday 2026",
+    "tt21361444 Avengers: Secret Wars 2027"
+   ]
+  },
+  {
+   "name": "The Incredibles",
+   "fame": 72,
+   "movies": [
+    "tt0317705 The Incredibles 2004",
+    "tt3606756 Incredibles 2 2018"
+   ]
+  },
+  {
+   "name": "Terminator",
+   "fame": 71,
+   "movies": [
+    "tt0088247 The Terminator 1984",
+    "tt0103064 Terminator 2: Judgment Day 1991",
+    "tt0181852 Terminator 3: Rise of the Machines 2003",
+    "tt0438488 Terminator Salvation 2009",
+    "tt1340138 Terminator Genisys 2015",
+    "tt6450804 Terminator: Dark Fate 2019"
+   ]
+  },
+  {
+   "name": "The Hobbit trilogy",
+   "fame": 71,
+   "movies": [
+    "tt0903624 The Hobbit: An Unexpected Journey 2012",
+    "tt1170358 The Hobbit: The Desolation of Smaug 2013",
+    "tt2310332 The Hobbit: The Battle of the Five Armies 2014"
+   ]
+  },
+  {
+   "name": "Toy Story",
+   "fame": 70,
+   "movies": [
+    "tt0114709 Toy Story 1995",
+    "tt0120363 Toy Story 2 1999",
+    "tt0181196 Buzz Lightyear of Star Command: The Adventure Begins 2000",
+    "tt0435761 Toy Story 3 2010",
+    "tt1979376 Toy Story 4 2019",
+    "tt10298810 Lightyear 2022",
+    "tt29355505 Toy Story 5 2026"
+   ]
+  },
+  {
+   "name": "Avatar",
+   "fame": 69,
+   "movies": [
+    "tt0499549 Avatar 2009",
+    "tt1630029 Avatar: The Way of Water 2022",
+    "tt1757678 Avatar: Fire and Ash 2025",
+    "tt3095356 Avatar 4 2029"
+   ]
+  },
+  {
+   "name": "Inside Out",
+   "fame": 69,
+   "movies": [
+    "tt2096673 Inside Out 2015",
+    "tt22022452 Inside Out 2 2024"
+   ]
+  },
+  {
+   "name": "Captain America",
+   "fame": 68,
+   "movies": [
+    "tt0458339 Captain America: The First Avenger 2011",
+    "tt1843866 Captain America: The Winter Soldier 2014",
+    "tt3498820 Captain America: Civil War 2016",
+    "tt14513804 Captain America: Brave New World 2025"
+   ]
+  },
+  {
+   "name": "Spider-Man (Tom Holland)",
+   "fame": 68,
+   "movies": [
+    "tt2250912 Spider-Man: Homecoming 2017",
+    "tt6320628 Spider-Man: Far From Home 2019",
+    "tt10872600 Spider-Man: No Way Home 2021",
+    "tt22084616 Spider-Man: Brand New Day 2026"
+   ]
+  },
+  {
+   "name": "Thor",
+   "fame": 68,
+   "movies": [
+    "tt0800369 Thor 2011",
+    "tt1981115 Thor: The Dark World 2013",
+    "tt3501632 Thor: Ragnarok 2017",
+    "tt10648342 Thor: Love and Thunder 2022"
+   ]
+  },
+  {
+   "name": "Doctor Strange",
+   "fame": 67,
+   "movies": [
+    "tt1211837 Doctor Strange 2016",
+    "tt9419884 Doctor Strange in the Multiverse of Madness 2022"
+   ]
+  },
+  {
+   "name": "Indiana Jones",
+   "fame": 67,
+   "movies": [
+    "tt0082971 Raiders of the Lost Ark 1981",
+    "tt0087469 Indiana Jones and the Temple of Doom 1984",
+    "tt0097576 Indiana Jones and the Last Crusade 1989",
+    "tt0367882 Indiana Jones and the Kingdom of the Crystal Skull 2008",
+    "tt1462764 Indiana Jones and the Dial of Destiny 2023"
+   ]
+  },
+  {
+   "name": "The Lord of the Rings",
+   "fame": 67,
+   "movies": [
+    "tt0120737 The Lord of the Rings: The Fellowship of the Ring 2001",
+    "tt0167261 The Lord of the Rings: The Two Towers 2002",
+    "tt0167260 The Lord of the Rings: The Return of the King 2003",
+    "tt14824600 The Lord of the Rings: The War of the Rohirrim 2024",
+    "tt32328070 The Lord of the Rings: The Hunt for Gollum 2027"
+   ]
+  },
+  {
+   "name": "Shrek",
+   "fame": 66,
+   "movies": [
+    "tt0126029 Shrek 2001",
+    "tt0298148 Shrek 2 2004",
+    "tt0413267 Shrek the Third 2007",
+    "tt0892791 Shrek Forever After 2010",
+    "tt0448694 Puss in Boots 2011",
+    "tt6113186 Shrek 5 2027"
+   ]
+  },
+  {
+   "name": "Spider-Man (Andrew Garfield)",
+   "fame": 66,
+   "movies": [
+    "tt0948470 The Amazing Spider-Man 2012",
+    "tt1872181 The Amazing Spider-Man 2 2014"
+   ]
+  },
+  {
+   "name": "Cars",
+   "fame": 65,
+   "movies": [
+    "tt0317219 Cars 2006",
+    "tt1216475 Cars 2 2011",
+    "tt3606752 Cars 3 2017"
+   ]
+  },
+  {
+   "name": "Guardians of the Galaxy",
+   "fame": 65,
+   "movies": [
+    "tt2015381 Guardians of the Galaxy 2014",
+    "tt3896198 Guardians of the Galaxy Vol. 2 2017",
+    "tt6791350 Guardians of the Galaxy Vol. 3 2023"
+   ]
+  },
+  {
+   "name": "Wreck-It Ralph",
+   "fame": 65,
+   "movies": [
+    "tt1772341 Wreck-It Ralph 2012",
+    "tt5848272 Ralph Breaks the Internet 2018"
+   ]
+  },
+  {
+   "name": "Aladdin",
+   "fame": 64,
+   "movies": [
+    "tt0103639 Aladdin 1992",
+    "tt0107952 The Return of Jafar 1994",
+    "tt0115491 Aladdin and the King of Thieves 1996"
+   ]
+  },
+  {
+   "name": "Despicable Me",
+   "fame": 64,
+   "movies": [
+    "tt1323594 Despicable Me 2010",
+    "tt1690953 Despicable Me 2 2013",
+    "tt3469046 Despicable Me 3 2017",
+    "tt7510222 Despicable Me 4 2024"
+   ]
+  },
+  {
+   "name": "Star Wars sequel trilogy",
+   "fame": 64,
+   "movies": [
+    "tt2488496 Star Wars: Episode VII – The Force Awakens 2015",
+    "tt2527336 Star Wars: Episode VIII – The Last Jedi 2017",
+    "tt2527338 Star Wars: Episode IX – The Rise of Skywalker 2019"
+   ]
+  },
+  {
+   "name": "Jurassic Park",
+   "fame": 63,
+   "movies": [
+    "tt0107290 Jurassic Park 1993",
+    "tt0119567 The Lost World: Jurassic Park 1997",
+    "tt0163025 Jurassic Park III 2001",
+    "tt0369610 Jurassic World 2015",
+    "tt4881806 Jurassic World: Fallen Kingdom 2018",
+    "tt8041270 Jurassic World Dominion 2022",
+    "tt31036941 Jurassic World Rebirth 2025"
+   ]
+  },
+  {
+   "name": "Ant-Man",
+   "fame": 62,
+   "movies": [
+    "tt0478970 Ant-Man 2015",
+    "tt5095030 Ant-Man and the Wasp 2018",
+    "tt10954600 Ant-Man and the Wasp: Quantumania 2023"
+   ]
+  },
+  {
+   "name": "James Bond",
+   "fame": 62,
+   "movies": [
+    "tt0055928 Dr. No 1962",
+    "tt0057076 From Russia with Love 1963",
+    "tt0058150 Goldfinger 1964",
+    "tt0059800 Thunderball 1965",
+    "tt0062512 You Only Live Twice 1967",
+    "tt0064757 On Her Majesty's Secret Service 1969",
+    "tt0066995 Diamonds Are Forever 1971",
+    "tt0070328 Live and Let Die 1973",
+    "tt0071807 The Man with the Golden Gun 1974",
+    "tt0076752 The Spy Who Loved Me 1977",
+    "tt0079574 Moonraker 1979",
+    "tt0082398 For Your Eyes Only 1981",
+    "tt0086034 Octopussy 1983",
+    "tt0090264 A View to a Kill 1985",
+    "tt0093428 The Living Daylights 1987",
+    "tt0097742 Licence to Kill 1989",
+    "tt0113189 GoldenEye 1995",
+    "tt0120347 Tomorrow Never Dies 1997",
+    "tt0143145 The World Is Not Enough 1999",
+    "tt0246460 Die Another Day 2002",
+    "tt0381061 Casino Royale 2006",
+    "tt0830515 Quantum of Solace 2008",
+    "tt1074638 Skyfall 2012",
+    "tt2379713 Spectre 2015",
+    "tt2382320 No Time to Die 2021"
+   ]
+  },
+  {
+   "name": "X-Men original trilogy",
+   "fame": 62,
+   "movies": [
+    "tt0120903 X-Men 2000",
+    "tt0290334 X2 2003",
+    "tt0376994 X-Men: The Last Stand 2006"
+   ]
+  },
+  {
+   "name": "Deadpool",
+   "fame": 61,
+   "movies": [
+    "tt1431045 Deadpool 2016",
+    "tt5463162 Deadpool 2 2018",
+    "tt6263850 Deadpool & Wolverine 2024"
+   ]
+  },
+  {
+   "name": "James Bond",
+   "fame": 60,
+   "movies": [
+    "tt0310853 Casino Royale 1954",
+    "tt0055928 Dr. No 1962",
+    "tt0057076 From Russia with Love 1963",
+    "tt0058150 Goldfinger 1964",
+    "tt0059800 Thunderball 1965",
+    "tt0062512 You Only Live Twice 1967",
+    "tt0061452 Casino Royale 1967",
+    "tt0064757 On Her Majesty's Secret Service 1969",
+    "tt0066995 Diamonds Are Forever 1971",
+    "tt0070328 Live and Let Die 1973",
+    "tt0071807 The Man with the Golden Gun 1974",
+    "tt0076752 The Spy Who Loved Me 1977",
+    "tt0079574 Moonraker 1979",
+    "tt0082398 For Your Eyes Only 1981",
+    "tt0086034 Octopussy 1983",
+    "tt0086006 Never Say Never Again 1983",
+    "tt0090264 A View to a Kill 1985",
+    "tt0093428 The Living Daylights 1987",
+    "tt0097742 Licence to Kill 1989",
+    "tt0113189 GoldenEye 1995",
+    "tt0120347 Tomorrow Never Dies 1997",
+    "tt0143145 The World Is Not Enough 1999",
+    "tt0246460 Die Another Day 2002",
+    "tt0381061 Casino Royale 2006",
+    "tt0830515 Quantum of Solace 2008",
+    "tt1074638 Skyfall 2012",
+    "tt2379713 Spectre 2015",
+    "tt2382320 No Time to Die 2021"
+   ]
+  },
+  {
+   "name": "Alien",
+   "fame": 59,
+   "movies": [
+    "tt0078748 Alien 1979",
+    "tt0090605 Aliens 1986",
+    "tt0103644 Alien 3 1992",
+    "tt0118583 Alien Resurrection 1997",
+    "tt1446714 Prometheus 2012",
+    "tt2316204 Alien: Covenant 2017",
+    "tt18412256 Alien: Romulus 2024"
+   ]
+  },
+  {
+   "name": "Die Hard",
+   "fame": 59,
+   "movies": [
+    "tt0095016 Die Hard 1988",
+    "tt0099423 Die Hard 2 1990",
+    "tt0112864 Die Hard with a Vengeance 1995",
+    "tt0337978 Live Free or Die Hard 2007",
+    "tt1606378 A Good Day to Die Hard 2013"
+   ]
+  },
+  {
+   "name": "The Twilight Saga",
+   "fame": 59,
+   "movies": [
+    "tt1099212 Twilight 2008",
+    "tt1259571 The Twilight Saga: New Moon 2009",
+    "tt1325004 The Twilight Saga: Eclipse 2010",
+    "tt1324999 The Twilight Saga: Breaking Dawn – Part 1 2011",
+    "tt1673434 The Twilight Saga: Breaking Dawn – Part 2 2012"
+   ]
+  },
+  {
+   "name": "Batman",
+   "fame": 58,
+   "movies": [
+    "tt0096895 Batman 1989",
+    "tt0103776 Batman Returns 1992",
+    "tt0112462 Batman Forever 1995",
+    "tt0118688 Batman & Robin 1997"
+   ]
+  },
+  {
+   "name": "X-Men",
+   "fame": 58,
+   "movies": [
+    "tt0120903 X-Men 2000",
+    "tt0290334 X2 2003",
+    "tt0376994 X-Men: The Last Stand 2006",
+    "tt0458525 X-Men Origins: Wolverine 2009",
+    "tt1270798 X-Men: First Class 2011",
+    "tt1430132 The Wolverine 2013",
+    "tt1877832 X-Men: Days of Future Past 2014",
+    "tt1431045 Deadpool 2016",
+    "tt3385516 X-Men: Apocalypse 2016",
+    "tt3315342 Logan 2017",
+    "tt5463162 Deadpool 2 2018",
+    "tt6565702 Dark Phoenix 2019",
+    "tt4682266 The New Mutants 2020",
+    "tt6263850 Deadpool & Wolverine 2024"
+   ]
+  },
+  {
+   "name": "Dune",
+   "fame": 57,
+   "movies": [
+    "tt1160419 Dune 2021",
+    "tt15239678 Dune: Part Two 2024",
+    "tt31378509 Dune: Part Three 2026"
+   ]
+  },
+  {
+   "name": "Monsters, Inc.",
+   "fame": 57,
+   "movies": [
+    "tt0198781 Monsters, Inc. 2001",
+    "tt0323250 Mike's New Car 2002",
+    "tt1453405 Monsters University 2013"
+   ]
+  },
+  {
+   "name": "Wolverine",
+   "fame": 57,
+   "movies": [
+    "tt0458525 X-Men Origins: Wolverine 2009",
+    "tt1430132 The Wolverine 2013",
+    "tt3315342 Logan 2017",
+    "tt6263850 Deadpool & Wolverine 2024"
+   ]
+  },
+  {
+   "name": "Death trilogy",
+   "fame": 56,
+   "movies": [
+    "tt0315733 21 Grams 2003",
+    "tt0449467 Babel 2006"
+   ]
+  },
+  {
+   "name": "Fantastic Beasts",
+   "fame": 56,
+   "movies": [
+    "tt3183660 Fantastic Beasts and Where to Find Them 2016",
+    "tt4123430 Fantastic Beasts: The Crimes of Grindelwald 2018",
+    "tt4123432 Fantastic Beasts: The Secrets of Dumbledore 2022"
+   ]
+  },
+  {
+   "name": "How to Train Your Dragon",
+   "fame": 56,
+   "movies": [
+    "tt0892769 How to Train Your Dragon 2010",
+    "tt1646971 How to Train Your Dragon 2 2014",
+    "tt2386490 How to Train Your Dragon: The Hidden World 2019"
+   ]
+  },
+  {
+   "name": "Kill Bill",
+   "fame": 56,
+   "movies": [
+    "tt0266697 Kill Bill: Volume 1 2003",
+    "tt0378194 Kill Bill: Volume 2 2004"
+   ]
+  },
+  {
+   "name": "Mary Poppins",
+   "fame": 56,
+   "movies": [
+    "tt0058331 Mary Poppins 1964",
+    "tt5028340 Mary Poppins Returns 2018"
+   ]
+  },
+  {
+   "name": "Top Gun",
+   "fame": 56,
+   "movies": [
+    "tt0092099 Top Gun 1986",
+    "tt1745960 Top Gun: Maverick 2022"
+   ]
+  },
+  {
+   "name": "X-Men Beginnings",
+   "fame": 56,
+   "movies": [
+    "tt1270798 X-Men: First Class 2011",
+    "tt1877832 X-Men: Days of Future Past 2014",
+    "tt3385516 X-Men: Apocalypse 2016",
+    "tt6565702 Dark Phoenix 2019"
+   ]
+  },
+  {
+   "name": "Bourne",
+   "fame": 55,
+   "movies": [
+    "tt0258463 The Bourne Identity 2002",
+    "tt0372183 The Bourne Supremacy 2004",
+    "tt0440963 The Bourne Ultimatum 2007",
+    "tt1194173 The Bourne Legacy 2012",
+    "tt4196776 Jason Bourne 2016"
+   ]
+  },
+  {
+   "name": "Home Alone",
+   "fame": 55,
+   "movies": [
+    "tt0099785 Home Alone 1990",
+    "tt0104431 Home Alone 2: Lost in New York 1992",
+    "tt0119303 Home Alone 3 1997",
+    "tt0329200 Home Alone 4 2002",
+    "tt2308733 Home Alone: The Holiday Heist 2012"
+   ]
+  },
+  {
+   "name": "Spider-Verse",
+   "fame": 55,
+   "movies": [
+    "tt4633694 Spider-Man: Into the Spider-Verse 2018",
+    "tt9362722 Spider-Man: Across the Spider-Verse 2023",
+    "tt16360004 Spider-Man: Beyond the Spider-Verse 2027"
+   ]
+  },
+  {
+   "name": "America trilogy",
+   "fame": 54,
+   "movies": [
+    "tt0064116 Once Upon a Time in the West 1968",
+    "tt0067140 Duck, You Sucker! 1971",
+    "tt0087843 Once Upon a Time in America 1984"
+   ]
+  },
+  {
+   "name": "DC Extended Universe",
+   "fame": 54,
+   "movies": [
+    "tt0770828 Man of Steel 2013",
+    "tt2975590 Batman v Superman: Dawn of Justice 2016",
+    "tt1386697 Suicide Squad 2016",
+    "tt0451279 Wonder Woman 2017",
+    "tt0974015 Justice League 2017",
+    "tt1477834 Aquaman 2018",
+    "tt0448115 Shazam! 2019",
+    "tt7713068 Birds of Prey 2020",
+    "tt7126948 Wonder Woman 1984 2020",
+    "tt6334354 The Suicide Squad 2021",
+    "tt6443346 Black Adam 2022",
+    "tt10151854 Shazam! Fury of the Gods 2023",
+    "tt0439572 The Flash 2023",
+    "tt9362930 Blue Beetle 2023",
+    "tt9663764 Aquaman and the Lost Kingdom 2023"
+   ]
+  },
+  {
+   "name": "Fantastic Four",
+   "fame": 54,
+   "movies": [
+    "tt0120667 Fantastic Four 2005",
+    "tt0486576 Fantastic Four: Rise of the Silver Surfer 2007"
+   ]
+  },
+  {
+   "name": "Fast & Furious",
+   "fame": 54,
+   "movies": [
+    "tt0232500 The Fast and the Furious 2001",
+    "tt0322259 2 Fast 2 Furious 2003",
+    "tt0463985 The Fast and the Furious: Tokyo Drift 2006",
+    "tt1013752 Fast & Furious 2009",
+    "tt1596343 Fast Five 2011",
+    "tt1905041 Fast & Furious 6 2013",
+    "tt2820852 Furious 7 2015",
+    "tt4630562 The Fate of the Furious 2017",
+    "tt5433138 F9 2021",
+    "tt5433140 Fast X 2023",
+    "tt27550022 Fast Forever 2028"
+   ]
+  },
+  {
+   "name": "It",
+   "fame": 54,
+   "movies": [
+    "tt1396484 It 2017",
+    "tt7349950 It Chapter Two 2019"
+   ]
+  },
+  {
+   "name": "Mission: Impossible",
+   "fame": 54,
+   "movies": [
+    "tt0117060 Mission: Impossible 1996",
+    "tt0120755 Mission: Impossible 2 2000",
+    "tt0317919 Mission: Impossible III 2006",
+    "tt1229238 Mission: Impossible – Ghost Protocol 2011",
+    "tt2381249 Mission: Impossible – Rogue Nation 2015",
+    "tt4912910 Mission: Impossible – Fallout 2018",
+    "tt9603212 Mission: Impossible – Dead Reckoning Part One 2023",
+    "tt9603208 Mission: Impossible – The Final Reckoning 2025"
+   ]
+  },
+  {
+   "name": "Super Mario Bros.",
+   "fame": 54,
+   "movies": [
+    "tt6718170 The Super Mario Bros. Movie 2023",
+    "tt28650488 The Super Mario Galaxy Movie 2026"
+   ]
+  },
+  {
+   "name": "Venom",
+   "fame": 54,
+   "movies": [
+    "tt1270797 Venom 2018",
+    "tt7097896 Venom: Let There Be Carnage 2021",
+    "tt16366836 Venom: The Last Dance 2024"
+   ]
+  },
+  {
+   "name": "Men in Black",
+   "fame": 53,
+   "movies": [
+    "tt0119654 Men in Black 1997",
+    "tt0120912 Men in Black II 2002",
+    "tt1409024 Men in Black 3 2012",
+    "tt2283336 Men in Black: International 2019"
+   ]
+  },
+  {
+   "name": "Ocean's",
+   "fame": 53,
+   "movies": [
+    "tt0240772 Ocean's Eleven 2001",
+    "tt0349903 Ocean's Twelve 2004",
+    "tt0496806 Ocean's Thirteen 2007"
+   ]
+  },
+  {
+   "name": "John Wick",
+   "fame": 52,
+   "movies": [
+    "tt2911666 John Wick 2014",
+    "tt4425200 John Wick: Chapter 2 2017",
+    "tt6146586 John Wick: Chapter 3 – Parabellum 2019",
+    "tt10366206 John Wick: Chapter 4 2023"
+   ]
+  },
+  {
+   "name": "Kingsman",
+   "fame": 52,
+   "movies": [
+    "tt2802144 Kingsman: The Secret Service 2014",
+    "tt4649466 Kingsman: The Golden Circle 2017"
+   ]
+  },
+  {
+   "name": "The Chronicles of Narnia",
+   "fame": 52,
+   "movies": [
+    "tt0363771 The Chronicles of Narnia: The Lion, the Witch and the Wardrobe 2005",
+    "tt0499448 The Chronicles of Narnia: Prince Caspian 2008",
+    "tt0980970 The Chronicles of Narnia: The Voyage of the Dawn Treader 2010"
+   ]
+  },
+  {
+   "name": "Borat",
+   "fame": 51,
+   "movies": [
+    "tt0443453 Borat 2006",
+    "tt13143964 Borat Subsequent Moviefilm 2020"
+   ]
+  },
+  {
+   "name": "The Smurfs",
+   "fame": 51,
+   "movies": [
+    "tt0472181 The Smurfs 2011",
+    "tt2017020 The Smurfs 2 2013",
+    "tt2398241 Smurfs: The Lost Village 2017"
+   ]
+  },
+  {
+   "name": "Alvin and the Chipmunks",
+   "fame": 50,
+   "movies": [
+    "tt0952640 Alvin and the Chipmunks 2007",
+    "tt1231580 Alvin and the Chipmunks: The Squeakquel 2009",
+    "tt1615918 Alvin and the Chipmunks: Chipwrecked 2011",
+    "tt2974918 Alvin and the Chipmunks: The Road Chip 2015"
+   ]
+  },
+  {
+   "name": "Mamma Mia!",
+   "fame": 50,
+   "movies": [
+    "tt0795421 Mamma Mia! 2008",
+    "tt6911608 Mamma Mia! Here We Go Again 2018"
+   ]
+  },
+  {
+   "name": "Mexico Trilogy",
+   "fame": 50,
+   "movies": [
+    "tt0112851 Desperado 1995",
+    "tt0285823 Once Upon a Time in Mexico 2003"
+   ]
+  },
+  {
+   "name": "Rush Hour",
+   "fame": 50,
+   "movies": [
+    "tt0120812 Rush Hour 1998",
+    "tt0266915 Rush Hour 2 2001",
+    "tt0293564 Rush Hour 3 2007"
+   ]
+  },
+  {
+   "name": "Star Trek",
+   "fame": 50,
+   "movies": [
+    "tt0079945 Star Trek: The Motion Picture 1979",
+    "tt0084726 Star Trek II: The Wrath of Khan 1982",
+    "tt0088170 Star Trek III: The Search for Spock 1984",
+    "tt0092007 Star Trek IV: The Voyage Home 1986",
+    "tt0098382 Star Trek V: The Final Frontier 1989",
+    "tt0102975 Star Trek VI: The Undiscovered Country 1991",
+    "tt0111280 Star Trek: Generations 1994",
+    "tt0117731 Star Trek: First Contact 1996",
+    "tt0120844 Star Trek: Insurrection 1998",
+    "tt0253754 Star Trek: Nemesis 2002",
+    "tt0796366 Star Trek 2009",
+    "tt1408101 Star Trek Into Darkness 2013",
+    "tt2660888 Star Trek Beyond 2016"
+   ]
+  },
+  {
+   "name": "Transformers",
+   "fame": 50,
+   "movies": [
+    "tt0418279 Transformers 2007",
+    "tt1055369 Transformers: Revenge of the Fallen 2009",
+    "tt1399103 Transformers: Dark of the Moon 2011",
+    "tt2109248 Transformers: Age of Extinction 2014",
+    "tt3604232 Transformers: Robots in Disguise 2015",
+    "tt3371366 Transformers: The Last Knight 2017",
+    "tt4701182 Bumblebee 2018",
+    "tt5090568 Transformers: Rise of the Beasts 2023"
+   ]
+  },
+  {
+   "name": "Blade",
+   "fame": 49,
+   "movies": [
+    "tt0120611 Blade 1998",
+    "tt0187738 Blade II 2002",
+    "tt0359013 Blade: Trinity 2004"
+   ]
+  },
+  {
+   "name": "Hotel Transylvania",
+   "fame": 49,
+   "movies": [
+    "tt0837562 Hotel Transylvania 2012",
+    "tt2510894 Hotel Transylvania 2 2015",
+    "tt5220122 Hotel Transylvania 3: Summer Vacation 2018",
+    "tt9848626 Hotel Transylvania: Transformania 2022"
+   ]
+  },
+  {
+   "name": "Johnny English",
+   "fame": 49,
+   "movies": [
+    "tt0274166 Johnny English 2003",
+    "tt1634122 Johnny English Reborn 2011",
+    "tt6921996 Johnny English Strikes Again 2018"
+   ]
+  },
+  {
+   "name": "The Hunger Games",
+   "fame": 49,
+   "movies": [
+    "tt1392170 The Hunger Games 2012",
+    "tt1951264 The Hunger Games: Catching Fire 2013",
+    "tt1951265 The Hunger Games: Mockingjay – Part 1 2014",
+    "tt1951266 The Hunger Games: Mockingjay – Part 2 2015",
+    "tt10545296 The Hunger Games: The Ballad of Songbirds and Snakes 2023",
+    "tt32558705 The Hunger Games: Sunrise on the Reaping 2026"
+   ]
+  },
+  {
+   "name": "Clash of the Titans",
+   "fame": 48,
+   "movies": [
+    "tt0800320 Clash of the Titans 2010",
+    "tt1646987 Wrath of the Titans 2012"
+   ]
+  },
+  {
+   "name": "Ghost Rider",
+   "fame": 48,
+   "movies": [
+    "tt0259324 Ghost Rider 2007",
+    "tt1071875 Ghost Rider: Spirit of Vengeance 2012"
+   ]
+  },
+  {
+   "name": "High School Musical",
+   "fame": 48,
+   "movies": [
+    "tt0475293 High School Musical 2006",
+    "tt0810900 High School Musical 2 2007",
+    "tt1629440 Sharpay's Fabulous Adventure 2011"
+   ]
+  },
+  {
+   "name": "Mad Max",
+   "fame": 48,
+   "movies": [
+    "tt0082694 Mad Max 2 1981",
+    "tt0089530 Mad Max Beyond Thunderdome 1985",
+    "tt1392190 Mad Max: Fury Road 2015",
+    "tt12037194 Furiosa: A Mad Max Saga 2024"
+   ]
+  },
+  {
+   "name": "Sony's Spider-Man Universe",
+   "fame": 48,
+   "movies": [
+    "tt1270797 Venom 2018",
+    "tt7097896 Venom: Let There Be Carnage 2021",
+    "tt5108870 Morbius 2022",
+    "tt11057302 Madame Web 2024",
+    "tt16366836 Venom: The Last Dance 2024",
+    "tt8790086 Kraven the Hunter 2024"
+   ]
+  },
+  {
+   "name": "The Devil Wears Prada",
+   "fame": 48,
+   "movies": [
+    "tt0458352 The Devil Wears Prada 2006",
+    "tt33612209 The Devil Wears Prada 2 2026"
+   ]
+  },
+  {
+   "name": "Annabelle",
+   "fame": 47,
+   "movies": [
+    "tt3322940 Annabelle 2014",
+    "tt5140878 Annabelle: Creation 2017",
+    "tt8350360 Annabelle Comes Home 2019"
+   ]
+  },
+  {
+   "name": "Cape Fear",
+   "fame": 47,
+   "movies": [
+    "tt0055824 Cape Fear 1962",
+    "tt0101540 Cape Fear 1991"
+   ]
+  },
+  {
+   "name": "Rocky",
+   "fame": 47,
+   "movies": [
+    "tt0075148 Rocky 1976",
+    "tt0079817 Rocky II 1979",
+    "tt0084602 Rocky III 1982",
+    "tt0089927 Rocky IV 1985",
+    "tt0100507 Rocky V 1990",
+    "tt0479143 Rocky Balboa 2006",
+    "tt3076658 Creed 2015",
+    "tt6343314 Creed II 2018",
+    "tt11145118 Creed III 2023"
+   ]
+  },
+  {
+   "name": "The Expendables",
+   "fame": 47,
+   "movies": [
+    "tt1320253 The Expendables 2010",
+    "tt1764651 The Expendables 2 2012",
+    "tt2333784 The Expendables 3 2014",
+    "tt3291150 Expend4bles 2023"
+   ]
+  },
+  {
+   "name": "The Hangover",
+   "fame": 47,
+   "movies": [
+    "tt1119646 The Hangover 2009",
+    "tt1411697 The Hangover Part II 2011",
+    "tt1951261 The Hangover Part III 2013"
+   ]
+  },
+  {
+   "name": "Angry Birds",
+   "fame": 46,
+   "movies": [
+    "tt1985949 The Angry Birds Movie 2016",
+    "tt6095472 The Angry Birds Movie 2 2019",
+    "tt32557122 The Angry Birds Movie 3 2026"
+   ]
+  },
+  {
+   "name": "Maze Runner",
+   "fame": 46,
+   "movies": [
+    "tt1790864 The Maze Runner 2014",
+    "tt4046784 Maze Runner: The Scorch Trials 2015",
+    "tt4500922 Maze Runner: The Death Cure 2018"
+   ]
+  },
+  {
+   "name": "Red",
+   "fame": 46,
+   "movies": [
+    "tt1245526 RED 2010",
+    "tt1821694 RED 2 2013"
+   ]
+  },
+  {
+   "name": "Unbreakable",
+   "fame": 46,
+   "movies": [
+    "tt0217869 Unbreakable 2000",
+    "tt4972582 Split 2016",
+    "tt6823368 Glass 2019"
+   ]
+  },
+  {
+   "name": "Jaws",
+   "fame": 45,
+   "movies": [
+    "tt0073195 Jaws 1975",
+    "tt0077766 Jaws 2 1978",
+    "tt0085750 Jaws 3-D 1983",
+    "tt0093300 Jaws: The Revenge 1987"
+   ]
+  },
+  {
+   "name": "Open Season",
+   "fame": 45,
+   "movies": [
+    "tt0400717 Open Season 2006",
+    "tt1107365 Open Season 2 2009",
+    "tt1646926 Open Season 3 2010",
+    "tt4938374 Open Season: Scared Silly 2015"
+   ]
+  },
+  {
+   "name": "Planes",
+   "fame": 45,
+   "movies": [
+    "tt1691917 Planes 2013",
+    "tt2980706 Planes: Fire & Rescue 2014"
+   ]
+  },
+  {
+   "name": "Rambo",
+   "fame": 45,
+   "movies": [
+    "tt0083944 First Blood 1982",
+    "tt0089880 Rambo: First Blood Part II 1985",
+    "tt0095956 Rambo III 1988",
+    "tt0462499 Rambo 2008",
+    "tt1206885 Rambo: Last Blood 2019",
+    "tt36963968 John Rambo 2027"
+   ]
+  },
+  {
+   "name": "Scream",
+   "fame": 45,
+   "movies": [
+    "tt0117571 Scream 1996",
+    "tt0120082 Scream 2 1997",
+    "tt0134084 Scream 3 2000",
+    "tt1262416 Scream 4 2011",
+    "tt11245972 Scream 2022",
+    "tt17663992 Scream VI 2023",
+    "tt27047903 Scream 7 2026"
+   ]
+  },
+  {
+   "name": "28 Days Later",
+   "fame": 44,
+   "movies": [
+    "tt0289043 28 Days Later 2002",
+    "tt0463854 28 Weeks Later 2007",
+    "tt10548174 28 Years Later 2025",
+    "tt32141377 28 Years Later: The Bone Temple 2026"
+   ]
+  },
+  {
+   "name": "Hellboy",
+   "fame": 44,
+   "movies": [
+    "tt0167190 Hellboy 2004",
+    "tt0411477 Hellboy II: The Golden Army 2008",
+    "tt2274648 Hellboy 2019"
+   ]
+  },
+  {
+   "name": "Ice Age",
+   "fame": 44,
+   "movies": [
+    "tt0268380 Ice Age 2002",
+    "tt0342965 Gone Nutty 2002",
+    "tt0902999 No Time for Nuts 2006",
+    "tt0438097 Ice Age: The Meltdown 2006",
+    "tt1080016 Ice Age: Dawn of the Dinosaurs 2009",
+    "tt2100546 Ice Age: A Mammoth Christmas 2011",
+    "tt1667889 Ice Age: Continental Drift 2012",
+    "tt3416828 Ice Age: Collision Course 2016",
+    "tt13634480 The Ice Age Adventures of Buck Wild 2022",
+    "tt34512981 Ice Age: Boiling Point 2027"
+   ]
+  },
+  {
+   "name": "Jump Street",
+   "fame": 44,
+   "movies": [
+    "tt1232829 21 Jump Street 2012",
+    "tt2294449 22 Jump Street 2014"
+   ]
+  },
+  {
+   "name": "Lethal Weapon",
+   "fame": 44,
+   "movies": [
+    "tt0093409 Lethal Weapon 1987",
+    "tt0097733 Lethal Weapon 2 1989",
+    "tt0104714 Lethal Weapon 3 1992",
+    "tt0122151 Lethal Weapon 4 1998"
+   ]
+  },
+  {
+   "name": "National Treasure",
+   "fame": 44,
+   "movies": [
+    "tt0368891 National Treasure 2004",
+    "tt0465234 National Treasure: Book of Secrets 2007"
+   ]
+  },
+  {
+   "name": "Resident Evil",
+   "fame": 44,
+   "movies": [
+    "tt0120804 Resident Evil 2002",
+    "tt0318627 Resident Evil: Apocalypse 2004",
+    "tt0432021 Resident Evil: Extinction 2007",
+    "tt1220634 Resident Evil: Afterlife 2010",
+    "tt1855325 Resident Evil: Retribution 2012",
+    "tt2592614 Resident Evil: The Final Chapter 2016",
+    "tt6920084 Resident Evil: Welcome to Raccoon City 2021",
+    "tt35538033 Resident Evil 2026"
+   ]
+  },
+  {
+   "name": "RoboCop",
+   "fame": 44,
+   "movies": [
+    "tt0093870 RoboCop 1987",
+    "tt0100502 RoboCop 2 1990",
+    "tt0107978 RoboCop 3 1993",
+    "tt1234721 RoboCop 2014"
+   ]
+  },
+  {
+   "name": "The Lego Movie",
+   "fame": 44,
+   "movies": [
+    "tt1490017 The Lego Movie 2014",
+    "tt4116284 The Lego Batman Movie 2017",
+    "tt3014284 The Lego Ninjago Movie 2017",
+    "tt3513498 The Lego Movie 2: The Second Part 2019"
+   ]
+  },
+  {
+   "name": "The Red Curtain Trilogy",
+   "fame": 44,
+   "movies": [
+    "tt0105488 Strictly Ballroom 1992",
+    "tt0117509 Romeo + Juliet 1996",
+    "tt0203009 Moulin Rouge! 2001"
+   ]
+  },
+  {
+   "name": "Dirty Harry",
+   "fame": 43,
+   "movies": [
+    "tt0066999 Dirty Harry 1971",
+    "tt0070355 Magnum Force 1973",
+    "tt0074483 The Enforcer 1976",
+    "tt0086383 Sudden Impact 1983",
+    "tt0094963 The Dead Pool 1988"
+   ]
+  },
+  {
+   "name": "Final Destination",
+   "fame": 43,
+   "movies": [
+    "tt0195714 Final Destination 2000",
+    "tt0309593 Final Destination 2 2003",
+    "tt0414982 Final Destination 3 2006",
+    "tt1144884 The Final Destination 2009",
+    "tt1622979 Final Destination 5 2011",
+    "tt9619824 Final Destination Bloodlines 2025"
+   ]
+  },
+  {
+   "name": "Now You See Me",
+   "fame": 43,
+   "movies": [
+    "tt1670345 Now You See Me 2013",
+    "tt3110958 Now You See Me 2 2016",
+    "tt4712810 Now You See Me: Now You Don't 2025"
+   ]
+  },
+  {
+   "name": "Predator",
+   "fame": 43,
+   "movies": [
+    "tt0093773 Predator 1987",
+    "tt0100403 Predator 2 1990",
+    "tt1424381 Predators 2010",
+    "tt3829266 The Predator 2018",
+    "tt11866324 Prey 2022",
+    "tt31227572 Predator: Badlands 2025"
+   ]
+  },
+  {
+   "name": "Saw",
+   "fame": 43,
+   "movies": [
+    "tt0387564 Saw 2003",
+    "tt0495241 Saw 2003",
+    "tt0432348 Saw II 2005",
+    "tt0489270 Saw III 2006",
+    "tt0890870 Saw IV 2007",
+    "tt1132626 Saw V 2008",
+    "tt1233227 Saw VI 2009",
+    "tt1477076 Saw 3D 2010",
+    "tt3348730 Jigsaw 2017",
+    "tt10342730 Spiral 2021",
+    "tt21807222 Saw X 2023"
+   ]
+  },
+  {
+   "name": "The Bad Guys",
+   "fame": 43,
+   "movies": [
+    "tt8115900 The Bad Guys 2022",
+    "tt30017619 The Bad Guys 2 2025"
+   ]
+  },
+  {
+   "name": "The Divergent Series",
+   "fame": 43,
+   "movies": [
+    "tt1840309 Divergent 2014",
+    "tt2908446 The Divergent Series: Insurgent 2015",
+    "tt3410834 The Divergent Series: Allegiant 2016"
+   ]
+  },
+  {
+   "name": "MonsterVerse",
+   "fame": 42,
+   "movies": [
+    "tt0831387 Godzilla 2014",
+    "tt3731562 Kong: Skull Island 2017",
+    "tt3741700 Godzilla: King of the Monsters 2019",
+    "tt5034838 Godzilla vs. Kong 2021",
+    "tt14539740 Godzilla x Kong: The New Empire 2024",
+    "tt32561550 Godzilla x Kong: Supernova 2027"
+   ]
+  },
+  {
+   "name": "Spirit",
+   "fame": 42,
+   "movies": [
+    "tt0166813 Spirit: Stallion of the Cimarron 2002",
+    "tt11084896 Spirit Untamed 2021"
+   ]
+  },
+  {
+   "name": "Taken",
+   "fame": 42,
+   "movies": [
+    "tt0936501 Taken 2008",
+    "tt1397280 Taken 2 2012",
+    "tt2446042 Taken 3 2015"
+   ]
+  },
+  {
+   "name": "The Before Trilogy",
+   "fame": 42,
+   "movies": [
+    "tt0112471 Before Sunrise 1995",
+    "tt0381681 Before Sunset 2004",
+    "tt2209418 Before Midnight 2013"
+   ]
+  },
+  {
+   "name": "Wicked",
+   "fame": 42,
+   "movies": [
+    "tt1262426 Wicked 2024",
+    "tt19847976 Wicked: For Good 2025"
+   ]
+  },
+  {
+   "name": "Fifty Shades",
+   "fame": 41,
+   "movies": [
+    "tt2322441 Fifty Shades of Grey 2015",
+    "tt4465564 Fifty Shades Darker 2017",
+    "tt4477536 Fifty Shades Freed 2018"
+   ]
+  },
+  {
+   "name": "Garfield",
+   "fame": 41,
+   "movies": [
+    "tt0356634 Garfield: The Movie 2004",
+    "tt0455499 Garfield: A Tail of Two Kitties 2006"
+   ]
+  },
+  {
+   "name": "Gremlins",
+   "fame": 41,
+   "movies": [
+    "tt0087363 Gremlins 1984",
+    "tt0099700 Gremlins 2: The New Batch 1990"
+   ]
+  },
+  {
+   "name": "Meet the Parents",
+   "fame": 41,
+   "movies": [
+    "tt0212338 Meet the Parents 2000",
+    "tt0290002 Meet the Fockers 2004",
+    "tt0970866 Little Fockers 2010",
+    "tt34966140 Focker-in-Law 2026"
+   ]
+  },
+  {
+   "name": "Scary Movie",
+   "fame": 41,
+   "movies": [
+    "tt0175142 Scary Movie 2000",
+    "tt0257106 Scary Movie 2 2001",
+    "tt0306047 Scary Movie 3 2003",
+    "tt0362120 Scary Movie 4 2006",
+    "tt0795461 Scary Movie 5 2013",
+    "tt32093575 Scary Movie 2026"
+   ]
+  },
+  {
+   "name": "Apocalypse Trilogy",
+   "fame": 40,
+   "movies": [
+    "tt0084787 The Thing 1982",
+    "tt0093777 Prince of Darkness 1987",
+    "tt0113409 In the Mouth of Madness 1994"
+   ]
+  },
+  {
+   "name": "Bad Boys",
+   "fame": 40,
+   "movies": [
+    "tt0112442 Bad Boys 1995",
+    "tt0172156 Bad Boys II 2003",
+    "tt1502397 Bad Boys for Life 2020",
+    "tt4919268 Bad Boys: Ride or Die 2024"
+   ]
+  },
+  {
+   "name": "Evil Dead",
+   "fame": 40,
+   "movies": [
+    "tt0083907 The Evil Dead 1981",
+    "tt0092991 Evil Dead II 1987",
+    "tt0106308 Army of Darkness 1992",
+    "tt1288558 Evil Dead 2013",
+    "tt13345606 Evil Dead Rise 2023"
+   ]
+  },
+  {
+   "name": "Hercule Poirot",
+   "fame": 40,
+   "movies": [
+    "tt3402236 Murder on the Orient Express 2017",
+    "tt7657566 Death on the Nile 2022",
+    "tt22687790 A Haunting in Venice 2023"
+   ]
+  },
+  {
+   "name": "Jack Ryan",
+   "fame": 40,
+   "movies": [
+    "tt0099810 The Hunt for Red October 1990",
+    "tt0105112 Patriot Games 1992",
+    "tt0109444 Clear and Present Danger 1994",
+    "tt0164184 The Sum of All Fears 2002",
+    "tt1205537 Jack Ryan: Shadow Recruit 2014"
+   ]
+  },
+  {
+   "name": "Journey",
+   "fame": 40,
+   "movies": [
+    "tt0373051 Journey to the Center of the Earth 2008",
+    "tt1397514 Journey 2: The Mysterious Island 2012"
+   ]
+  },
+  {
+   "name": "Knives Out",
+   "fame": 40,
+   "movies": [
+    "tt8946378 Knives Out 2019",
+    "tt11564570 Glass Onion: A Knives Out Mystery 2022",
+    "tt14364480 Wake Up Dead Man 2025"
+   ]
+  },
+  {
+   "name": "Mean Girls",
+   "fame": 40,
+   "movies": [
+    "tt0377092 Mean Girls 2004",
+    "tt1679235 Mean Girls 2 2011"
+   ]
+  },
+  {
+   "name": "Pacific Rim",
+   "fame": 40,
+   "movies": [
+    "tt1663662 Pacific Rim 2013",
+    "tt2557478 Pacific Rim: Uprising 2018"
+   ]
+  },
+  {
+   "name": "Percy Jackson & the Olympians",
+   "fame": 40,
+   "movies": [
+    "tt0814255 Percy Jackson & the Olympians: The Lightning Thief 2010",
+    "tt1854564 Percy Jackson & The Olympians: The Sea of Monsters 2013"
+   ]
+  },
+  {
+   "name": "The Karate Kid",
+   "fame": 40,
+   "movies": [
+    "tt0087538 The Karate Kid 1984",
+    "tt0091326 The Karate Kid Part II 1986",
+    "tt0097647 The Karate Kid Part III 1989",
+    "tt0110657 The Next Karate Kid 1994",
+    "tt1155076 The Karate Kid 2010"
+   ]
+  },
+  {
+   "name": "The Transporter",
+   "fame": 40,
+   "movies": [
+    "tt0293662 The Transporter 2002",
+    "tt0388482 Transporter 2 2005",
+    "tt1129442 Transporter 3 2008",
+    "tt2938956 The Transporter Refueled 2015"
+   ]
+  },
+  {
+   "name": "Three Flavours Cornetto trilogy",
+   "fame": 40,
+   "movies": [
+    "tt0365748 Shaun of the Dead 2004",
+    "tt0425112 Hot Fuzz 2007",
+    "tt1213663 The World's End 2013"
+   ]
+  },
+  {
+   "name": "A Nightmare on Elm Street",
+   "fame": 39,
+   "movies": [
+    "tt0087800 A Nightmare on Elm Street 1984",
+    "tt0089686 A Nightmare on Elm Street 2: Freddy's Revenge 1985",
+    "tt0093629 A Nightmare on Elm Street 3: Dream Warriors 1987",
+    "tt0095742 A Nightmare on Elm Street 4: The Dream Master 1988",
+    "tt0097981 A Nightmare on Elm Street 5: The Dream Child 1989",
+    "tt0101917 Freddy's Dead: The Final Nightmare 1991",
+    "tt0111686 Wes Craven's New Nightmare 1994",
+    "tt1179056 A Nightmare on Elm Street 2010"
+   ]
+  },
+  {
+   "name": "Austin Powers",
+   "fame": 39,
+   "movies": [
+    "tt0118655 Austin Powers: International Man of Mystery 1997",
+    "tt0145660 Austin Powers: The Spy Who Shagged Me 1999",
+    "tt0295178 Austin Powers in Goldmember 2002"
+   ]
+  },
+  {
+   "name": "Horrible Bosses",
+   "fame": 39,
+   "movies": [
+    "tt1499658 Horrible Bosses 2011",
+    "tt2170439 Horrible Bosses 2 2014"
+   ]
+  },
+  {
+   "name": "Paddington",
+   "fame": 39,
+   "movies": [
+    "tt1109624 Paddington 2014",
+    "tt4468740 Paddington 2 2017",
+    "tt5822536 Paddington in Peru 2024"
+   ]
+  },
+  {
+   "name": "Beverly Hills Cop",
+   "fame": 38,
+   "movies": [
+    "tt0086960 Beverly Hills Cop 1984",
+    "tt0092644 Beverly Hills Cop II 1987",
+    "tt0109254 Beverly Hills Cop III 1994",
+    "tt3083016 Beverly Hills Cop: Axel F 2024"
+   ]
+  },
+  {
+   "name": "Cloverfield",
+   "fame": 38,
+   "movies": [
+    "tt1060277 Cloverfield 2008",
+    "tt1179933 10 Cloverfield Lane 2016",
+    "tt2548396 The Cloverfield Paradox 2018"
+   ]
+  },
+  {
+   "name": "G.I. Joe",
+   "fame": 38,
+   "movies": [
+    "tt1046173 G.I. Joe: The Rise of Cobra 2009",
+    "tt1583421 G.I. Joe: Retaliation 2013",
+    "tt8404256 Snake Eyes: G.I. Joe Origins 2021"
+   ]
+  },
+  {
+   "name": "Halloween",
+   "fame": 38,
+   "movies": [
+    "tt0077651 Halloween 1978",
+    "tt0082495 Halloween II 1981",
+    "tt0085636 Halloween III: Season of the Witch 1982",
+    "tt0095271 Halloween 4: The Return of Michael Myers 1988",
+    "tt0097474 Halloween 5: The Revenge of Michael Myers 1989",
+    "tt0113253 Halloween: The Curse of Michael Myers 1995",
+    "tt0120694 Halloween H20: 20 Years Later 1998",
+    "tt0220506 Halloween: Resurrection 2002",
+    "tt0373883 Halloween 2007",
+    "tt1311067 Halloween II 2009"
+   ]
+  },
+  {
+   "name": "Has Fallen",
+   "fame": 38,
+   "movies": [
+    "tt2302755 Olympus Has Fallen 2013",
+    "tt3300542 London Has Fallen 2016",
+    "tt6189022 Angel Has Fallen 2019"
+   ]
+  },
+  {
+   "name": "I Know What You Did Last Summer",
+   "fame": 38,
+   "movies": [
+    "tt0119345 I Know What You Did Last Summer 1997",
+    "tt0130018 I Still Know What You Did Last Summer 1998",
+    "tt0469111 I'll Always Know What You Did Last Summer 2006"
+   ]
+  },
+  {
+   "name": "Mortal Kombat",
+   "fame": 38,
+   "movies": [
+    "tt0293429 Mortal Kombat 2021",
+    "tt17490712 Mortal Kombat II 2026"
+   ]
+  },
+  {
+   "name": "Scooby-Doo",
+   "fame": 38,
+   "movies": [
+    "tt0267913 Scooby-Doo 2002",
+    "tt0331632 Scooby-Doo 2: Monsters Unleashed 2004"
+   ]
+  },
+  {
+   "name": "Stuart Little",
+   "fame": 38,
+   "movies": [
+    "tt0164912 Stuart Little 1999",
+    "tt0243585 Stuart Little 2 2002"
+   ]
+  },
+  {
+   "name": "xXx",
+   "fame": 38,
+   "movies": [
+    "tt0295701 xXx 2002",
+    "tt0329774 XXX: State of the Union 2005",
+    "tt1293847 xXx Return of Xander Cage 2017"
+   ]
+  },
+  {
+   "name": "Goosebumps",
+   "fame": 37,
+   "movies": [
+    "tt1051904 Goosebumps 2015",
+    "tt5664636 Goosebumps 2: Haunted Halloween 2018"
+   ]
+  },
+  {
+   "name": "Pitch Perfect",
+   "fame": 37,
+   "movies": [
+    "tt1981677 Pitch Perfect 2012",
+    "tt2848292 Pitch Perfect 2 2015",
+    "tt4765284 Pitch Perfect 3 2017"
+   ]
+  },
+  {
+   "name": "Underworld",
+   "fame": 37,
+   "movies": [
+    "tt0320691 Underworld 2003",
+    "tt1496025 Underworld: Awakening 2012",
+    "tt3717252 Underworld: Blood Wars 2016"
+   ]
+  },
+  {
+   "name": "American Pie",
+   "fame": 36,
+   "movies": [
+    "tt0163651 American Pie 1999",
+    "tt0252866 American Pie 2 2001",
+    "tt0328828 American Wedding 2003",
+    "tt0436058 American Pie Presents: Band Camp 2005",
+    "tt0808146 American Pie Presents: The Naked Mile 2006",
+    "tt0974959 American Pie Presents: Beta House 2007",
+    "tt1407050 American Pie Presents: The Book of Love 2009",
+    "tt1605630 American Reunion 2012",
+    "tt11771594 American Pie Presents: Girls' Rules 2020"
+   ]
+  },
+  {
+   "name": "Anchorman",
+   "fame": 36,
+   "movies": [
+    "tt0357413 Anchorman: The Legend of Ron Burgundy 2004",
+    "tt1229340 Anchorman 2: The Legend Continues 2013"
+   ]
+  },
+  {
+   "name": "Bridget Jones",
+   "fame": 36,
+   "movies": [
+    "tt0243155 Bridget Jones's Diary 2001",
+    "tt0317198 Bridget Jones: The Edge of Reason 2004",
+    "tt1473832 Bridget Jones's Baby 2016",
+    "tt32063050 Bridget Jones: Mad About the Boy 2025"
+   ]
+  },
+  {
+   "name": "Friday the 13th",
+   "fame": 36,
+   "movies": [
+    "tt0080761 Friday the 13th 1980",
+    "tt0082418 Friday the 13th Part 2 1981",
+    "tt0083972 Friday the 13th Part III 1982",
+    "tt0087298 Friday the 13th: The Final Chapter 1984",
+    "tt0089173 Friday the 13th: A New Beginning 1985",
+    "tt0091080 Friday the 13th Part VI: Jason Lives 1986",
+    "tt0095179 Friday the 13th Part VII: The New Blood 1988",
+    "tt0097388 Friday the 13th Part VIII: Jason Takes Manhattan 1989",
+    "tt0107254 Jason Goes to Hell: The Final Friday 1993",
+    "tt0211443 Jason X 2001",
+    "tt0329101 Freddy vs. Jason 2003",
+    "tt0758746 Friday the 13th 2009"
+   ]
+  },
+  {
+   "name": "Sister Act",
+   "fame": 36,
+   "movies": [
+    "tt0105417 Sister Act 1992",
+    "tt0108147 Sister Act 2: Back in the Habit 1993"
+   ]
+  },
+  {
+   "name": "The Conjuring Universe",
+   "fame": 36,
+   "movies": [
+    "tt7069210 The Conjuring: The Devil Made Me Do It 2021",
+    "tt10160976 The Nun II 2023",
+    "tt22898462 The Conjuring: Last Rites 2025"
+   ]
+  },
+  {
+   "name": "The Naked Gun",
+   "fame": 36,
+   "movies": [
+    "tt0095705 The Naked Gun: From the Files of Police Squad! 1988",
+    "tt0102510 The Naked Gun 2½: The Smell of Fear 1991",
+    "tt0110622 Naked Gun 33⅓: The Final Insult 1994",
+    "tt3402138 The Naked Gun 2025"
+   ]
+  },
+  {
+   "name": "Crocodile Dundee",
+   "fame": 35,
+   "movies": [
+    "tt0090555 Crocodile Dundee 1986",
+    "tt0092493 Crocodile Dundee II 1988",
+    "tt0231402 Crocodile Dundee in Los Angeles 2001"
+   ]
+  },
+  {
+   "name": "Cats & Dogs",
+   "fame": 34,
+   "movies": [
+    "tt0239395 Cats & Dogs 2001",
+    "tt1287468 Cats & Dogs: The Revenge of Kitty Galore 2010"
+   ]
+  },
+  {
+   "name": "M3GAN",
+   "fame": 34,
+   "movies": [
+    "tt8760708 M3GAN 2022",
+    "tt26342662 M3GAN 2.0 2025"
+   ]
+  },
+  {
+   "name": "The Gods Must Be Crazy",
+   "fame": 34,
+   "movies": [
+    "tt0080801 The Gods Must Be Crazy 1980",
+    "tt0097443 The Gods Must Be Crazy II 1989"
+   ]
+  },
+  {
+   "name": "The Texas Chainsaw Massacre",
+   "fame": 34,
+   "movies": [
+    "tt0072271 The Texas Chain Saw Massacre 1974",
+    "tt0092076 The Texas Chainsaw Massacre 2 1986",
+    "tt0099994 Leatherface: The Texas Chainsaw Massacre III 1990",
+    "tt0110978 Texas Chainsaw Massacre: The Next Generation 1994",
+    "tt0324216 The Texas Chainsaw Massacre 2003",
+    "tt0420294 The Texas Chainsaw Massacre: The Beginning 2006",
+    "tt1572315 Texas Chainsaw 3D 2013",
+    "tt2620590 Leatherface 2017"
+   ]
+  },
+  {
+   "name": "Cavalry Trilogy",
+   "fame": 33,
+   "movies": [
+    "tt0040369 Fort Apache 1948",
+    "tt0041866 She Wore a Yellow Ribbon 1949",
+    "tt0042895 Rio Grande 1950"
+   ]
+  },
+  {
+   "name": "Child's Play",
+   "fame": 33,
+   "movies": [
+    "tt0099253 Child's Play 2 1990",
+    "tt0144120 Bride of Chucky 1998",
+    "tt8663516 Child's Play 2019"
+   ]
+  },
+  {
+   "name": "Police Academy",
+   "fame": 33,
+   "movies": [
+    "tt0087928 Police Academy 1984",
+    "tt0089822 Police Academy 2: Their First Assignment 1985",
+    "tt0091777 Police Academy 3: Back in Training 1986",
+    "tt0093756 Police Academy 4: Citizens on Patrol 1987",
+    "tt0095882 Police Academy 5: Assignment Miami Beach 1988",
+    "tt0098105 Police Academy 6: City Under Siege 1989",
+    "tt0110857 Police Academy: Mission to Moscow 1994"
+   ]
+  },
+  {
+   "name": "Silent Hill",
+   "fame": 33,
+   "movies": [
+    "tt0384537 Silent Hill 2006",
+    "tt0938330 Silent Hill: Revelation 2012",
+    "tt22868010 Return to Silent Hill 2026"
+   ]
+  },
+  {
+   "name": "The Exorcist",
+   "fame": 33,
+   "movies": [
+    "tt0070047 The Exorcist 1973",
+    "tt0076009 Exorcist II: The Heretic 1977",
+    "tt0099528 The Exorcist III 1990",
+    "tt0204313 Exorcist: The Beginning 2004",
+    "tt0449086 Dominion: Prequel to the Exorcist 2005",
+    "tt12921446 The Exorcist: Believer 2023"
+   ]
+  },
+  {
+   "name": "How to Train Your Dragon",
+   "fame": 32,
+   "movies": [
+    "tt26743210 How to Train Your Dragon 2025",
+    "tt36416299 How to Train Your Dragon 2 2027"
+   ]
+  },
+  {
+   "name": "Insidious",
+   "fame": 32,
+   "movies": [
+    "tt1591095 Insidious 2010",
+    "tt2226417 Insidious: Chapter 2 2013",
+    "tt3195644 Insidious: Chapter 3 2015",
+    "tt5726086 Insidious: The Last Key 2018",
+    "tt13405778 Insidious: The Red Door 2023",
+    "tt32393988 Insidious: Out of the Further 2026"
+   ]
+  },
+  {
+   "name": "Night of the Living Dead",
+   "fame": 32,
+   "movies": [
+    "tt0063350 Night of the Living Dead 1968",
+    "tt0077402 Dawn of the Dead 1978",
+    "tt0088993 Day of the Dead 1985",
+    "tt0418819 Land of the Dead 2005",
+    "tt0848557 Diary of the Dead 2007",
+    "tt1134854 Survival of the Dead 2009"
+   ]
+  },
+  {
+   "name": "A Cinderella Story",
+   "fame": 31,
+   "movies": [
+    "tt0356470 A Cinderella Story 2004",
+    "tt1071358 Another Cinderella Story 2008",
+    "tt1814614 A Cinderella Story: Once Upon a Song 2011",
+    "tt5822648 A Cinderella Story: If the Shoe Fits 2016"
+   ]
+  },
+  {
+   "name": "A Quiet Place",
+   "fame": 31,
+   "movies": [
+    "tt6644200 A Quiet Place 2018",
+    "tt8332922 A Quiet Place: Part II 2020",
+    "tt13433802 A Quiet Place: Day One 2024",
+    "tt36495786 A Quiet Place: Part III 2027"
+   ]
+  },
+  {
+   "name": "American Pie Spin-offs",
+   "fame": 31,
+   "movies": [
+    "tt0436058 American Pie Presents: Band Camp 2005",
+    "tt0808146 American Pie Presents: The Naked Mile 2006",
+    "tt0974959 American Pie Presents: Beta House 2007",
+    "tt1407050 American Pie Presents: The Book of Love 2009"
+   ]
+  },
+  {
+   "name": "Cube",
+   "fame": 31,
+   "movies": [
+    "tt0123755 Cube 1997",
+    "tt0285492 Cube 2: Hypercube 2002",
+    "tt0377713 Cube Zero 2004"
+   ]
+  },
+  {
+   "name": "Frankenstein",
+   "fame": 31,
+   "movies": [
+    "tt0021884 Frankenstein 1931",
+    "tt0026138 Bride of Frankenstein 1935",
+    "tt0031951 Son of Frankenstein 1939",
+    "tt0034786 The Ghost of Frankenstein 1942",
+    "tt0035899 Frankenstein Meets the Wolf Man 1943",
+    "tt0036931 House of Frankenstein 1944",
+    "tt0037793 House of Dracula 1945",
+    "tt0040068 Abbott and Costello Meet Frankenstein 1948",
+    "tt0072431 Young Frankenstein 1974"
+   ]
+  },
+  {
+   "name": "Beverly Hills Chihuahua",
+   "fame": 30,
+   "movies": [
+    "tt1014775 Beverly Hills Chihuahua 2008",
+    "tt1482393 Beverly Hills Chihuahua 2 2011"
+   ]
+  },
+  {
+   "name": "Camp Rock",
+   "fame": 30,
+   "movies": [
+    "tt1055366 Camp Rock 2008",
+    "tt1252380 Camp Rock 2: The Final Jam 2010",
+    "tt6743524 Camp Rock 3 2026"
+   ]
+  },
+  {
+   "name": "American Pie Presents",
+   "fame": 29,
+   "movies": [
+    "tt0436058 American Pie Presents: Band Camp 2005",
+    "tt0808146 American Pie Presents: The Naked Mile 2006",
+    "tt0974959 American Pie Presents: Beta House 2007",
+    "tt1407050 American Pie Presents: The Book of Love 2009",
+    "tt11771594 American Pie Presents: Girls' Rules 2020"
+   ]
+  },
+  {
+   "name": "Dracula",
+   "fame": 29,
+   "movies": [
+    "tt0021814 Dracula 1931",
+    "tt0027545 Dracula's Daughter 1936",
+    "tt0036376 Son of Dracula 1943",
+    "tt0036931 House of Frankenstein 1944",
+    "tt0037793 House of Dracula 1945",
+    "tt0040068 Abbott and Costello Meet Frankenstein 1948"
+   ]
+  },
+  {
+   "name": "Escape Plan",
+   "fame": 29,
+   "movies": [
+    "tt1211956 Escape Plan 2013",
+    "tt6513656 Escape Plan 2: Hades 2018",
+    "tt6772804 Escape Plan: The Extractors 2019"
+   ]
+  },
+  {
+   "name": "Irish Folklore Trilogy",
+   "fame": 29,
+   "movies": [
+    "tt0485601 The Secret of Kells 2009",
+    "tt1865505 Song of the Sea 2014",
+    "tt5198068 Wolfwalkers 2020"
+   ]
+  },
+  {
+   "name": "Teenage Mutant Ninja Turtles",
+   "fame": 29,
+   "movies": [
+    "tt0100758 Teenage Mutant Ninja Turtles 1990",
+    "tt0103060 Teenage Mutant Ninja Turtles II: The Secret of the Ooze 1991",
+    "tt0108308 Teenage Mutant Ninja Turtles III 1993",
+    "tt0453556 TMNT 2007",
+    "tt1543920 Turtles Forever 2009",
+    "tt1291150 Teenage Mutant Ninja Turtles 2014",
+    "tt3949660 Teenage Mutant Ninja Turtles: Out of the Shadows 2016",
+    "tt9775360 Batman vs. Teenage Mutant Ninja Turtles 2019",
+    "tt9784708 Rise of the Teenage Mutant Ninja Turtles: The Movie 2022",
+    "tt8589698 Teenage Mutant Ninja Turtles: Mutant Mayhem 2023"
+   ]
+  },
+  {
+   "name": "Teenage Mutant Ninja Turtles in film",
+   "fame": 29,
+   "movies": [
+    "tt0100758 Teenage Mutant Ninja Turtles 1990",
+    "tt0103060 Teenage Mutant Ninja Turtles II: The Secret of the Ooze 1991",
+    "tt0108308 Teenage Mutant Ninja Turtles III 1993",
+    "tt0453556 TMNT 2007",
+    "tt1543920 Turtles Forever 2009",
+    "tt1291150 Teenage Mutant Ninja Turtles 2014",
+    "tt3949660 Teenage Mutant Ninja Turtles: Out of the Shadows 2016",
+    "tt9775360 Batman vs. Teenage Mutant Ninja Turtles 2019",
+    "tt9784708 Rise of the Teenage Mutant Ninja Turtles: The Movie 2022",
+    "tt8589698 Teenage Mutant Ninja Turtles: Mutant Mayhem 2023"
+   ]
+  },
+  {
+   "name": "The Pink Panther",
+   "fame": 29,
+   "movies": [
+    "tt0057413 The Pink Panther 1963",
+    "tt0058586 A Shot in the Dark 1964",
+    "tt0058472 The Pink Phink 1964",
+    "tt0063135 Inspector Clouseau 1968",
+    "tt0072081 The Return of the Pink Panther 1975",
+    "tt0075066 The Pink Panther Strikes Again 1976",
+    "tt0078163 Revenge of the Pink Panther 1978",
+    "tt0084814 Trail of the Pink Panther 1982",
+    "tt0085384 Curse of the Pink Panther 1983",
+    "tt0108187 Son of the Pink Panther 1993",
+    "tt0383216 The Pink Panther 2006",
+    "tt0838232 The Pink Panther 2 2009"
+   ]
+  },
+  {
+   "name": "The Santa Clause",
+   "fame": 29,
+   "movies": [
+    "tt0111070 The Santa Clause 1994",
+    "tt0304669 The Santa Clause 2 2002",
+    "tt0452681 The Santa Clause 3: The Escape Clause 2006"
+   ]
+  },
+  {
+   "name": "Winnie the Pooh",
+   "fame": 29,
+   "movies": [
+    "tt0061199 Winnie the Pooh and the Honey Tree 1966",
+    "tt0063819 Winnie the Pooh and the Blustery Day 1968",
+    "tt0072410 Winnie the Pooh and Tigger Too 1974",
+    "tt0076363 The Many Adventures of Winnie the Pooh 1977",
+    "tt0119918 Pooh's Grand Adventure: The Search for Christopher Robin 1997",
+    "tt0220099 The Tigger Movie 2000",
+    "tt0323642 Piglet's Big Movie 2003",
+    "tt0384696 Springtime with Roo 2004",
+    "tt0407121 Pooh's Heffalump Movie 2005",
+    "tt0457437 Pooh's Heffalump Halloween Movie 2005",
+    "tt1449283 Winnie the Pooh 2011",
+    "tt4575576 Christopher Robin 2018"
+   ]
+  },
+  {
+   "name": "Wrong Turn",
+   "fame": 29,
+   "movies": [
+    "tt0295700 Wrong Turn 2003",
+    "tt0804555 Wrong Turn 2: Dead End 2007",
+    "tt1261978 Wrong Turn 3: Left for Dead 2009",
+    "tt1865567 Wrong Turn 4: Bloody Beginnings 2011",
+    "tt2375779 Wrong Turn 5: Bloodlines 2012",
+    "tt3612032 Wrong Turn 6: Last Resort 2014",
+    "tt9110170 Wrong Turn 2021"
+   ]
+  },
+  {
+   "name": "Young Guns",
+   "fame": 29,
+   "movies": [
+    "tt0096487 Young Guns 1988",
+    "tt0100994 Young Guns II 1990"
+   ]
+  },
+  {
+   "name": "Anaconda",
+   "fame": 28,
+   "movies": [
+    "tt0118615 Anaconda 1997",
+    "tt0366174 Anacondas: The Hunt for the Blood Orchid 2004",
+    "tt1137996 Anaconda 3: Offspring 2008",
+    "tt1150934 Anacondas: Trail of Blood 2009",
+    "tt4497416 Lake Placid vs. Anaconda 2015"
+   ]
+  },
+  {
+   "name": "Cruel Intentions",
+   "fame": 28,
+   "movies": [
+    "tt0139134 Cruel Intentions 1999",
+    "tt0196267 Cruel Intentions 2 2000",
+    "tt0391891 Cruel Intentions 3 2004"
+   ]
+  },
+  {
+   "name": "Death Race",
+   "fame": 28,
+   "movies": [
+    "tt0452608 Death Race 2008",
+    "tt1500491 Death Race 2 2010",
+    "tt1988591 Death Race 3: Inferno 2012"
+   ]
+  },
+  {
+   "name": "Delta Force",
+   "fame": 28,
+   "movies": [
+    "tt0090927 The Delta Force 1986",
+    "tt0099399 Delta Force 2: The Colombian Connection 1990"
+   ]
+  },
+  {
+   "name": "Den of Thieves",
+   "fame": 28,
+   "movies": [
+    "tt1259528 Den of Thieves 2018",
+    "tt8008948 Den of Thieves 2: Pantera 2025"
+   ]
+  },
+  {
+   "name": "Descendants",
+   "fame": 28,
+   "movies": [
+    "tt3440298 Descendants 2015",
+    "tt5117876 Descendants 2 2017",
+    "tt8022928 Descendants 3 2019",
+    "tt20202136 Descendants: The Rise of Red 2024",
+    "tt34477910 Descendants: Wicked Wonderland 2026"
+   ]
+  },
+  {
+   "name": "Highlander",
+   "fame": 28,
+   "movies": [
+    "tt0091203 Highlander 1986",
+    "tt0102034 Highlander II: The Quickening 1991",
+    "tt0110027 Highlander III: The Sorcerer 1994",
+    "tt0144964 Highlander: Endgame 2000",
+    "tt0299981 Highlander: The Source 2007"
+   ]
+  },
+  {
+   "name": "Ip Man",
+   "fame": 28,
+   "movies": [
+    "tt1386932 Ip Man 2 2010",
+    "tt2888046 Ip Man 3 2015",
+    "tt2076298 Ip Man 4: The Finale 2019"
+   ]
+  },
+  {
+   "name": "Paranormal Activity",
+   "fame": 28,
+   "movies": [
+    "tt1179904 Paranormal Activity 2007",
+    "tt1536044 Paranormal Activity 2 2010",
+    "tt1778304 Paranormal Activity 3 2011",
+    "tt2109184 Paranormal Activity 4 2012",
+    "tt2473682 Paranormal Activity: The Marked Ones 2014",
+    "tt2473510 Paranormal Activity: The Ghost Dimension 2015",
+    "tt10515988 Paranormal Activity: Next of Kin 2021"
+   ]
+  },
+  {
+   "name": "Pokémon",
+   "fame": 28,
+   "movies": [
+    "tt1371721 Pokémon: The Mastermind of Mirage Pokémon 2006",
+    "tt5884052 Detective Pikachu 2019"
+   ]
+  },
+  {
+   "name": "Psycho",
+   "fame": 28,
+   "movies": [
+    "tt0086154 Psycho II 1983",
+    "tt0091799 Psycho III 1986",
+    "tt0102724 Psycho IV: The Beginning 1990",
+    "tt0155975 Psycho 1998",
+    "tt2188671 Bates Motel 2013"
+   ]
+  },
+  {
+   "name": "The Fly",
+   "fame": 28,
+   "movies": [
+    "tt0051622 The Fly 1958",
+    "tt0053219 Return of the Fly 1959",
+    "tt0091064 The Fly 1986",
+    "tt0097368 The Fly II 1989"
+   ]
+  },
+  {
+   "name": "Tinker Bell",
+   "fame": 28,
+   "movies": [
+    "tt0823671 Tinker Bell 2008",
+    "tt1216516 Tinker Bell and the Lost Treasure 2009",
+    "tt1217213 Secret of the Wings 2012",
+    "tt3120408 Tinker Bell and the Legend of the NeverBeast 2014"
+   ]
+  },
+  {
+   "name": "Universal Soldier",
+   "fame": 28,
+   "movies": [
+    "tt0105698 Universal Soldier 1992",
+    "tt0176269 Universal Soldier: The Return 1999",
+    "tt1288403 Universal Soldier: Regeneration 2009",
+    "tt1659343 Universal Soldier: Day of Reckoning 2012"
+   ]
+  },
+  {
+   "name": "Airport",
+   "fame": 27,
+   "movies": [
+    "tt0065377 Airport 1970",
+    "tt0071110 Airport 1975 1974",
+    "tt0075648 Airport '77 1977",
+    "tt0078740 The Concorde ... Airport '79 1979"
+   ]
+  },
+  {
+   "name": "Balto",
+   "fame": 27,
+   "movies": [
+    "tt0112453 Balto 1995",
+    "tt0281634 Balto II: Wolf Quest 2001",
+    "tt0423849 Balto III: Wings of Change 2004"
+   ]
+  },
+  {
+   "name": "Critters",
+   "fame": 27,
+   "movies": [
+    "tt0090887 Critters 1986",
+    "tt0094919 Critters 2: The Main Course 1988",
+    "tt0101627 Critters 3 1991",
+    "tt0101628 Critters 4 1992"
+   ]
+  },
+  {
+   "name": "Harold & Kumar",
+   "fame": 27,
+   "movies": [
+    "tt0366551 Harold & Kumar Go to White Castle 2004",
+    "tt0481536 Harold & Kumar Escape from Guantanamo Bay 2008",
+    "tt1268799 A Very Harold & Kumar Christmas 2011"
+   ]
+  },
+  {
+   "name": "Piranha",
+   "fame": 27,
+   "movies": [
+    "tt0078087 Piranha 1978",
+    "tt0082910 Piranha II: The Spawning 1981",
+    "tt0464154 Piranha 3D 2010",
+    "tt1714203 Piranha 3DD 2012"
+   ]
+  },
+  {
+   "name": "To All the Boys",
+   "fame": 27,
+   "movies": [
+    "tt3846674 To All the Boys I've Loved Before 2018",
+    "tt9354842 To All the Boys: P.S. I Still Love You 2020",
+    "tt10676012 To All the Boys: Always and Forever 2021"
+   ]
+  },
+  {
+   "name": "Urban Legend",
+   "fame": 27,
+   "movies": [
+    "tt0146336 Urban Legend 1998",
+    "tt0192731 Urban Legends: Final Cut 2000",
+    "tt0451957 Urban Legends: Bloody Mary 2005"
+   ]
+  },
+  {
+   "name": "Bloodsport",
+   "fame": 26,
+   "movies": [
+    "tt0092675 Bloodsport 1988",
+    "tt0112536 Bloodsport II: The Next Kumite 1996"
+   ]
+  },
+  {
+   "name": "Dracula",
+   "fame": 26,
+   "movies": [
+    "tt0051554 Dracula 1958",
+    "tt0053677 The Brides of Dracula 1960",
+    "tt0059127 Dracula: Prince of Darkness 1966",
+    "tt0062909 Dracula Has Risen from the Grave 1968",
+    "tt0065073 Taste the Blood of Dracula 1970",
+    "tt0067713 Scars of Dracula 1970",
+    "tt0068505 Dracula A.D. 1972 1972",
+    "tt0070634 The Satanic Rites of Dracula 1973",
+    "tt0070297 The Legend of the 7 Golden Vampires 1974"
+   ]
+  },
+  {
+   "name": "Elements trilogy",
+   "fame": 26,
+   "movies": [
+    "tt0116308 Fire 1996",
+    "tt0150433 Earth 1998",
+    "tt0240200 Water 2005"
+   ]
+  },
+  {
+   "name": "Homeward Bound",
+   "fame": 26,
+   "movies": [
+    "tt0107131 Homeward Bound: The Incredible Journey 1993",
+    "tt0116552 Homeward Bound II: Lost in San Francisco 1996"
+   ]
+  },
+  {
+   "name": "Ouija",
+   "fame": 26,
+   "movies": [
+    "tt1204977 Ouija 2014",
+    "tt4361050 Ouija: Origin of Evil 2016"
+   ]
+  },
+  {
+   "name": "Paul Blart: Mall Cop",
+   "fame": 26,
+   "movies": [
+    "tt1114740 Paul Blart: Mall Cop 2009",
+    "tt3450650 Paul Blart: Mall Cop 2 2015"
+   ]
+  },
+  {
+   "name": "The Hills Have Eyes",
+   "fame": 26,
+   "movies": [
+    "tt0077681 The Hills Have Eyes 1977",
+    "tt0089274 The Hills Have Eyes Part II 1984"
+   ]
+  },
+  {
+   "name": "The Musketeers",
+   "fame": 26,
+   "movies": [
+    "tt0072281 The Three Musketeers 1973",
+    "tt0073012 The Four Musketeers 1974",
+    "tt0098194 The Return of the Musketeers 1989"
+   ]
+  },
+  {
+   "name": "The Omen",
+   "fame": 26,
+   "movies": [
+    "tt0075005 The Omen 1976",
+    "tt0077394 Damien: Omen II 1978",
+    "tt0082377 Omen III: The Final Conflict 1981",
+    "tt0102585 Omen IV: The Awakening 1991",
+    "tt0466909 The Omen 2006"
+   ]
+  },
+  {
+   "name": "X",
+   "fame": 26,
+   "movies": [
+    "tt13560574 X 2022",
+    "tt18925334 Pearl 2022",
+    "tt22048412 MaXXXine 2024"
+   ]
+  },
+  {
+   "name": "Firefly",
+   "fame": 25,
+   "movies": [
+    "tt0251736 House of 1000 Corpses 2003",
+    "tt0395584 The Devil's Rejects 2005",
+    "tt8134742 3 from Hell 2019"
+   ]
+  },
+  {
+   "name": "Free Willy",
+   "fame": 25,
+   "movies": [
+    "tt0106965 Free Willy 1993",
+    "tt0113114 Free Willy 2: The Adventure Home 1995",
+    "tt0119152 Free Willy 3: The Rescue 1997",
+    "tt1394329 Free Willy: Escape from Pirate's Cove 2010"
+   ]
+  },
+  {
+   "name": "The Kissing Booth",
+   "fame": 25,
+   "movies": [
+    "tt3799232 The Kissing Booth 2018",
+    "tt9784456 The Kissing Booth 2 2020",
+    "tt12783454 The Kissing Booth 3 2021"
+   ]
+  },
+  {
+   "name": "The NeverEnding Story",
+   "fame": 25,
+   "movies": [
+    "tt0088323 The NeverEnding Story 1984",
+    "tt0100240 The NeverEnding Story II: The Next Chapter 1990",
+    "tt0110647 The NeverEnding Story III 1994"
+   ]
+  },
+  {
+   "name": "When a Stranger Calls",
+   "fame": 25,
+   "movies": [
+    "tt0080130 When a Stranger Calls 1979",
+    "tt0455857 When a Stranger Calls 2006"
+   ]
+  },
+  {
+   "name": "Zeitgeist",
+   "fame": 25,
+   "movies": [
+    "tt1166827 Zeitgeist: The Movie 2007",
+    "tt1332128 Zeitgeist: Addendum 2008",
+    "tt1781069 Zeitgeist: Moving Forward 2011"
+   ]
+  },
+  {
+   "name": "Bill & Ted",
+   "fame": 24,
+   "movies": [
+    "tt0096928 Bill & Ted's Excellent Adventure 1989",
+    "tt0101452 Bill & Ted's Bogus Journey 1991",
+    "tt1086064 Bill & Ted Face the Music 2020"
+   ]
+  },
+  {
+   "name": "Daddy Day Care",
+   "fame": 24,
+   "movies": [
+    "tt0317303 Daddy Day Care 2003",
+    "tt0462244 Daddy Day Camp 2007"
+   ]
+  },
+  {
+   "name": "Fear Street",
+   "fame": 24,
+   "movies": [
+    "tt6566576 Fear Street Part 1: 1994 2021",
+    "tt9701940 Fear Street Part 2: 1978 2021",
+    "tt9701942 Fear Street Part 3: 1666 2021"
+   ]
+  },
+  {
+   "name": "Jackass",
+   "fame": 24,
+   "movies": [
+    "tt0322802 Jackass: The Movie 2002",
+    "tt0493430 Jackass Number Two 2006",
+    "tt1116184 Jackass 3D 2010",
+    "tt11466222 Jackass Forever 2022"
+   ]
+  },
+  {
+   "name": "Jeepers Creepers",
+   "fame": 24,
+   "movies": [
+    "tt0263488 Jeepers Creepers 2001",
+    "tt0301470 Jeepers Creepers 2 2003",
+    "tt1139592 Jeepers Creepers 3 2017",
+    "tt14121726 Jeepers Creepers: Reborn 2022"
+   ]
+  },
+  {
+   "name": "Karate Tiger",
+   "fame": 24,
+   "movies": [
+    "tt0089695 No Retreat, No Surrender 1986",
+    "tt0096913 Best of the Best 1989",
+    "tt0097659 Kickboxer 1989",
+    "tt0104609 Kickboxer 3 1992"
+   ]
+  },
+  {
+   "name": "Mick Travis trilogy",
+   "fame": 24,
+   "movies": [
+    "tt0063850 If.... 1968",
+    "tt0070464 O Lucky Man! 1973",
+    "tt0083694 Britannia Hospital 1982"
+   ]
+  },
+  {
+   "name": "Richie Rich",
+   "fame": 24,
+   "movies": [
+    "tt0110989 Richie Rich 1994",
+    "tt0155110 Richie Rich's Christmas Wish 1998"
+   ]
+  },
+  {
+   "name": "Species",
+   "fame": 24,
+   "movies": [
+    "tt0114508 Species 1995",
+    "tt0120841 Species II 1998",
+    "tt0410650 Species III 2004",
+    "tt0844894 Species: The Awakening 2007"
+   ]
+  },
+  {
+   "name": "The Christmas Chronicles",
+   "fame": 24,
+   "movies": [
+    "tt2990140 The Christmas Chronicles 2018",
+    "tt11057644 The Christmas Chronicles 2 2020"
+   ]
+  },
+  {
+   "name": "The Sisterhood of the Traveling Pants",
+   "fame": 24,
+   "movies": [
+    "tt0403508 The Sisterhood of the Traveling Pants 2005",
+    "tt1018785 The Sisterhood of the Traveling Pants 2 2008"
+   ]
+  },
+  {
+   "name": "After",
+   "fame": 23,
+   "movies": [
+    "tt4126476 After 2019",
+    "tt10362466 After We Collided 2020",
+    "tt13069986 After We Fell 2021",
+    "tt13070038 After Ever Happy 2022",
+    "tt15334488 After Everything 2023"
+   ]
+  },
+  {
+   "name": "Beethoven",
+   "fame": 23,
+   "movies": [
+    "tt0103786 Beethoven 1992",
+    "tt0106375 Beethoven's 2nd 1993",
+    "tt0206588 Beethoven's 3rd 2000",
+    "tt0294345 Beethoven's 4th 2001",
+    "tt0342108 Beethoven's 5th 2003",
+    "tt1176410 Beethoven's Big Break 2008"
+   ]
+  },
+  {
+   "name": "Behind Enemy Lines",
+   "fame": 23,
+   "movies": [
+    "tt0159273 Behind Enemy Lines 2001",
+    "tt0497329 Behind Enemy Lines II: Axis of Evil 2006",
+    "tt1208647 Behind Enemy Lines: Colombia 2009"
+   ]
+  },
+  {
+   "name": "Goal!",
+   "fame": 23,
+   "movies": [
+    "tt0380389 Goal! 2005",
+    "tt0473360 Goal II: Living the Dream 2007",
+    "tt0499487 Goal III: Taking on the World 2009"
+   ]
+  },
+  {
+   "name": "The Blob",
+   "fame": 23,
+   "movies": [
+    "tt0051418 The Blob 1958",
+    "tt0068271 Beware! The Blob 1972",
+    "tt0094761 The Blob 1988"
+   ]
+  },
+  {
+   "name": "Bring It On",
+   "fame": 22,
+   "movies": [
+    "tt0204946 Bring It On 2000",
+    "tt0334965 Bring It On Again 2004",
+    "tt0490822 Bring It On: All or Nothing 2006",
+    "tt0972785 Bring It On: In It to Win It 2007",
+    "tt1349482 Bring It On: Fight to the Finish 2009"
+   ]
+  },
+  {
+   "name": "Dracula 2000",
+   "fame": 22,
+   "movies": [
+    "tt0219653 Dracula 2000 2000",
+    "tt0336325 Dracula II: Ascension 2003"
+   ]
+  },
+  {
+   "name": "Herbie",
+   "fame": 22,
+   "movies": [
+    "tt0064603 The Love Bug 1968",
+    "tt0071607 Herbie Rides Again 1974",
+    "tt0076137 Herbie Goes to Monte Carlo 1977",
+    "tt0080861 Herbie Goes Bananas 1980",
+    "tt0400497 Herbie: Fully Loaded 2005"
+   ]
+  },
+  {
+   "name": "I Spit on Your Grave",
+   "fame": 22,
+   "movies": [
+    "tt0077713 I Spit on Your Grave 1978",
+    "tt1242432 I Spit on Your Grave 2010",
+    "tt2537176 I Spit on Your Grave 2 2013",
+    "tt4530884 I Spit on Your Grave III: Vengeance is Mine 2015"
+   ]
+  },
+  {
+   "name": "Terrifier",
+   "fame": 22,
+   "movies": [
+    "tt2900624 All Hallows’ Eve 2013",
+    "tt4281724 Terrifier 2016",
+    "tt10403420 Terrifier 2 2022",
+    "tt27911000 Terrifier 3 2024"
+   ]
+  },
+  {
+   "name": "The Craft",
+   "fame": 22,
+   "movies": [
+    "tt0115963 The Craft 1996",
+    "tt4685762 The Craft: Legacy 2020"
+   ]
+  },
+  {
+   "name": "The Strangers",
+   "fame": 22,
+   "movies": [
+    "tt0482606 The Strangers 2008",
+    "tt1285009 The Strangers: Prey at Night 2018",
+    "tt22050754 The Strangers: Chapter 1 2024",
+    "tt28671344 The Strangers: Chapter 2 2025"
+   ]
+  },
+  {
+   "name": "An American Tail",
+   "fame": 21,
+   "movies": [
+    "tt0090633 An American Tail 1986",
+    "tt0101329 An American Tail: Fievel Goes West 1991",
+    "tt0166973 An American Tail: The Treasure of Manhattan Island 1998",
+    "tt0197230 An American Tail: The Mystery of the Night Monster 1999"
+   ]
+  },
+  {
+   "name": "Curious George",
+   "fame": 21,
+   "movies": [
+    "tt0381971 Curious George 2006",
+    "tt1350484 Curious George 2: Follow That Monkey! 2010",
+    "tt4622340 Curious George 3: Back to the Jungle 2015"
+   ]
+  },
+  {
+   "name": "Europa trilogy",
+   "fame": 21,
+   "movies": [
+    "tt0087280 The Element of Crime 1984",
+    "tt0092972 Epidemic 1987",
+    "tt0101829 Europa 1991"
+   ]
+  },
+  {
+   "name": "In the Name of the King",
+   "fame": 21,
+   "movies": [
+    "tt0460780 In the Name of the King 2007",
+    "tt1767319 In the Name of the King 2: Two Worlds 2011",
+    "tt2379386 In the Name of the King 3: The Last Mission 2014"
+   ]
+  },
+  {
+   "name": "Wild Things",
+   "fame": 21,
+   "movies": [
+    "tt0120890 Wild Things 1998",
+    "tt0365270 Wild Things 2 2004",
+    "tt0448179 Wild Things: Diamonds in the Rough 2005"
+   ]
+  },
+  {
+   "name": "Frankenstein",
+   "fame": 20,
+   "movies": [
+    "tt0050280 The Curse of Frankenstein 1957",
+    "tt0050894 The Revenge of Frankenstein 1958",
+    "tt0058073 The Evil of Frankenstein 1964",
+    "tt0061683 Frankenstein Created Woman 1967",
+    "tt0065738 Frankenstein Must Be Destroyed 1969",
+    "tt0065851 The Horror of Frankenstein 1970",
+    "tt0071519 Frankenstein and the Monster from Hell 1974"
+   ]
+  },
+  {
+   "name": "Phantasm",
+   "fame": 20,
+   "movies": [
+    "tt0079714 Phantasm 1979",
+    "tt0095863 Phantasm II 1988",
+    "tt0110823 Phantasm III: Lord of the Dead 1994",
+    "tt0138703 Phantasm IV: Oblivion 1998",
+    "tt3627704 Phantasm: Ravager 2016"
+   ]
+  },
+  {
+   "name": "The Princess Switch",
+   "fame": 20,
+   "movies": [
+    "tt8954732 The Princess Switch 2018",
+    "tt11199410 The Princess Switch: Switched Again 2020"
+   ]
+  },
+  {
+   "name": "The Thin Man",
+   "fame": 20,
+   "movies": [
+    "tt0025878 The Thin Man 1934",
+    "tt0027260 After the Thin Man 1936",
+    "tt0031047 Another Thin Man 1939",
+    "tt0034172 Shadow of the Thin Man 1941",
+    "tt0037365 The Thin Man Goes Home 1944",
+    "tt0039853 Song of the Thin Man 1947"
+   ]
+  },
+  {
+   "name": "The Twisted Childhood Universe",
+   "fame": 20,
+   "movies": [
+    "tt19623240 Winnie-the-Pooh: Blood and Honey 2023",
+    "tt23330554 Winnie-the-Pooh: Blood and Honey 2 2024",
+    "tt21955520 Peter Pan's Neverland Nightmare 2025",
+    "tt23621682 Bambi: The Reckoning 2025",
+    "tt30887701 Pinocchio: Unstrung 2026"
+   ]
+  },
+  {
+   "name": "Toy Story Toons",
+   "fame": 20,
+   "movies": [
+    "tt2033372 Small Fry 2011",
+    "tt1850374 Hawaiian Vacation 2011",
+    "tt2340678 Partysaurus Rex 2012"
+   ]
+  },
+  {
+   "name": "Wishmaster",
+   "fame": 20,
+   "movies": [
+    "tt0120524 Wishmaster 1997",
+    "tt0156182 Wishmaster 2: Evil Never Dies 1999"
+   ]
+  },
+  {
+   "name": "Children of the Corn",
+   "fame": 19,
+   "movies": [
+    "tt0087050 Children of the Corn 1984",
+    "tt0106557 Children of the Corn II: The Final Sacrifice 1993",
+    "tt0109415 Children of the Corn III: Urban Harvest 1995",
+    "tt0115885 Children of the Corn IV: The Gathering 1996",
+    "tt0150111 Children of the Corn V: Fields of Terror 1998",
+    "tt0177625 Children of the Corn 666: Isaac's Return 1999",
+    "tt0279730 Children of the Corn: Revelation 2001",
+    "tt1745672 Children of the Corn: Genesis 2011"
+   ]
+  },
+  {
+   "name": "Ginger Snaps",
+   "fame": 19,
+   "movies": [
+    "tt0210070 Ginger Snaps 2000",
+    "tt0353489 Ginger Snaps 2: Unleashed 2004",
+    "tt0365265 Ginger Snaps Back 2004"
+   ]
+  },
+  {
+   "name": "Invisible Man",
+   "fame": 19,
+   "movies": [
+    "tt0024184 The Invisible Man 1933",
+    "tt0032635 The Invisible Man Returns 1940",
+    "tt0032637 The Invisible Woman 1940",
+    "tt0034902 Invisible Agent 1942",
+    "tt0036959 The Invisible Man's Revenge 1944",
+    "tt0043255 Abbott and Costello Meet the Invisible Man 1951"
+   ]
+  },
+  {
+   "name": "Maniac Cop",
+   "fame": 19,
+   "movies": [
+    "tt0095583 Maniac Cop 1988",
+    "tt0100107 Maniac Cop 2 1990",
+    "tt0104808 Maniac Cop III: Badge of Silence 1993"
+   ]
+  },
+  {
+   "name": "Mimic",
+   "fame": 19,
+   "movies": [
+    "tt0119675 Mimic 1997",
+    "tt0239641 Mimic 2 2001",
+    "tt0330634 Mimic 3: Sentinel 2003"
+   ]
+  },
+  {
+   "name": "The Cheetah Girls",
+   "fame": 19,
+   "movies": [
+    "tt0338852 The Cheetah Girls 2003",
+    "tt0800318 The Cheetah Girls 2 2006",
+    "tt1013542 The Cheetah Girls: One World 2008"
+   ]
+  },
+  {
+   "name": "The Land Before Time",
+   "fame": 19,
+   "movies": [
+    "tt0095489 The Land Before Time 1988",
+    "tt0110300 The Land Before Time II: The Great Valley Adventure 1994",
+    "tt0113596 The Land Before Time III: The Time of the Great Giving 1995",
+    "tt0116817 The Land Before Time IV: Journey Through the Mists 1996",
+    "tt0123950 The Land Before Time V: The Mysterious Island 1997",
+    "tt0167247 The Land Before Time VI: The Secret of Saurus Rock 1998",
+    "tt0267657 The Land Before Time VII: The Stone of Cold Fire 2000",
+    "tt0301526 The Land Before Time VIII: The Big Freeze 2001",
+    "tt0345543 The Land Before Time IX: Journey to Big Water 2002",
+    "tt0378230 The Land Before Time X: The Great Longneck Migration 2003",
+    "tt0424228 The Land Before Time XI: Invasion of the Tinysauruses 2005",
+    "tt0933064 The Land Before Time XII: The Great Day of the Flyers 2006",
+    "tt1139111 The Land Before Time XIII: The Wisdom of Friends 2007"
+   ]
+  },
+  {
+   "name": "The Marine",
+   "fame": 19,
+   "movies": [
+    "tt0419946 The Marine 2006",
+    "tt1266027 The Marine 2 2009",
+    "tt2334841 The Marine 3: Homefront 2013",
+    "tt3528666 The Marine 4: Moving Target 2015"
+   ]
+  },
+  {
+   "name": "The Prophecy",
+   "fame": 19,
+   "movies": [
+    "tt0114194 The Prophecy 1995",
+    "tt0118643 The Prophecy II 1998"
+   ]
+  },
+  {
+   "name": "Tremors",
+   "fame": 19,
+   "movies": [
+    "tt0100814 Tremors 1990",
+    "tt0114720 Tremors 2: Aftershocks 1996",
+    "tt0259685 Tremors 3: Back to Perfection 2001",
+    "tt0334541 Tremors 4: The Legend Begins 2003",
+    "tt4180514 Tremors 5: Bloodline 2015",
+    "tt6086082 Tremors: A Cold Day in Hell 2018"
+   ]
+  },
+  {
+   "name": "3 Ninjas",
+   "fame": 18,
+   "movies": [
+    "tt0103596 3 Ninjas 1992",
+    "tt0109015 3 Ninjas Kick Back 1994",
+    "tt0112255 3 Ninjas Knuckle Up 1995",
+    "tt0118539 3 Ninjas: High Noon at Mega Mountain 1998"
+   ]
+  },
+  {
+   "name": "Barbie",
+   "fame": 18,
+   "movies": [
+    "tt0288441 Barbie in the Nutcracker 2001",
+    "tt0313255 Barbie as Rapunzel 2002",
+    "tt0383206 Barbie of Swan Lake 2003",
+    "tt0450982 Barbie: Fairytopia 2004",
+    "tt0426955 Barbie as the Princess and the Pauper 2004",
+    "tt0480345 Barbie and the Magic of Pegasus 2005",
+    "tt0775425 Barbie: Mermaidia 2006",
+    "tt0795338 The Barbie Diaries 2006",
+    "tt0859594 Barbie in the 12 Dancing Princesses 2006",
+    "tt1092053 Barbie as the Island Princess 2007",
+    "tt1201561 Barbie Mariposa 2008",
+    "tt1314715 Barbie in 'A Christmas Carol' 2008",
+    "tt1294138 Barbie & the Diamond Castle 2008",
+    "tt1398940 Barbie Thumbelina 2009",
+    "tt1484922 Barbie and the Three Musketeers 2009",
+    "tt1725929 Barbie: A Fashion Fairytale 2010",
+    "tt1610301 Barbie in a Mermaid Tale 2010",
+    "tt2066832 Barbie: Princess Charm School 2011",
+    "tt1800254 Barbie: A Fairy Secret 2011",
+    "tt2396690 Barbie: The Princess & the Popstar 2012"
+   ]
+  },
+  {
+   "name": "God's Not Dead",
+   "fame": 18,
+   "movies": [
+    "tt2528814 God's Not Dead 2014",
+    "tt4824308 God's Not Dead 2 2016"
+   ]
+  },
+  {
+   "name": "Leprechaun",
+   "fame": 18,
+   "movies": [
+    "tt0107387 Leprechaun 1993",
+    "tt0110329 Leprechaun 2 1994",
+    "tt0113636 Leprechaun 3 1995",
+    "tt0116861 Leprechaun 4: In Space 1997",
+    "tt0209095 Leprechaun in the Hood 2000",
+    "tt0339294 Leprechaun: Back 2 tha Hood 2003",
+    "tt2345613 Leprechaun: Origins 2014"
+   ]
+  },
+  {
+   "name": "Return of the Living Dead",
+   "fame": 18,
+   "movies": [
+    "tt0089907 The Return of the Living Dead 1985",
+    "tt0095990 Return of the Living Dead Part II 1987",
+    "tt0107953 Return of the Living Dead 3 1993"
+   ]
+  },
+  {
+   "name": "Tall Girl",
+   "fame": 18,
+   "movies": [
+    "tt9252508 Tall Girl 2019",
+    "tt16085592 Tall Girl 2 2022"
+   ]
+  },
+  {
+   "name": "The Amityville Horror",
+   "fame": 18,
+   "movies": [
+    "tt0078767 The Amityville Horror 1979",
+    "tt0083550 Amityville II: The Possession 1982",
+    "tt0096808 Amityville 4: The Evil Escapes 1989",
+    "tt0099030 The Amityville Curse 1990"
+   ]
+  },
+  {
+   "name": "Darkman",
+   "fame": 17,
+   "movies": [
+    "tt0099365 Darkman 1990",
+    "tt0109552 Darkman II: The Return of Durant 1994",
+    "tt0116033 Darkman III: Die Darkman Die 1996"
+   ]
+  },
+  {
+   "name": "Kickboxer",
+   "fame": 17,
+   "movies": [
+    "tt0097659 Kickboxer 1989",
+    "tt0102202 Kickboxer 2 1991",
+    "tt0104609 Kickboxer 3 1992",
+    "tt0110255 Kickboxer 4 1994",
+    "tt0110256 Kickboxer 5 1995",
+    "tt3082898 Kickboxer: Vengeance 2016",
+    "tt5208950 Kickboxer: Retaliation 2018"
+   ]
+  },
+  {
+   "name": "Mickey Mouse",
+   "fame": 17,
+   "movies": [
+    "tt0019422 Steamboat Willie 1928",
+    "tt0018925 The Gallopin' Gaucho 1928",
+    "tt0020246 The Opry House 1929",
+    "tt0018675 The Barn Dance 1929",
+    "tt0019677 The Barnyard Battle 1929",
+    "tt0020168 Mickey's Follies 1929",
+    "tt0019968 The Haunted House 1929",
+    "tt0020580 When the Cat's Away 1929",
+    "tt0019278 Plane Crazy 1929",
+    "tt0020053 The Karnival Kid 1929",
+    "tt0020752 The Chain Gang 1930",
+    "tt0022147 Mickey's Orphans 1931",
+    "tt0023854 Building a Building 1933",
+    "tt0024285 The Mad Doctor 1933",
+    "tt0024792 Ye Olden Days 1933",
+    "tt0025609 Orphan's Benefit 1934",
+    "tt0026706 Mickey's Fire Brigade 1935",
+    "tt0026094 The Band Concert 1935",
+    "tt0027963 Mickey's Polo Team 1936",
+    "tt0027964 Mickey's Rival 1936",
+    "tt0029161 Lonesome Ghosts 1937",
+    "tt0028796 Don Donald 1937",
+    "tt0028726 Clock Cleaners 1937",
+    "tt0029943 Brave Little Tailor 1938",
+    "tt0033824 Lend a Paw 1941",
+    "tt0040588 Mickey and the Seal 1948",
+    "tt0085936 Mickey's Christmas Carol 1983",
+    "tt0100409 The Prince and the Pauper 1990",
+    "tt0114308 Runaway Brain 1995",
+    "tt2980764 Get a Horse! 2013"
+   ]
+  },
+  {
+   "name": "Pumpkinhead",
+   "fame": 17,
+   "movies": [
+    "tt0095925 Pumpkinhead 1988",
+    "tt0110913 Pumpkinhead II 1993",
+    "tt0780593 Pumpkinhead: Ashes to Ashes 2006"
+   ]
+  },
+  {
+   "name": "Road to …",
+   "fame": 17,
+   "movies": [
+    "tt0032993 Road to Singapore 1940",
+    "tt0034116 Road to Zanzibar 1941",
+    "tt0035262 Road to Morocco 1942",
+    "tt0039776 Road to Rio 1947",
+    "tt0045094 Road to Bali 1952",
+    "tt0056417 The Road to Hong Kong 1962"
+   ]
+  },
+  {
+   "name": "Silent Night, Deadly Night",
+   "fame": 17,
+   "movies": [
+    "tt0088117 Silent Night, Deadly Night 1984",
+    "tt0093974 Silent Night, Deadly Night Part 2 1987"
+   ]
+  },
+  {
+   "name": "V/H/S",
+   "fame": 17,
+   "movies": [
+    "tt2105044 V/H/S 2012",
+    "tt2450186 V/H/S/2 2013",
+    "tt3704538 V/H/S: Viral 2014",
+    "tt14867006 V/H/S/94 2021"
+   ]
+  },
+  {
+   "name": "Zombies",
+   "fame": 17,
+   "movies": [
+    "tt6878820 Zombies 2018",
+    "tt9766166 Zombies 2 2020",
+    "tt14301252 Zombies 3 2022"
+   ]
+  },
+  {
+   "name": "Best of the Best",
+   "fame": 16,
+   "movies": [
+    "tt0096913 Best of the Best 1989",
+    "tt0106393 Best of the Best 2 1993",
+    "tt0112483 Best of the Best 3: No Turning Back 1995"
+   ]
+  },
+  {
+   "name": "Halloweentown",
+   "fame": 16,
+   "movies": [
+    "tt0173886 Halloweentown 1998",
+    "tt0274761 Halloweentown II: Kalabar's Revenge 2001"
+   ]
+  },
+  {
+   "name": "Lake Placid",
+   "fame": 16,
+   "movies": [
+    "tt0139414 Lake Placid 1999",
+    "tt0974583 Lake Placid 2 2007",
+    "tt1499249 Lake Placid 3 2010",
+    "tt4497416 Lake Placid vs. Anaconda 2015"
+   ]
+  },
+  {
+   "name": "Paradise trilogy",
+   "fame": 16,
+   "movies": [
+    "tt1403214 Paradise: Love 2012",
+    "tt2371834 Paradise: Hope 2013"
+   ]
+  },
+  {
+   "name": "Qatsi trilogy",
+   "fame": 16,
+   "movies": [
+    "tt0095895 Powaqqatsi 1988",
+    "tt0145937 Naqoyqatsi 2002"
+   ]
+  },
+  {
+   "name": "Sharknado",
+   "fame": 16,
+   "movies": [
+    "tt2724064 Sharknado 2013",
+    "tt3062074 Sharknado 2: The Second One 2014",
+    "tt3899796 Sharknado 3: Oh Hell No! 2015",
+    "tt4831420 Sharknado: The 4th Awakens 2016",
+    "tt6298780 Sharknado 5: Global Swarming 2017",
+    "tt8031422 The Last Sharknado: It's About Time 2018"
+   ]
+  },
+  {
+   "name": "Sniper",
+   "fame": 16,
+   "movies": [
+    "tt0108171 Sniper 1993",
+    "tt0338450 Sniper 2 2002",
+    "tt0408196 Sniper 3 2004",
+    "tt1571243 Sniper: Reloaded 2011",
+    "tt3776288 Sniper: Legacy 2014",
+    "tt5090828 Sniper: Ghost Shooter 2016"
+   ]
+  },
+  {
+   "name": "Teenage Apocalypse trilogy",
+   "fame": 16,
+   "movies": [
+    "tt0108366 Totally F***ed Up 1993",
+    "tt0112887 The Doom Generation 1995",
+    "tt0119809 Nowhere 1997"
+   ]
+  },
+  {
+   "name": "The Karnstein Trilogy",
+   "fame": 16,
+   "movies": [
+    "tt0066518 The Vampire Lovers 1970",
+    "tt0067367 Lust for a Vampire 1971",
+    "tt0069427 Twins of Evil 1971"
+   ]
+  },
+  {
+   "name": "The Toxic Avenger",
+   "fame": 16,
+   "movies": [
+    "tt0090190 The Toxic Avenger 1984",
+    "tt0098503 The Toxic Avenger Part II 1989",
+    "tt0098502 The Toxic Avenger Part III: The Last Temptation of Toxie 1989",
+    "tt0212879 Citizen Toxie: The Toxic Avenger IV 2000"
+   ]
+  },
+  {
+   "name": "Eating Out",
+   "fame": 15,
+   "movies": [
+    "tt0372884 Eating Out 2004",
+    "tt0795376 Eating Out 2: Sloppy Seconds 2006",
+    "tt1472059 Eating Out: All You Can Eat 2009",
+    "tt1833845 Eating Out: Drama Camp 2011"
+   ]
+  },
+  {
+   "name": "Puppet Master",
+   "fame": 15,
+   "movies": [
+    "tt0098143 Puppet Master 1989",
+    "tt0100438 Puppet Master II 1990",
+    "tt0102728 Puppet Master III: Toulon's Revenge 1991",
+    "tt0110916 Puppet Master 5: The Final Chapter 1994"
+   ]
+  },
+  {
+   "name": "The Fairly OddParents",
+   "fame": 15,
+   "movies": [
+    "tt1696192 A Fairly Odd Movie: Grow Up, Timmy Turner! 2011",
+    "tt2299368 A Fairly Odd Christmas 2012"
+   ]
+  },
+  {
+   "name": "DC Animated Movie Universe",
+   "fame": 14,
+   "movies": [
+    "tt2820466 Justice League: The Flashpoint Paradox 2013",
+    "tt3060952 Justice League: War 2014",
+    "tt3139072 Son of Batman 2014",
+    "tt3878542 Justice League: Throne of Atlantis 2015",
+    "tt4324274 Batman vs. Robin 2015",
+    "tt5091548 Justice League vs. Teen Titans 2016",
+    "tt4870838 Batman: Bad Blood 2016",
+    "tt2494376 Justice League Dark 2017",
+    "tt6315800 Teen Titans: The Judas Contract 2017",
+    "tt7167658 The Death of Superman 2018",
+    "tt8752440 Batman: Hush 2019",
+    "tt7167686 Reign of the Supermen 2019",
+    "tt11079148 Justice League Dark: Apokolips War 2020"
+   ]
+  },
+  {
+   "name": "Marvel One-Shots",
+   "fame": 14,
+   "movies": [
+    "tt2247732 Item 47 2012",
+    "tt3067038 Agent Carter 2013",
+    "tt3438640 All Hail the King 2014"
+   ]
+  },
+  {
+   "name": "Sleepaway Camp",
+   "fame": 14,
+   "movies": [
+    "tt0086320 Sleepaway Camp 1983",
+    "tt0096118 Sleepaway Camp II: Unhappy Campers 1988",
+    "tt0096119 Sleepaway Camp III: Teenage Wasteland 1989",
+    "tt0382943 Return to Sleepaway Camp 2008"
+   ]
+  },
+  {
+   "name": "The Loud House",
+   "fame": 14,
+   "movies": [
+    "tt6714432 The Loud House Movie 2021",
+    "tt11947282 A Loud House Christmas 2021",
+    "tt31123288 The Casagrandes Movie 2024",
+    "tt32223312 No Time to Spy: A Loud House Movie 2024"
+   ]
+  },
+  {
+   "name": "Mega Shark",
+   "fame": 13,
+   "movies": [
+    "tt1350498 Mega Shark Versus Giant Octopus 2009",
+    "tt1705773 Mega Shark Versus Crocosaurus 2010",
+    "tt3152098 Mega Shark Versus Mecha Shark 2014"
+   ]
+  }
+ ]
+}

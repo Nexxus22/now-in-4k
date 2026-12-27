@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-pitch-perfect",
+  "name": "Pitch Perfect",
+  "poster": "https://images.metahub.space/poster/small/tt1981677/img",
+  "background": "https://images.metahub.space/background/medium/tt1981677/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1981677/img",
+  "releaseInfo": "2012-2017",
+  "runtime": "320 min",
+  "genres": [
+   "Comedy",
+   "Music",
+   "Romance"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 20m in total. When one ends, the next one starts.\nPitch Perfect, Pitch Perfect 2, Pitch Perfect 3.",
+  "videos": [
+   {
+    "id": "tt1981677",
+    "title": "Pitch Perfect",
+    "season": 1,
+    "episode": 1,
+    "released": "2012-10-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1981677/img",
+    "overview": "Beca, a freshman at Barden University, is cajoled into joining The Bellas, her school's all-girls singing group. Injecting some much needed energy into their repertoire, The Bellas take on their male rivals in a campus competition."
+   },
+   {
+    "id": "tt2848292",
+    "title": "Pitch Perfect 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2015-05-15T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2848292/img",
+    "overview": "After a humiliating command performance at The Kennedy Center, the Barden Bellas enter an international competition that no American group has ever won in order to regain their status and right to perform."
+   },
+   {
+    "id": "tt4765284",
+    "title": "Pitch Perfect 3",
+    "season": 1,
+    "episode": 3,
+    "released": "2017-12-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt4765284/img",
+    "overview": "Following their win at the world championship, the now separated Bellas reunite for one last singing competition at an overseas USO tour, but face a group who uses both instruments and voices."
+   }
+  ]
+ }
+}

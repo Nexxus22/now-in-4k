@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "id": "n4k-highlander",
+  "name": "Highlander",
+  "poster": "https://images.metahub.space/poster/small/tt0091203/img",
+  "background": "https://images.metahub.space/background/medium/tt0091203/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0091203/img",
+  "releaseInfo": "1986-2007",
+  "runtime": "488 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "5 movies · 8h 08m in total. When one ends, the next one starts.\nHighlander, Highlander II: The Quickening, Highlander: The Final Dimension, Highlander: Endgame, Highlander: The Source.",
+  "videos": [
+   {
+    "id": "tt0091203",
+    "title": "Highlander",
+    "season": 1,
+    "episode": 1,
+    "released": "1986-03-07T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0091203/img",
+    "overview": "A 500 year old Scottish swordsman, currently residing in New York City, must confront the last of his immortal opponents, a murderously brutal barbarian who lusts for the fabled \"Prize\"."
+   },
+   {
+    "id": "tt0102034",
+    "title": "Highlander II: The Quickening",
+    "season": 1,
+    "episode": 2,
+    "released": "1991-11-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0102034/img",
+    "overview": "In the future, Highlander Connor MacLeod must prevent the destruction of Earth under an anti-ozone shield."
+   },
+   {
+    "id": "tt0110027",
+    "title": "Highlander: The Final Dimension",
+    "season": 1,
+    "episode": 3,
+    "released": "1995-01-27T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0110027/img",
+    "overview": "Deceived that he had won the Prize, Connor MacLeod awakens from a peaceful life when an entombed immortal magician comes seeking the Highlander."
+   },
+   {
+    "id": "tt0144964",
+    "title": "Highlander: Endgame",
+    "season": 1,
+    "episode": 4,
+    "released": "2000-09-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0144964/img",
+    "overview": "Immortals Connor and Duncan MacLeod must join forces against Kell, an evil immortal who has become too strong for anyone to face alone."
+   },
+   {
+    "id": "tt0299981",
+    "title": "Highlander: The Source",
+    "season": 1,
+    "episode": 5,
+    "released": "2007-08-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0299981/img",
+    "overview": "Duncan MacLeod and his fellow Immortals quest to locate the Grail of their world."
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-death-trilogy",
+  "name": "Death trilogy",
+  "poster": "https://images.metahub.space/poster/small/tt0315733/img",
+  "background": "https://images.metahub.space/background/medium/tt0315733/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0315733/img",
+  "releaseInfo": "2004-2006",
+  "runtime": "267 min",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 4h 27m in total. When one ends, the next one starts.\n21 Grams, Babel.",
+  "videos": [
+   {
+    "id": "tt0315733",
+    "title": "21 Grams",
+    "season": 1,
+    "episode": 1,
+    "released": "2004-01-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0315733/img",
+    "overview": "A freak accident brings together a critically ill mathematician, a grieving mother, and a born-again ex-con."
+   },
+   {
+    "id": "tt0449467",
+    "title": "Babel",
+    "season": 1,
+    "episode": 2,
+    "released": "2006-11-10T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0449467/img",
+    "overview": "Tragedy strikes a married couple on vacation in the Moroccan desert, which jump starts an interlocking story involving four different families."
+   }
+  ]
+ }
+}

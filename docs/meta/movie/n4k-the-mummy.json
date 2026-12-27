@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-the-mummy",
+  "name": "The Mummy",
+  "poster": "https://images.metahub.space/poster/small/tt0120616/img",
+  "background": "https://images.metahub.space/background/medium/tt0120616/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0120616/img",
+  "releaseInfo": "1999-2008",
+  "runtime": "366 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 6h 06m in total. When one ends, the next one starts.\nThe Mummy, The Mummy Returns, The Mummy: Tomb of the Dragon Emperor.",
+  "videos": [
+   {
+    "id": "tt0120616",
+    "title": "The Mummy",
+    "season": 1,
+    "episode": 1,
+    "released": "1999-05-07T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0120616/img",
+    "overview": "At an archaeological dig in the ancient city of Hamunaptra, an American serving in the French Foreign Legion accidentally awakens a mummy who begins to wreak havoc as he searches for the reincarnation of his long-lost love."
+   },
+   {
+    "id": "tt0209163",
+    "title": "The Mummy Returns",
+    "season": 1,
+    "episode": 2,
+    "released": "2001-05-04T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0209163/img",
+    "overview": "The mummified body of Imhotep is shipped to a museum in London, where he once again wakes and begins his campaign of rage and terror."
+   },
+   {
+    "id": "tt0859163",
+    "title": "The Mummy: Tomb of the Dragon Emperor",
+    "season": 1,
+    "episode": 3,
+    "released": "2008-08-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0859163/img",
+    "overview": "Two retired explorers travel to 1946 Shanghai to return a mystical relic. They find their son has unearthed a cursed terracotta emperor; sparking a race to a Himalayan paradise before an invincible army rises to enslave humanity."
+   }
+  ]
+ }
+}

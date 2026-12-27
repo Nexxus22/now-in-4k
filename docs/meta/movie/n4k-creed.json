@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-creed",
+  "name": "Creed",
+  "poster": "https://images.metahub.space/poster/small/tt3076658/img",
+  "background": "https://images.metahub.space/background/medium/tt3076658/img",
+  "logo": "https://images.metahub.space/logo/medium/tt3076658/img",
+  "releaseInfo": "2015-2023",
+  "runtime": "379 min",
+  "genres": [
+   "Action",
+   "Drama",
+   "Sport"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 6h 19m in total. When one ends, the next one starts.\nCreed, Creed II, Creed III.",
+  "videos": [
+   {
+    "id": "tt3076658",
+    "title": "Creed",
+    "season": 1,
+    "episode": 1,
+    "released": "2015-11-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3076658/img",
+    "overview": "The former World Heavyweight Champion Rocky Balboa serves as a trainer and mentor to Adonis Johnson, the son of his late friend and former rival Apollo Creed."
+   },
+   {
+    "id": "tt6343314",
+    "title": "Creed II",
+    "season": 1,
+    "episode": 2,
+    "released": "2018-11-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt6343314/img",
+    "overview": "Under the tutelage of Rocky Balboa, newly crowned heavyweight champion Adonis Creed faces off against Viktor Drago, the son of Ivan Drago."
+   },
+   {
+    "id": "tt11145118",
+    "title": "Creed III",
+    "season": 1,
+    "episode": 3,
+    "released": "2023-03-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt11145118/img",
+    "overview": "Adonis has been thriving in both his career and family life, but when a childhood friend and former boxing prodigy resurfaces, the face-off is more than just a fight."
+   }
+  ]
+ }
+}

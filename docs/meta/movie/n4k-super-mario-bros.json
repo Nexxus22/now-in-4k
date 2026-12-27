@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-super-mario-bros",
+  "name": "Super Mario Bros.",
+  "poster": "https://images.metahub.space/poster/small/tt6718170/img",
+  "background": "https://images.metahub.space/background/medium/tt6718170/img",
+  "logo": "https://images.metahub.space/logo/medium/tt6718170/img",
+  "releaseInfo": "2023-2026",
+  "runtime": "191 min",
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Comedy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 11m in total. When one ends, the next one starts.\nThe Super Mario Bros. Movie, The Super Mario Galaxy Movie.",
+  "videos": [
+   {
+    "id": "tt6718170",
+    "title": "The Super Mario Bros. Movie",
+    "season": 1,
+    "episode": 1,
+    "released": "2023-04-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt6718170/img",
+    "overview": "Brooklyn plumbers Mario and Luigi are warped to the magical Mushroom Kingdom, and Mario must team up with Princess Peach, Toad, and Donkey Kong to save Luigi from the evil Bowser."
+   },
+   {
+    "id": "tt28650488",
+    "title": "The Super Mario Galaxy Movie",
+    "season": 1,
+    "episode": 2,
+    "released": "2026-04-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt28650488/img",
+    "overview": "Mario ventures into space, exploring cosmic worlds and tackling galactic challenges far from the familiar Mushroom Kingdom."
+   }
+  ]
+ }
+}

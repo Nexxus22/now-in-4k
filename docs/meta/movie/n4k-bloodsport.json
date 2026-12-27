@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-bloodsport",
+  "name": "Bloodsport",
+  "poster": "https://images.metahub.space/poster/small/tt0092675/img",
+  "background": "https://images.metahub.space/background/medium/tt0092675/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0092675/img",
+  "releaseInfo": "1988-1996",
+  "runtime": "182 min",
+  "genres": [
+   "Action",
+   "Drama",
+   "Sport"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 02m in total. When one ends, the next one starts.\nBloodsport, Bloodsport 2.",
+  "videos": [
+   {
+    "id": "tt0092675",
+    "title": "Bloodsport",
+    "season": 1,
+    "episode": 1,
+    "released": "1988-04-29T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0092675/img",
+    "overview": "\"Bloodsport\" follows Frank Dux, an American martial artist serving in the military, who decides to leave the army to compete in a martial arts tournament in Hong Kong where fights to the death can occur."
+   },
+   {
+    "id": "tt0112536",
+    "title": "Bloodsport 2",
+    "season": 1,
+    "episode": 2,
+    "released": "1996-03-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0112536/img",
+    "overview": "Alex Cardo is imprisoned and disciplined by one of the inmates. His new master also tells him about the brutal yet illegal Kumite tournament - but how will they get there?"
+   }
+  ]
+ }
+}

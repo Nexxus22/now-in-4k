@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-elements-trilogy",
+  "name": "Elements trilogy",
+  "poster": "https://images.metahub.space/poster/small/tt0116308/img",
+  "background": "https://images.metahub.space/background/medium/tt0116308/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0116308/img",
+  "releaseInfo": "1997-2006",
+  "runtime": "324 min",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Romance"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nFire, Earth, Water.",
+  "videos": [
+   {
+    "id": "tt0116308",
+    "title": "Fire",
+    "season": 1,
+    "episode": 1,
+    "released": "1997-08-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0116308/img",
+    "overview": "Two women who are abandoned by their husbands find love and solace in each other."
+   },
+   {
+    "id": "tt0150433",
+    "title": "Earth",
+    "season": 1,
+    "episode": 2,
+    "released": "1999-09-10T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0150433/img",
+    "overview": "It's 1947 and the borderlines between India and Pakistan are being drawn. A young girl witnesses tragedy as her ayah (nanny) is caught between the love of two men and the rising tide of political and religious violence."
+   },
+   {
+    "id": "tt0240200",
+    "title": "Water",
+    "season": 1,
+    "episode": 3,
+    "released": "2006-05-26T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0240200/img",
+    "overview": "Set in colonial India against Gandhi's rise to power, it's the story of 8-year-old Chuyia, who is widowed and sent to a home to live in penitence; once there, Chuyia's feisty presence deeply affects the lives of the other residents."
+   }
+  ]
+ }
+}

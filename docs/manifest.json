@@ -1,6 +1,6 @@
 {
   "id": "community.now-in-4k",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "name": "Now in 4K",
   "description": "Seven rows that keep themselves fresh: new movies in real 4K, ten picks for tonight, shows with a finished season, movies that show off your TV, crime and thrillers, movies with an IMAX version, and movie series that play one after another.",
   "resources": [
@@ -58,7 +58,32 @@
     {
       "type": "movie",
       "id": "marathon",
-      "name": "Movie Series"
+      "name": "Movie Series",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Action",
+            "Adventure",
+            "Animation",
+            "Comedy",
+            "Crime",
+            "Drama",
+            "Family",
+            "Fantasy",
+            "Horror",
+            "Music",
+            "Mystery",
+            "Romance",
+            "Sci-Fi",
+            "Sport",
+            "Thriller"
+          ]
+        },
+        {
+          "name": "skip"
+        }
+      ]
     }
   ]
 }

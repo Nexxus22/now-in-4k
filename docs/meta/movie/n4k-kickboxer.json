@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "id": "n4k-kickboxer",
+  "name": "Kickboxer",
+  "poster": "https://images.metahub.space/poster/small/tt0097659/img",
+  "background": "https://images.metahub.space/background/medium/tt0097659/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0097659/img",
+  "releaseInfo": "1989-2018",
+  "runtime": "658 min",
+  "genres": [
+   "Action",
+   "Sport",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "7 movies · 10h 58m in total. When one ends, the next one starts.\nKickboxer, Kickboxer 2: The Road Back, Kickboxer 3: The Art of War, Kickboxer 4: The Aggressor, The Redemption: Kickboxer 5, Kickboxer: Vengeance, Kickboxer: Retaliation.",
+  "videos": [
+   {
+    "id": "tt0097659",
+    "title": "Kickboxer",
+    "season": 1,
+    "episode": 1,
+    "released": "1989-09-08T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0097659/img",
+    "overview": "When his champion brother is paralyzed by Thailand's brutal Tong Po, Kurt Sloan trains under Xian for revenge, facing a rigged fight where Muay Thai skill, endurance, and loyalty may decide whether he survives."
+   },
+   {
+    "id": "tt0102202",
+    "title": "Kickboxer 2: The Road Back",
+    "season": 1,
+    "episode": 2,
+    "released": "1991-06-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0102202/img",
+    "overview": "David's brother, Kurt, defeats Po in Kickboxer (1989). A year after Po kills Kurt, David, who has a kickboxing gym in LA, is manipulated into a match against Po."
+   },
+   {
+    "id": "tt0104609",
+    "title": "Kickboxer 3: The Art of War",
+    "season": 1,
+    "episode": 3,
+    "released": "1992-10-23T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0104609/img",
+    "overview": "David Sloan travels to Rio for a kick-box exhibition. There he saves two youngsters and stops a white slaver."
+   },
+   {
+    "id": "tt0110255",
+    "title": "Kickboxer 4: The Aggressor",
+    "season": 1,
+    "episode": 4,
+    "released": "1994-05-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0110255/img",
+    "overview": "David Sloan must travel to Mexico to save his wife from a savage drug lord who's also an old nemesis."
+   },
+   {
+    "id": "tt0110256",
+    "title": "The Redemption: Kickboxer 5",
+    "season": 1,
+    "episode": 5,
+    "released": "1995-08-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0110256/img",
+    "overview": "After David Sloan is murdered, it's up to kick-boxing champ Matt Reeves to avenge him."
+   },
+   {
+    "id": "tt3082898",
+    "title": "Kickboxer: Vengeance",
+    "season": 1,
+    "episode": 6,
+    "released": "2016-09-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3082898/img",
+    "overview": "A kick boxer is out to avenge his brother."
+   },
+   {
+    "id": "tt5208950",
+    "title": "Kickboxer: Retaliation",
+    "season": 1,
+    "episode": 7,
+    "released": "2018-01-26T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt5208950/img",
+    "overview": "Right after winning a fight in Las Vegas, Kurt Sloane is sedated and taken to a prison in Bangkok, where he's forced to fight a 6'10\" giant for freedom and $1M - but this will require some intense training."
+   }
+  ]
+ }
+}

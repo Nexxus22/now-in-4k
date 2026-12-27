@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-the-accountant",
+  "name": "The Accountant",
+  "poster": "https://images.metahub.space/poster/small/tt2140479/img",
+  "background": "https://images.metahub.space/background/medium/tt2140479/img",
+  "logo": "https://images.metahub.space/logo/medium/tt2140479/img",
+  "releaseInfo": "2016-2025",
+  "runtime": "261 min",
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 4h 21m in total. When one ends, the next one starts.\nThe Accountant, The Accountant 2.",
+  "videos": [
+   {
+    "id": "tt2140479",
+    "title": "The Accountant",
+    "season": 1,
+    "episode": 1,
+    "released": "2016-10-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2140479/img",
+    "overview": "As a math savant uncooks the books for a new client, the treasury department closes in on his activities and the body count starts to rise."
+   },
+   {
+    "id": "tt7068946",
+    "title": "The Accountant 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2025-04-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt7068946/img",
+    "overview": "Christian Wolff applies his brilliant mind and illegal methods to reconstruct the unsolved puzzle of a Treasury chief's murder."
+   }
+  ]
+ }
+}

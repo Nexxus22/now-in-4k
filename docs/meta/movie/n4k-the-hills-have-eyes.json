@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "id": "n4k-the-hills-have-eyes",
+  "name": "The Hills Have Eyes",
+  "poster": "https://images.metahub.space/poster/small/tt0077681/img",
+  "background": "https://images.metahub.space/background/medium/tt0077681/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0077681/img",
+  "releaseInfo": "1977-1984",
+  "runtime": "180 min",
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 00m in total. When one ends, the next one starts.\nThe Hills Have Eyes, The Hills Have Eyes Part II.",
+  "videos": [
+   {
+    "id": "tt0077681",
+    "title": "The Hills Have Eyes",
+    "season": 1,
+    "episode": 1,
+    "released": "1977-07-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0077681/img",
+    "overview": "On the way to California, a family has the misfortune to have their car break down in an area closed to the public, and inhabited by violent savages ready to attack."
+   },
+   {
+    "id": "tt0089274",
+    "title": "The Hills Have Eyes Part II",
+    "season": 1,
+    "episode": 2,
+    "released": "1985-08-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0089274/img",
+    "overview": "A group of bikers, heading to a race, become stranded in the desert and find themselves fighting off a family of inbred cannibals who live off the land."
+   }
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "n4k-mick-travis-trilogy",
+  "name": "Mick Travis trilogy",
+  "poster": "https://images.metahub.space/poster/small/tt0063850/img",
+  "background": "https://images.metahub.space/background/medium/tt0063850/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0063850/img",
+  "releaseInfo": "1969-1982",
+  "runtime": "412 min",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 6h 52m in total. When one ends, the next one starts.\nIf...., O Lucky Man!, Britannia Hospital.",
+  "videos": [
+   {
+    "id": "tt0063850",
+    "title": "If....",
+    "season": 1,
+    "episode": 1,
+    "released": "1969-05-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0063850/img",
+    "overview": "In this allegorical story, a revolution led by pupil Mick Travis takes place at an old established private school in England."
+   },
+   {
+    "id": "tt0070464",
+    "title": "O Lucky Man!",
+    "season": 1,
+    "episode": 2,
+    "released": "1973-06-20T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0070464/img",
+    "overview": "An ambitious coffee salesman has a series of improbable and ironic adventures that seem designed to challenge his naive idealism."
+   },
+   {
+    "id": "tt0083694",
+    "title": "Britannia Hospital",
+    "season": 1,
+    "episode": 3,
+    "released": "1982-05-27T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0083694/img",
+    "overview": "The chaotic workings of a hospital with staff on strike."
+   }
+  ]
+ }
+}

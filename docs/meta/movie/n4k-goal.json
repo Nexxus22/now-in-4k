@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-goal",
+  "name": "Goal!",
+  "poster": "https://images.metahub.space/poster/small/tt0380389/img",
+  "background": "https://images.metahub.space/background/medium/tt0380389/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0380389/img",
+  "releaseInfo": "2006-2008",
+  "runtime": "324 min",
+  "genres": [
+   "Drama",
+   "Romance",
+   "Sport"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nGoal! The Dream Begins, Goal II: Living the Dream, Goal! III.",
+  "videos": [
+   {
+    "id": "tt0380389",
+    "title": "Goal! The Dream Begins",
+    "season": 1,
+    "episode": 1,
+    "released": "2006-05-12T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0380389/img",
+    "overview": "The extremely talented Santiago Muñez is spotted by a Newcastle United scout and given a chance at professional football."
+   },
+   {
+    "id": "tt0473360",
+    "title": "Goal II: Living the Dream",
+    "season": 1,
+    "episode": 2,
+    "released": "2008-08-29T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0473360/img",
+    "overview": "When Newcastle United soccer star Santiago Muñez (Kuno Becker) is offered a spot with Real Madrid, he accepts, but the move - accompanied by big money and fame - tests his ties and loyalties to family, friends, and business acquai..."
+   },
+   {
+    "id": "tt0499487",
+    "title": "Goal! III",
+    "season": 1,
+    "episode": 3,
+    "released": "2008-11-06T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0499487/img",
+    "overview": "The heroes compete on the greatest stage of all, the FIFA World Cup Finals."
+   }
+  ]
+ }
+}

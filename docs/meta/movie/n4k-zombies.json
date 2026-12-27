@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-zombies",
+  "name": "Zombies",
+  "poster": "https://images.metahub.space/poster/small/tt6878820/img",
+  "background": "https://images.metahub.space/background/medium/tt6878820/img",
+  "logo": "https://images.metahub.space/logo/medium/tt6878820/img",
+  "releaseInfo": "2018-2022",
+  "runtime": "266 min",
+  "genres": [
+   "Adventure",
+   "Family",
+   "Fantasy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nZombies, Zombies 2, Zombies 3.",
+  "videos": [
+   {
+    "id": "tt6878820",
+    "title": "Zombies",
+    "season": 1,
+    "episode": 1,
+    "released": "2018-02-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt6878820/img",
+    "overview": "Students from Zombietown are transferred to a high school in a suburban town preoccupied with uniformity, traditions and pep rallies."
+   },
+   {
+    "id": "tt9766166",
+    "title": "Zombies 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2020-02-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt9766166/img",
+    "overview": "The return of the werewolves on their hunt for the great alpha makes life more difficult for Zed and the zombies during Zed's run for school president as clues point to Addison being the alpha."
+   },
+   {
+    "id": "tt14301252",
+    "title": "Zombies 3",
+    "season": 1,
+    "episode": 3,
+    "released": "2022-07-15T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt14301252/img",
+    "overview": "Zed anticipates an athletic scholarship while Addison is gearing up for Seabrook's international cheer-off competition. Then suddenly, extraterrestrial beings appear around Seabrook, causing more than friendly competition."
+   }
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-pacific-rim",
+  "name": "Pacific Rim",
+  "poster": "https://images.metahub.space/poster/small/tt1663662/img",
+  "background": "https://images.metahub.space/background/medium/tt1663662/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1663662/img",
+  "releaseInfo": "2013-2018",
+  "runtime": "242 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nPacific Rim, Pacific Rim: Uprising.",
+  "videos": [
+   {
+    "id": "tt1663662",
+    "title": "Pacific Rim",
+    "season": 1,
+    "episode": 1,
+    "released": "2013-07-12T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1663662/img",
+    "overview": "As a war between humankind and monstrous sea creatures wages on, a former pilot and a trainee are paired up to drive a seemingly obsolete special weapon in a desperate effort to save the world from the apocalypse."
+   },
+   {
+    "id": "tt2557478",
+    "title": "Pacific Rim: Uprising",
+    "season": 1,
+    "episode": 2,
+    "released": "2018-03-23T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2557478/img",
+    "overview": "Jake Pentecost, son of Stacker Pentecost, reunites with Mako Mori to lead a new generation of Jaeger pilots, including rival Lambert and 15-year-old hacker Amara, against a new Kaiju threat."
+   }
+  ]
+ }
+}

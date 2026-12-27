@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-high-school-musical",
+  "name": "High School Musical",
+  "poster": "https://images.metahub.space/poster/small/tt0475293/img",
+  "background": "https://images.metahub.space/background/medium/tt0475293/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0475293/img",
+  "releaseInfo": "2006-2011",
+  "runtime": "299 min",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Family"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 59m in total. When one ends, the next one starts.\nHigh School Musical, High School Musical 2, Sharpay's Fabulous Adventure.",
+  "videos": [
+   {
+    "id": "tt0475293",
+    "title": "High School Musical",
+    "season": 1,
+    "episode": 1,
+    "released": "2006-01-20T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0475293/img",
+    "overview": "A popular high school athlete and an academically gifted girl get roles in the school musical and develop a friendship that threatens East High's social order."
+   },
+   {
+    "id": "tt0810900",
+    "title": "High School Musical 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2007-08-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0810900/img",
+    "overview": "School's out for summer and the East High Wildcats are ready to make it the time of their lives after landing jobs in a wealthy country club owned by Sharpay and Ryan's family."
+   },
+   {
+    "id": "tt1629440",
+    "title": "Sharpay's Fabulous Adventure",
+    "season": 1,
+    "episode": 3,
+    "released": "2011-04-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1629440/img",
+    "overview": "Sharpay Evans travels to New York where she is pursuing a Broadway career but it's her dog who lands an acting gig first."
+   }
+  ]
+ }
+}

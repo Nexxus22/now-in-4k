@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "id": "n4k-the-karate-kid",
+  "name": "The Karate Kid",
+  "poster": "https://images.metahub.space/poster/small/tt0087538/img",
+  "background": "https://images.metahub.space/background/medium/tt0087538/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0087538/img",
+  "releaseInfo": "1984-2010",
+  "runtime": "599 min",
+  "genres": [
+   "Action",
+   "Drama",
+   "Family"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "5 movies · 9h 59m in total. When one ends, the next one starts.\nThe Karate Kid, The Karate Kid Part II, The Karate Kid Part III, The Next Karate Kid, The Karate Kid.",
+  "videos": [
+   {
+    "id": "tt0087538",
+    "title": "The Karate Kid",
+    "season": 1,
+    "episode": 1,
+    "released": "1984-06-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0087538/img",
+    "overview": "Recently relocated from NJ to LA, Daniel becomes the target of a gang of Cobra Kai dojo students. When Mr. Miyagi saves him with expert Karate skills, Daniel convinces him to teach him to defend himself, and put his bullies in the..."
+   },
+   {
+    "id": "tt0091326",
+    "title": "The Karate Kid Part II",
+    "season": 1,
+    "episode": 2,
+    "released": "1986-06-20T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0091326/img",
+    "overview": "Daniel accompanies his mentor, Mr. Miyagi, to Miyagi's childhood home in Okinawa. Miyagi visits his dying father and confronts his old rival, while Daniel falls in love and inadvertently makes a new rival of his own."
+   },
+   {
+    "id": "tt0097647",
+    "title": "The Karate Kid Part III",
+    "season": 1,
+    "episode": 3,
+    "released": "1989-06-30T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0097647/img",
+    "overview": "Ostracised villain John Kreese attempts to gain revenge on Daniel and Miyagi, with the help of a Vietnam War comrade, the wealthy owner of a toxic waste disposal business."
+   },
+   {
+    "id": "tt0110657",
+    "title": "The Next Karate Kid",
+    "season": 1,
+    "episode": 4,
+    "released": "1994-09-09T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0110657/img",
+    "overview": "Mr. Miyagi is back and he takes a new pupil under his wing: a troubled adolescent girl."
+   },
+   {
+    "id": "tt1155076",
+    "title": "The Karate Kid",
+    "season": 1,
+    "episode": 5,
+    "released": "2010-06-11T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1155076/img",
+    "overview": "Work causes a single mother to move to China with her young son; in his new home, the 12-year-old boy embraces Kung Fu, taught to him by a master."
+   }
+  ]
+ }
+}

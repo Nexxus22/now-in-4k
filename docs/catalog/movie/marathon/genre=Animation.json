@@ -1,0 +1,756 @@
+{
+ "metas": [
+  {
+   "id": "n4k-frozen",
+   "name": "Frozen",
+   "poster": "https://images.metahub.space/poster/small/tt2294629/img",
+   "background": "https://images.metahub.space/background/medium/tt2294629/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2294629/img",
+   "releaseInfo": "2013-2019",
+   "runtime": "205 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 25m in total. When one ends, the next one starts.\nFrozen, Frozen II."
+  },
+  {
+   "id": "n4k-puss-in-boots",
+   "name": "Puss in Boots",
+   "poster": "https://images.metahub.space/poster/small/tt0448694/img",
+   "background": "https://images.metahub.space/background/medium/tt0448694/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0448694/img",
+   "releaseInfo": "2011-2022",
+   "runtime": "193 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 13m in total. When one ends, the next one starts.\nPuss in Boots, Puss in Boots: The Last Wish."
+  },
+  {
+   "id": "n4k-toy-story",
+   "name": "Toy Story",
+   "poster": "https://images.metahub.space/poster/small/tt0114709/img",
+   "background": "https://images.metahub.space/background/medium/tt0114709/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0114709/img",
+   "releaseInfo": "1995-2026",
+   "runtime": "478 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 7h 58m in total. When one ends, the next one starts.\nToy Story, Toy Story 2, Toy Story 3, Toy Story 4, Toy Story 5."
+  },
+  {
+   "id": "n4k-spider-verse",
+   "name": "Spider-Verse",
+   "poster": "https://images.metahub.space/poster/small/tt4633694/img",
+   "background": "https://images.metahub.space/background/medium/tt4633694/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4633694/img",
+   "releaseInfo": "2018-2023",
+   "runtime": "257 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 17m in total. When one ends, the next one starts.\nSpider-Man: Into the Spider-Verse, Spider-Man: Across the Spider-Verse."
+  },
+  {
+   "id": "n4k-kung-fu-panda",
+   "name": "Kung Fu Panda",
+   "poster": "https://images.metahub.space/poster/small/tt0441773/img",
+   "background": "https://images.metahub.space/background/medium/tt0441773/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0441773/img",
+   "releaseInfo": "2008-2024",
+   "runtime": "370 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 10m in total. When one ends, the next one starts.\nKung Fu Panda, Kung Fu Panda 2, Kung Fu Panda 3, Kung Fu Panda 4."
+  },
+  {
+   "id": "n4k-minions",
+   "name": "Minions",
+   "poster": "https://images.metahub.space/poster/small/tt2293640/img",
+   "background": "https://images.metahub.space/background/medium/tt2293640/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2293640/img",
+   "releaseInfo": "2015-2022",
+   "runtime": "178 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 58m in total. When one ends, the next one starts.\nMinions, Minions: The Rise of Gru."
+  },
+  {
+   "id": "n4k-trolls",
+   "name": "Trolls",
+   "poster": "https://images.metahub.space/poster/small/tt1679335/img",
+   "background": "https://images.metahub.space/background/medium/tt1679335/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1679335/img",
+   "releaseInfo": "2016-2023",
+   "runtime": "274 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 34m in total. When one ends, the next one starts.\nTrolls, Trolls World Tour, Trolls Band Together."
+  },
+  {
+   "id": "n4k-moana",
+   "name": "Moana",
+   "poster": "https://images.metahub.space/poster/small/tt3521164/img",
+   "background": "https://images.metahub.space/background/medium/tt3521164/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3521164/img",
+   "releaseInfo": "2016-2024",
+   "runtime": "207 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nMoana, Moana 2."
+  },
+  {
+   "id": "n4k-how-to-train-your-dragon",
+   "name": "How to Train Your Dragon",
+   "poster": "https://images.metahub.space/poster/small/tt0892769/img",
+   "background": "https://images.metahub.space/background/medium/tt0892769/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0892769/img",
+   "releaseInfo": "2010-2019",
+   "runtime": "304 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 04m in total. When one ends, the next one starts.\nHow to Train Your Dragon, How to Train Your Dragon 2, How to Train Your Dragon: The Hidden World."
+  },
+  {
+   "id": "n4k-madagascar",
+   "name": "Madagascar",
+   "poster": "https://images.metahub.space/poster/small/tt0351283/img",
+   "background": "https://images.metahub.space/background/medium/tt0351283/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0351283/img",
+   "releaseInfo": "2005-2012",
+   "runtime": "268 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 28m in total. When one ends, the next one starts.\nMadagascar, Madagascar: Escape 2 Africa, Madagascar 3: Europe's Most Wanted."
+  },
+  {
+   "id": "n4k-zootopia",
+   "name": "Zootopia",
+   "poster": "https://images.metahub.space/poster/small/tt2948356/img",
+   "background": "https://images.metahub.space/background/medium/tt2948356/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2948356/img",
+   "releaseInfo": "2016-2025",
+   "runtime": "217 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 37m in total. When one ends, the next one starts.\nZootopia, Zootopia 2."
+  },
+  {
+   "id": "n4k-finding-nemo",
+   "name": "Finding Nemo",
+   "poster": "https://images.metahub.space/poster/small/tt0266543/img",
+   "background": "https://images.metahub.space/background/medium/tt0266543/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0266543/img",
+   "releaseInfo": "2003-2016",
+   "runtime": "197 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 17m in total. When one ends, the next one starts.\nFinding Nemo, Finding Dory."
+  },
+  {
+   "id": "n4k-lady-and-the-tramp",
+   "name": "Lady and the Tramp",
+   "poster": "https://images.metahub.space/poster/small/tt0048280/img",
+   "background": "https://images.metahub.space/background/medium/tt0048280/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0048280/img",
+   "releaseInfo": "1955-2001",
+   "runtime": "145 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 25m in total. When one ends, the next one starts.\nLady and the Tramp, Lady and the Tramp 2: Scamp's Adventure."
+  },
+  {
+   "id": "n4k-the-incredibles",
+   "name": "The Incredibles",
+   "poster": "https://images.metahub.space/poster/small/tt0317705/img",
+   "background": "https://images.metahub.space/background/medium/tt0317705/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0317705/img",
+   "releaseInfo": "2004-2018",
+   "runtime": "233 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 53m in total. When one ends, the next one starts.\nThe Incredibles, Incredibles 2."
+  },
+  {
+   "id": "n4k-inside-out",
+   "name": "Inside Out",
+   "poster": "https://images.metahub.space/poster/small/tt2096673/img",
+   "background": "https://images.metahub.space/background/medium/tt2096673/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2096673/img",
+   "releaseInfo": "2015-2024",
+   "runtime": "192 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 12m in total. When one ends, the next one starts.\nInside Out, Inside Out 2."
+  },
+  {
+   "id": "n4k-shrek",
+   "name": "Shrek",
+   "poster": "https://images.metahub.space/poster/small/tt0126029/img",
+   "background": "https://images.metahub.space/background/medium/tt0126029/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0126029/img",
+   "releaseInfo": "2001-2011",
+   "runtime": "458 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 7h 38m in total. When one ends, the next one starts.\nShrek, Shrek 2, Shrek the Third, Shrek Forever After, Puss in Boots."
+  },
+  {
+   "id": "n4k-cars",
+   "name": "Cars",
+   "poster": "https://images.metahub.space/poster/small/tt0317219/img",
+   "background": "https://images.metahub.space/background/medium/tt0317219/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0317219/img",
+   "releaseInfo": "2006-2017",
+   "runtime": "325 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 25m in total. When one ends, the next one starts.\nCars, Cars 2, Cars 3."
+  },
+  {
+   "id": "n4k-wreck-it-ralph",
+   "name": "Wreck-It Ralph",
+   "poster": "https://images.metahub.space/poster/small/tt1772341/img",
+   "background": "https://images.metahub.space/background/medium/tt1772341/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1772341/img",
+   "releaseInfo": "2012-2018",
+   "runtime": "213 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 33m in total. When one ends, the next one starts.\nWreck-It Ralph, Ralph Breaks the Internet."
+  },
+  {
+   "id": "n4k-despicable-me",
+   "name": "Despicable Me",
+   "poster": "https://images.metahub.space/poster/small/tt1323594/img",
+   "background": "https://images.metahub.space/background/medium/tt1323594/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1323594/img",
+   "releaseInfo": "2010-2024",
+   "runtime": "377 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 17m in total. When one ends, the next one starts.\nDespicable Me, Despicable Me 2, Despicable Me 3, Despicable Me 4."
+  },
+  {
+   "id": "n4k-aladdin",
+   "name": "Aladdin",
+   "poster": "https://images.metahub.space/poster/small/tt0103639/img",
+   "background": "https://images.metahub.space/background/medium/tt0103639/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0103639/img",
+   "releaseInfo": "1992-1996",
+   "runtime": "241 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 01m in total. When one ends, the next one starts.\nAladdin, The Return of Jafar, Aladdin and the King of Thieves."
+  },
+  {
+   "id": "n4k-monsters-inc",
+   "name": "Monsters, Inc.",
+   "poster": "https://images.metahub.space/poster/small/tt0198781/img",
+   "background": "https://images.metahub.space/background/medium/tt0198781/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0198781/img",
+   "releaseInfo": "2001-2013",
+   "runtime": "196 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 16m in total. When one ends, the next one starts.\nMonsters, Inc., Monsters University."
+  },
+  {
+   "id": "n4k-super-mario-bros",
+   "name": "Super Mario Bros.",
+   "poster": "https://images.metahub.space/poster/small/tt6718170/img",
+   "background": "https://images.metahub.space/background/medium/tt6718170/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6718170/img",
+   "releaseInfo": "2023-2026",
+   "runtime": "191 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 11m in total. When one ends, the next one starts.\nThe Super Mario Bros. Movie, The Super Mario Galaxy Movie."
+  },
+  {
+   "id": "n4k-the-smurfs",
+   "name": "The Smurfs",
+   "poster": "https://images.metahub.space/poster/small/tt0472181/img",
+   "background": "https://images.metahub.space/background/medium/tt0472181/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0472181/img",
+   "releaseInfo": "2011-2017",
+   "runtime": "297 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 57m in total. When one ends, the next one starts.\nThe Smurfs, The Smurfs 2, Smurfs: The Lost Village."
+  },
+  {
+   "id": "n4k-alvin-and-the-chipmunks",
+   "name": "Alvin and the Chipmunks",
+   "poster": "https://images.metahub.space/poster/small/tt0952640/img",
+   "background": "https://images.metahub.space/background/medium/tt0952640/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0952640/img",
+   "releaseInfo": "2007-2015",
+   "runtime": "360 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 00m in total. When one ends, the next one starts.\nAlvin and the Chipmunks, Alvin and the Chipmunks: The Squeakquel, Alvin and the Chipmunks: Chipwrecked, Alvin and the Chipmunks: The Road Chip."
+  },
+  {
+   "id": "n4k-hotel-transylvania",
+   "name": "Hotel Transylvania",
+   "poster": "https://images.metahub.space/poster/small/tt0837562/img",
+   "background": "https://images.metahub.space/background/medium/tt0837562/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0837562/img",
+   "releaseInfo": "2012-2022",
+   "runtime": "369 min",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 09m in total. When one ends, the next one starts.\nHotel Transylvania, Hotel Transylvania 2, Hotel Transylvania 3: Summer Vacation, Hotel Transylvania 4: Transformania."
+  },
+  {
+   "id": "n4k-angry-birds",
+   "name": "Angry Birds",
+   "poster": "https://images.metahub.space/poster/small/tt1985949/img",
+   "background": "https://images.metahub.space/background/medium/tt1985949/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1985949/img",
+   "releaseInfo": "2016-2019",
+   "runtime": "194 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 14m in total. When one ends, the next one starts.\nThe Angry Birds Movie, The Angry Birds Movie 2."
+  },
+  {
+   "id": "n4k-open-season",
+   "name": "Open Season",
+   "poster": "https://images.metahub.space/poster/small/tt0400717/img",
+   "background": "https://images.metahub.space/background/medium/tt0400717/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0400717/img",
+   "releaseInfo": "2006-2016",
+   "runtime": "321 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 21m in total. When one ends, the next one starts.\nOpen Season, Open Season 2, Open Season 3, Open Season: Scared Silly."
+  },
+  {
+   "id": "n4k-planes",
+   "name": "Planes",
+   "poster": "https://images.metahub.space/poster/small/tt1691917/img",
+   "background": "https://images.metahub.space/background/medium/tt1691917/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1691917/img",
+   "releaseInfo": "2013-2014",
+   "runtime": "174 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 54m in total. When one ends, the next one starts.\nPlanes, Planes: Fire & Rescue."
+  },
+  {
+   "id": "n4k-ice-age",
+   "name": "Ice Age",
+   "poster": "https://images.metahub.space/poster/small/tt0268380/img",
+   "background": "https://images.metahub.space/background/medium/tt0268380/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0268380/img",
+   "releaseInfo": "2002-2022",
+   "runtime": "531 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 8h 51m in total. When one ends, the next one starts.\nIce Age, Ice Age: The Meltdown, Ice Age: Dawn of the Dinosaurs, Ice Age: Continental Drift, Ice Age: Collision Course, The Ice Age Adventures of Buck Wild."
+  },
+  {
+   "id": "n4k-the-lego-movie",
+   "name": "The Lego Movie",
+   "poster": "https://images.metahub.space/poster/small/tt1490017/img",
+   "background": "https://images.metahub.space/background/medium/tt1490017/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1490017/img",
+   "releaseInfo": "2014-2019",
+   "runtime": "412 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 52m in total. When one ends, the next one starts.\nThe Lego Movie, The Lego Batman Movie, The Lego Ninjago Movie, The Lego Movie 2: The Second Part."
+  },
+  {
+   "id": "n4k-the-bad-guys",
+   "name": "The Bad Guys",
+   "poster": "https://images.metahub.space/poster/small/tt8115900/img",
+   "background": "https://images.metahub.space/background/medium/tt8115900/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8115900/img",
+   "releaseInfo": "2022-2025",
+   "runtime": "204 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 24m in total. When one ends, the next one starts.\nThe Bad Guys, The Bad Guys 2."
+  },
+  {
+   "id": "n4k-spirit",
+   "name": "Spirit",
+   "poster": "https://images.metahub.space/poster/small/tt0166813/img",
+   "background": "https://images.metahub.space/background/medium/tt0166813/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0166813/img",
+   "releaseInfo": "2002-2021",
+   "runtime": "171 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 51m in total. When one ends, the next one starts.\nSpirit: Stallion of the Cimarron, Spirit Untamed."
+  },
+  {
+   "id": "n4k-goosebumps",
+   "name": "Goosebumps",
+   "poster": "https://images.metahub.space/poster/small/tt1051904/img",
+   "background": "https://images.metahub.space/background/medium/tt1051904/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1051904/img",
+   "releaseInfo": "2015-2018",
+   "runtime": "193 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 13m in total. When one ends, the next one starts.\nGoosebumps, Goosebumps 2: Haunted Halloween."
+  },
+  {
+   "id": "n4k-winnie-the-pooh",
+   "name": "Winnie the Pooh",
+   "poster": "https://images.metahub.space/poster/small/tt0076363/img",
+   "background": "https://images.metahub.space/background/medium/tt0076363/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0076363/img",
+   "releaseInfo": "1977-2018",
+   "runtime": "673 min",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "9 movies · 11h 13m in total. When one ends, the next one starts.\nThe Many Adventures of Winnie the Pooh, Pooh's Grand Adventure: The Search for Christopher Robin, The Tigger Movie, Piglet's Big Movie, Winnie the Pooh: Springtime with Roo, Pooh's Heffalump Movie, Pooh's Heffalump Halloween Movie, Winnie the Pooh, Christopher Robin."
+  },
+  {
+   "id": "n4k-irish-folklore-trilogy",
+   "name": "Irish Folklore Trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0485601/img",
+   "background": "https://images.metahub.space/background/medium/tt0485601/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0485601/img",
+   "releaseInfo": "2015-2020",
+   "runtime": "275 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nThe Secret of Kells, Song of the Sea, Wolfwalkers."
+  },
+  {
+   "id": "n4k-tinker-bell",
+   "name": "Tinker Bell",
+   "poster": "https://images.metahub.space/poster/small/tt0823671/img",
+   "background": "https://images.metahub.space/background/medium/tt0823671/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0823671/img",
+   "releaseInfo": "2008-2014",
+   "runtime": "311 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nTinker Bell, Tinker Bell and the Lost Treasure, Secret of the Wings, Tinker Bell and the Legend of the NeverBeast."
+  },
+  {
+   "id": "n4k-pokemon",
+   "name": "Pokémon",
+   "poster": "https://images.metahub.space/poster/small/tt1371721/img",
+   "background": "https://images.metahub.space/background/medium/tt1371721/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1371721/img",
+   "releaseInfo": "2006-2019",
+   "runtime": "148 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 28m in total. When one ends, the next one starts.\nThe Mastermind of Mirage Pokémon, Pokémon: Detective Pikachu."
+  },
+  {
+   "id": "n4k-balto",
+   "name": "Balto",
+   "poster": "https://images.metahub.space/poster/small/tt0112453/img",
+   "background": "https://images.metahub.space/background/medium/tt0112453/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0112453/img",
+   "releaseInfo": "1995-2004",
+   "runtime": "231 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 3h 51m in total. When one ends, the next one starts.\nBalto, Balto: Wolf Quest, Balto III: Wings of Change."
+  },
+  {
+   "id": "n4k-an-american-tail",
+   "name": "An American Tail",
+   "poster": "https://images.metahub.space/poster/small/tt0090633/img",
+   "background": "https://images.metahub.space/background/medium/tt0090633/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090633/img",
+   "releaseInfo": "1986-1999",
+   "runtime": "311 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nAn American Tail, An American Tail: Fievel Goes West, An American Tail: The Treasure of Manhattan Island, An American Tail: The Mystery of the Night Monster."
+  },
+  {
+   "id": "n4k-curious-george",
+   "name": "Curious George",
+   "poster": "https://images.metahub.space/poster/small/tt0381971/img",
+   "background": "https://images.metahub.space/background/medium/tt0381971/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0381971/img",
+   "releaseInfo": "2006-2015",
+   "runtime": "249 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 09m in total. When one ends, the next one starts.\nCurious George, Curious George 2: Follow That Monkey!, Curious George 3: Back to the Jungle."
+  },
+  {
+   "id": "n4k-the-land-before-time",
+   "name": "The Land Before Time",
+   "poster": "https://images.metahub.space/poster/small/tt0095489/img",
+   "background": "https://images.metahub.space/background/medium/tt0095489/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095489/img",
+   "releaseInfo": "1988-2007",
+   "runtime": "977 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "13 movies · 16h 17m in total. When one ends, the next one starts.\nThe Land Before Time, The Land Before Time II: The Great Valley Adventure, The Land Before Time III: The Time of the Great Giving, The Land Before Time IV: Journey Through the Mists, The Land Before Time V: The Mysterious Island, The Land Before Time VI: The Secret of Saurus Rock, The Land Before Time VII: The Stone of Cold Fire, The Land Before Time VIII: The Big Freeze, The Land Before Time IX: Journey to Big Water, The Land Before Time X: The Great Longneck Migration, The Land Before Time XI: Invasion of the Tinysauruses, The Land Before Time XII: The Great Day of the Flyers, The Land Before Time XIII: The Wisdom of Friends."
+  },
+  {
+   "id": "n4k-barbie",
+   "name": "Barbie",
+   "poster": "https://images.metahub.space/poster/small/tt0288441/img",
+   "background": "https://images.metahub.space/background/medium/tt0288441/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0288441/img",
+   "releaseInfo": "2001-2012",
+   "runtime": "1575 min",
+   "genres": [
+    "Animation",
+    "Family",
+    "Musical",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "20 movies · 26h 15m in total. When one ends, the next one starts.\nBarbie in the Nutcracker, Barbie as Rapunzel, Barbie of Swan Lake, Barbie: Fairytopia, Barbie as The Princess and the Pauper, Barbie and the Magic of Pegasus 3-D, Barbie Fairytopia: Mermaidia, Barbie Diaries, Barbie in the 12 Dancing Princesses, Barbie as the Island Princess, Barbie Mariposa and Her Butterfly Fairy Friends, Barbie in 'A Christmas Carol', Barbie and the Diamond Castle, Barbie Presents: Thumbelina, Barbie and the Three Musketeers, Barbie: A Fashion Fairytale, Barbie in a Mermaid Tale, Barbie: Princess Charm School, Barbie: A Fairy Secret, Barbie: The Princess & the Popstar."
+  },
+  {
+   "id": "n4k-dc-animated-movie-universe",
+   "name": "DC Animated Movie Universe",
+   "poster": "https://images.metahub.space/poster/small/tt2820466/img",
+   "background": "https://images.metahub.space/background/medium/tt2820466/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2820466/img",
+   "releaseInfo": "2013-2020",
+   "runtime": "1038 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "13 movies · 17h 18m in total. When one ends, the next one starts.\nJustice League: The Flashpoint Paradox, Justice League: War, Son of Batman, Justice League: Throne of Atlantis, Batman vs. Robin, Justice League vs. Teen Titans, Batman: Bad Blood, Justice League Dark, Teen Titans: The Judas Contract, The Death of Superman, Batman: Hush, Reign of the Supermen, Justice League Dark: Apokolips War."
+  },
+  {
+   "id": "n4k-the-loud-house",
+   "name": "The Loud House",
+   "poster": "https://images.metahub.space/poster/small/tt6714432/img",
+   "background": "https://images.metahub.space/background/medium/tt6714432/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6714432/img",
+   "releaseInfo": "2021-2024",
+   "runtime": "314 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 14m in total. When one ends, the next one starts.\nThe Loud House Movie, A Loud House Christmas, The Casagrandes Movie, No Time to Spy: A Loud House Movie."
+  }
+ ]
+}

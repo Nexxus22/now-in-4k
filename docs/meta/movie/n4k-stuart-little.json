@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-stuart-little",
+  "name": "Stuart Little",
+  "poster": "https://images.metahub.space/poster/small/tt0164912/img",
+  "background": "https://images.metahub.space/background/medium/tt0164912/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0164912/img",
+  "releaseInfo": "1999-2002",
+  "runtime": "162 min",
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Family"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 2h 42m in total. When one ends, the next one starts.\nStuart Little, Stuart Little 2.",
+  "videos": [
+   {
+    "id": "tt0164912",
+    "title": "Stuart Little",
+    "season": 1,
+    "episode": 1,
+    "released": "1999-12-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0164912/img",
+    "overview": "When the Littles adopt Stuart, the mouse, George is initially unwelcoming to his new brother, the family cat, Snowbell, is even less enthusiastic. Stuart resolves to face these difficulties with as much pluck and courage as he can..."
+   },
+   {
+    "id": "tt0243585",
+    "title": "Stuart Little 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2002-07-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0243585/img",
+    "overview": "Stuart and Snowbell set out across town to rescue a friend."
+   }
+  ]
+ }
+}

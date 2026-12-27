@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-mortal-kombat",
+  "name": "Mortal Kombat",
+  "poster": "https://images.metahub.space/poster/small/tt0293429/img",
+  "background": "https://images.metahub.space/background/medium/tt0293429/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0293429/img",
+  "releaseInfo": "2021-2026",
+  "runtime": "226 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 46m in total. When one ends, the next one starts.\nMortal Kombat, Mortal Kombat II.",
+  "videos": [
+   {
+    "id": "tt0293429",
+    "title": "Mortal Kombat",
+    "season": 1,
+    "episode": 1,
+    "released": "2021-04-23T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0293429/img",
+    "overview": "Cole Young, a mixed martial arts fighter marked by a mysterious symbol, is pulled into a hidden war between Earthrealm and Outworld, where ancient warriors must unite before a devastating invasion begins."
+   },
+   {
+    "id": "tt17490712",
+    "title": "Mortal Kombat II",
+    "season": 1,
+    "episode": 2,
+    "released": "2026-05-08T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt17490712/img",
+    "overview": "The fan favorite champions -- now joined by Johnny Cage himself -- are pitted against one another in the ultimate battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders."
+   }
+  ]
+ }
+}

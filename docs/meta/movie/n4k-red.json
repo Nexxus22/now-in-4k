@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-red",
+  "name": "Red",
+  "poster": "https://images.metahub.space/poster/small/tt1245526/img",
+  "background": "https://images.metahub.space/background/medium/tt1245526/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1245526/img",
+  "releaseInfo": "2010-2013",
+  "runtime": "227 min",
+  "genres": [
+   "Action",
+   "Comedy",
+   "Crime"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 47m in total. When one ends, the next one starts.\nRED, RED 2.",
+  "videos": [
+   {
+    "id": "tt1245526",
+    "title": "RED",
+    "season": 1,
+    "episode": 1,
+    "released": "2010-10-15T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1245526/img",
+    "overview": "When his peaceful life is threatened by a high-tech assassin, former black-ops agent Frank Moses reassembles his old team in a last-ditch effort to survive and uncover the assailants."
+   },
+   {
+    "id": "tt1821694",
+    "title": "RED 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2013-07-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1821694/img",
+    "overview": "Retired CIA agent Frank Moses reunites his unlikely team of elite operatives for a global quest to track down a missing portable nuclear device."
+   }
+  ]
+ }
+}

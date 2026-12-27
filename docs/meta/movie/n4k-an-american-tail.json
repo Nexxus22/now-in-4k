@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "id": "n4k-an-american-tail",
+  "name": "An American Tail",
+  "poster": "https://images.metahub.space/poster/small/tt0090633/img",
+  "background": "https://images.metahub.space/background/medium/tt0090633/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0090633/img",
+  "releaseInfo": "1986-1999",
+  "runtime": "311 min",
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Comedy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nAn American Tail, An American Tail: Fievel Goes West, An American Tail: The Treasure of Manhattan Island, An American Tail: The Mystery of the Night Monster.",
+  "videos": [
+   {
+    "id": "tt0090633",
+    "title": "An American Tail",
+    "season": 1,
+    "episode": 1,
+    "released": "1986-11-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0090633/img",
+    "overview": "While emigrating to the United States, a young Russian mouse gets separated from his family and must locate them while trying to survive in a new country."
+   },
+   {
+    "id": "tt0101329",
+    "title": "An American Tail: Fievel Goes West",
+    "season": 1,
+    "episode": 2,
+    "released": "1991-11-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0101329/img",
+    "overview": "Fievel's family decides to move out to the West, unaware that they are falling into a trap perpetrated by a smooth-talking cat."
+   },
+   {
+    "id": "tt0166973",
+    "title": "An American Tail: The Treasure of Manhattan Island",
+    "season": 1,
+    "episode": 3,
+    "released": "2000-02-15T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0166973/img",
+    "overview": "The Fievel mouse discovers the secret world of mice lying deep beneath the city."
+   },
+   {
+    "id": "tt0197230",
+    "title": "An American Tail: The Mystery of the Night Monster",
+    "season": 1,
+    "episode": 4,
+    "released": "2000-07-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0197230/img",
+    "overview": "Fievel and other mice haunt the monster, with the result they want to track him down."
+   }
+  ]
+ }
+}

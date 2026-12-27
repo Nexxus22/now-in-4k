@@ -1,0 +1,424 @@
+{
+ "metas": [
+  {
+   "id": "n4k-legally-blonde",
+   "name": "Legally Blonde",
+   "poster": "https://images.metahub.space/poster/small/tt0250494/img",
+   "background": "https://images.metahub.space/background/medium/tt0250494/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0250494/img",
+   "releaseInfo": "2001-2003",
+   "runtime": "191 min",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 11m in total. When one ends, the next one starts.\nLegally Blonde, Legally Blonde 2: Red, White & Blonde."
+  },
+  {
+   "id": "n4k-before-sunrise",
+   "name": "Before Sunrise",
+   "poster": "https://images.metahub.space/poster/small/tt0112471/img",
+   "background": "https://images.metahub.space/background/medium/tt0112471/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0112471/img",
+   "releaseInfo": "1995-2013",
+   "runtime": "290 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 50m in total. When one ends, the next one starts.\nBefore Sunrise, Before Sunset, Before Midnight."
+  },
+  {
+   "id": "n4k-the-twilight-saga",
+   "name": "The Twilight Saga",
+   "poster": "https://images.metahub.space/poster/small/tt1099212/img",
+   "background": "https://images.metahub.space/background/medium/tt1099212/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1099212/img",
+   "releaseInfo": "2008-2012",
+   "runtime": "609 min",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 10h 09m in total. When one ends, the next one starts.\nTwilight, The Twilight Saga: New Moon, The Twilight Saga: Eclipse, The Twilight Saga: Breaking Dawn - Part 1, The Twilight Saga: Breaking Dawn - Part 2."
+  },
+  {
+   "id": "n4k-mamma-mia",
+   "name": "Mamma Mia!",
+   "poster": "https://images.metahub.space/poster/small/tt0795421/img",
+   "background": "https://images.metahub.space/background/medium/tt0795421/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0795421/img",
+   "releaseInfo": "2008-2018",
+   "runtime": "222 min",
+   "genres": [
+    "Comedy",
+    "Musical",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 42m in total. When one ends, the next one starts.\nMamma Mia!, Mamma Mia! Here We Go Again."
+  },
+  {
+   "id": "n4k-wicked",
+   "name": "Wicked",
+   "poster": "https://images.metahub.space/poster/small/tt1262426/img",
+   "background": "https://images.metahub.space/background/medium/tt1262426/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1262426/img",
+   "releaseInfo": "2024-2025",
+   "runtime": "299 min",
+   "genres": [
+    "Fantasy",
+    "Musical",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 59m in total. When one ends, the next one starts.\nWicked, Wicked: For Good."
+  },
+  {
+   "id": "n4k-meet-the-parents",
+   "name": "Meet the Parents",
+   "poster": "https://images.metahub.space/poster/small/tt0212338/img",
+   "background": "https://images.metahub.space/background/medium/tt0212338/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0212338/img",
+   "releaseInfo": "2000-2010",
+   "runtime": "321 min",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 21m in total. When one ends, the next one starts.\nMeet the Parents, Meet the Fockers, Little Fockers."
+  },
+  {
+   "id": "n4k-fifty-shades",
+   "name": "Fifty Shades",
+   "poster": "https://images.metahub.space/poster/small/tt2322441/img",
+   "background": "https://images.metahub.space/background/medium/tt2322441/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2322441/img",
+   "releaseInfo": "2015-2018",
+   "runtime": "353 min",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 53m in total. When one ends, the next one starts.\nFifty Shades of Grey, Fifty Shades Darker, Fifty Shades Freed."
+  },
+  {
+   "id": "n4k-pitch-perfect",
+   "name": "Pitch Perfect",
+   "poster": "https://images.metahub.space/poster/small/tt1981677/img",
+   "background": "https://images.metahub.space/background/medium/tt1981677/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1981677/img",
+   "releaseInfo": "2012-2017",
+   "runtime": "320 min",
+   "genres": [
+    "Comedy",
+    "Music",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 20m in total. When one ends, the next one starts.\nPitch Perfect, Pitch Perfect 2, Pitch Perfect 3."
+  },
+  {
+   "id": "n4k-bridget-jones",
+   "name": "Bridget Jones",
+   "poster": "https://images.metahub.space/poster/small/tt0243155/img",
+   "background": "https://images.metahub.space/background/medium/tt0243155/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0243155/img",
+   "releaseInfo": "2001-2025",
+   "runtime": "452 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 32m in total. When one ends, the next one starts.\nBridget Jones's Diary, Bridget Jones: The Edge of Reason, Bridget Jones's Baby, Bridget Jones: Mad About the Boy."
+  },
+  {
+   "id": "n4k-a-cinderella-story",
+   "name": "A Cinderella Story",
+   "poster": "https://images.metahub.space/poster/small/tt0356470/img",
+   "background": "https://images.metahub.space/background/medium/tt0356470/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0356470/img",
+   "releaseInfo": "2004-2016",
+   "runtime": "367 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\nA Cinderella Story, Another Cinderella Story, A Cinderella Story: Once Upon a Song, A Cinderella Story: If the Shoe Fits."
+  },
+  {
+   "id": "n4k-the-pink-panther",
+   "name": "The Pink Panther",
+   "poster": "https://images.metahub.space/poster/small/tt0057413/img",
+   "background": "https://images.metahub.space/background/medium/tt0057413/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0057413/img",
+   "releaseInfo": "1964-2009",
+   "runtime": "1111 min",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "11 movies · 18h 31m in total. When one ends, the next one starts.\nThe Pink Panther, A Shot in the Dark, Inspector Clouseau, The Return of the Pink Panther, The Pink Panther Strikes Again, Revenge of the Pink Panther, Trail of the Pink Panther, Curse of the Pink Panther, Son of the Pink Panther, The Pink Panther, The Pink Panther 2."
+  },
+  {
+   "id": "n4k-cruel-intentions",
+   "name": "Cruel Intentions",
+   "poster": "https://images.metahub.space/poster/small/tt0139134/img",
+   "background": "https://images.metahub.space/background/medium/tt0139134/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0139134/img",
+   "releaseInfo": "1999-2004",
+   "runtime": "269 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 29m in total. When one ends, the next one starts.\nCruel Intentions, Cruel Intentions 2, Cruel Intentions 3."
+  },
+  {
+   "id": "n4k-to-all-the-boys",
+   "name": "To All the Boys",
+   "poster": "https://images.metahub.space/poster/small/tt3846674/img",
+   "background": "https://images.metahub.space/background/medium/tt3846674/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3846674/img",
+   "releaseInfo": "2018-2021",
+   "runtime": "316 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nTo All the Boys I've Loved Before, To All the Boys: P.S. I Still Love You, To All the Boys: Always and Forever."
+  },
+  {
+   "id": "n4k-elements-trilogy",
+   "name": "Elements trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0116308/img",
+   "background": "https://images.metahub.space/background/medium/tt0116308/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0116308/img",
+   "releaseInfo": "1997-2006",
+   "runtime": "324 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nFire, Earth, Water."
+  },
+  {
+   "id": "n4k-the-musketeers",
+   "name": "The Musketeers",
+   "poster": "https://images.metahub.space/poster/small/tt0072281/img",
+   "background": "https://images.metahub.space/background/medium/tt0072281/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072281/img",
+   "releaseInfo": "1974-1989",
+   "runtime": "316 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nThe Three Musketeers, The Four Musketeers, The Return of the Musketeers."
+  },
+  {
+   "id": "n4k-the-kissing-booth",
+   "name": "The Kissing Booth",
+   "poster": "https://images.metahub.space/poster/small/tt3799232/img",
+   "background": "https://images.metahub.space/background/medium/tt3799232/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3799232/img",
+   "releaseInfo": "2018-2021",
+   "runtime": "349 min",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 49m in total. When one ends, the next one starts.\nThe Kissing Booth, The Kissing Booth 2, The Kissing Booth 3."
+  },
+  {
+   "id": "n4k-the-sisterhood-of-the-traveling-pants",
+   "name": "The Sisterhood of the Traveling Pants",
+   "poster": "https://images.metahub.space/poster/small/tt0403508/img",
+   "background": "https://images.metahub.space/background/medium/tt0403508/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0403508/img",
+   "releaseInfo": "2005-2008",
+   "runtime": "236 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 56m in total. When one ends, the next one starts.\nThe Sisterhood of the Traveling Pants, The Sisterhood of the Traveling Pants 2."
+  },
+  {
+   "id": "n4k-after",
+   "name": "After",
+   "poster": "https://images.metahub.space/poster/small/tt4126476/img",
+   "background": "https://images.metahub.space/background/medium/tt4126476/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4126476/img",
+   "releaseInfo": "2019-2023",
+   "runtime": "498 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 18m in total. When one ends, the next one starts.\nAfter, After We Collided, After We Fell, After Ever Happy, After Everything."
+  },
+  {
+   "id": "n4k-goal",
+   "name": "Goal!",
+   "poster": "https://images.metahub.space/poster/small/tt0380389/img",
+   "background": "https://images.metahub.space/background/medium/tt0380389/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0380389/img",
+   "releaseInfo": "2006-2008",
+   "runtime": "324 min",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nGoal! The Dream Begins, Goal II: Living the Dream, Goal! III."
+  },
+  {
+   "id": "n4k-bring-it-on",
+   "name": "Bring It On",
+   "poster": "https://images.metahub.space/poster/small/tt0204946/img",
+   "background": "https://images.metahub.space/background/medium/tt0204946/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0204946/img",
+   "releaseInfo": "2000-2009",
+   "runtime": "480 min",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 00m in total. When one ends, the next one starts.\nBring It On, Bring It On: Again, Bring It On: All or Nothing, Bring It On: In It to Win It, Bring It On: Fight to the Finish."
+  },
+  {
+   "id": "n4k-barbie",
+   "name": "Barbie",
+   "poster": "https://images.metahub.space/poster/small/tt0288441/img",
+   "background": "https://images.metahub.space/background/medium/tt0288441/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0288441/img",
+   "releaseInfo": "2001-2012",
+   "runtime": "1575 min",
+   "genres": [
+    "Animation",
+    "Family",
+    "Musical",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "20 movies · 26h 15m in total. When one ends, the next one starts.\nBarbie in the Nutcracker, Barbie as Rapunzel, Barbie of Swan Lake, Barbie: Fairytopia, Barbie as The Princess and the Pauper, Barbie and the Magic of Pegasus 3-D, Barbie Fairytopia: Mermaidia, Barbie Diaries, Barbie in the 12 Dancing Princesses, Barbie as the Island Princess, Barbie Mariposa and Her Butterfly Fairy Friends, Barbie in 'A Christmas Carol', Barbie and the Diamond Castle, Barbie Presents: Thumbelina, Barbie and the Three Musketeers, Barbie: A Fashion Fairytale, Barbie in a Mermaid Tale, Barbie: Princess Charm School, Barbie: A Fairy Secret, Barbie: The Princess & the Popstar."
+  },
+  {
+   "id": "n4k-gods-not-dead",
+   "name": "God's Not Dead",
+   "poster": "https://images.metahub.space/poster/small/tt2528814/img",
+   "background": "https://images.metahub.space/background/medium/tt2528814/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2528814/img",
+   "releaseInfo": "2014-2016",
+   "runtime": "234 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 54m in total. When one ends, the next one starts.\nGod's Not Dead, God's Not Dead 2."
+  },
+  {
+   "id": "n4k-road-to",
+   "name": "Road to …",
+   "poster": "https://images.metahub.space/poster/small/tt0032993/img",
+   "background": "https://images.metahub.space/background/medium/tt0032993/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0032993/img",
+   "releaseInfo": "1940-1952",
+   "runtime": "449 min",
+   "genres": [
+    "Comedy",
+    "Musical",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 7h 29m in total. When one ends, the next one starts.\nRoad to Singapore, Road to Zanzibar, Road to Morocco, Road to Rio, Road to Bali."
+  },
+  {
+   "id": "n4k-teenage-apocalypse-trilogy",
+   "name": "Teenage Apocalypse trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0108366/img",
+   "background": "https://images.metahub.space/background/medium/tt0108366/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0108366/img",
+   "releaseInfo": "1993-1997",
+   "runtime": "247 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 07m in total. When one ends, the next one starts.\nTotally F***ed Up, The Doom Generation, Nowhere."
+  },
+  {
+   "id": "n4k-eating-out",
+   "name": "Eating Out",
+   "poster": "https://images.metahub.space/poster/small/tt0372884/img",
+   "background": "https://images.metahub.space/background/medium/tt0372884/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0372884/img",
+   "releaseInfo": "2004-2011",
+   "runtime": "334 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 34m in total. When one ends, the next one starts.\nEating Out, Eating Out 2: Sloppy Seconds, Eating Out: All You Can Eat, Eating Out: Drama Camp."
+  }
+ ]
+}

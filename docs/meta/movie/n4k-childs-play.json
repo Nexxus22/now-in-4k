@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "n4k-childs-play",
+  "name": "Child's Play",
+  "poster": "https://images.metahub.space/poster/small/tt0099253/img",
+  "background": "https://images.metahub.space/background/medium/tt0099253/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0099253/img",
+  "releaseInfo": "1990-2019",
+  "runtime": "263 min",
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 23m in total. When one ends, the next one starts.\nChild's Play 2, Bride of Chucky, Child's Play.",
+  "videos": [
+   {
+    "id": "tt0099253",
+    "title": "Child's Play 2",
+    "season": 1,
+    "episode": 1,
+    "released": "1990-11-09T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0099253/img",
+    "overview": "While Andy's mother is admitted to a psychiatric hospital, the young boy is placed in foster care, and Chucky, determined to claim Andy's soul, is not far behind."
+   },
+   {
+    "id": "tt0144120",
+    "title": "Bride of Chucky",
+    "season": 1,
+    "episode": 2,
+    "released": "1998-10-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0144120/img",
+    "overview": "Chucky, the doll possessed by a serial killer, discovers the perfect mate to kill and revive into the body of another doll."
+   },
+   {
+    "id": "tt8663516",
+    "title": "Child's Play",
+    "season": 1,
+    "episode": 3,
+    "released": "2019-06-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt8663516/img",
+    "overview": "A mother gives her 13-year-old son a toy doll for his birthday, unaware of its more sinister nature."
+   }
+  ]
+ }
+}

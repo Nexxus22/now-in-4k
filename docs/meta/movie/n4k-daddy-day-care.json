@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "id": "n4k-daddy-day-care",
+  "name": "Daddy Day Care",
+  "poster": "https://images.metahub.space/poster/small/tt0317303/img",
+  "background": "https://images.metahub.space/background/medium/tt0317303/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0317303/img",
+  "releaseInfo": "2003-2007",
+  "runtime": "181 min",
+  "genres": [
+   "Comedy",
+   "Family"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 01m in total. When one ends, the next one starts.\nDaddy Day Care, Daddy Day Camp.",
+  "videos": [
+   {
+    "id": "tt0317303",
+    "title": "Daddy Day Care",
+    "season": 1,
+    "episode": 1,
+    "released": "2003-05-09T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0317303/img",
+    "overview": "Two men named Charlie Hinton and Phil Ryerson get laid off and have to become stay-at-home fathers when they can't find jobs. This inspires them to open their own day care center."
+   },
+   {
+    "id": "tt0462244",
+    "title": "Daddy Day Camp",
+    "season": 1,
+    "episode": 2,
+    "released": "2007-08-08T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0462244/img",
+    "overview": "Seeking to offer his son the satisfying summer camp experience that eluded him as a child, the operator of a neighborhood day care center opens his own camp, only to face financial hardship and stiff competition from a rival camp."
+   }
+  ]
+ }
+}

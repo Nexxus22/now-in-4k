@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-wild-things",
+  "name": "Wild Things",
+  "poster": "https://images.metahub.space/poster/small/tt0120890/img",
+  "background": "https://images.metahub.space/background/medium/tt0120890/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0120890/img",
+  "releaseInfo": "1998-2005",
+  "runtime": "290 min",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Mystery"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 50m in total. When one ends, the next one starts.\nWild Things, Wild Things 2, Wild Things: Diamonds in the Rough.",
+  "videos": [
+   {
+    "id": "tt0120890",
+    "title": "Wild Things",
+    "season": 1,
+    "episode": 1,
+    "released": "1998-03-20T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0120890/img",
+    "overview": "A police detective uncovers a conspiracy behind a case involving a high-school guidance counselor when accusations of rape are made against him by two female students."
+   },
+   {
+    "id": "tt0365270",
+    "title": "Wild Things 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2004-02-23T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0365270/img",
+    "overview": "Sequel to the hot film Wild Things, Wild Things 2 sees teenage bad girls Maya and Britney go on a sex and killing spree to win millions."
+   },
+   {
+    "id": "tt0448179",
+    "title": "Wild Things: Diamonds in the Rough",
+    "season": 1,
+    "episode": 3,
+    "released": "2005-02-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0448179/img",
+    "overview": "Two young women will stop at nothing for one to gain a $4 million inheritance of two priceless diamonds, while two detectives try to thwart their plans, but find complications abound."
+   }
+  ]
+ }
+}

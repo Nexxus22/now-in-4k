@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-the-musketeers",
+  "name": "The Musketeers",
+  "poster": "https://images.metahub.space/poster/small/tt0072281/img",
+  "background": "https://images.metahub.space/background/medium/tt0072281/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0072281/img",
+  "releaseInfo": "1974-1989",
+  "runtime": "316 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Romance"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nThe Three Musketeers, The Four Musketeers, The Return of the Musketeers.",
+  "videos": [
+   {
+    "id": "tt0072281",
+    "title": "The Three Musketeers",
+    "season": 1,
+    "episode": 1,
+    "released": "1974-03-29T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0072281/img",
+    "overview": "A young swordsman comes to Paris and faces villains, romance, adventure and intrigue with three Musketeer friends."
+   },
+   {
+    "id": "tt0073012",
+    "title": "The Four Musketeers",
+    "season": 1,
+    "episode": 2,
+    "released": "1975-02-26T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0073012/img",
+    "overview": "The Four Musketeers defend the queen and her dressmaker from Cardinal Richelieu and Milady de Winter."
+   },
+   {
+    "id": "tt0098194",
+    "title": "The Return of the Musketeers",
+    "season": 1,
+    "episode": 3,
+    "released": "1989-04-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0098194/img",
+    "overview": "In France in 1649, the services of the Four Musketeers are needed again, and they run into some old foes from twenty years before."
+   }
+  ]
+ }
+}

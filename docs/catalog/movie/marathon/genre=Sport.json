@@ -1,0 +1,139 @@
+{
+ "metas": [
+  {
+   "id": "n4k-creed",
+   "name": "Creed",
+   "poster": "https://images.metahub.space/poster/small/tt3076658/img",
+   "background": "https://images.metahub.space/background/medium/tt3076658/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3076658/img",
+   "releaseInfo": "2015-2023",
+   "runtime": "379 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 19m in total. When one ends, the next one starts.\nCreed, Creed II, Creed III."
+  },
+  {
+   "id": "n4k-rocky-and-creed",
+   "name": "Rocky and Creed",
+   "poster": "https://images.metahub.space/poster/small/tt0075148/img",
+   "background": "https://images.metahub.space/background/medium/tt0075148/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0075148/img",
+   "releaseInfo": "1976-2023",
+   "runtime": "1013 min",
+   "genres": [
+    "Drama",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "9 movies · 16h 53m in total. When one ends, the next one starts.\nRocky, Rocky II, Rocky III, Rocky IV, Rocky V, Rocky Balboa, Creed, Creed II, Creed III."
+  },
+  {
+   "id": "n4k-bloodsport",
+   "name": "Bloodsport",
+   "poster": "https://images.metahub.space/poster/small/tt0092675/img",
+   "background": "https://images.metahub.space/background/medium/tt0092675/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0092675/img",
+   "releaseInfo": "1988-1996",
+   "runtime": "182 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 02m in total. When one ends, the next one starts.\nBloodsport, Bloodsport 2."
+  },
+  {
+   "id": "n4k-goal",
+   "name": "Goal!",
+   "poster": "https://images.metahub.space/poster/small/tt0380389/img",
+   "background": "https://images.metahub.space/background/medium/tt0380389/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0380389/img",
+   "releaseInfo": "2006-2008",
+   "runtime": "324 min",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nGoal! The Dream Begins, Goal II: Living the Dream, Goal! III."
+  },
+  {
+   "id": "n4k-bring-it-on",
+   "name": "Bring It On",
+   "poster": "https://images.metahub.space/poster/small/tt0204946/img",
+   "background": "https://images.metahub.space/background/medium/tt0204946/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0204946/img",
+   "releaseInfo": "2000-2009",
+   "runtime": "480 min",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 00m in total. When one ends, the next one starts.\nBring It On, Bring It On: Again, Bring It On: All or Nothing, Bring It On: In It to Win It, Bring It On: Fight to the Finish."
+  },
+  {
+   "id": "n4k-herbie",
+   "name": "Herbie",
+   "poster": "https://images.metahub.space/poster/small/tt0064603/img",
+   "background": "https://images.metahub.space/background/medium/tt0064603/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0064603/img",
+   "releaseInfo": "1969-2005",
+   "runtime": "495 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 15m in total. When one ends, the next one starts.\nThe Love Bug, Herbie Rides Again, Herbie Goes to Monte Carlo, Herbie Goes Bananas, Herbie: Fully Loaded."
+  },
+  {
+   "id": "n4k-kickboxer",
+   "name": "Kickboxer",
+   "poster": "https://images.metahub.space/poster/small/tt0097659/img",
+   "background": "https://images.metahub.space/background/medium/tt0097659/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0097659/img",
+   "releaseInfo": "1989-2018",
+   "runtime": "658 min",
+   "genres": [
+    "Action",
+    "Sport",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 10h 58m in total. When one ends, the next one starts.\nKickboxer, Kickboxer 2: The Road Back, Kickboxer 3: The Art of War, Kickboxer 4: The Aggressor, The Redemption: Kickboxer 5, Kickboxer: Vengeance, Kickboxer: Retaliation."
+  },
+  {
+   "id": "n4k-best-of-the-best",
+   "name": "Best of the Best",
+   "poster": "https://images.metahub.space/poster/small/tt0096913/img",
+   "background": "https://images.metahub.space/background/medium/tt0096913/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096913/img",
+   "releaseInfo": "1989-1995",
+   "runtime": "288 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 48m in total. When one ends, the next one starts.\nBest of the Best, Best of the Best II, Best of the Best 3: No Turning Back."
+  }
+ ]
+}

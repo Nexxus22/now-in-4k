@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-smile",
+  "name": "Smile",
+  "poster": "https://images.metahub.space/poster/small/tt15474916/img",
+  "background": "https://images.metahub.space/background/medium/tt15474916/img",
+  "logo": "https://images.metahub.space/logo/medium/tt15474916/img",
+  "releaseInfo": "2022-2024",
+  "runtime": "242 min",
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nSmile, Smile 2.",
+  "videos": [
+   {
+    "id": "tt15474916",
+    "title": "Smile",
+    "season": 1,
+    "episode": 1,
+    "released": "2022-09-30T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt15474916/img",
+    "overview": "After witnessing a bizarre, traumatic incident involving a patient, a psychiatrist becomes increasingly convinced she is being threatened by an uncanny entity."
+   },
+   {
+    "id": "tt29268110",
+    "title": "Smile 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2024-10-18T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt29268110/img",
+    "overview": "About to embark on a world tour, global pop sensation Skye Riley begins experiencing increasingly terrifying and inexplicable events. Overwhelmed by the escalating horrors and the pressures of fame, Skye is forced to face her past."
+   }
+  ]
+ }
+}

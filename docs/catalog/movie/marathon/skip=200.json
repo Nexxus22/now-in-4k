@@ -1,0 +1,1664 @@
+{
+ "metas": [
+  {
+   "id": "n4k-goosebumps",
+   "name": "Goosebumps",
+   "poster": "https://images.metahub.space/poster/small/tt1051904/img",
+   "background": "https://images.metahub.space/background/medium/tt1051904/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1051904/img",
+   "releaseInfo": "2015-2018",
+   "runtime": "193 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 13m in total. When one ends, the next one starts.\nGoosebumps, Goosebumps 2: Haunted Halloween."
+  },
+  {
+   "id": "n4k-friday-the-13th",
+   "name": "Friday the 13th",
+   "poster": "https://images.metahub.space/poster/small/tt0080761/img",
+   "background": "https://images.metahub.space/background/medium/tt0080761/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0080761/img",
+   "releaseInfo": "1980-2009",
+   "runtime": "1106 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "12 movies · 18h 26m in total. When one ends, the next one starts.\nFriday the 13th, Friday the 13th: Part 2, Friday the 13th: Part 3, Friday the 13th: The Final Chapter, Friday the 13th: A New Beginning, Friday the 13th Part VI: Jason Lives, Friday the 13th: The New Blood, Friday the 13th Part VIII: Jason Takes Manhattan, Jason Goes to Hell: The Final Friday, Jason X, Freddy vs. Jason, Friday the 13th."
+  },
+  {
+   "id": "n4k-american-pie",
+   "name": "American Pie",
+   "poster": "https://images.metahub.space/poster/small/tt0163651/img",
+   "background": "https://images.metahub.space/background/medium/tt0163651/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0163651/img",
+   "releaseInfo": "1999-2020",
+   "runtime": "890 min",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "9 movies · 14h 50m in total. When one ends, the next one starts.\nAmerican Pie, American Pie 2, American Wedding, American Pie Presents: Band Camp, American Pie Presents: The Naked Mile, American Pie Presents: Beta House, American Pie Presents: The Book of Love, American Reunion, American Pie Presents: Girls' Rules."
+  },
+  {
+   "id": "n4k-bridget-jones",
+   "name": "Bridget Jones",
+   "poster": "https://images.metahub.space/poster/small/tt0243155/img",
+   "background": "https://images.metahub.space/background/medium/tt0243155/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0243155/img",
+   "releaseInfo": "2001-2025",
+   "runtime": "452 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 32m in total. When one ends, the next one starts.\nBridget Jones's Diary, Bridget Jones: The Edge of Reason, Bridget Jones's Baby, Bridget Jones: Mad About the Boy."
+  },
+  {
+   "id": "n4k-the-naked-gun",
+   "name": "The Naked Gun",
+   "poster": "https://images.metahub.space/poster/small/tt0095705/img",
+   "background": "https://images.metahub.space/background/medium/tt0095705/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095705/img",
+   "releaseInfo": "1988-2025",
+   "runtime": "339 min",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 39m in total. When one ends, the next one starts.\nThe Naked Gun: From the Files of Police Squad!, The Naked Gun 2½: The Smell of Fear, Naked Gun 33 1/3: The Final Insult, The Naked Gun."
+  },
+  {
+   "id": "n4k-anchorman",
+   "name": "Anchorman",
+   "poster": "https://images.metahub.space/poster/small/tt0357413/img",
+   "background": "https://images.metahub.space/background/medium/tt0357413/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0357413/img",
+   "releaseInfo": "2004-2013",
+   "runtime": "214 min",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 34m in total. When one ends, the next one starts.\nAnchorman: The Legend of Ron Burgundy, Anchorman 2: The Legend Continues."
+  },
+  {
+   "id": "n4k-sister-act",
+   "name": "Sister Act",
+   "poster": "https://images.metahub.space/poster/small/tt0105417/img",
+   "background": "https://images.metahub.space/background/medium/tt0105417/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0105417/img",
+   "releaseInfo": "1992-1993",
+   "runtime": "207 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nSister Act, Sister Act 2: Back in the Habit."
+  },
+  {
+   "id": "n4k-crocodile-dundee",
+   "name": "Crocodile Dundee",
+   "poster": "https://images.metahub.space/poster/small/tt0090555/img",
+   "background": "https://images.metahub.space/background/medium/tt0090555/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090555/img",
+   "releaseInfo": "1986-2001",
+   "runtime": "303 min",
+   "genres": [
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 03m in total. When one ends, the next one starts.\nCrocodile Dundee, Crocodile Dundee II, Crocodile Dundee in Los Angeles."
+  },
+  {
+   "id": "n4k-the-texas-chainsaw-massacre",
+   "name": "The Texas Chainsaw Massacre",
+   "poster": "https://images.metahub.space/poster/small/tt0072271/img",
+   "background": "https://images.metahub.space/background/medium/tt0072271/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072271/img",
+   "releaseInfo": "1974-2017",
+   "runtime": "728 min",
+   "genres": [
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "8 movies · 12h 08m in total. When one ends, the next one starts.\nThe Texas Chain Saw Massacre, The Texas Chainsaw Massacre 2, Leatherface: Texas Chainsaw Massacre III, Texas Chainsaw Massacre: The Next Generation, The Texas Chainsaw Massacre, The Texas Chainsaw Massacre: The Beginning, Texas Chainsaw, Leatherface."
+  },
+  {
+   "id": "n4k-cats-and-dogs",
+   "name": "Cats & Dogs",
+   "poster": "https://images.metahub.space/poster/small/tt0239395/img",
+   "background": "https://images.metahub.space/background/medium/tt0239395/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0239395/img",
+   "releaseInfo": "2001-2010",
+   "runtime": "169 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 49m in total. When one ends, the next one starts.\nCats & Dogs, Cats & Dogs: The Revenge of Kitty Galore."
+  },
+  {
+   "id": "n4k-m3gan",
+   "name": "M3GAN",
+   "poster": "https://images.metahub.space/poster/small/tt8760708/img",
+   "background": "https://images.metahub.space/background/medium/tt8760708/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8760708/img",
+   "releaseInfo": "2023-2025",
+   "runtime": "222 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 42m in total. When one ends, the next one starts.\nM3GAN, M3GAN 2.0."
+  },
+  {
+   "id": "n4k-the-gods-must-be-crazy",
+   "name": "The Gods Must Be Crazy",
+   "poster": "https://images.metahub.space/poster/small/tt0080801/img",
+   "background": "https://images.metahub.space/background/medium/tt0080801/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0080801/img",
+   "releaseInfo": "1984-1990",
+   "runtime": "207 min",
+   "genres": [
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nThe Gods Must Be Crazy, The Gods Must Be Crazy II."
+  },
+  {
+   "id": "n4k-police-academy",
+   "name": "Police Academy",
+   "poster": "https://images.metahub.space/poster/small/tt0087928/img",
+   "background": "https://images.metahub.space/background/medium/tt0087928/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0087928/img",
+   "releaseInfo": "1984-1994",
+   "runtime": "613 min",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 10h 13m in total. When one ends, the next one starts.\nPolice Academy, Police Academy 2: Their First Assignment, Police Academy 3: Back in Training, Police Academy 4: Citizens on Patrol, Police Academy 5: Assignment: Miami Beach, Police Academy 6: City Under Siege, Police Academy: Mission to Moscow."
+  },
+  {
+   "id": "n4k-the-exorcist",
+   "name": "The Exorcist",
+   "poster": "https://images.metahub.space/poster/small/tt0070047/img",
+   "background": "https://images.metahub.space/background/medium/tt0070047/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0070047/img",
+   "releaseInfo": "1973-2023",
+   "runtime": "691 min",
+   "genres": [
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 11h 31m in total. When one ends, the next one starts.\nThe Exorcist, Exorcist II: The Heretic, The Exorcist III, Exorcist: The Beginning, Dominion: Prequel to the Exorcist, The Exorcist: Believer."
+  },
+  {
+   "id": "n4k-cavalry-trilogy",
+   "name": "Cavalry Trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0040369/img",
+   "background": "https://images.metahub.space/background/medium/tt0040369/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0040369/img",
+   "releaseInfo": "1948-1950",
+   "runtime": "337 min",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 37m in total. When one ends, the next one starts.\nFort Apache, She Wore a Yellow Ribbon, Rio Grande."
+  },
+  {
+   "id": "n4k-childs-play",
+   "name": "Child's Play",
+   "poster": "https://images.metahub.space/poster/small/tt0099253/img",
+   "background": "https://images.metahub.space/background/medium/tt0099253/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099253/img",
+   "releaseInfo": "1990-2019",
+   "runtime": "263 min",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 23m in total. When one ends, the next one starts.\nChild's Play 2, Bride of Chucky, Child's Play."
+  },
+  {
+   "id": "n4k-silent-hill",
+   "name": "Silent Hill",
+   "poster": "https://images.metahub.space/poster/small/tt0384537/img",
+   "background": "https://images.metahub.space/background/medium/tt0384537/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0384537/img",
+   "releaseInfo": "2006-2026",
+   "runtime": "325 min",
+   "genres": [
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 25m in total. When one ends, the next one starts.\nSilent Hill, Silent Hill: Revelation, Return to Silent Hill."
+  },
+  {
+   "id": "n4k-insidious",
+   "name": "Insidious",
+   "poster": "https://images.metahub.space/poster/small/tt1591095/img",
+   "background": "https://images.metahub.space/background/medium/tt1591095/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1591095/img",
+   "releaseInfo": "2011-2026",
+   "runtime": "621 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 10h 21m in total. When one ends, the next one starts.\nInsidious, Insidious: Chapter 2, Insidious: Chapter 3, Insidious: The Last Key, Insidious: The Red Door, Insidious: Out of the Further."
+  },
+  {
+   "id": "n4k-night-of-the-living-dead",
+   "name": "Night of the Living Dead",
+   "poster": "https://images.metahub.space/poster/small/tt0063350/img",
+   "background": "https://images.metahub.space/background/medium/tt0063350/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0063350/img",
+   "releaseInfo": "1968-2010",
+   "runtime": "603 min",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 10h 03m in total. When one ends, the next one starts.\nNight of the Living Dead, Dawn of the Dead, Day of the Dead, Land of the Dead, Diary of the Dead, Survival of the Dead."
+  },
+  {
+   "id": "n4k-frankenstein",
+   "name": "Frankenstein",
+   "poster": "https://images.metahub.space/poster/small/tt0021884/img",
+   "background": "https://images.metahub.space/background/medium/tt0021884/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0021884/img",
+   "releaseInfo": "1931-1974",
+   "runtime": "710 min",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "9 movies · 11h 50m in total. When one ends, the next one starts.\nFrankenstein, Bride of Frankenstein, Son of Frankenstein, The Ghost of Frankenstein, Frankenstein Meets the Wolf Man, House of Frankenstein, House of Dracula, Abbott and Costello Meet Frankenstein, Young Frankenstein."
+  },
+  {
+   "id": "n4k-a-cinderella-story",
+   "name": "A Cinderella Story",
+   "poster": "https://images.metahub.space/poster/small/tt0356470/img",
+   "background": "https://images.metahub.space/background/medium/tt0356470/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0356470/img",
+   "releaseInfo": "2004-2016",
+   "runtime": "367 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\nA Cinderella Story, Another Cinderella Story, A Cinderella Story: Once Upon a Song, A Cinderella Story: If the Shoe Fits."
+  },
+  {
+   "id": "n4k-cube",
+   "name": "Cube",
+   "poster": "https://images.metahub.space/poster/small/tt0123755/img",
+   "background": "https://images.metahub.space/background/medium/tt0123755/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0123755/img",
+   "releaseInfo": "1997-2005",
+   "runtime": "281 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 41m in total. When one ends, the next one starts.\nCube, Cube²: Hypercube, Cube Zero."
+  },
+  {
+   "id": "n4k-camp-rock",
+   "name": "Camp Rock",
+   "poster": "https://images.metahub.space/poster/small/tt1055366/img",
+   "background": "https://images.metahub.space/background/medium/tt1055366/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1055366/img",
+   "releaseInfo": "2008-2026",
+   "runtime": "291 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 51m in total. When one ends, the next one starts.\nCamp Rock, Camp Rock 2: The Final Jam, Camp Rock 3."
+  },
+  {
+   "id": "n4k-beverly-hills-chihuahua",
+   "name": "Beverly Hills Chihuahua",
+   "poster": "https://images.metahub.space/poster/small/tt1014775/img",
+   "background": "https://images.metahub.space/background/medium/tt1014775/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1014775/img",
+   "releaseInfo": "2008-2011",
+   "runtime": "175 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 55m in total. When one ends, the next one starts.\nBeverly Hills Chihuahua, Beverly Hills Chihuahua 2."
+  },
+  {
+   "id": "n4k-the-pink-panther",
+   "name": "The Pink Panther",
+   "poster": "https://images.metahub.space/poster/small/tt0057413/img",
+   "background": "https://images.metahub.space/background/medium/tt0057413/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0057413/img",
+   "releaseInfo": "1964-2009",
+   "runtime": "1111 min",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "11 movies · 18h 31m in total. When one ends, the next one starts.\nThe Pink Panther, A Shot in the Dark, Inspector Clouseau, The Return of the Pink Panther, The Pink Panther Strikes Again, Revenge of the Pink Panther, Trail of the Pink Panther, Curse of the Pink Panther, Son of the Pink Panther, The Pink Panther, The Pink Panther 2."
+  },
+  {
+   "id": "n4k-winnie-the-pooh",
+   "name": "Winnie the Pooh",
+   "poster": "https://images.metahub.space/poster/small/tt0076363/img",
+   "background": "https://images.metahub.space/background/medium/tt0076363/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0076363/img",
+   "releaseInfo": "1977-2018",
+   "runtime": "673 min",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "9 movies · 11h 13m in total. When one ends, the next one starts.\nThe Many Adventures of Winnie the Pooh, Pooh's Grand Adventure: The Search for Christopher Robin, The Tigger Movie, Piglet's Big Movie, Winnie the Pooh: Springtime with Roo, Pooh's Heffalump Movie, Pooh's Heffalump Halloween Movie, Winnie the Pooh, Christopher Robin."
+  },
+  {
+   "id": "n4k-teenage-mutant-ninja-turtles",
+   "name": "Teenage Mutant Ninja Turtles",
+   "poster": "https://images.metahub.space/poster/small/tt0100758/img",
+   "background": "https://images.metahub.space/background/medium/tt0100758/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0100758/img",
+   "releaseInfo": "1990-2023",
+   "runtime": "922 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "10 movies · 15h 22m in total. When one ends, the next one starts.\nTeenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles II: The Secret of the Ooze, Teenage Mutant Ninja Turtles III, TMNT, Turtles Forever, Teenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles: Out of the Shadows, Batman vs Teenage Mutant Ninja Turtles, Rise of the Teenage Mutant Ninja Turtles: The Movie, Teenage Mutant Ninja Turtles: Mutant Mayhem."
+  },
+  {
+   "id": "n4k-wrong-turn",
+   "name": "Wrong Turn",
+   "poster": "https://images.metahub.space/poster/small/tt0295700/img",
+   "background": "https://images.metahub.space/background/medium/tt0295700/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0295700/img",
+   "releaseInfo": "2003-2021",
+   "runtime": "657 min",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 10h 57m in total. When one ends, the next one starts.\nWrong Turn, Wrong Turn 2: Dead End, Wrong Turn 3: Left for Dead, Wrong Turn 4: Bloody Beginnings, Wrong Turn 5: Bloodlines, Wrong Turn 6: Last Resort, Wrong Turn."
+  },
+  {
+   "id": "n4k-escape-plan",
+   "name": "Escape Plan",
+   "poster": "https://images.metahub.space/poster/small/tt1211956/img",
+   "background": "https://images.metahub.space/background/medium/tt1211956/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1211956/img",
+   "releaseInfo": "2013-2019",
+   "runtime": "305 min",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 05m in total. When one ends, the next one starts.\nEscape Plan, Escape Plan 2: Hades, Escape Plan: The Extractors."
+  },
+  {
+   "id": "n4k-irish-folklore-trilogy",
+   "name": "Irish Folklore Trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0485601/img",
+   "background": "https://images.metahub.space/background/medium/tt0485601/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0485601/img",
+   "releaseInfo": "2015-2020",
+   "runtime": "275 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nThe Secret of Kells, Song of the Sea, Wolfwalkers."
+  },
+  {
+   "id": "n4k-the-santa-clause",
+   "name": "The Santa Clause",
+   "poster": "https://images.metahub.space/poster/small/tt0111070/img",
+   "background": "https://images.metahub.space/background/medium/tt0111070/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0111070/img",
+   "releaseInfo": "1994-2006",
+   "runtime": "293 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 53m in total. When one ends, the next one starts.\nThe Santa Clause, The Santa Clause 2, The Santa Clause 3: The Escape Clause."
+  },
+  {
+   "id": "n4k-young-guns",
+   "name": "Young Guns",
+   "poster": "https://images.metahub.space/poster/small/tt0096487/img",
+   "background": "https://images.metahub.space/background/medium/tt0096487/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096487/img",
+   "releaseInfo": "1988-1990",
+   "runtime": "211 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Western"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 31m in total. When one ends, the next one starts.\nYoung Guns, Young Guns II."
+  },
+  {
+   "id": "n4k-paranormal-activity",
+   "name": "Paranormal Activity",
+   "poster": "https://images.metahub.space/poster/small/tt1179904/img",
+   "background": "https://images.metahub.space/background/medium/tt1179904/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1179904/img",
+   "releaseInfo": "2009-2021",
+   "runtime": "616 min",
+   "genres": [
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 10h 16m in total. When one ends, the next one starts.\nParanormal Activity, Paranormal Activity 2, Paranormal Activity 3, Paranormal Activity 4, Paranormal Activity: The Marked Ones, Paranormal Activity: The Ghost Dimension, Paranormal Activity: Next of Kin."
+  },
+  {
+   "id": "n4k-anaconda",
+   "name": "Anaconda",
+   "poster": "https://images.metahub.space/poster/small/tt0118615/img",
+   "background": "https://images.metahub.space/background/medium/tt0118615/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0118615/img",
+   "releaseInfo": "1997-2015",
+   "runtime": "458 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 7h 38m in total. When one ends, the next one starts.\nAnaconda, Anacondas: The Hunt for the Blood Orchid, Anaconda 3: Offspring, Anacondas: Trail of Blood, Lake Placid vs. Anaconda."
+  },
+  {
+   "id": "n4k-descendants",
+   "name": "Descendants",
+   "poster": "https://images.metahub.space/poster/small/tt3440298/img",
+   "background": "https://images.metahub.space/background/medium/tt3440298/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3440298/img",
+   "releaseInfo": "2015-2024",
+   "runtime": "421 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 01m in total. When one ends, the next one starts.\nDescendants, Descendants 2, Descendants 3, Descendants: The Rise of Red."
+  },
+  {
+   "id": "n4k-highlander",
+   "name": "Highlander",
+   "poster": "https://images.metahub.space/poster/small/tt0091203/img",
+   "background": "https://images.metahub.space/background/medium/tt0091203/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0091203/img",
+   "releaseInfo": "1986-2007",
+   "runtime": "488 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 08m in total. When one ends, the next one starts.\nHighlander, Highlander II: The Quickening, Highlander: The Final Dimension, Highlander: Endgame, Highlander: The Source."
+  },
+  {
+   "id": "n4k-psycho",
+   "name": "Psycho",
+   "poster": "https://images.metahub.space/poster/small/tt0086154/img",
+   "background": "https://images.metahub.space/background/medium/tt0086154/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0086154/img",
+   "releaseInfo": "1983-1998",
+   "runtime": "406 min",
+   "genres": [
+    "Crime",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 46m in total. When one ends, the next one starts.\nPsycho II, Psycho III, Psycho IV: The Beginning, Psycho."
+  },
+  {
+   "id": "n4k-the-fly",
+   "name": "The Fly",
+   "poster": "https://images.metahub.space/poster/small/tt0051622/img",
+   "background": "https://images.metahub.space/background/medium/tt0051622/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0051622/img",
+   "releaseInfo": "1958-1989",
+   "runtime": "375 min",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 15m in total. When one ends, the next one starts.\nThe Fly, Return of the Fly, The Fly, The Fly II."
+  },
+  {
+   "id": "n4k-tinker-bell",
+   "name": "Tinker Bell",
+   "poster": "https://images.metahub.space/poster/small/tt0823671/img",
+   "background": "https://images.metahub.space/background/medium/tt0823671/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0823671/img",
+   "releaseInfo": "2008-2014",
+   "runtime": "311 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nTinker Bell, Tinker Bell and the Lost Treasure, Secret of the Wings, Tinker Bell and the Legend of the NeverBeast."
+  },
+  {
+   "id": "n4k-universal-soldier",
+   "name": "Universal Soldier",
+   "poster": "https://images.metahub.space/poster/small/tt0105698/img",
+   "background": "https://images.metahub.space/background/medium/tt0105698/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0105698/img",
+   "releaseInfo": "1992-2012",
+   "runtime": "395 min",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 35m in total. When one ends, the next one starts.\nUniversal Soldier, Universal Soldier: The Return, Universal Soldier: Regeneration, Universal Soldier: Day of Reckoning."
+  },
+  {
+   "id": "n4k-cruel-intentions",
+   "name": "Cruel Intentions",
+   "poster": "https://images.metahub.space/poster/small/tt0139134/img",
+   "background": "https://images.metahub.space/background/medium/tt0139134/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0139134/img",
+   "releaseInfo": "1999-2004",
+   "runtime": "269 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 29m in total. When one ends, the next one starts.\nCruel Intentions, Cruel Intentions 2, Cruel Intentions 3."
+  },
+  {
+   "id": "n4k-death-race",
+   "name": "Death Race",
+   "poster": "https://images.metahub.space/poster/small/tt0452608/img",
+   "background": "https://images.metahub.space/background/medium/tt0452608/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0452608/img",
+   "releaseInfo": "2008-2013",
+   "runtime": "309 min",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 09m in total. When one ends, the next one starts.\nDeath Race, Death Race 2, Death Race: Inferno."
+  },
+  {
+   "id": "n4k-ip-man",
+   "name": "Ip Man",
+   "poster": "https://images.metahub.space/poster/small/tt1386932/img",
+   "background": "https://images.metahub.space/background/medium/tt1386932/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1386932/img",
+   "releaseInfo": "2010-2015",
+   "runtime": "213 min",
+   "genres": [
+    "Action",
+    "Biography",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 33m in total. When one ends, the next one starts.\nIp Man 2, Ip Man 3."
+  },
+  {
+   "id": "n4k-delta-force",
+   "name": "Delta Force",
+   "poster": "https://images.metahub.space/poster/small/tt0090927/img",
+   "background": "https://images.metahub.space/background/medium/tt0090927/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090927/img",
+   "releaseInfo": "1986-1990",
+   "runtime": "239 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 59m in total. When one ends, the next one starts.\nThe Delta Force, Delta Force 2: The Colombian Connection."
+  },
+  {
+   "id": "n4k-pokemon",
+   "name": "Pokémon",
+   "poster": "https://images.metahub.space/poster/small/tt1371721/img",
+   "background": "https://images.metahub.space/background/medium/tt1371721/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1371721/img",
+   "releaseInfo": "2006-2019",
+   "runtime": "148 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 28m in total. When one ends, the next one starts.\nThe Mastermind of Mirage Pokémon, Pokémon: Detective Pikachu."
+  },
+  {
+   "id": "n4k-airport",
+   "name": "Airport",
+   "poster": "https://images.metahub.space/poster/small/tt0065377/img",
+   "background": "https://images.metahub.space/background/medium/tt0065377/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0065377/img",
+   "releaseInfo": "1970-1979",
+   "runtime": "478 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 58m in total. When one ends, the next one starts.\nAirport, Airport 1975, Airport '77, The Concorde... Airport '79."
+  },
+  {
+   "id": "n4k-critters",
+   "name": "Critters",
+   "poster": "https://images.metahub.space/poster/small/tt0090887/img",
+   "background": "https://images.metahub.space/background/medium/tt0090887/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090887/img",
+   "releaseInfo": "1986-1992",
+   "runtime": "345 min",
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 45m in total. When one ends, the next one starts.\nCritters, Critters 2: The Main Course, Critters 3, Critters 4."
+  },
+  {
+   "id": "n4k-piranha",
+   "name": "Piranha",
+   "poster": "https://images.metahub.space/poster/small/tt0078087/img",
+   "background": "https://images.metahub.space/background/medium/tt0078087/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0078087/img",
+   "releaseInfo": "1978-2012",
+   "runtime": "359 min",
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 59m in total. When one ends, the next one starts.\nPiranha, Piranha II: The Spawning, Piranha 3D, Piranha 3DD."
+  },
+  {
+   "id": "n4k-balto",
+   "name": "Balto",
+   "poster": "https://images.metahub.space/poster/small/tt0112453/img",
+   "background": "https://images.metahub.space/background/medium/tt0112453/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0112453/img",
+   "releaseInfo": "1995-2004",
+   "runtime": "231 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 3h 51m in total. When one ends, the next one starts.\nBalto, Balto: Wolf Quest, Balto III: Wings of Change."
+  },
+  {
+   "id": "n4k-harold-and-kumar",
+   "name": "Harold & Kumar",
+   "poster": "https://images.metahub.space/poster/small/tt0366551/img",
+   "background": "https://images.metahub.space/background/medium/tt0366551/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0366551/img",
+   "releaseInfo": "2004-2011",
+   "runtime": "279 min",
+   "genres": [
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 39m in total. When one ends, the next one starts.\nHarold & Kumar Go to White Castle, Harold & Kumar Escape from Guantanamo Bay, A Very Harold & Kumar Christmas."
+  },
+  {
+   "id": "n4k-to-all-the-boys",
+   "name": "To All the Boys",
+   "poster": "https://images.metahub.space/poster/small/tt3846674/img",
+   "background": "https://images.metahub.space/background/medium/tt3846674/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3846674/img",
+   "releaseInfo": "2018-2021",
+   "runtime": "316 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nTo All the Boys I've Loved Before, To All the Boys: P.S. I Still Love You, To All the Boys: Always and Forever."
+  },
+  {
+   "id": "n4k-urban-legend",
+   "name": "Urban Legend",
+   "poster": "https://images.metahub.space/poster/small/tt0146336/img",
+   "background": "https://images.metahub.space/background/medium/tt0146336/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0146336/img",
+   "releaseInfo": "1998-2005",
+   "runtime": "291 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 51m in total. When one ends, the next one starts.\nUrban Legend, Urban Legends: Final Cut, Urban Legends: Bloody Mary."
+  },
+  {
+   "id": "n4k-dracula",
+   "name": "Dracula",
+   "poster": "https://images.metahub.space/poster/small/tt0051554/img",
+   "background": "https://images.metahub.space/background/medium/tt0051554/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0051554/img",
+   "releaseInfo": "1958-1974",
+   "runtime": "810 min",
+   "genres": [
+    "Drama",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "9 movies · 13h 30m in total. When one ends, the next one starts.\nHorror of Dracula, The Brides of Dracula, Dracula: Prince of Darkness, Dracula Has Risen from the Grave, Taste the Blood of Dracula, Scars of Dracula, Dracula A.D. 1972, The Satanic Rites of Dracula, The Legend of the 7 Golden Vampires."
+  },
+  {
+   "id": "n4k-the-omen",
+   "name": "The Omen",
+   "poster": "https://images.metahub.space/poster/small/tt0075005/img",
+   "background": "https://images.metahub.space/background/medium/tt0075005/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0075005/img",
+   "releaseInfo": "1976-2006",
+   "runtime": "533 min",
+   "genres": [
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 53m in total. When one ends, the next one starts.\nThe Omen, Damien: Omen II, The Final Conflict, Omen IV: The Awakening, The Omen."
+  },
+  {
+   "id": "n4k-elements-trilogy",
+   "name": "Elements trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0116308/img",
+   "background": "https://images.metahub.space/background/medium/tt0116308/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0116308/img",
+   "releaseInfo": "1997-2006",
+   "runtime": "324 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nFire, Earth, Water."
+  },
+  {
+   "id": "n4k-the-musketeers",
+   "name": "The Musketeers",
+   "poster": "https://images.metahub.space/poster/small/tt0072281/img",
+   "background": "https://images.metahub.space/background/medium/tt0072281/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072281/img",
+   "releaseInfo": "1974-1989",
+   "runtime": "316 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nThe Three Musketeers, The Four Musketeers, The Return of the Musketeers."
+  },
+  {
+   "id": "n4k-bloodsport",
+   "name": "Bloodsport",
+   "poster": "https://images.metahub.space/poster/small/tt0092675/img",
+   "background": "https://images.metahub.space/background/medium/tt0092675/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0092675/img",
+   "releaseInfo": "1988-1996",
+   "runtime": "182 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 02m in total. When one ends, the next one starts.\nBloodsport, Bloodsport 2."
+  },
+  {
+   "id": "n4k-homeward-bound",
+   "name": "Homeward Bound",
+   "poster": "https://images.metahub.space/poster/small/tt0107131/img",
+   "background": "https://images.metahub.space/background/medium/tt0107131/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0107131/img",
+   "releaseInfo": "1993-1996",
+   "runtime": "173 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 53m in total. When one ends, the next one starts.\nHomeward Bound: The Incredible Journey, Homeward Bound II: Lost in San Francisco."
+  },
+  {
+   "id": "n4k-ouija",
+   "name": "Ouija",
+   "poster": "https://images.metahub.space/poster/small/tt1204977/img",
+   "background": "https://images.metahub.space/background/medium/tt1204977/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1204977/img",
+   "releaseInfo": "2014-2016",
+   "runtime": "188 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 08m in total. When one ends, the next one starts.\nOuija, Ouija: Origin of Evil."
+  },
+  {
+   "id": "n4k-paul-blart-mall-cop",
+   "name": "Paul Blart: Mall Cop",
+   "poster": "https://images.metahub.space/poster/small/tt1114740/img",
+   "background": "https://images.metahub.space/background/medium/tt1114740/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1114740/img",
+   "releaseInfo": "2009-2015",
+   "runtime": "185 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 05m in total. When one ends, the next one starts.\nPaul Blart: Mall Cop, Paul Blart: Mall Cop 2."
+  },
+  {
+   "id": "n4k-the-hills-have-eyes",
+   "name": "The Hills Have Eyes",
+   "poster": "https://images.metahub.space/poster/small/tt0077681/img",
+   "background": "https://images.metahub.space/background/medium/tt0077681/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0077681/img",
+   "releaseInfo": "1977-1984",
+   "runtime": "180 min",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 00m in total. When one ends, the next one starts.\nThe Hills Have Eyes, The Hills Have Eyes Part II."
+  },
+  {
+   "id": "n4k-free-willy",
+   "name": "Free Willy",
+   "poster": "https://images.metahub.space/poster/small/tt0106965/img",
+   "background": "https://images.metahub.space/background/medium/tt0106965/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0106965/img",
+   "releaseInfo": "1993-2010",
+   "runtime": "394 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 34m in total. When one ends, the next one starts.\nFree Willy, Free Willy 2: The Adventure Home, Free Willy 3: The Rescue, Free Willy: Escape from Pirate's Cove."
+  },
+  {
+   "id": "n4k-firefly",
+   "name": "Firefly",
+   "poster": "https://images.metahub.space/poster/small/tt0251736/img",
+   "background": "https://images.metahub.space/background/medium/tt0251736/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0251736/img",
+   "releaseInfo": "2003-2019",
+   "runtime": "315 min",
+   "genres": [
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 15m in total. When one ends, the next one starts.\nHouse of 1000 Corpses, The Devil's Rejects, 3 from Hell."
+  },
+  {
+   "id": "n4k-the-kissing-booth",
+   "name": "The Kissing Booth",
+   "poster": "https://images.metahub.space/poster/small/tt3799232/img",
+   "background": "https://images.metahub.space/background/medium/tt3799232/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3799232/img",
+   "releaseInfo": "2018-2021",
+   "runtime": "349 min",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 49m in total. When one ends, the next one starts.\nThe Kissing Booth, The Kissing Booth 2, The Kissing Booth 3."
+  },
+  {
+   "id": "n4k-the-neverending-story",
+   "name": "The NeverEnding Story",
+   "poster": "https://images.metahub.space/poster/small/tt0088323/img",
+   "background": "https://images.metahub.space/background/medium/tt0088323/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0088323/img",
+   "releaseInfo": "1984-1996",
+   "runtime": "286 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 46m in total. When one ends, the next one starts.\nThe NeverEnding Story, The NeverEnding Story II: The Next Chapter, The NeverEnding Story III."
+  },
+  {
+   "id": "n4k-zeitgeist",
+   "name": "Zeitgeist",
+   "poster": "https://images.metahub.space/poster/small/tt1166827/img",
+   "background": "https://images.metahub.space/background/medium/tt1166827/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1166827/img",
+   "releaseInfo": "2007-2011",
+   "runtime": "402 min",
+   "genres": [
+    "Documentary",
+    "History"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 42m in total. When one ends, the next one starts.\nZeitgeist, Zeitgeist: Addendum, Zeitgeist: Moving Forward."
+  },
+  {
+   "id": "n4k-when-a-stranger-calls",
+   "name": "When a Stranger Calls",
+   "poster": "https://images.metahub.space/poster/small/tt0080130/img",
+   "background": "https://images.metahub.space/background/medium/tt0080130/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0080130/img",
+   "releaseInfo": "1979-2006",
+   "runtime": "184 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 04m in total. When one ends, the next one starts.\nWhen a Stranger Calls, When a Stranger Calls."
+  },
+  {
+   "id": "n4k-jackass",
+   "name": "Jackass",
+   "poster": "https://images.metahub.space/poster/small/tt0322802/img",
+   "background": "https://images.metahub.space/background/medium/tt0322802/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0322802/img",
+   "releaseInfo": "2002-2022",
+   "runtime": "368 min",
+   "genres": [
+    "Documentary",
+    "Action",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 08m in total. When one ends, the next one starts.\nJackass: The Movie, Jackass Number Two, Jackass 3D, Jackass Forever."
+  },
+  {
+   "id": "n4k-jeepers-creepers",
+   "name": "Jeepers Creepers",
+   "poster": "https://images.metahub.space/poster/small/tt0263488/img",
+   "background": "https://images.metahub.space/background/medium/tt0263488/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0263488/img",
+   "releaseInfo": "2001-2022",
+   "runtime": "382 min",
+   "genres": [
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 22m in total. When one ends, the next one starts.\nJeepers Creepers, Jeepers Creepers 2, Jeepers Creepers III, Jeepers Creepers: Reborn."
+  },
+  {
+   "id": "n4k-species",
+   "name": "Species",
+   "poster": "https://images.metahub.space/poster/small/tt0114508/img",
+   "background": "https://images.metahub.space/background/medium/tt0114508/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0114508/img",
+   "releaseInfo": "1995-2007",
+   "runtime": "410 min",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 50m in total. When one ends, the next one starts.\nSpecies, Species II, Species III, Species: The Awakening."
+  },
+  {
+   "id": "n4k-bill-and-ted",
+   "name": "Bill & Ted",
+   "poster": "https://images.metahub.space/poster/small/tt0096928/img",
+   "background": "https://images.metahub.space/background/medium/tt0096928/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096928/img",
+   "releaseInfo": "1989-2020",
+   "runtime": "275 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nBill & Ted's Excellent Adventure, Bill & Ted's Bogus Journey, Bill & Ted Face the Music."
+  },
+  {
+   "id": "n4k-fear-street",
+   "name": "Fear Street",
+   "poster": "https://images.metahub.space/poster/small/tt6566576/img",
+   "background": "https://images.metahub.space/background/medium/tt6566576/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6566576/img",
+   "releaseInfo": "2021-2021",
+   "runtime": "334 min",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 34m in total. When one ends, the next one starts.\nFear Street: Part One - 1994, Fear Street: Part Two - 1978, Fear Street: Part Three - 1666."
+  },
+  {
+   "id": "n4k-mick-travis-trilogy",
+   "name": "Mick Travis trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0063850/img",
+   "background": "https://images.metahub.space/background/medium/tt0063850/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0063850/img",
+   "releaseInfo": "1969-1982",
+   "runtime": "412 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 52m in total. When one ends, the next one starts.\nIf...., O Lucky Man!, Britannia Hospital."
+  },
+  {
+   "id": "n4k-daddy-day-care",
+   "name": "Daddy Day Care",
+   "poster": "https://images.metahub.space/poster/small/tt0317303/img",
+   "background": "https://images.metahub.space/background/medium/tt0317303/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0317303/img",
+   "releaseInfo": "2003-2007",
+   "runtime": "181 min",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 01m in total. When one ends, the next one starts.\nDaddy Day Care, Daddy Day Camp."
+  },
+  {
+   "id": "n4k-the-christmas-chronicles",
+   "name": "The Christmas Chronicles",
+   "poster": "https://images.metahub.space/poster/small/tt2990140/img",
+   "background": "https://images.metahub.space/background/medium/tt2990140/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2990140/img",
+   "releaseInfo": "2018-2020",
+   "runtime": "216 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 36m in total. When one ends, the next one starts.\nThe Christmas Chronicles, The Christmas Chronicles: Part Two."
+  },
+  {
+   "id": "n4k-the-sisterhood-of-the-traveling-pants",
+   "name": "The Sisterhood of the Traveling Pants",
+   "poster": "https://images.metahub.space/poster/small/tt0403508/img",
+   "background": "https://images.metahub.space/background/medium/tt0403508/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0403508/img",
+   "releaseInfo": "2005-2008",
+   "runtime": "236 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 56m in total. When one ends, the next one starts.\nThe Sisterhood of the Traveling Pants, The Sisterhood of the Traveling Pants 2."
+  },
+  {
+   "id": "n4k-beethoven",
+   "name": "Beethoven",
+   "poster": "https://images.metahub.space/poster/small/tt0103786/img",
+   "background": "https://images.metahub.space/background/medium/tt0103786/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0103786/img",
+   "releaseInfo": "1992-2008",
+   "runtime": "560 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 9h 20m in total. When one ends, the next one starts.\nBeethoven, Beethoven's 2nd, Beethoven's 3rd, Beethoven's 4th, Beethoven's 5th, Beethoven's Big Break."
+  },
+  {
+   "id": "n4k-after",
+   "name": "After",
+   "poster": "https://images.metahub.space/poster/small/tt4126476/img",
+   "background": "https://images.metahub.space/background/medium/tt4126476/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4126476/img",
+   "releaseInfo": "2019-2023",
+   "runtime": "498 min",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 18m in total. When one ends, the next one starts.\nAfter, After We Collided, After We Fell, After Ever Happy, After Everything."
+  },
+  {
+   "id": "n4k-behind-enemy-lines",
+   "name": "Behind Enemy Lines",
+   "poster": "https://images.metahub.space/poster/small/tt0159273/img",
+   "background": "https://images.metahub.space/background/medium/tt0159273/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0159273/img",
+   "releaseInfo": "2001-2009",
+   "runtime": "296 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 56m in total. When one ends, the next one starts.\nBehind Enemy Lines, Behind Enemy Lines II: Axis of Evil, Behind Enemy Lines: Colombia."
+  },
+  {
+   "id": "n4k-goal",
+   "name": "Goal!",
+   "poster": "https://images.metahub.space/poster/small/tt0380389/img",
+   "background": "https://images.metahub.space/background/medium/tt0380389/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0380389/img",
+   "releaseInfo": "2006-2008",
+   "runtime": "324 min",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 24m in total. When one ends, the next one starts.\nGoal! The Dream Begins, Goal II: Living the Dream, Goal! III."
+  },
+  {
+   "id": "n4k-the-blob",
+   "name": "The Blob",
+   "poster": "https://images.metahub.space/poster/small/tt0051418/img",
+   "background": "https://images.metahub.space/background/medium/tt0051418/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0051418/img",
+   "releaseInfo": "1958-1988",
+   "runtime": "264 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 24m in total. When one ends, the next one starts.\nThe Blob, Son of Blob, The Blob."
+  },
+  {
+   "id": "n4k-bring-it-on",
+   "name": "Bring It On",
+   "poster": "https://images.metahub.space/poster/small/tt0204946/img",
+   "background": "https://images.metahub.space/background/medium/tt0204946/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0204946/img",
+   "releaseInfo": "2000-2009",
+   "runtime": "480 min",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 00m in total. When one ends, the next one starts.\nBring It On, Bring It On: Again, Bring It On: All or Nothing, Bring It On: In It to Win It, Bring It On: Fight to the Finish."
+  },
+  {
+   "id": "n4k-herbie",
+   "name": "Herbie",
+   "poster": "https://images.metahub.space/poster/small/tt0064603/img",
+   "background": "https://images.metahub.space/background/medium/tt0064603/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0064603/img",
+   "releaseInfo": "1969-2005",
+   "runtime": "495 min",
+   "genres": [
+    "Comedy",
+    "Family",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 15m in total. When one ends, the next one starts.\nThe Love Bug, Herbie Rides Again, Herbie Goes to Monte Carlo, Herbie Goes Bananas, Herbie: Fully Loaded."
+  },
+  {
+   "id": "n4k-i-spit-on-your-grave",
+   "name": "I Spit on Your Grave",
+   "poster": "https://images.metahub.space/poster/small/tt0077713/img",
+   "background": "https://images.metahub.space/background/medium/tt0077713/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0077713/img",
+   "releaseInfo": "1978-2015",
+   "runtime": "406 min",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 46m in total. When one ends, the next one starts.\nI Spit on Your Grave, I Spit on Your Grave, I Spit on Your Grave 2, I Spit on Your Grave: Vengeance Is Mine."
+  },
+  {
+   "id": "n4k-terrifier",
+   "name": "Terrifier",
+   "poster": "https://images.metahub.space/poster/small/tt2900624/img",
+   "background": "https://images.metahub.space/background/medium/tt2900624/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2900624/img",
+   "releaseInfo": "2013-2024",
+   "runtime": "429 min",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 09m in total. When one ends, the next one starts.\nAll Hallows' Eve, Terrifier, Terrifier 2, Terrifier 3."
+  },
+  {
+   "id": "n4k-the-strangers",
+   "name": "The Strangers",
+   "poster": "https://images.metahub.space/poster/small/tt0482606/img",
+   "background": "https://images.metahub.space/background/medium/tt0482606/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0482606/img",
+   "releaseInfo": "2008-2025",
+   "runtime": "361 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 01m in total. When one ends, the next one starts.\nThe Strangers, The Strangers: Prey at Night, The Strangers: Chapter 1, The Strangers: Chapter 2."
+  },
+  {
+   "id": "n4k-dracula-2000",
+   "name": "Dracula 2000",
+   "poster": "https://images.metahub.space/poster/small/tt0219653/img",
+   "background": "https://images.metahub.space/background/medium/tt0219653/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0219653/img",
+   "releaseInfo": "2000-2003",
+   "runtime": "183 min",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 03m in total. When one ends, the next one starts.\nDracula 2000, Dracula II: Ascension."
+  },
+  {
+   "id": "n4k-the-craft",
+   "name": "The Craft",
+   "poster": "https://images.metahub.space/poster/small/tt0115963/img",
+   "background": "https://images.metahub.space/background/medium/tt0115963/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0115963/img",
+   "releaseInfo": "1996-2020",
+   "runtime": "195 min",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 15m in total. When one ends, the next one starts.\nThe Craft, The Craft: Legacy."
+  },
+  {
+   "id": "n4k-an-american-tail",
+   "name": "An American Tail",
+   "poster": "https://images.metahub.space/poster/small/tt0090633/img",
+   "background": "https://images.metahub.space/background/medium/tt0090633/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090633/img",
+   "releaseInfo": "1986-1999",
+   "runtime": "311 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 11m in total. When one ends, the next one starts.\nAn American Tail, An American Tail: Fievel Goes West, An American Tail: The Treasure of Manhattan Island, An American Tail: The Mystery of the Night Monster."
+  },
+  {
+   "id": "n4k-curious-george",
+   "name": "Curious George",
+   "poster": "https://images.metahub.space/poster/small/tt0381971/img",
+   "background": "https://images.metahub.space/background/medium/tt0381971/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0381971/img",
+   "releaseInfo": "2006-2015",
+   "runtime": "249 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 09m in total. When one ends, the next one starts.\nCurious George, Curious George 2: Follow That Monkey!, Curious George 3: Back to the Jungle."
+  },
+  {
+   "id": "n4k-europa-trilogy",
+   "name": "Europa trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0087280/img",
+   "background": "https://images.metahub.space/background/medium/tt0087280/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0087280/img",
+   "releaseInfo": "1984-1991",
+   "runtime": "323 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 23m in total. When one ends, the next one starts.\nThe Element of Crime, Epidemic, Europa."
+  },
+  {
+   "id": "n4k-in-the-name-of-the-king",
+   "name": "In the Name of the King",
+   "poster": "https://images.metahub.space/poster/small/tt0460780/img",
+   "background": "https://images.metahub.space/background/medium/tt0460780/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0460780/img",
+   "releaseInfo": "2008-2014",
+   "runtime": "308 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 08m in total. When one ends, the next one starts.\nIn the Name of the King: A Dungeon Siege Tale, In the Name of the King: Two Worlds, In the Name of the King: The Last Mission."
+  },
+  {
+   "id": "n4k-wild-things",
+   "name": "Wild Things",
+   "poster": "https://images.metahub.space/poster/small/tt0120890/img",
+   "background": "https://images.metahub.space/background/medium/tt0120890/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120890/img",
+   "releaseInfo": "1998-2005",
+   "runtime": "290 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 50m in total. When one ends, the next one starts.\nWild Things, Wild Things 2, Wild Things: Diamonds in the Rough."
+  },
+  {
+   "id": "n4k-frankenstein-1957",
+   "name": "Frankenstein (1957)",
+   "poster": "https://images.metahub.space/poster/small/tt0050280/img",
+   "background": "https://images.metahub.space/background/medium/tt0050280/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0050280/img",
+   "releaseInfo": "1957-1974",
+   "runtime": "643 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 10h 43m in total. When one ends, the next one starts.\nThe Curse of Frankenstein, The Revenge of Frankenstein, The Evil of Frankenstein, Frankenstein Created Woman, Frankenstein Must Be Destroyed, The Horror of Frankenstein, Frankenstein and the Monster from Hell."
+  },
+  {
+   "id": "n4k-the-thin-man",
+   "name": "The Thin Man",
+   "poster": "https://images.metahub.space/poster/small/tt0025878/img",
+   "background": "https://images.metahub.space/background/medium/tt0025878/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0025878/img",
+   "releaseInfo": "1934-1947",
+   "runtime": "590 min",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 9h 50m in total. When one ends, the next one starts.\nThe Thin Man, After the Thin Man, Another Thin Man, Shadow of the Thin Man, The Thin Man Goes Home, Song of the Thin Man."
+  },
+  {
+   "id": "n4k-phantasm",
+   "name": "Phantasm",
+   "poster": "https://images.metahub.space/poster/small/tt0079714/img",
+   "background": "https://images.metahub.space/background/medium/tt0079714/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0079714/img",
+   "releaseInfo": "1979-2016",
+   "runtime": "453 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 7h 33m in total. When one ends, the next one starts.\nPhantasm, Phantasm II, Phantasm III: Lord of the Dead, Phantasm IV: Oblivion, Phantasm: Ravager."
+  },
+  {
+   "id": "n4k-the-twisted-childhood-universe",
+   "name": "The Twisted Childhood Universe",
+   "poster": "https://images.metahub.space/poster/small/tt19623240/img",
+   "background": "https://images.metahub.space/background/medium/tt19623240/img",
+   "logo": "https://images.metahub.space/logo/medium/tt19623240/img",
+   "releaseInfo": "2023-2026",
+   "runtime": "428 min",
+   "genres": [
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 7h 08m in total. When one ends, the next one starts.\nWinnie-the-Pooh: Blood and Honey, Winnie-the-Pooh: Blood and Honey 2, Peter Pan's Neverland Nightmare, Bambi: The Reckoning, Pinocchio: Unstrung."
+  },
+  {
+   "id": "n4k-the-princess-switch",
+   "name": "The Princess Switch",
+   "poster": "https://images.metahub.space/poster/small/tt8954732/img",
+   "background": "https://images.metahub.space/background/medium/tt8954732/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8954732/img",
+   "releaseInfo": "2018-2020",
+   "runtime": "198 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 18m in total. When one ends, the next one starts.\nThe Princess Switch, The Princess Switch: Switched Again."
+  },
+  {
+   "id": "n4k-wishmaster",
+   "name": "Wishmaster",
+   "poster": "https://images.metahub.space/poster/small/tt0120524/img",
+   "background": "https://images.metahub.space/background/medium/tt0120524/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120524/img",
+   "releaseInfo": "1997-1999",
+   "runtime": "186 min",
+   "genres": [
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 06m in total. When one ends, the next one starts.\nWishmaster, Wishmaster 2: Evil Never Dies."
+  },
+  {
+   "id": "n4k-the-land-before-time",
+   "name": "The Land Before Time",
+   "poster": "https://images.metahub.space/poster/small/tt0095489/img",
+   "background": "https://images.metahub.space/background/medium/tt0095489/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095489/img",
+   "releaseInfo": "1988-2007",
+   "runtime": "977 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "13 movies · 16h 17m in total. When one ends, the next one starts.\nThe Land Before Time, The Land Before Time II: The Great Valley Adventure, The Land Before Time III: The Time of the Great Giving, The Land Before Time IV: Journey Through the Mists, The Land Before Time V: The Mysterious Island, The Land Before Time VI: The Secret of Saurus Rock, The Land Before Time VII: The Stone of Cold Fire, The Land Before Time VIII: The Big Freeze, The Land Before Time IX: Journey to Big Water, The Land Before Time X: The Great Longneck Migration, The Land Before Time XI: Invasion of the Tinysauruses, The Land Before Time XII: The Great Day of the Flyers, The Land Before Time XIII: The Wisdom of Friends."
+  }
+ ]
+}

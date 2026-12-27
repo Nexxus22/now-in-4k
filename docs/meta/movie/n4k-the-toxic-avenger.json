@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "id": "n4k-the-toxic-avenger",
+  "name": "The Toxic Avenger",
+  "poster": "https://images.metahub.space/poster/small/tt0090190/img",
+  "background": "https://images.metahub.space/background/medium/tt0090190/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0090190/img",
+  "releaseInfo": "1984-2008",
+  "runtime": "416 min",
+  "genres": [
+   "Action",
+   "Comedy",
+   "Horror"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "4 movies · 6h 56m in total. When one ends, the next one starts.\nThe Toxic Avenger, The Toxic Avenger Part II, The Toxic Avenger Part III: The Last Temptation of Toxie, Citizen Toxie: The Toxic Avenger IV.",
+  "videos": [
+   {
+    "id": "tt0090190",
+    "title": "The Toxic Avenger",
+    "season": 1,
+    "episode": 1,
+    "released": "1986-04-11T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0090190/img",
+    "overview": "In Tromaville, the toxic waste capital of America, a bullied young janitor in a popular gym falls into a vat of toxic waste. He turns into a super strong disfigured man, and begins cleaning up the streets from evildoers."
+   },
+   {
+    "id": "tt0098503",
+    "title": "The Toxic Avenger Part II",
+    "season": 1,
+    "episode": 2,
+    "released": "1989-02-24T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0098503/img",
+    "overview": "The Toxic Avenger is tricked into traveling to Tokyo to search for his estranged father, leaving Tromaville open to complete domination by an evil corporation."
+   },
+   {
+    "id": "tt0098502",
+    "title": "The Toxic Avenger Part III: The Last Temptation of Toxie",
+    "season": 1,
+    "episode": 3,
+    "released": "1989-11-24T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0098502/img",
+    "overview": "Toxie finds he has nothing to do as a superhero, as he has ridden his city of evil. He decides to go to work for a major corporation, which he discovers may be the evilest of all his adversaries."
+   },
+   {
+    "id": "tt0212879",
+    "title": "Citizen Toxie: The Toxic Avenger IV",
+    "season": 1,
+    "episode": 4,
+    "released": "2008-08-26T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0212879/img",
+    "overview": "The Toxic Avenger must defend his friends from his own evil alternate universe doppelgänger, The Noxious Offender."
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "id": "n4k-lake-placid",
+  "name": "Lake Placid",
+  "poster": "https://images.metahub.space/poster/small/tt0139414/img",
+  "background": "https://images.metahub.space/background/medium/tt0139414/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0139414/img",
+  "releaseInfo": "1999-2015",
+  "runtime": "355 min",
+  "genres": [
+   "Action",
+   "Comedy",
+   "Horror"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "4 movies · 5h 55m in total. When one ends, the next one starts.\nLake Placid, Lake Placid 2, Lake Placid 3, Lake Placid vs. Anaconda.",
+  "videos": [
+   {
+    "id": "tt0139414",
+    "title": "Lake Placid",
+    "season": 1,
+    "episode": 1,
+    "released": "1999-07-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0139414/img",
+    "overview": "Four people attempt to stop a gigantic crocodile, who is terrorizing residents in Black Lake, Maine."
+   },
+   {
+    "id": "tt0974583",
+    "title": "Lake Placid 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2007-04-28T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0974583/img",
+    "overview": "Man-eating crocodiles return to the lake, as two males and one aggressive female crocodile protecting their nest wreak havoc on the locals."
+   },
+   {
+    "id": "tt1499249",
+    "title": "Lake Placid 3",
+    "season": 1,
+    "episode": 3,
+    "released": "2010-08-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1499249/img",
+    "overview": "Killer crocodiles and their offspring terrorize residents of a small community."
+   },
+   {
+    "id": "tt4497416",
+    "title": "Lake Placid vs. Anaconda",
+    "season": 1,
+    "episode": 4,
+    "released": "2015-04-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt4497416/img",
+    "overview": "A giant crocodile goes head to head with a giant anaconda. The town Sheriff must find a way to destroy the two monsters before they kill the whole town."
+   }
+  ]
+ }
+}

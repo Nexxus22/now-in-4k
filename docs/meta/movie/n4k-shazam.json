@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-shazam",
+  "name": "Shazam!",
+  "poster": "https://images.metahub.space/poster/small/tt0448115/img",
+  "background": "https://images.metahub.space/background/medium/tt0448115/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0448115/img",
+  "releaseInfo": "2019-2023",
+  "runtime": "262 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Comedy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 4h 22m in total. When one ends, the next one starts.\nShazam!, Shazam! Fury of the Gods.",
+  "videos": [
+   {
+    "id": "tt0448115",
+    "title": "Shazam!",
+    "season": 1,
+    "episode": 1,
+    "released": "2019-04-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0448115/img",
+    "overview": "A newly fostered young boy in search of his mother instead finds unexpected super powers and soon gains a powerful enemy."
+   },
+   {
+    "id": "tt10151854",
+    "title": "Shazam! Fury of the Gods",
+    "season": 1,
+    "episode": 2,
+    "released": "2023-03-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt10151854/img",
+    "overview": "The film continues the story of teenage Billy Batson who, upon reciting the magic word \"SHAZAM!\", is transformed into his adult superhero alter ego, Shazam."
+   }
+  ]
+ }
+}

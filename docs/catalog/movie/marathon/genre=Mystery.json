@@ -1,0 +1,525 @@
+{
+ "metas": [
+  {
+   "id": "n4k-unbreakable-split-and-glass",
+   "name": "Unbreakable, Split and Glass",
+   "poster": "https://images.metahub.space/poster/small/tt0217869/img",
+   "background": "https://images.metahub.space/background/medium/tt0217869/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0217869/img",
+   "releaseInfo": "2000-2019",
+   "runtime": "352 min",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 52m in total. When one ends, the next one starts.\nUnbreakable, Split, Glass."
+  },
+  {
+   "id": "n4k-smile",
+   "name": "Smile",
+   "poster": "https://images.metahub.space/poster/small/tt15474916/img",
+   "background": "https://images.metahub.space/background/medium/tt15474916/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15474916/img",
+   "releaseInfo": "2022-2024",
+   "runtime": "242 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nSmile, Smile 2."
+  },
+  {
+   "id": "n4k-x-pearl-and-maxxxine",
+   "name": "X, Pearl and MaXXXine",
+   "poster": "https://images.metahub.space/poster/small/tt13560574/img",
+   "background": "https://images.metahub.space/background/medium/tt13560574/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13560574/img",
+   "releaseInfo": "2022-2024",
+   "runtime": "311 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 11m in total. When one ends, the next one starts.\nX, Pearl, MaXXXine."
+  },
+  {
+   "id": "n4k-sherlock-holmes",
+   "name": "Sherlock Holmes",
+   "poster": "https://images.metahub.space/poster/small/tt0988045/img",
+   "background": "https://images.metahub.space/background/medium/tt0988045/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0988045/img",
+   "releaseInfo": "2009-2011",
+   "runtime": "258 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 18m in total. When one ends, the next one starts.\nSherlock Holmes, Sherlock Holmes: A Game of Shadows."
+  },
+  {
+   "id": "n4k-scream",
+   "name": "Scream",
+   "poster": "https://images.metahub.space/poster/small/tt0117571/img",
+   "background": "https://images.metahub.space/background/medium/tt0117571/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0117571/img",
+   "releaseInfo": "1996-2026",
+   "runtime": "810 min",
+   "genres": [
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 13h 30m in total. When one ends, the next one starts.\nScream, Scream 2, Scream 3, Scream 4, Scream, Scream VI, Scream 7."
+  },
+  {
+   "id": "n4k-the-conjuring",
+   "name": "The Conjuring",
+   "poster": "https://images.metahub.space/poster/small/tt1457767/img",
+   "background": "https://images.metahub.space/background/medium/tt1457767/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1457767/img",
+   "releaseInfo": "2013-2025",
+   "runtime": "493 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 8h 13m in total. When one ends, the next one starts.\nThe Conjuring, The Conjuring 2, The Conjuring: The Devil Made Me Do It, The Conjuring: Last Rites."
+  },
+  {
+   "id": "n4k-saw",
+   "name": "Saw",
+   "poster": "https://images.metahub.space/poster/small/tt0387564/img",
+   "background": "https://images.metahub.space/background/medium/tt0387564/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0387564/img",
+   "releaseInfo": "2004-2023",
+   "runtime": "974 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "10 movies · 16h 14m in total. When one ends, the next one starts.\nSaw, Saw II, Saw III, Saw IV, Saw V, Saw VI, Saw 3D, Jigsaw, Spiral, Saw X."
+  },
+  {
+   "id": "n4k-now-you-see-me",
+   "name": "Now You See Me",
+   "poster": "https://images.metahub.space/poster/small/tt1670345/img",
+   "background": "https://images.metahub.space/background/medium/tt1670345/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1670345/img",
+   "releaseInfo": "2013-2025",
+   "runtime": "357 min",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 57m in total. When one ends, the next one starts.\nNow You See Me, Now You See Me 2, Now You See Me: Now You Don't."
+  },
+  {
+   "id": "n4k-jason-bourne",
+   "name": "Jason Bourne",
+   "poster": "https://images.metahub.space/poster/small/tt0258463/img",
+   "background": "https://images.metahub.space/background/medium/tt0258463/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0258463/img",
+   "releaseInfo": "2002-2016",
+   "runtime": "600 min",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 10h 00m in total. When one ends, the next one starts.\nThe Bourne Identity, The Bourne Supremacy, The Bourne Ultimatum, The Bourne Legacy, Jason Bourne."
+  },
+  {
+   "id": "n4k-star-trek",
+   "name": "Star Trek",
+   "poster": "https://images.metahub.space/poster/small/tt0079945/img",
+   "background": "https://images.metahub.space/background/medium/tt0079945/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0079945/img",
+   "releaseInfo": "1979-2016",
+   "runtime": "1513 min",
+   "genres": [
+    "Adventure",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "13 movies · 25h 13m in total. When one ends, the next one starts.\nStar Trek: The Motion Picture, Star Trek II: The Wrath of Khan, Star Trek III: The Search for Spock, Star Trek IV: The Voyage Home, Star Trek V: The Final Frontier, Star Trek VI: The Undiscovered Country, Star Trek: Generations, Star Trek: First Contact, Star Trek: Insurrection, Star Trek: Nemesis, Star Trek, Star Trek Into Darkness, Star Trek Beyond."
+  },
+  {
+   "id": "n4k-annabelle",
+   "name": "Annabelle",
+   "poster": "https://images.metahub.space/poster/small/tt3322940/img",
+   "background": "https://images.metahub.space/background/medium/tt3322940/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3322940/img",
+   "releaseInfo": "2014-2019",
+   "runtime": "315 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 15m in total. When one ends, the next one starts.\nAnnabelle, Annabelle: Creation, Annabelle Comes Home."
+  },
+  {
+   "id": "n4k-maze-runner",
+   "name": "Maze Runner",
+   "poster": "https://images.metahub.space/poster/small/tt1790864/img",
+   "background": "https://images.metahub.space/background/medium/tt1790864/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1790864/img",
+   "releaseInfo": "2014-2018",
+   "runtime": "387 min",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 27m in total. When one ends, the next one starts.\nThe Maze Runner, Maze Runner: The Scorch Trials, Maze Runner: The Death Cure."
+  },
+  {
+   "id": "n4k-national-treasure",
+   "name": "National Treasure",
+   "poster": "https://images.metahub.space/poster/small/tt0368891/img",
+   "background": "https://images.metahub.space/background/medium/tt0368891/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0368891/img",
+   "releaseInfo": "2004-2007",
+   "runtime": "255 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 15m in total. When one ends, the next one starts.\nNational Treasure, National Treasure: Book of Secrets."
+  },
+  {
+   "id": "n4k-apocalypse-trilogy",
+   "name": "Apocalypse Trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0084787/img",
+   "background": "https://images.metahub.space/background/medium/tt0084787/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0084787/img",
+   "releaseInfo": "1982-1995",
+   "runtime": "306 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 06m in total. When one ends, the next one starts.\nThe Thing, Prince of Darkness, In the Mouth of Madness."
+  },
+  {
+   "id": "n4k-i-know-what-you-did-last-summer",
+   "name": "I Know What You Did Last Summer",
+   "poster": "https://images.metahub.space/poster/small/tt0119345/img",
+   "background": "https://images.metahub.space/background/medium/tt0119345/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0119345/img",
+   "releaseInfo": "1997-2006",
+   "runtime": "294 min",
+   "genres": [
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 54m in total. When one ends, the next one starts.\nI Know What You Did Last Summer, I Still Know What You Did Last Summer, I'll Always Know What You Did Last Summer."
+  },
+  {
+   "id": "n4k-friday-the-13th",
+   "name": "Friday the 13th",
+   "poster": "https://images.metahub.space/poster/small/tt0080761/img",
+   "background": "https://images.metahub.space/background/medium/tt0080761/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0080761/img",
+   "releaseInfo": "1980-2009",
+   "runtime": "1106 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "12 movies · 18h 26m in total. When one ends, the next one starts.\nFriday the 13th, Friday the 13th: Part 2, Friday the 13th: Part 3, Friday the 13th: The Final Chapter, Friday the 13th: A New Beginning, Friday the 13th Part VI: Jason Lives, Friday the 13th: The New Blood, Friday the 13th Part VIII: Jason Takes Manhattan, Jason Goes to Hell: The Final Friday, Jason X, Freddy vs. Jason, Friday the 13th."
+  },
+  {
+   "id": "n4k-silent-hill",
+   "name": "Silent Hill",
+   "poster": "https://images.metahub.space/poster/small/tt0384537/img",
+   "background": "https://images.metahub.space/background/medium/tt0384537/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0384537/img",
+   "releaseInfo": "2006-2026",
+   "runtime": "325 min",
+   "genres": [
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 25m in total. When one ends, the next one starts.\nSilent Hill, Silent Hill: Revelation, Return to Silent Hill."
+  },
+  {
+   "id": "n4k-insidious",
+   "name": "Insidious",
+   "poster": "https://images.metahub.space/poster/small/tt1591095/img",
+   "background": "https://images.metahub.space/background/medium/tt1591095/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1591095/img",
+   "releaseInfo": "2011-2026",
+   "runtime": "621 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 10h 21m in total. When one ends, the next one starts.\nInsidious, Insidious: Chapter 2, Insidious: Chapter 3, Insidious: The Last Key, Insidious: The Red Door, Insidious: Out of the Further."
+  },
+  {
+   "id": "n4k-cube",
+   "name": "Cube",
+   "poster": "https://images.metahub.space/poster/small/tt0123755/img",
+   "background": "https://images.metahub.space/background/medium/tt0123755/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0123755/img",
+   "releaseInfo": "1997-2005",
+   "runtime": "281 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 41m in total. When one ends, the next one starts.\nCube, Cube²: Hypercube, Cube Zero."
+  },
+  {
+   "id": "n4k-paranormal-activity",
+   "name": "Paranormal Activity",
+   "poster": "https://images.metahub.space/poster/small/tt1179904/img",
+   "background": "https://images.metahub.space/background/medium/tt1179904/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1179904/img",
+   "releaseInfo": "2009-2021",
+   "runtime": "616 min",
+   "genres": [
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 10h 16m in total. When one ends, the next one starts.\nParanormal Activity, Paranormal Activity 2, Paranormal Activity 3, Paranormal Activity 4, Paranormal Activity: The Marked Ones, Paranormal Activity: The Ghost Dimension, Paranormal Activity: Next of Kin."
+  },
+  {
+   "id": "n4k-psycho",
+   "name": "Psycho",
+   "poster": "https://images.metahub.space/poster/small/tt0086154/img",
+   "background": "https://images.metahub.space/background/medium/tt0086154/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0086154/img",
+   "releaseInfo": "1983-1998",
+   "runtime": "406 min",
+   "genres": [
+    "Crime",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 46m in total. When one ends, the next one starts.\nPsycho II, Psycho III, Psycho IV: The Beginning, Psycho."
+  },
+  {
+   "id": "n4k-urban-legend",
+   "name": "Urban Legend",
+   "poster": "https://images.metahub.space/poster/small/tt0146336/img",
+   "background": "https://images.metahub.space/background/medium/tt0146336/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0146336/img",
+   "releaseInfo": "1998-2005",
+   "runtime": "291 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 51m in total. When one ends, the next one starts.\nUrban Legend, Urban Legends: Final Cut, Urban Legends: Bloody Mary."
+  },
+  {
+   "id": "n4k-the-omen",
+   "name": "The Omen",
+   "poster": "https://images.metahub.space/poster/small/tt0075005/img",
+   "background": "https://images.metahub.space/background/medium/tt0075005/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0075005/img",
+   "releaseInfo": "1976-2006",
+   "runtime": "533 min",
+   "genres": [
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 53m in total. When one ends, the next one starts.\nThe Omen, Damien: Omen II, The Final Conflict, Omen IV: The Awakening, The Omen."
+  },
+  {
+   "id": "n4k-ouija",
+   "name": "Ouija",
+   "poster": "https://images.metahub.space/poster/small/tt1204977/img",
+   "background": "https://images.metahub.space/background/medium/tt1204977/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1204977/img",
+   "releaseInfo": "2014-2016",
+   "runtime": "188 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 08m in total. When one ends, the next one starts.\nOuija, Ouija: Origin of Evil."
+  },
+  {
+   "id": "n4k-when-a-stranger-calls",
+   "name": "When a Stranger Calls",
+   "poster": "https://images.metahub.space/poster/small/tt0080130/img",
+   "background": "https://images.metahub.space/background/medium/tt0080130/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0080130/img",
+   "releaseInfo": "1979-2006",
+   "runtime": "184 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 04m in total. When one ends, the next one starts.\nWhen a Stranger Calls, When a Stranger Calls."
+  },
+  {
+   "id": "n4k-jeepers-creepers",
+   "name": "Jeepers Creepers",
+   "poster": "https://images.metahub.space/poster/small/tt0263488/img",
+   "background": "https://images.metahub.space/background/medium/tt0263488/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0263488/img",
+   "releaseInfo": "2001-2022",
+   "runtime": "382 min",
+   "genres": [
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 22m in total. When one ends, the next one starts.\nJeepers Creepers, Jeepers Creepers 2, Jeepers Creepers III, Jeepers Creepers: Reborn."
+  },
+  {
+   "id": "n4k-fear-street",
+   "name": "Fear Street",
+   "poster": "https://images.metahub.space/poster/small/tt6566576/img",
+   "background": "https://images.metahub.space/background/medium/tt6566576/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6566576/img",
+   "releaseInfo": "2021-2021",
+   "runtime": "334 min",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 34m in total. When one ends, the next one starts.\nFear Street: Part One - 1994, Fear Street: Part Two - 1978, Fear Street: Part Three - 1666."
+  },
+  {
+   "id": "n4k-the-strangers",
+   "name": "The Strangers",
+   "poster": "https://images.metahub.space/poster/small/tt0482606/img",
+   "background": "https://images.metahub.space/background/medium/tt0482606/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0482606/img",
+   "releaseInfo": "2008-2025",
+   "runtime": "361 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 01m in total. When one ends, the next one starts.\nThe Strangers, The Strangers: Prey at Night, The Strangers: Chapter 1, The Strangers: Chapter 2."
+  },
+  {
+   "id": "n4k-wild-things",
+   "name": "Wild Things",
+   "poster": "https://images.metahub.space/poster/small/tt0120890/img",
+   "background": "https://images.metahub.space/background/medium/tt0120890/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120890/img",
+   "releaseInfo": "1998-2005",
+   "runtime": "290 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 50m in total. When one ends, the next one starts.\nWild Things, Wild Things 2, Wild Things: Diamonds in the Rough."
+  },
+  {
+   "id": "n4k-the-thin-man",
+   "name": "The Thin Man",
+   "poster": "https://images.metahub.space/poster/small/tt0025878/img",
+   "background": "https://images.metahub.space/background/medium/tt0025878/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0025878/img",
+   "releaseInfo": "1934-1947",
+   "runtime": "590 min",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 9h 50m in total. When one ends, the next one starts.\nThe Thin Man, After the Thin Man, Another Thin Man, Shadow of the Thin Man, The Thin Man Goes Home, Song of the Thin Man."
+  },
+  {
+   "id": "n4k-v-h-s",
+   "name": "V/H/S",
+   "poster": "https://images.metahub.space/poster/small/tt2105044/img",
+   "background": "https://images.metahub.space/background/medium/tt2105044/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2105044/img",
+   "releaseInfo": "2012-2021",
+   "runtime": "396 min",
+   "genres": [
+    "Fantasy",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 36m in total. When one ends, the next one starts.\nV/H/S, V/H/S/2, V/H/S Viral, V/H/S/94."
+  }
+ ]
+}

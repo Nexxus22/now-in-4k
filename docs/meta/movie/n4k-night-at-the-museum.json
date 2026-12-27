@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-night-at-the-museum",
+  "name": "Night at the Museum",
+  "poster": "https://images.metahub.space/poster/small/tt0477347/img",
+  "background": "https://images.metahub.space/background/medium/tt0477347/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0477347/img",
+  "releaseInfo": "2006-2014",
+  "runtime": "311 min",
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Family"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 11m in total. When one ends, the next one starts.\nNight at the Museum, Night at the Museum: Battle of the Smithsonian, Night at the Museum: Secret of the Tomb.",
+  "videos": [
+   {
+    "id": "tt0477347",
+    "title": "Night at the Museum",
+    "season": 1,
+    "episode": 1,
+    "released": "2006-12-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0477347/img",
+    "overview": "A newly recruited night security guard at the Museum of Natural History discovers that an ancient curse causes the animals and exhibits on display to come to life and wreak havoc."
+   },
+   {
+    "id": "tt1078912",
+    "title": "Night at the Museum: Battle of the Smithsonian",
+    "season": 1,
+    "episode": 2,
+    "released": "2009-05-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1078912/img",
+    "overview": "Security guard Larry Daley infiltrates the Smithsonian Institution in order to rescue Jedediah and Octavius, who have been shipped to the museum by mistake."
+   },
+   {
+    "id": "tt2692250",
+    "title": "Night at the Museum: Secret of the Tomb",
+    "season": 1,
+    "episode": 3,
+    "released": "2014-12-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2692250/img",
+    "overview": "Larry Daley and his heroic friends embark on the greatest adventure of their lives, as they travel to London to save the magic that, after dark, allows the museum's exhibits to come to life."
+   }
+  ]
+ }
+}

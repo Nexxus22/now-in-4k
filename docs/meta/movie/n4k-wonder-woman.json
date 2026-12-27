@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-wonder-woman",
+  "name": "Wonder Woman",
+  "poster": "https://images.metahub.space/poster/small/tt0451279/img",
+  "background": "https://images.metahub.space/background/medium/tt0451279/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0451279/img",
+  "releaseInfo": "2017-2020",
+  "runtime": "292 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 4h 52m in total. When one ends, the next one starts.\nWonder Woman, Wonder Woman 1984.",
+  "videos": [
+   {
+    "id": "tt0451279",
+    "title": "Wonder Woman",
+    "season": 1,
+    "episode": 1,
+    "released": "2017-06-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0451279/img",
+    "overview": "When a pilot crashes and tells of conflict in the outside world, Diana, an Amazonian warrior in training, leaves home to fight a war, discovering her full powers and true destiny."
+   },
+   {
+    "id": "tt7126948",
+    "title": "Wonder Woman 1984",
+    "season": 1,
+    "episode": 2,
+    "released": "2020-12-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt7126948/img",
+    "overview": "Wonder Woman finds herself battling two opponents, Maxwell Lord, a shrewd entrepreneur, and Barbara Minerva, a friend-turned-foe. Meanwhile, she also ends up crossing paths with her love interest."
+   }
+  ]
+ }
+}

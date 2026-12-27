@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-ip-man",
+  "name": "Ip Man",
+  "poster": "https://images.metahub.space/poster/small/tt1386932/img",
+  "background": "https://images.metahub.space/background/medium/tt1386932/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1386932/img",
+  "releaseInfo": "2010-2015",
+  "runtime": "213 min",
+  "genres": [
+   "Action",
+   "Biography",
+   "Drama"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 33m in total. When one ends, the next one starts.\nIp Man 2, Ip Man 3.",
+  "videos": [
+   {
+    "id": "tt1386932",
+    "title": "Ip Man 2",
+    "season": 1,
+    "episode": 1,
+    "released": "2025-10-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1386932/img",
+    "overview": "Centering on Ip Man's migration to Hong Kong in 1949 as he attempts to propagate his discipline of Wing Chun martial arts."
+   },
+   {
+    "id": "tt2888046",
+    "title": "Ip Man 3",
+    "season": 1,
+    "episode": 2,
+    "released": "2025-10-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2888046/img",
+    "overview": "When a band of brutal gangsters led by a crooked property developer make a play to take over a local school, Master Ip is forced to take a stand."
+   }
+  ]
+ }
+}

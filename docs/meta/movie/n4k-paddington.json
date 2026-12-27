@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-paddington",
+  "name": "Paddington",
+  "poster": "https://images.metahub.space/poster/small/tt1109624/img",
+  "background": "https://images.metahub.space/background/medium/tt1109624/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1109624/img",
+  "releaseInfo": "2015-2025",
+  "runtime": "305 min",
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Family"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 05m in total. When one ends, the next one starts.\nPaddington, Paddington 2, Paddington in Peru.",
+  "videos": [
+   {
+    "id": "tt1109624",
+    "title": "Paddington",
+    "season": 1,
+    "episode": 1,
+    "released": "2015-01-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1109624/img",
+    "overview": "A young Peruvian bear travels to London in search of a home. Finding himself lost and alone at Paddington Station, he meets the kindly Brown family, who offer him a temporary haven."
+   },
+   {
+    "id": "tt4468740",
+    "title": "Paddington 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2018-01-12T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt4468740/img",
+    "overview": "Paddington, now happily settled with the Brown family and a popular member of the local community, picks up a series of odd jobs to buy the perfect present for his Aunt Lucy's 100th birthday, only for the gift to be stolen."
+   },
+   {
+    "id": "tt5822536",
+    "title": "Paddington in Peru",
+    "season": 1,
+    "episode": 3,
+    "released": "2025-02-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt5822536/img",
+    "overview": "Paddington returns to Peru to visit his beloved Aunt Lucy, who now resides at the Home for Retired Bears. With the Brown family in tow, a thrilling adventure ensues when a mystery plunges them into an unexpected journey."
+   }
+  ]
+ }
+}

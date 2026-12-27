@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "id": "n4k-hannibal-lecter",
+  "name": "Hannibal Lecter",
+  "poster": "https://images.metahub.space/poster/small/tt0102926/img",
+  "background": "https://images.metahub.space/background/medium/tt0102926/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0102926/img",
+  "releaseInfo": "1991-2007",
+  "runtime": "495 min",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Horror"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "4 movies · 8h 15m in total. When one ends, the next one starts.\nThe Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising.",
+  "videos": [
+   {
+    "id": "tt0102926",
+    "title": "The Silence of the Lambs",
+    "season": 1,
+    "episode": 1,
+    "released": "1991-02-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0102926/img",
+    "overview": "A young FBI cadet is aided by a manipulative cannibal killer in her pursuit of a madman who skins his victims."
+   },
+   {
+    "id": "tt0212985",
+    "title": "Hannibal",
+    "season": 1,
+    "episode": 2,
+    "released": "2001-02-09T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0212985/img",
+    "overview": "Living in exile, Dr. Hannibal Lecter tries to reconnect with now disgraced F.B.I. Agent Clarice Starling, and finds himself a target of revenge from a powerful victim."
+   },
+   {
+    "id": "tt0289765",
+    "title": "Red Dragon",
+    "season": 1,
+    "episode": 3,
+    "released": "2002-10-04T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0289765/img",
+    "overview": "A retired FBI agent with psychological gifts is assigned to help track down \"The Tooth Fairy\", a mysterious serial killer. Aiding him is imprisoned forensic psychiatrist Dr. Hannibal \"The Cannibal\" Lecter."
+   },
+   {
+    "id": "tt0367959",
+    "title": "Hannibal Rising",
+    "season": 1,
+    "episode": 4,
+    "released": "2007-02-09T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0367959/img",
+    "overview": "Trauma and tragedy during World War II warp young Hannibal Lecter's mind."
+   }
+  ]
+ }
+}

@@ -1,0 +1,582 @@
+{
+ "metas": [
+  {
+   "id": "n4k-cats-and-dogs",
+   "name": "Cats & Dogs",
+   "poster": "https://images.metahub.space/poster/small/tt0239395/img",
+   "background": "https://images.metahub.space/background/medium/tt0239395/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0239395/img",
+   "releaseInfo": "2001-2010",
+   "runtime": "169 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 49m in total. When one ends, the next one starts.\nCats & Dogs, Cats & Dogs: The Revenge of Kitty Galore."
+  },
+  {
+   "id": "n4k-teenage-mutant-ninja-turtles",
+   "name": "Teenage Mutant Ninja Turtles",
+   "poster": "https://images.metahub.space/poster/small/tt0100758/img",
+   "background": "https://images.metahub.space/background/medium/tt0100758/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0100758/img",
+   "releaseInfo": "1990-2023",
+   "runtime": "922 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "10 movies · 15h 22m in total. When one ends, the next one starts.\nTeenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles II: The Secret of the Ooze, Teenage Mutant Ninja Turtles III, TMNT, Turtles Forever, Teenage Mutant Ninja Turtles, Teenage Mutant Ninja Turtles: Out of the Shadows, Batman vs Teenage Mutant Ninja Turtles, Rise of the Teenage Mutant Ninja Turtles: The Movie, Teenage Mutant Ninja Turtles: Mutant Mayhem."
+  },
+  {
+   "id": "n4k-escape-plan",
+   "name": "Escape Plan",
+   "poster": "https://images.metahub.space/poster/small/tt1211956/img",
+   "background": "https://images.metahub.space/background/medium/tt1211956/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1211956/img",
+   "releaseInfo": "2013-2019",
+   "runtime": "305 min",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 05m in total. When one ends, the next one starts.\nEscape Plan, Escape Plan 2: Hades, Escape Plan: The Extractors."
+  },
+  {
+   "id": "n4k-young-guns",
+   "name": "Young Guns",
+   "poster": "https://images.metahub.space/poster/small/tt0096487/img",
+   "background": "https://images.metahub.space/background/medium/tt0096487/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096487/img",
+   "releaseInfo": "1988-1990",
+   "runtime": "211 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Western"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 31m in total. When one ends, the next one starts.\nYoung Guns, Young Guns II."
+  },
+  {
+   "id": "n4k-anaconda",
+   "name": "Anaconda",
+   "poster": "https://images.metahub.space/poster/small/tt0118615/img",
+   "background": "https://images.metahub.space/background/medium/tt0118615/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0118615/img",
+   "releaseInfo": "1997-2015",
+   "runtime": "458 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 7h 38m in total. When one ends, the next one starts.\nAnaconda, Anacondas: The Hunt for the Blood Orchid, Anaconda 3: Offspring, Anacondas: Trail of Blood, Lake Placid vs. Anaconda."
+  },
+  {
+   "id": "n4k-descendants",
+   "name": "Descendants",
+   "poster": "https://images.metahub.space/poster/small/tt3440298/img",
+   "background": "https://images.metahub.space/background/medium/tt3440298/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3440298/img",
+   "releaseInfo": "2015-2024",
+   "runtime": "421 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 01m in total. When one ends, the next one starts.\nDescendants, Descendants 2, Descendants 3, Descendants: The Rise of Red."
+  },
+  {
+   "id": "n4k-highlander",
+   "name": "Highlander",
+   "poster": "https://images.metahub.space/poster/small/tt0091203/img",
+   "background": "https://images.metahub.space/background/medium/tt0091203/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0091203/img",
+   "releaseInfo": "1986-2007",
+   "runtime": "488 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 08m in total. When one ends, the next one starts.\nHighlander, Highlander II: The Quickening, Highlander: The Final Dimension, Highlander: Endgame, Highlander: The Source."
+  },
+  {
+   "id": "n4k-universal-soldier",
+   "name": "Universal Soldier",
+   "poster": "https://images.metahub.space/poster/small/tt0105698/img",
+   "background": "https://images.metahub.space/background/medium/tt0105698/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0105698/img",
+   "releaseInfo": "1992-2012",
+   "runtime": "395 min",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 35m in total. When one ends, the next one starts.\nUniversal Soldier, Universal Soldier: The Return, Universal Soldier: Regeneration, Universal Soldier: Day of Reckoning."
+  },
+  {
+   "id": "n4k-death-race",
+   "name": "Death Race",
+   "poster": "https://images.metahub.space/poster/small/tt0452608/img",
+   "background": "https://images.metahub.space/background/medium/tt0452608/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0452608/img",
+   "releaseInfo": "2008-2013",
+   "runtime": "309 min",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 09m in total. When one ends, the next one starts.\nDeath Race, Death Race 2, Death Race: Inferno."
+  },
+  {
+   "id": "n4k-ip-man",
+   "name": "Ip Man",
+   "poster": "https://images.metahub.space/poster/small/tt1386932/img",
+   "background": "https://images.metahub.space/background/medium/tt1386932/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1386932/img",
+   "releaseInfo": "2010-2015",
+   "runtime": "213 min",
+   "genres": [
+    "Action",
+    "Biography",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 33m in total. When one ends, the next one starts.\nIp Man 2, Ip Man 3."
+  },
+  {
+   "id": "n4k-delta-force",
+   "name": "Delta Force",
+   "poster": "https://images.metahub.space/poster/small/tt0090927/img",
+   "background": "https://images.metahub.space/background/medium/tt0090927/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090927/img",
+   "releaseInfo": "1986-1990",
+   "runtime": "239 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 59m in total. When one ends, the next one starts.\nThe Delta Force, Delta Force 2: The Colombian Connection."
+  },
+  {
+   "id": "n4k-pokemon",
+   "name": "Pokémon",
+   "poster": "https://images.metahub.space/poster/small/tt1371721/img",
+   "background": "https://images.metahub.space/background/medium/tt1371721/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1371721/img",
+   "releaseInfo": "2006-2019",
+   "runtime": "148 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 28m in total. When one ends, the next one starts.\nThe Mastermind of Mirage Pokémon, Pokémon: Detective Pikachu."
+  },
+  {
+   "id": "n4k-airport",
+   "name": "Airport",
+   "poster": "https://images.metahub.space/poster/small/tt0065377/img",
+   "background": "https://images.metahub.space/background/medium/tt0065377/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0065377/img",
+   "releaseInfo": "1970-1979",
+   "runtime": "478 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 58m in total. When one ends, the next one starts.\nAirport, Airport 1975, Airport '77, The Concorde... Airport '79."
+  },
+  {
+   "id": "n4k-the-musketeers",
+   "name": "The Musketeers",
+   "poster": "https://images.metahub.space/poster/small/tt0072281/img",
+   "background": "https://images.metahub.space/background/medium/tt0072281/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072281/img",
+   "releaseInfo": "1974-1989",
+   "runtime": "316 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 16m in total. When one ends, the next one starts.\nThe Three Musketeers, The Four Musketeers, The Return of the Musketeers."
+  },
+  {
+   "id": "n4k-bloodsport",
+   "name": "Bloodsport",
+   "poster": "https://images.metahub.space/poster/small/tt0092675/img",
+   "background": "https://images.metahub.space/background/medium/tt0092675/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0092675/img",
+   "releaseInfo": "1988-1996",
+   "runtime": "182 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 02m in total. When one ends, the next one starts.\nBloodsport, Bloodsport 2."
+  },
+  {
+   "id": "n4k-paul-blart-mall-cop",
+   "name": "Paul Blart: Mall Cop",
+   "poster": "https://images.metahub.space/poster/small/tt1114740/img",
+   "background": "https://images.metahub.space/background/medium/tt1114740/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1114740/img",
+   "releaseInfo": "2009-2015",
+   "runtime": "185 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 05m in total. When one ends, the next one starts.\nPaul Blart: Mall Cop, Paul Blart: Mall Cop 2."
+  },
+  {
+   "id": "n4k-jackass",
+   "name": "Jackass",
+   "poster": "https://images.metahub.space/poster/small/tt0322802/img",
+   "background": "https://images.metahub.space/background/medium/tt0322802/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0322802/img",
+   "releaseInfo": "2002-2022",
+   "runtime": "368 min",
+   "genres": [
+    "Documentary",
+    "Action",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 08m in total. When one ends, the next one starts.\nJackass: The Movie, Jackass Number Two, Jackass 3D, Jackass Forever."
+  },
+  {
+   "id": "n4k-species",
+   "name": "Species",
+   "poster": "https://images.metahub.space/poster/small/tt0114508/img",
+   "background": "https://images.metahub.space/background/medium/tt0114508/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0114508/img",
+   "releaseInfo": "1995-2007",
+   "runtime": "410 min",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 50m in total. When one ends, the next one starts.\nSpecies, Species II, Species III, Species: The Awakening."
+  },
+  {
+   "id": "n4k-behind-enemy-lines",
+   "name": "Behind Enemy Lines",
+   "poster": "https://images.metahub.space/poster/small/tt0159273/img",
+   "background": "https://images.metahub.space/background/medium/tt0159273/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0159273/img",
+   "releaseInfo": "2001-2009",
+   "runtime": "296 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 56m in total. When one ends, the next one starts.\nBehind Enemy Lines, Behind Enemy Lines II: Axis of Evil, Behind Enemy Lines: Colombia."
+  },
+  {
+   "id": "n4k-dracula-2000",
+   "name": "Dracula 2000",
+   "poster": "https://images.metahub.space/poster/small/tt0219653/img",
+   "background": "https://images.metahub.space/background/medium/tt0219653/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0219653/img",
+   "releaseInfo": "2000-2003",
+   "runtime": "183 min",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 03m in total. When one ends, the next one starts.\nDracula 2000, Dracula II: Ascension."
+  },
+  {
+   "id": "n4k-in-the-name-of-the-king",
+   "name": "In the Name of the King",
+   "poster": "https://images.metahub.space/poster/small/tt0460780/img",
+   "background": "https://images.metahub.space/background/medium/tt0460780/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0460780/img",
+   "releaseInfo": "2008-2014",
+   "runtime": "308 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 08m in total. When one ends, the next one starts.\nIn the Name of the King: A Dungeon Siege Tale, In the Name of the King: Two Worlds, In the Name of the King: The Last Mission."
+  },
+  {
+   "id": "n4k-the-marine",
+   "name": "The Marine",
+   "poster": "https://images.metahub.space/poster/small/tt0419946/img",
+   "background": "https://images.metahub.space/background/medium/tt0419946/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0419946/img",
+   "releaseInfo": "2006-2015",
+   "runtime": "363 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 03m in total. When one ends, the next one starts.\nThe Marine, The Marine 2, The Marine 3: Homefront, The Marine 4: Moving Target."
+  },
+  {
+   "id": "n4k-maniac-cop",
+   "name": "Maniac Cop",
+   "poster": "https://images.metahub.space/poster/small/tt0095583/img",
+   "background": "https://images.metahub.space/background/medium/tt0095583/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095583/img",
+   "releaseInfo": "1988-1992",
+   "runtime": "257 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 17m in total. When one ends, the next one starts.\nManiac Cop, Maniac Cop 2, Maniac Cop 3: Badge of Silence."
+  },
+  {
+   "id": "n4k-the-prophecy",
+   "name": "The Prophecy",
+   "poster": "https://images.metahub.space/poster/small/tt0114194/img",
+   "background": "https://images.metahub.space/background/medium/tt0114194/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0114194/img",
+   "releaseInfo": "1995-1998",
+   "runtime": "181 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 01m in total. When one ends, the next one starts.\nThe Prophecy, The Prophecy II."
+  },
+  {
+   "id": "n4k-3-ninjas",
+   "name": "3 Ninjas",
+   "poster": "https://images.metahub.space/poster/small/tt0103596/img",
+   "background": "https://images.metahub.space/background/medium/tt0103596/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0103596/img",
+   "releaseInfo": "1992-1998",
+   "runtime": "367 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\n3 Ninjas, 3 Ninjas Kick Back, 3 Ninjas: Knuckle Up, 3 Ninjas: High Noon at Mega Mountain."
+  },
+  {
+   "id": "n4k-kickboxer",
+   "name": "Kickboxer",
+   "poster": "https://images.metahub.space/poster/small/tt0097659/img",
+   "background": "https://images.metahub.space/background/medium/tt0097659/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0097659/img",
+   "releaseInfo": "1989-2018",
+   "runtime": "658 min",
+   "genres": [
+    "Action",
+    "Sport",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 10h 58m in total. When one ends, the next one starts.\nKickboxer, Kickboxer 2: The Road Back, Kickboxer 3: The Art of War, Kickboxer 4: The Aggressor, The Redemption: Kickboxer 5, Kickboxer: Vengeance, Kickboxer: Retaliation."
+  },
+  {
+   "id": "n4k-darkman",
+   "name": "Darkman",
+   "poster": "https://images.metahub.space/poster/small/tt0099365/img",
+   "background": "https://images.metahub.space/background/medium/tt0099365/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099365/img",
+   "releaseInfo": "1990-1996",
+   "runtime": "275 min",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nDarkman, Darkman II: The Return of Durant, Darkman III: Die Darkman Die."
+  },
+  {
+   "id": "n4k-sharknado",
+   "name": "Sharknado",
+   "poster": "https://images.metahub.space/poster/small/tt2724064/img",
+   "background": "https://images.metahub.space/background/medium/tt2724064/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2724064/img",
+   "releaseInfo": "2013-2018",
+   "runtime": "535 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 8h 55m in total. When one ends, the next one starts.\nSharknado, Sharknado 2: The Second One, Sharknado 3: Oh Hell No!, Sharknado 4: The 4th Awakens, Sharknado 5: Global Swarming, The Last Sharknado: It's About Time."
+  },
+  {
+   "id": "n4k-sniper",
+   "name": "Sniper",
+   "poster": "https://images.metahub.space/poster/small/tt0108171/img",
+   "background": "https://images.metahub.space/background/medium/tt0108171/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0108171/img",
+   "releaseInfo": "1993-2016",
+   "runtime": "478 min",
+   "genres": [
+    "Action",
+    "Thriller",
+    "War"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 7h 58m in total. When one ends, the next one starts.\nSniper, Sniper 2, Sniper: Reloaded, Sniper: Legacy, Sniper: Ghost Shooter."
+  },
+  {
+   "id": "n4k-lake-placid",
+   "name": "Lake Placid",
+   "poster": "https://images.metahub.space/poster/small/tt0139414/img",
+   "background": "https://images.metahub.space/background/medium/tt0139414/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0139414/img",
+   "releaseInfo": "1999-2015",
+   "runtime": "355 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 55m in total. When one ends, the next one starts.\nLake Placid, Lake Placid 2, Lake Placid 3, Lake Placid vs. Anaconda."
+  },
+  {
+   "id": "n4k-the-toxic-avenger",
+   "name": "The Toxic Avenger",
+   "poster": "https://images.metahub.space/poster/small/tt0090190/img",
+   "background": "https://images.metahub.space/background/medium/tt0090190/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090190/img",
+   "releaseInfo": "1984-2008",
+   "runtime": "416 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 56m in total. When one ends, the next one starts.\nThe Toxic Avenger, The Toxic Avenger Part II, The Toxic Avenger Part III: The Last Temptation of Toxie, Citizen Toxie: The Toxic Avenger IV."
+  },
+  {
+   "id": "n4k-best-of-the-best",
+   "name": "Best of the Best",
+   "poster": "https://images.metahub.space/poster/small/tt0096913/img",
+   "background": "https://images.metahub.space/background/medium/tt0096913/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096913/img",
+   "releaseInfo": "1989-1995",
+   "runtime": "288 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 48m in total. When one ends, the next one starts.\nBest of the Best, Best of the Best II, Best of the Best 3: No Turning Back."
+  },
+  {
+   "id": "n4k-dc-animated-movie-universe",
+   "name": "DC Animated Movie Universe",
+   "poster": "https://images.metahub.space/poster/small/tt2820466/img",
+   "background": "https://images.metahub.space/background/medium/tt2820466/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2820466/img",
+   "releaseInfo": "2013-2020",
+   "runtime": "1038 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "13 movies · 17h 18m in total. When one ends, the next one starts.\nJustice League: The Flashpoint Paradox, Justice League: War, Son of Batman, Justice League: Throne of Atlantis, Batman vs. Robin, Justice League vs. Teen Titans, Batman: Bad Blood, Justice League Dark, Teen Titans: The Judas Contract, The Death of Superman, Batman: Hush, Reign of the Supermen, Justice League Dark: Apokolips War."
+  },
+  {
+   "id": "n4k-mega-shark",
+   "name": "Mega Shark",
+   "poster": "https://images.metahub.space/poster/small/tt1350498/img",
+   "background": "https://images.metahub.space/background/medium/tt1350498/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1350498/img",
+   "releaseInfo": "2009-2014",
+   "runtime": "266 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nMega Shark vs. Giant Octopus, Mega Shark vs. Crocosaurus, Mega Shark vs. Mecha Shark."
+  }
+ ]
+}

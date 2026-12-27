@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-sister-act",
+  "name": "Sister Act",
+  "poster": "https://images.metahub.space/poster/small/tt0105417/img",
+  "background": "https://images.metahub.space/background/medium/tt0105417/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0105417/img",
+  "releaseInfo": "1992-1993",
+  "runtime": "207 min",
+  "genres": [
+   "Comedy",
+   "Family",
+   "Music"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nSister Act, Sister Act 2: Back in the Habit.",
+  "videos": [
+   {
+    "id": "tt0105417",
+    "title": "Sister Act",
+    "season": 1,
+    "episode": 1,
+    "released": "1992-05-29T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0105417/img",
+    "overview": "When a nightclub singer is forced to take refuge from the mob in a convent, she ends up turning the convent choir into a soulful chorus complete with a Motown repertoire, until the sudden celebrity of the choir jeopardizes her ide..."
+   },
+   {
+    "id": "tt0108147",
+    "title": "Sister Act 2: Back in the Habit",
+    "season": 1,
+    "episode": 2,
+    "released": "1993-12-10T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0108147/img",
+    "overview": "Showgirl Deloris Van Cartier returns as Sister Mary Clarence to teach music to a group of Catholic students whose run-down school is slated for closure."
+   }
+  ]
+ }
+}

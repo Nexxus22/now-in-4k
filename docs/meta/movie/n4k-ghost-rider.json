@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-ghost-rider",
+  "name": "Ghost Rider",
+  "poster": "https://images.metahub.space/poster/small/tt0259324/img",
+  "background": "https://images.metahub.space/background/medium/tt0259324/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0259324/img",
+  "releaseInfo": "2007-2012",
+  "runtime": "210 min",
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 30m in total. When one ends, the next one starts.\nGhost Rider, Ghost Rider: Spirit of Vengeance.",
+  "videos": [
+   {
+    "id": "tt0259324",
+    "title": "Ghost Rider",
+    "season": 1,
+    "episode": 1,
+    "released": "2007-02-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0259324/img",
+    "overview": "A motorcycle stuntman who sold his soul becomes a supernatural agent of vengeance."
+   },
+   {
+    "id": "tt1071875",
+    "title": "Ghost Rider: Spirit of Vengeance",
+    "season": 1,
+    "episode": 2,
+    "released": "2012-02-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1071875/img",
+    "overview": "Johnny Blaze, tortured by the Ghost Rider's curse, gets a chance of redemption through protecting the Devil's son, whose father is pursuing him."
+   }
+  ]
+ }
+}

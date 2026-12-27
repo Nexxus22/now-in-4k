@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "id": "n4k-trainspotting",
+  "name": "Trainspotting",
+  "poster": "https://images.metahub.space/poster/small/tt0117951/img",
+  "background": "https://images.metahub.space/background/medium/tt0117951/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0117951/img",
+  "releaseInfo": "1996-2017",
+  "runtime": "211 min",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 31m in total. When one ends, the next one starts.\nTrainspotting, T2 Trainspotting.",
+  "videos": [
+   {
+    "id": "tt0117951",
+    "title": "Trainspotting",
+    "season": 1,
+    "episode": 1,
+    "released": "1996-08-09T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0117951/img",
+    "overview": "Renton, deeply immersed in the Edinburgh drug scene, tries to clean up and get out despite the allure of drugs and the influence of friends."
+   },
+   {
+    "id": "tt2763304",
+    "title": "T2 Trainspotting",
+    "season": 1,
+    "episode": 2,
+    "released": "2017-03-31T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2763304/img",
+    "overview": "After 20 years abroad, Mark Renton returns to Scotland and reunites with his old friends Sick Boy, Spud, and Begbie."
+   }
+  ]
+ }
+}

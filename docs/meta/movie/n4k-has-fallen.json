@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "n4k-has-fallen",
+  "name": "Has Fallen",
+  "poster": "https://images.metahub.space/poster/small/tt2302755/img",
+  "background": "https://images.metahub.space/background/medium/tt2302755/img",
+  "logo": "https://images.metahub.space/logo/medium/tt2302755/img",
+  "releaseInfo": "2013-2019",
+  "runtime": "341 min",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 41m in total. When one ends, the next one starts.\nOlympus Has Fallen, London Has Fallen, Angel Has Fallen.",
+  "videos": [
+   {
+    "id": "tt2302755",
+    "title": "Olympus Has Fallen",
+    "season": 1,
+    "episode": 1,
+    "released": "2013-03-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2302755/img",
+    "overview": "Secret Service agent Mike Banning finds himself trapped inside the White House in the wake of a terrorist attack and works with national security to rescue the President from his kidnappers."
+   },
+   {
+    "id": "tt3300542",
+    "title": "London Has Fallen",
+    "season": 1,
+    "episode": 2,
+    "released": "2016-03-04T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3300542/img",
+    "overview": "Whilst in London, England for the British Prime Minister's funeral, Mike Banning is caught up in a terrorist plot to assassinate all the attending world leaders in one strike."
+   },
+   {
+    "id": "tt6189022",
+    "title": "Angel Has Fallen",
+    "season": 1,
+    "episode": 3,
+    "released": "2019-08-23T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt6189022/img",
+    "overview": "Mike Banning is framed for the attempted assassination of the President, and now must evade his own agency, and the FBI, as he tries to uncover the real threat."
+   }
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "meta": {
+  "id": "n4k-leprechaun",
+  "name": "Leprechaun",
+  "poster": "https://images.metahub.space/poster/small/tt0107387/img",
+  "background": "https://images.metahub.space/background/medium/tt0107387/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0107387/img",
+  "releaseInfo": "1993-2014",
+  "runtime": "637 min",
+  "genres": [
+   "Comedy",
+   "Fantasy",
+   "Horror"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "7 movies · 10h 37m in total. When one ends, the next one starts.\nLeprechaun, Leprechaun 2, Leprechaun 3, Leprechaun 4: In Space, Leprechaun 5: In the Hood, Leprechaun 6: Back 2 Tha Hood, Leprechaun: Origins.",
+  "videos": [
+   {
+    "id": "tt0107387",
+    "title": "Leprechaun",
+    "season": 1,
+    "episode": 1,
+    "released": "1993-01-08T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0107387/img",
+    "overview": "An evil, sadistic Leprechaun goes on a killing rampage in search of his beloved pot of gold."
+   },
+   {
+    "id": "tt0110329",
+    "title": "Leprechaun 2",
+    "season": 1,
+    "episode": 2,
+    "released": "1994-04-08T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0110329/img",
+    "overview": "On his one thousandth birthday, an evil leprechaun selects the descendant of one of his slaves to have as his bride, leaving it up to the girl's boyfriend to save her."
+   },
+   {
+    "id": "tt0113636",
+    "title": "Leprechaun 3",
+    "season": 1,
+    "episode": 3,
+    "released": "1995-06-27T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0113636/img",
+    "overview": "An evil leprechaun finds himself in Las Vegas, where he proceeds to cause mischief by killing people, granting twisted wishes, and infecting a young man with his green blood."
+   },
+   {
+    "id": "tt0116861",
+    "title": "Leprechaun 4: In Space",
+    "season": 1,
+    "episode": 4,
+    "released": "1997-02-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0116861/img",
+    "overview": "Our deadly leprechaun is in space to woo a beautiful princess who is impressed with his gold and desires to separate him from it."
+   },
+   {
+    "id": "tt0209095",
+    "title": "Leprechaun 5: In the Hood",
+    "season": 1,
+    "episode": 5,
+    "released": "2000-03-28T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0209095/img",
+    "overview": "When three rappers want to get even with a pimp, they accidentally unleash a leprechaun who goes on a killing rampage in tha 'hood."
+   },
+   {
+    "id": "tt0339294",
+    "title": "Leprechaun 6: Back 2 Tha Hood",
+    "season": 1,
+    "episode": 6,
+    "released": "2003-12-30T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0339294/img",
+    "overview": "When Emily Woodrow and her friends happen on a treasure chest full of gold coins, they fail to heed the warnings of a wise old psychic, who had foretold that they would encounter trouble with a very nasty and protective Leprechaun."
+   },
+   {
+    "id": "tt2345613",
+    "title": "Leprechaun: Origins",
+    "season": 1,
+    "episode": 7,
+    "released": "2014-08-26T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2345613/img",
+    "overview": "Not related to the previous Leprechaun films. Two young couples backpacking through Ireland discover that one of Ireland's most famous legends is a terrifying reality."
+   }
+  ]
+ }
+}

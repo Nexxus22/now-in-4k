@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "id": "n4k-sin-city",
+  "name": "Sin City",
+  "poster": "https://images.metahub.space/poster/small/tt0401792/img",
+  "background": "https://images.metahub.space/background/medium/tt0401792/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0401792/img",
+  "releaseInfo": "2005-2014",
+  "runtime": "226 min",
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 46m in total. When one ends, the next one starts.\nSin City, Sin City: A Dame to Kill For.",
+  "videos": [
+   {
+    "id": "tt0401792",
+    "title": "Sin City",
+    "season": 1,
+    "episode": 1,
+    "released": "2005-04-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0401792/img",
+    "overview": "An exploration of the dark and miserable Basin City and three of its residents, all of whom are caught up in violent corruption."
+   },
+   {
+    "id": "tt0458481",
+    "title": "Sin City: A Dame to Kill For",
+    "season": 1,
+    "episode": 2,
+    "released": "2014-08-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0458481/img",
+    "overview": "Some of Sin City's most hard-boiled citizens cross paths with a few of its more reviled inhabitants."
+   }
+  ]
+ }
+}

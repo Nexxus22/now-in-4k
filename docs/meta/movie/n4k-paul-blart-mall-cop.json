@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-paul-blart-mall-cop",
+  "name": "Paul Blart: Mall Cop",
+  "poster": "https://images.metahub.space/poster/small/tt1114740/img",
+  "background": "https://images.metahub.space/background/medium/tt1114740/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1114740/img",
+  "releaseInfo": "2009-2015",
+  "runtime": "185 min",
+  "genres": [
+   "Action",
+   "Comedy",
+   "Crime"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 05m in total. When one ends, the next one starts.\nPaul Blart: Mall Cop, Paul Blart: Mall Cop 2.",
+  "videos": [
+   {
+    "id": "tt1114740",
+    "title": "Paul Blart: Mall Cop",
+    "season": 1,
+    "episode": 1,
+    "released": "2009-01-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1114740/img",
+    "overview": "When a shopping mall is taken over by a gang of organized crooks, it's up to a mild-mannered security guard to save the day."
+   },
+   {
+    "id": "tt3450650",
+    "title": "Paul Blart: Mall Cop 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2015-04-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3450650/img",
+    "overview": "After six years of keeping our malls safe, Paul Blart has earned a well-deserved vacation. He heads to Las Vegas with his teenage daughter before she heads off to college. But safety never takes a holiday and when duty calls, Blar..."
+   }
+  ]
+ }
+}

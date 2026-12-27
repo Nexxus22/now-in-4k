@@ -1,0 +1,931 @@
+{
+ "metas": [
+  {
+   "id": "n4k-unbreakable-split-and-glass",
+   "name": "Unbreakable, Split and Glass",
+   "poster": "https://images.metahub.space/poster/small/tt0217869/img",
+   "background": "https://images.metahub.space/background/medium/tt0217869/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0217869/img",
+   "releaseInfo": "2000-2019",
+   "runtime": "352 min",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 52m in total. When one ends, the next one starts.\nUnbreakable, Split, Glass."
+  },
+  {
+   "id": "n4k-planet-of-the-apes",
+   "name": "Planet of the Apes",
+   "poster": "https://images.metahub.space/poster/small/tt1318514/img",
+   "background": "https://images.metahub.space/background/medium/tt1318514/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1318514/img",
+   "releaseInfo": "2011-2024",
+   "runtime": "520 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 8h 40m in total. When one ends, the next one starts.\nRise of the Planet of the Apes, Dawn of the Planet of the Apes, War for the Planet of the Apes, Kingdom of the Planet of the Apes."
+  },
+  {
+   "id": "n4k-independence-day",
+   "name": "Independence Day",
+   "poster": "https://images.metahub.space/poster/small/tt0116629/img",
+   "background": "https://images.metahub.space/background/medium/tt0116629/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0116629/img",
+   "releaseInfo": "1996-2016",
+   "runtime": "265 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 25m in total. When one ends, the next one starts.\nIndependence Day, Independence Day: Resurgence."
+  },
+  {
+   "id": "n4k-blade-runner",
+   "name": "Blade Runner",
+   "poster": "https://images.metahub.space/poster/small/tt0083658/img",
+   "background": "https://images.metahub.space/background/medium/tt0083658/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0083658/img",
+   "releaseInfo": "1982-2017",
+   "runtime": "282 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 42m in total. When one ends, the next one starts.\nBlade Runner, Blade Runner 2049."
+  },
+  {
+   "id": "n4k-godzilla-and-kong",
+   "name": "Godzilla and Kong",
+   "poster": "https://images.metahub.space/poster/small/tt0831387/img",
+   "background": "https://images.metahub.space/background/medium/tt0831387/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0831387/img",
+   "releaseInfo": "2014-2024",
+   "runtime": "602 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 10h 02m in total. When one ends, the next one starts.\nGodzilla, Kong: Skull Island, Godzilla: King of the Monsters, Godzilla vs. Kong, Godzilla X Kong: The New Empire."
+  },
+  {
+   "id": "n4k-28-days-later",
+   "name": "28 Days Later",
+   "poster": "https://images.metahub.space/poster/small/tt0289043/img",
+   "background": "https://images.metahub.space/background/medium/tt0289043/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0289043/img",
+   "releaseInfo": "2003-2026",
+   "runtime": "436 min",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 16m in total. When one ends, the next one starts.\n28 Days Later, 28 Weeks Later, 28 Years Later, 28 Years Later: The Bone Temple."
+  },
+  {
+   "id": "n4k-the-hunger-games",
+   "name": "The Hunger Games",
+   "poster": "https://images.metahub.space/poster/small/tt1392170/img",
+   "background": "https://images.metahub.space/background/medium/tt1392170/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1392170/img",
+   "releaseInfo": "2012-2023",
+   "runtime": "705 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 11h 45m in total. When one ends, the next one starts.\nThe Hunger Games, The Hunger Games: Catching Fire, The Hunger Games: Mockingjay - Part 1, The Hunger Games: Mockingjay - Part 2, The Hunger Games: The Ballad of Songbirds & Snakes."
+  },
+  {
+   "id": "n4k-the-matrix",
+   "name": "The Matrix",
+   "poster": "https://images.metahub.space/poster/small/tt0133093/img",
+   "background": "https://images.metahub.space/background/medium/tt0133093/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0133093/img",
+   "releaseInfo": "1999-2021",
+   "runtime": "551 min",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 9h 11m in total. When one ends, the next one starts.\nThe Matrix, The Matrix Reloaded, The Matrix Revolutions, The Matrix Resurrections."
+  },
+  {
+   "id": "n4k-mad-max",
+   "name": "Mad Max",
+   "poster": "https://images.metahub.space/poster/small/tt0079501/img",
+   "background": "https://images.metahub.space/background/medium/tt0079501/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0079501/img",
+   "releaseInfo": "1980-2024",
+   "runtime": "564 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 9h 24m in total. When one ends, the next one starts.\nMad Max, The Road Warrior, Mad Max: Beyond Thunderdome, Mad Max: Fury Road, Furiosa: A Mad Max Saga."
+  },
+  {
+   "id": "n4k-the-purge",
+   "name": "The Purge",
+   "poster": "https://images.metahub.space/poster/small/tt2184339/img",
+   "background": "https://images.metahub.space/background/medium/tt2184339/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2184339/img",
+   "releaseInfo": "2013-2021",
+   "runtime": "497 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 17m in total. When one ends, the next one starts.\nThe Purge, The Purge: Anarchy, The Purge: Election Year, The First Purge, The Forever Purge."
+  },
+  {
+   "id": "n4k-back-to-the-future",
+   "name": "Back to the Future",
+   "poster": "https://images.metahub.space/poster/small/tt0088763/img",
+   "background": "https://images.metahub.space/background/medium/tt0088763/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0088763/img",
+   "releaseInfo": "1985-1990",
+   "runtime": "343 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 43m in total. When one ends, the next one starts.\nBack to the Future, Back to the Future Part II, Back to the Future Part III."
+  },
+  {
+   "id": "n4k-deadpool",
+   "name": "Deadpool",
+   "poster": "https://images.metahub.space/poster/small/tt1431045/img",
+   "background": "https://images.metahub.space/background/medium/tt1431045/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1431045/img",
+   "releaseInfo": "2016-2024",
+   "runtime": "356 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 56m in total. When one ends, the next one starts.\nDeadpool, Deadpool 2, Deadpool & Wolverine."
+  },
+  {
+   "id": "n4k-terminator",
+   "name": "Terminator",
+   "poster": "https://images.metahub.space/poster/small/tt0088247/img",
+   "background": "https://images.metahub.space/background/medium/tt0088247/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0088247/img",
+   "releaseInfo": "1984-2019",
+   "runtime": "723 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 12h 03m in total. When one ends, the next one starts.\nThe Terminator, Terminator 2: Judgment Day, Terminator 3: Rise of the Machines, Terminator Salvation, Terminator Genisys, Terminator: Dark Fate."
+  },
+  {
+   "id": "n4k-jurassic-park",
+   "name": "Jurassic Park",
+   "poster": "https://images.metahub.space/poster/small/tt0107290/img",
+   "background": "https://images.metahub.space/background/medium/tt0107290/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0107290/img",
+   "releaseInfo": "1993-2025",
+   "runtime": "882 min",
+   "genres": [
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 14h 42m in total. When one ends, the next one starts.\nJurassic Park, The Lost World: Jurassic Park, Jurassic Park III, Jurassic World, Jurassic World: Fallen Kingdom, Jurassic World: Dominion, Jurassic World: Rebirth."
+  },
+  {
+   "id": "n4k-alien",
+   "name": "Alien",
+   "poster": "https://images.metahub.space/poster/small/tt0078748/img",
+   "background": "https://images.metahub.space/background/medium/tt0078748/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0078748/img",
+   "releaseInfo": "1979-2024",
+   "runtime": "842 min",
+   "genres": [
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 14h 02m in total. When one ends, the next one starts.\nAlien, Aliens, Alien³, Alien: Resurrection, Prometheus, Alien: Covenant, Alien: Romulus."
+  },
+  {
+   "id": "n4k-tron",
+   "name": "Tron",
+   "poster": "https://images.metahub.space/poster/small/tt0084827/img",
+   "background": "https://images.metahub.space/background/medium/tt0084827/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0084827/img",
+   "releaseInfo": "1982-2025",
+   "runtime": "341 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 41m in total. When one ends, the next one starts.\nTron, Tron: Legacy, Tron: Ares."
+  },
+  {
+   "id": "n4k-a-quiet-place",
+   "name": "A Quiet Place",
+   "poster": "https://images.metahub.space/poster/small/tt6644200/img",
+   "background": "https://images.metahub.space/background/medium/tt6644200/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6644200/img",
+   "releaseInfo": "2018-2024",
+   "runtime": "288 min",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 48m in total. When one ends, the next one starts.\nA Quiet Place, A Quiet Place Part II, A Quiet Place: Day One."
+  },
+  {
+   "id": "n4k-venom",
+   "name": "Venom",
+   "poster": "https://images.metahub.space/poster/small/tt1270797/img",
+   "background": "https://images.metahub.space/background/medium/tt1270797/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1270797/img",
+   "releaseInfo": "2018-2024",
+   "runtime": "318 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 18m in total. When one ends, the next one starts.\nVenom, Venom: Let There Be Carnage, Venom: The Last Dance."
+  },
+  {
+   "id": "n4k-iron-man",
+   "name": "Iron Man",
+   "poster": "https://images.metahub.space/poster/small/tt0371746/img",
+   "background": "https://images.metahub.space/background/medium/tt0371746/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0371746/img",
+   "releaseInfo": "2008-2013",
+   "runtime": "380 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 20m in total. When one ends, the next one starts.\nIron Man, Iron Man 2, Iron Man 3."
+  },
+  {
+   "id": "n4k-spider-man-tobey-maguire",
+   "name": "Spider-Man (Tobey Maguire)",
+   "poster": "https://images.metahub.space/poster/small/tt0145487/img",
+   "background": "https://images.metahub.space/background/medium/tt0145487/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0145487/img",
+   "releaseInfo": "2002-2007",
+   "runtime": "387 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 27m in total. When one ends, the next one starts.\nSpider-Man, Spider-Man 2, Spider-Man 3."
+  },
+  {
+   "id": "n4k-avengers",
+   "name": "Avengers",
+   "poster": "https://images.metahub.space/poster/small/tt0848228/img",
+   "background": "https://images.metahub.space/background/medium/tt0848228/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0848228/img",
+   "releaseInfo": "2012-2019",
+   "runtime": "614 min",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 10h 14m in total. When one ends, the next one starts.\nThe Avengers, Avengers: Age of Ultron, Avengers: Infinity War, Avengers: Endgame."
+  },
+  {
+   "id": "n4k-captain-america",
+   "name": "Captain America",
+   "poster": "https://images.metahub.space/poster/small/tt0458339/img",
+   "background": "https://images.metahub.space/background/medium/tt0458339/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0458339/img",
+   "releaseInfo": "2011-2025",
+   "runtime": "526 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 8h 46m in total. When one ends, the next one starts.\nCaptain America: The First Avenger, Captain America: The Winter Soldier, Captain America: Civil War, Captain America: Brave New World."
+  },
+  {
+   "id": "n4k-spider-man-tom-holland",
+   "name": "Spider-Man (Tom Holland)",
+   "poster": "https://images.metahub.space/poster/small/tt2250912/img",
+   "background": "https://images.metahub.space/background/medium/tt2250912/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2250912/img",
+   "releaseInfo": "2017-2026",
+   "runtime": "555 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 9h 15m in total. When one ends, the next one starts.\nSpider-Man: Homecoming, Spider-Man: Far from Home, Spider-Man: No Way Home, Spider-Man: Brand New Day."
+  },
+  {
+   "id": "n4k-spider-man-andrew-garfield",
+   "name": "Spider-Man (Andrew Garfield)",
+   "poster": "https://images.metahub.space/poster/small/tt0948470/img",
+   "background": "https://images.metahub.space/background/medium/tt0948470/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0948470/img",
+   "releaseInfo": "2012-2014",
+   "runtime": "277 min",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 37m in total. When one ends, the next one starts.\nThe Amazing Spider-Man, The Amazing Spider-Man 2."
+  },
+  {
+   "id": "n4k-ant-man",
+   "name": "Ant-Man",
+   "poster": "https://images.metahub.space/poster/small/tt0478970/img",
+   "background": "https://images.metahub.space/background/medium/tt0478970/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0478970/img",
+   "releaseInfo": "2015-2023",
+   "runtime": "361 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 01m in total. When one ends, the next one starts.\nAnt-Man, Ant-Man and the Wasp, Ant-Man and the Wasp: Quantumania."
+  },
+  {
+   "id": "n4k-x-men",
+   "name": "X-Men",
+   "poster": "https://images.metahub.space/poster/small/tt0120903/img",
+   "background": "https://images.metahub.space/background/medium/tt0120903/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120903/img",
+   "releaseInfo": "2000-2024",
+   "runtime": "1683 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "14 movies · 28h 03m in total. When one ends, the next one starts.\nX-Men, X2: X-Men United, X-Men: The Last Stand, X-Men Origins: Wolverine, X-Men: First Class, The Wolverine, X-Men: Days of Future Past, Deadpool, X-Men: Apocalypse, Logan, Deadpool 2, X-Men: Dark Phoenix, The New Mutants, Deadpool & Wolverine."
+  },
+  {
+   "id": "n4k-dc-extended-universe",
+   "name": "DC Extended Universe",
+   "poster": "https://images.metahub.space/poster/small/tt0770828/img",
+   "background": "https://images.metahub.space/background/medium/tt0770828/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0770828/img",
+   "releaseInfo": "2013-2023",
+   "runtime": "1996 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "15 movies · 33h 16m in total. When one ends, the next one starts.\nMan of Steel, Batman v Superman: Dawn of Justice, Suicide Squad, Wonder Woman, Justice League, Aquaman, Shazam!, Birds of Prey and the Fantabulous Emancipation of One Harley Quinn, Wonder Woman 1984, The Suicide Squad, Black Adam, Shazam! Fury of the Gods, The Flash, Blue Beetle, Aquaman and the Lost Kingdom."
+  },
+  {
+   "id": "n4k-star-trek",
+   "name": "Star Trek",
+   "poster": "https://images.metahub.space/poster/small/tt0079945/img",
+   "background": "https://images.metahub.space/background/medium/tt0079945/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0079945/img",
+   "releaseInfo": "1979-2016",
+   "runtime": "1513 min",
+   "genres": [
+    "Adventure",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "13 movies · 25h 13m in total. When one ends, the next one starts.\nStar Trek: The Motion Picture, Star Trek II: The Wrath of Khan, Star Trek III: The Search for Spock, Star Trek IV: The Voyage Home, Star Trek V: The Final Frontier, Star Trek VI: The Undiscovered Country, Star Trek: Generations, Star Trek: First Contact, Star Trek: Insurrection, Star Trek: Nemesis, Star Trek, Star Trek Into Darkness, Star Trek Beyond."
+  },
+  {
+   "id": "n4k-transformers",
+   "name": "Transformers",
+   "poster": "https://images.metahub.space/poster/small/tt0418279/img",
+   "background": "https://images.metahub.space/background/medium/tt0418279/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0418279/img",
+   "releaseInfo": "2007-2023",
+   "runtime": "1008 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 16h 48m in total. When one ends, the next one starts.\nTransformers, Transformers: Revenge of the Fallen, Transformers: Dark of the Moon, Transformers: Age of Extinction, Transformers: The Last Knight, Bumblebee, Transformers: Rise of the Beasts."
+  },
+  {
+   "id": "n4k-blade",
+   "name": "Blade",
+   "poster": "https://images.metahub.space/poster/small/tt0120611/img",
+   "background": "https://images.metahub.space/background/medium/tt0120611/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120611/img",
+   "releaseInfo": "1998-2004",
+   "runtime": "351 min",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 51m in total. When one ends, the next one starts.\nBlade, Blade II, Blade: Trinity."
+  },
+  {
+   "id": "n4k-maze-runner",
+   "name": "Maze Runner",
+   "poster": "https://images.metahub.space/poster/small/tt1790864/img",
+   "background": "https://images.metahub.space/background/medium/tt1790864/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1790864/img",
+   "releaseInfo": "2014-2018",
+   "runtime": "387 min",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 27m in total. When one ends, the next one starts.\nThe Maze Runner, Maze Runner: The Scorch Trials, Maze Runner: The Death Cure."
+  },
+  {
+   "id": "n4k-resident-evil",
+   "name": "Resident Evil",
+   "poster": "https://images.metahub.space/poster/small/tt0120804/img",
+   "background": "https://images.metahub.space/background/medium/tt0120804/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120804/img",
+   "releaseInfo": "2002-2026",
+   "runtime": "788 min",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "8 movies · 13h 08m in total. When one ends, the next one starts.\nResident Evil, Resident Evil: Apocalypse, Resident Evil: Extinction, Resident Evil: Afterlife, Resident Evil: Retribution, Resident Evil: The Final Chapter, Resident Evil: Welcome to Raccoon City, Resident Evil."
+  },
+  {
+   "id": "n4k-robocop",
+   "name": "RoboCop",
+   "poster": "https://images.metahub.space/poster/small/tt0093870/img",
+   "background": "https://images.metahub.space/background/medium/tt0093870/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0093870/img",
+   "releaseInfo": "1987-2014",
+   "runtime": "442 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 22m in total. When one ends, the next one starts.\nRoboCop, RoboCop 2, RoboCop 3, RoboCop."
+  },
+  {
+   "id": "n4k-apocalypse-trilogy",
+   "name": "Apocalypse Trilogy",
+   "poster": "https://images.metahub.space/poster/small/tt0084787/img",
+   "background": "https://images.metahub.space/background/medium/tt0084787/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0084787/img",
+   "releaseInfo": "1982-1995",
+   "runtime": "306 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 06m in total. When one ends, the next one starts.\nThe Thing, Prince of Darkness, In the Mouth of Madness."
+  },
+  {
+   "id": "n4k-pacific-rim",
+   "name": "Pacific Rim",
+   "poster": "https://images.metahub.space/poster/small/tt1663662/img",
+   "background": "https://images.metahub.space/background/medium/tt1663662/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1663662/img",
+   "releaseInfo": "2013-2018",
+   "runtime": "242 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nPacific Rim, Pacific Rim: Uprising."
+  },
+  {
+   "id": "n4k-cloverfield",
+   "name": "Cloverfield",
+   "poster": "https://images.metahub.space/poster/small/tt1060277/img",
+   "background": "https://images.metahub.space/background/medium/tt1060277/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1060277/img",
+   "releaseInfo": "2008-2018",
+   "runtime": "291 min",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 51m in total. When one ends, the next one starts.\nCloverfield, 10 Cloverfield Lane, The Cloverfield Paradox."
+  },
+  {
+   "id": "n4k-g-i-joe",
+   "name": "G.I. Joe",
+   "poster": "https://images.metahub.space/poster/small/tt1046173/img",
+   "background": "https://images.metahub.space/background/medium/tt1046173/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1046173/img",
+   "releaseInfo": "2009-2021",
+   "runtime": "349 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 49m in total. When one ends, the next one starts.\nG.I. Joe: The Rise of Cobra, G.I. Joe: Retaliation, Snake Eyes."
+  },
+  {
+   "id": "n4k-m3gan",
+   "name": "M3GAN",
+   "poster": "https://images.metahub.space/poster/small/tt8760708/img",
+   "background": "https://images.metahub.space/background/medium/tt8760708/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8760708/img",
+   "releaseInfo": "2023-2025",
+   "runtime": "222 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 42m in total. When one ends, the next one starts.\nM3GAN, M3GAN 2.0."
+  },
+  {
+   "id": "n4k-frankenstein",
+   "name": "Frankenstein",
+   "poster": "https://images.metahub.space/poster/small/tt0021884/img",
+   "background": "https://images.metahub.space/background/medium/tt0021884/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0021884/img",
+   "releaseInfo": "1931-1974",
+   "runtime": "710 min",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "9 movies · 11h 50m in total. When one ends, the next one starts.\nFrankenstein, Bride of Frankenstein, Son of Frankenstein, The Ghost of Frankenstein, Frankenstein Meets the Wolf Man, House of Frankenstein, House of Dracula, Abbott and Costello Meet Frankenstein, Young Frankenstein."
+  },
+  {
+   "id": "n4k-cube",
+   "name": "Cube",
+   "poster": "https://images.metahub.space/poster/small/tt0123755/img",
+   "background": "https://images.metahub.space/background/medium/tt0123755/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0123755/img",
+   "releaseInfo": "1997-2005",
+   "runtime": "281 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 41m in total. When one ends, the next one starts.\nCube, Cube²: Hypercube, Cube Zero."
+  },
+  {
+   "id": "n4k-the-fly",
+   "name": "The Fly",
+   "poster": "https://images.metahub.space/poster/small/tt0051622/img",
+   "background": "https://images.metahub.space/background/medium/tt0051622/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0051622/img",
+   "releaseInfo": "1958-1989",
+   "runtime": "375 min",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 15m in total. When one ends, the next one starts.\nThe Fly, Return of the Fly, The Fly, The Fly II."
+  },
+  {
+   "id": "n4k-universal-soldier",
+   "name": "Universal Soldier",
+   "poster": "https://images.metahub.space/poster/small/tt0105698/img",
+   "background": "https://images.metahub.space/background/medium/tt0105698/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0105698/img",
+   "releaseInfo": "1992-2012",
+   "runtime": "395 min",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 35m in total. When one ends, the next one starts.\nUniversal Soldier, Universal Soldier: The Return, Universal Soldier: Regeneration, Universal Soldier: Day of Reckoning."
+  },
+  {
+   "id": "n4k-death-race",
+   "name": "Death Race",
+   "poster": "https://images.metahub.space/poster/small/tt0452608/img",
+   "background": "https://images.metahub.space/background/medium/tt0452608/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0452608/img",
+   "releaseInfo": "2008-2013",
+   "runtime": "309 min",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 09m in total. When one ends, the next one starts.\nDeath Race, Death Race 2, Death Race: Inferno."
+  },
+  {
+   "id": "n4k-critters",
+   "name": "Critters",
+   "poster": "https://images.metahub.space/poster/small/tt0090887/img",
+   "background": "https://images.metahub.space/background/medium/tt0090887/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0090887/img",
+   "releaseInfo": "1986-1992",
+   "runtime": "345 min",
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 45m in total. When one ends, the next one starts.\nCritters, Critters 2: The Main Course, Critters 3, Critters 4."
+  },
+  {
+   "id": "n4k-piranha",
+   "name": "Piranha",
+   "poster": "https://images.metahub.space/poster/small/tt0078087/img",
+   "background": "https://images.metahub.space/background/medium/tt0078087/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0078087/img",
+   "releaseInfo": "1978-2012",
+   "runtime": "359 min",
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 5h 59m in total. When one ends, the next one starts.\nPiranha, Piranha II: The Spawning, Piranha 3D, Piranha 3DD."
+  },
+  {
+   "id": "n4k-species",
+   "name": "Species",
+   "poster": "https://images.metahub.space/poster/small/tt0114508/img",
+   "background": "https://images.metahub.space/background/medium/tt0114508/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0114508/img",
+   "releaseInfo": "1995-2007",
+   "runtime": "410 min",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 50m in total. When one ends, the next one starts.\nSpecies, Species II, Species III, Species: The Awakening."
+  },
+  {
+   "id": "n4k-the-blob",
+   "name": "The Blob",
+   "poster": "https://images.metahub.space/poster/small/tt0051418/img",
+   "background": "https://images.metahub.space/background/medium/tt0051418/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0051418/img",
+   "releaseInfo": "1958-1988",
+   "runtime": "264 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 24m in total. When one ends, the next one starts.\nThe Blob, Son of Blob, The Blob."
+  },
+  {
+   "id": "n4k-frankenstein-1957",
+   "name": "Frankenstein (1957)",
+   "poster": "https://images.metahub.space/poster/small/tt0050280/img",
+   "background": "https://images.metahub.space/background/medium/tt0050280/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0050280/img",
+   "releaseInfo": "1957-1974",
+   "runtime": "643 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "7 movies · 10h 43m in total. When one ends, the next one starts.\nThe Curse of Frankenstein, The Revenge of Frankenstein, The Evil of Frankenstein, Frankenstein Created Woman, Frankenstein Must Be Destroyed, The Horror of Frankenstein, Frankenstein and the Monster from Hell."
+  },
+  {
+   "id": "n4k-phantasm",
+   "name": "Phantasm",
+   "poster": "https://images.metahub.space/poster/small/tt0079714/img",
+   "background": "https://images.metahub.space/background/medium/tt0079714/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0079714/img",
+   "releaseInfo": "1979-2016",
+   "runtime": "453 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 7h 33m in total. When one ends, the next one starts.\nPhantasm, Phantasm II, Phantasm III: Lord of the Dead, Phantasm IV: Oblivion, Phantasm: Ravager."
+  },
+  {
+   "id": "n4k-invisible-man",
+   "name": "Invisible Man",
+   "poster": "https://images.metahub.space/poster/small/tt0024184/img",
+   "background": "https://images.metahub.space/background/medium/tt0024184/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0024184/img",
+   "releaseInfo": "1933-1951",
+   "runtime": "466 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 7h 46m in total. When one ends, the next one starts.\nThe Invisible Man, The Invisible Man Returns, The Invisible Woman, Invisible Agent, The Invisible Man's Revenge, Bud Abbott and Lou Costello Meet the Invisible Man."
+  },
+  {
+   "id": "n4k-mimic",
+   "name": "Mimic",
+   "poster": "https://images.metahub.space/poster/small/tt0119675/img",
+   "background": "https://images.metahub.space/background/medium/tt0119675/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0119675/img",
+   "releaseInfo": "1997-2003",
+   "runtime": "264 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 24m in total. When one ends, the next one starts.\nMimic, Mimic 2, Mimic: Sentinel."
+  },
+  {
+   "id": "n4k-return-of-the-living-dead",
+   "name": "Return of the Living Dead",
+   "poster": "https://images.metahub.space/poster/small/tt0089907/img",
+   "background": "https://images.metahub.space/background/medium/tt0089907/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0089907/img",
+   "releaseInfo": "1985-1994",
+   "runtime": "277 min",
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 37m in total. When one ends, the next one starts.\nThe Return of the Living Dead, Return of the Living Dead II, Return of the Living Dead III."
+  },
+  {
+   "id": "n4k-darkman",
+   "name": "Darkman",
+   "poster": "https://images.metahub.space/poster/small/tt0099365/img",
+   "background": "https://images.metahub.space/background/medium/tt0099365/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099365/img",
+   "releaseInfo": "1990-1996",
+   "runtime": "275 min",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 35m in total. When one ends, the next one starts.\nDarkman, Darkman II: The Return of Durant, Darkman III: Die Darkman Die."
+  },
+  {
+   "id": "n4k-puppet-master",
+   "name": "Puppet Master",
+   "poster": "https://images.metahub.space/poster/small/tt0100438/img",
+   "background": "https://images.metahub.space/background/medium/tt0100438/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0100438/img",
+   "releaseInfo": "1990-1994",
+   "runtime": "252 min",
+   "genres": [
+    "Fantasy",
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 12m in total. When one ends, the next one starts.\nPuppet Master II, Puppet Master III: Toulon's Revenge, Puppet Master 5."
+  },
+  {
+   "id": "n4k-dc-animated-movie-universe",
+   "name": "DC Animated Movie Universe",
+   "poster": "https://images.metahub.space/poster/small/tt2820466/img",
+   "background": "https://images.metahub.space/background/medium/tt2820466/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2820466/img",
+   "releaseInfo": "2013-2020",
+   "runtime": "1038 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "13 movies · 17h 18m in total. When one ends, the next one starts.\nJustice League: The Flashpoint Paradox, Justice League: War, Son of Batman, Justice League: Throne of Atlantis, Batman vs. Robin, Justice League vs. Teen Titans, Batman: Bad Blood, Justice League Dark, Teen Titans: The Judas Contract, The Death of Superman, Batman: Hush, Reign of the Supermen, Justice League Dark: Apokolips War."
+  }
+ ]
+}

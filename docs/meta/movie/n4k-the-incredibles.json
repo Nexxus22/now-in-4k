@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-the-incredibles",
+  "name": "The Incredibles",
+  "poster": "https://images.metahub.space/poster/small/tt0317705/img",
+  "background": "https://images.metahub.space/background/medium/tt0317705/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0317705/img",
+  "releaseInfo": "2004-2018",
+  "runtime": "233 min",
+  "genres": [
+   "Animation",
+   "Action",
+   "Adventure"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 53m in total. When one ends, the next one starts.\nThe Incredibles, Incredibles 2.",
+  "videos": [
+   {
+    "id": "tt0317705",
+    "title": "The Incredibles",
+    "season": 1,
+    "episode": 1,
+    "released": "2004-11-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0317705/img",
+    "overview": "While trying to lead a quiet suburban life, a family of undercover superheroes are forced into action to save the world."
+   },
+   {
+    "id": "tt3606756",
+    "title": "Incredibles 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2018-06-15T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3606756/img",
+    "overview": "The Incredibles family takes on a new mission which involves a change in family roles: Bob Parr (Mr. Incredible) must manage the house while his wife Helen (Elastigirl) goes out to save the world."
+   }
+  ]
+ }
+}

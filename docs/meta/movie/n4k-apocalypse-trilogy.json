@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-apocalypse-trilogy",
+  "name": "Apocalypse Trilogy",
+  "poster": "https://images.metahub.space/poster/small/tt0084787/img",
+  "background": "https://images.metahub.space/background/medium/tt0084787/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0084787/img",
+  "releaseInfo": "1982-1995",
+  "runtime": "306 min",
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 06m in total. When one ends, the next one starts.\nThe Thing, Prince of Darkness, In the Mouth of Madness.",
+  "videos": [
+   {
+    "id": "tt0084787",
+    "title": "The Thing",
+    "season": 1,
+    "episode": 1,
+    "released": "1982-06-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0084787/img",
+    "overview": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
+   },
+   {
+    "id": "tt0093777",
+    "title": "Prince of Darkness",
+    "season": 1,
+    "episode": 2,
+    "released": "1987-10-23T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0093777/img",
+    "overview": "A group of graduate students and scientists uncover an ancient canister in an abandoned church, but when they open the container, they inadvertently unleash a strange liquid and an evil force on all humanity."
+   },
+   {
+    "id": "tt0113409",
+    "title": "In the Mouth of Madness",
+    "season": 1,
+    "episode": 3,
+    "released": "1995-02-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0113409/img",
+    "overview": "An insurance investigator begins discovering that the impact a horror writer's books have on his fans is more than inspirational."
+   }
+  ]
+ }
+}

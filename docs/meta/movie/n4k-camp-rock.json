@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-camp-rock",
+  "name": "Camp Rock",
+  "poster": "https://images.metahub.space/poster/small/tt1055366/img",
+  "background": "https://images.metahub.space/background/medium/tt1055366/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1055366/img",
+  "releaseInfo": "2008-2026",
+  "runtime": "291 min",
+  "genres": [
+   "Comedy",
+   "Family",
+   "Music"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 51m in total. When one ends, the next one starts.\nCamp Rock, Camp Rock 2: The Final Jam, Camp Rock 3.",
+  "videos": [
+   {
+    "id": "tt1055366",
+    "title": "Camp Rock",
+    "season": 1,
+    "episode": 1,
+    "released": "2008-06-20T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1055366/img",
+    "overview": "At a music camp for gifted teens, a popular teen idol overhears a girl singing and sets out to find who the talented voice belongs to. What he doesn't know is that the girl is actually a camp kitchen worker with a fear of being he..."
+   },
+   {
+    "id": "tt1252380",
+    "title": "Camp Rock 2: The Final Jam",
+    "season": 1,
+    "episode": 2,
+    "released": "2010-09-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1252380/img",
+    "overview": "Camp Star, a big-money music camp funded by Brown's former band mate, wants to shut Camp Rock down. Mitchie, in order to save the camp, challenges Camp Star to a musical battle."
+   },
+   {
+    "id": "tt6743524",
+    "title": "Camp Rock 3",
+    "season": 1,
+    "episode": 3,
+    "released": "2026-08-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt6743524/img",
+    "overview": "At Camp Rock, the Connect 3 are looking for a new opening act for their tour. Among campers like Sage, Desi, Rosie, and others, the competition to win the coveted spot sparks rivalries and romances as everyone fights to stand out."
+   }
+  ]
+ }
+}

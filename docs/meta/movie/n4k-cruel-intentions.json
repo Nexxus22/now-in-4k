@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "id": "n4k-cruel-intentions",
+  "name": "Cruel Intentions",
+  "poster": "https://images.metahub.space/poster/small/tt0139134/img",
+  "background": "https://images.metahub.space/background/medium/tt0139134/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0139134/img",
+  "releaseInfo": "1999-2004",
+  "runtime": "269 min",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 29m in total. When one ends, the next one starts.\nCruel Intentions, Cruel Intentions 2, Cruel Intentions 3.",
+  "videos": [
+   {
+    "id": "tt0139134",
+    "title": "Cruel Intentions",
+    "season": 1,
+    "episode": 1,
+    "released": "1999-03-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0139134/img",
+    "overview": "Two vicious step-siblings of an elite Manhattan prep school make a wager: to deflower the new headmaster's daughter before the start of term."
+   },
+   {
+    "id": "tt0196267",
+    "title": "Cruel Intentions 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2001-03-13T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0196267/img",
+    "overview": "Takes place before Cruel Intentions (1999), when Kathryn first meets Sebastian. Explores their sexual attraction to each other and their enjoyment in destroying the lives of their peers."
+   },
+   {
+    "id": "tt0391891",
+    "title": "Cruel Intentions 3",
+    "season": 1,
+    "episode": 3,
+    "released": "2004-05-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0391891/img",
+    "overview": "Two guys at a college prep school make wagers on seducing naive young girls, and then meet their match when they agree to see which one can seduce the most popular and devious girl who has her own agenda to everything."
+   }
+  ]
+ }
+}

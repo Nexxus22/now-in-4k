@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-mega-shark",
+  "name": "Mega Shark",
+  "poster": "https://images.metahub.space/poster/small/tt1350498/img",
+  "background": "https://images.metahub.space/background/medium/tt1350498/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1350498/img",
+  "releaseInfo": "2009-2014",
+  "runtime": "266 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Comedy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 4h 26m in total. When one ends, the next one starts.\nMega Shark vs. Giant Octopus, Mega Shark vs. Crocosaurus, Mega Shark vs. Mecha Shark.",
+  "videos": [
+   {
+    "id": "tt1350498",
+    "title": "Mega Shark vs. Giant Octopus",
+    "season": 1,
+    "episode": 1,
+    "released": "2009-05-26T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1350498/img",
+    "overview": "The California coast is terrorized by two enormous prehistoric sea creatures as they battle each other for supremacy of the sea."
+   },
+   {
+    "id": "tt1705773",
+    "title": "Mega Shark vs. Crocosaurus",
+    "season": 1,
+    "episode": 2,
+    "released": "2010-12-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1705773/img",
+    "overview": "A megalodon battles with a crocosaurus causing massive destruction. The US Army has to try and destroy the havoc creating monsters."
+   },
+   {
+    "id": "tt3152098",
+    "title": "Mega Shark vs. Mecha Shark",
+    "season": 1,
+    "episode": 3,
+    "released": "2014-01-28T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3152098/img",
+    "overview": "A new mega shark threatens to destroy humanity. The government creates an exact robotic copy of the shark, either equal to or greater than the original. Now they must fight to the death while people and whole cities get in the way."
+   }
+  ]
+ }
+}

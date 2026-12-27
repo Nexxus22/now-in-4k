@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "id": "n4k-tremors",
+  "name": "Tremors",
+  "poster": "https://images.metahub.space/poster/small/tt0100814/img",
+  "background": "https://images.metahub.space/background/medium/tt0100814/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0100814/img",
+  "releaseInfo": "1990-2018",
+  "runtime": "598 min",
+  "genres": [
+   "Comedy",
+   "Horror"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "6 movies · 9h 58m in total. When one ends, the next one starts.\nTremors, Tremors II: Aftershocks, Tremors 3: Back to Perfection, Tremors 4: The Legend Begins, Tremors 5: Bloodlines, Tremors: A Cold Day in Hell.",
+  "videos": [
+   {
+    "id": "tt0100814",
+    "title": "Tremors",
+    "season": 1,
+    "episode": 1,
+    "released": "1990-01-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0100814/img",
+    "overview": "Inhabitants of a small isolated town defend themselves against strange underground creatures which are killing them one by one."
+   },
+   {
+    "id": "tt0114720",
+    "title": "Tremors II: Aftershocks",
+    "season": 1,
+    "episode": 2,
+    "released": "1996-04-09T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0114720/img",
+    "overview": "Earl Bassett, now a washed-up ex-celebrity, is hired by a Mexican oil company to eradicate a Graboid epidemic that's killing more people each day. However, the humans aren't the only one with a new battle plan."
+   },
+   {
+    "id": "tt0259685",
+    "title": "Tremors 3: Back to Perfection",
+    "season": 1,
+    "episode": 3,
+    "released": "2001-10-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0259685/img",
+    "overview": "The now famous Burt Gummer returns to his hometown of Perfection, Nevada for the first time in years, but the deadliest Graboid evolution yet forces him to save the town he swore to protect."
+   },
+   {
+    "id": "tt0334541",
+    "title": "Tremors 4: The Legend Begins",
+    "season": 1,
+    "episode": 4,
+    "released": "2004-01-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0334541/img",
+    "overview": "A prequel to Tremors (1990), this movie tells us about how the town of Perfection, Nevada became founded and how they defended it against the Graboids with the help of Burt Gummer's ancestor, Hiram."
+   },
+   {
+    "id": "tt4180514",
+    "title": "Tremors 5: Bloodlines",
+    "season": 1,
+    "episode": 5,
+    "released": "2015-10-06T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt4180514/img",
+    "overview": "Burt and Travis battle ass-blasters and graboids in South Africa."
+   },
+   {
+    "id": "tt6086082",
+    "title": "Tremors: A Cold Day in Hell",
+    "season": 1,
+    "episode": 6,
+    "released": "2018-05-01T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt6086082/img",
+    "overview": "The new sequel finds Burt Gummer, who's dying from Graboid poison, and his son Travis at a remote research station in Canada's Nunavut Territory, where they must go up against a new batch of Graboids to save Burt's life."
+   }
+  ]
+ }
+}

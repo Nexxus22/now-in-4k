@@ -35,6 +35,56 @@
    "description": "3 movies · 5h 52m in total. When one ends, the next one starts.\nUnbreakable, Split, Glass."
   },
   {
+   "id": "n4k-smile",
+   "name": "Smile",
+   "poster": "https://images.metahub.space/poster/small/tt15474916/img",
+   "background": "https://images.metahub.space/background/medium/tt15474916/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15474916/img",
+   "releaseInfo": "2022-2024",
+   "runtime": "242 min",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nSmile, Smile 2."
+  },
+  {
+   "id": "n4k-trainspotting",
+   "name": "Trainspotting",
+   "poster": "https://images.metahub.space/poster/small/tt0117951/img",
+   "background": "https://images.metahub.space/background/medium/tt0117951/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0117951/img",
+   "releaseInfo": "1996-2017",
+   "runtime": "211 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 31m in total. When one ends, the next one starts.\nTrainspotting, T2 Trainspotting."
+  },
+  {
+   "id": "n4k-frozen",
+   "name": "Frozen",
+   "poster": "https://images.metahub.space/poster/small/tt2294629/img",
+   "background": "https://images.metahub.space/background/medium/tt2294629/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2294629/img",
+   "releaseInfo": "2013-2019",
+   "runtime": "205 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 25m in total. When one ends, the next one starts.\nFrozen, Frozen II."
+  },
+  {
    "id": "n4k-pirates-of-the-caribbean",
    "name": "Pirates of the Caribbean",
    "poster": "https://images.metahub.space/poster/small/tt0325980/img",
@@ -67,6 +117,37 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "4 movies · 8h 40m in total. When one ends, the next one starts.\nRise of the Planet of the Apes, Dawn of the Planet of the Apes, War for the Planet of the Apes, Kingdom of the Planet of the Apes."
+  },
+  {
+   "id": "n4k-batman-1989-to-1997",
+   "name": "Batman (1989 to 1997)",
+   "poster": "https://images.metahub.space/poster/small/tt0096895/img",
+   "background": "https://images.metahub.space/background/medium/tt0096895/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096895/img",
+   "releaseInfo": "1989-1997",
+   "runtime": "498 min",
+   "genres": [
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 8h 18m in total. When one ends, the next one starts.\nBatman, Batman Returns, Batman Forever, Batman & Robin."
+  },
+  {
+   "id": "n4k-legally-blonde",
+   "name": "Legally Blonde",
+   "poster": "https://images.metahub.space/poster/small/tt0250494/img",
+   "background": "https://images.metahub.space/background/medium/tt0250494/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0250494/img",
+   "releaseInfo": "2001-2003",
+   "runtime": "191 min",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 11m in total. When one ends, the next one starts.\nLegally Blonde, Legally Blonde 2: Red, White & Blonde."
   },
   {
    "id": "n4k-before-sunrise",
@@ -187,6 +268,23 @@
    "description": "3 movies · 5h 11m in total. When one ends, the next one starts.\nX, Pearl, MaXXXine."
   },
   {
+   "id": "n4k-the-accountant",
+   "name": "The Accountant",
+   "poster": "https://images.metahub.space/poster/small/tt2140479/img",
+   "background": "https://images.metahub.space/background/medium/tt2140479/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2140479/img",
+   "releaseInfo": "2016-2025",
+   "runtime": "261 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 21m in total. When one ends, the next one starts.\nThe Accountant, The Accountant 2."
+  },
+  {
    "id": "n4k-den-of-thieves",
    "name": "Den of Thieves",
    "poster": "https://images.metahub.space/poster/small/tt1259528/img",
@@ -221,6 +319,40 @@
    "description": "2 movies · 5h 03m in total. When one ends, the next one starts.\nGladiator, Gladiator II."
   },
   {
+   "id": "n4k-independence-day",
+   "name": "Independence Day",
+   "poster": "https://images.metahub.space/poster/small/tt0116629/img",
+   "background": "https://images.metahub.space/background/medium/tt0116629/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0116629/img",
+   "releaseInfo": "1996-2016",
+   "runtime": "265 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 25m in total. When one ends, the next one starts.\nIndependence Day, Independence Day: Resurgence."
+  },
+  {
+   "id": "n4k-puss-in-boots",
+   "name": "Puss in Boots",
+   "poster": "https://images.metahub.space/poster/small/tt0448694/img",
+   "background": "https://images.metahub.space/background/medium/tt0448694/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0448694/img",
+   "releaseInfo": "2011-2022",
+   "runtime": "193 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 13m in total. When one ends, the next one starts.\nPuss in Boots, Puss in Boots: The Last Wish."
+  },
+  {
    "id": "n4k-the-dark-knight",
    "name": "The Dark Knight",
    "poster": "https://images.metahub.space/poster/small/tt0372784/img",
@@ -234,6 +366,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "3 movies · 7h 37m in total. When one ends, the next one starts.\nBatman Begins, The Dark Knight, The Dark Knight Rises."
+  },
+  {
+   "id": "n4k-nobody",
+   "name": "Nobody",
+   "poster": "https://images.metahub.space/poster/small/tt7888964/img",
+   "background": "https://images.metahub.space/background/medium/tt7888964/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7888964/img",
+   "releaseInfo": "2021-2025",
+   "runtime": "180 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 00m in total. When one ends, the next one starts.\nNobody, Nobody 2."
   },
   {
    "id": "n4k-blade-runner",
@@ -251,6 +400,57 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "2 movies · 4h 42m in total. When one ends, the next one starts.\nBlade Runner, Blade Runner 2049."
+  },
+  {
+   "id": "n4k-hannibal-lecter",
+   "name": "Hannibal Lecter",
+   "poster": "https://images.metahub.space/poster/small/tt0102926/img",
+   "background": "https://images.metahub.space/background/medium/tt0102926/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0102926/img",
+   "releaseInfo": "1991-2007",
+   "runtime": "495 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 8h 15m in total. When one ends, the next one starts.\nThe Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising."
+  },
+  {
+   "id": "n4k-enola-holmes",
+   "name": "Enola Holmes",
+   "poster": "https://images.metahub.space/poster/small/tt7846844/img",
+   "background": "https://images.metahub.space/background/medium/tt7846844/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7846844/img",
+   "releaseInfo": "2020-2022",
+   "runtime": "255 min",
+   "genres": [
+    "Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 15m in total. When one ends, the next one starts.\nEnola Holmes, Enola Holmes 2."
+  },
+  {
+   "id": "n4k-extraction",
+   "name": "Extraction",
+   "poster": "https://images.metahub.space/poster/small/tt8936646/img",
+   "background": "https://images.metahub.space/background/medium/tt8936646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8936646/img",
+   "releaseInfo": "2020-2023",
+   "runtime": "238 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 58m in total. When one ends, the next one starts.\nExtraction, Extraction II."
   },
   {
    "id": "n4k-godzilla-and-kong",
@@ -337,6 +537,23 @@
    "description": "3 movies · 6h 02m in total. When one ends, the next one starts.\nThe Equalizer, The Equalizer 2, The Equalizer 3."
   },
   {
+   "id": "n4k-ghostbusters",
+   "name": "Ghostbusters",
+   "poster": "https://images.metahub.space/poster/small/tt0087332/img",
+   "background": "https://images.metahub.space/background/medium/tt0087332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0087332/img",
+   "releaseInfo": "1984-2024",
+   "runtime": "452 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 32m in total. When one ends, the next one starts.\nGhostbusters, Ghostbusters II, Ghostbusters: Afterlife, Ghostbusters: Frozen Empire."
+  },
+  {
    "id": "n4k-the-hunger-games",
    "name": "The Hunger Games",
    "poster": "https://images.metahub.space/poster/small/tt1392170/img",
@@ -387,6 +604,23 @@
    "description": "4 movies · 9h 11m in total. When one ends, the next one starts.\nThe Matrix, The Matrix Reloaded, The Matrix Revolutions, The Matrix Resurrections."
   },
   {
+   "id": "n4k-aquaman",
+   "name": "Aquaman",
+   "poster": "https://images.metahub.space/poster/small/tt1477834/img",
+   "background": "https://images.metahub.space/background/medium/tt1477834/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1477834/img",
+   "releaseInfo": "2018-2023",
+   "runtime": "267 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 27m in total. When one ends, the next one starts.\nAquaman, Aquaman and the Lost Kingdom."
+  },
+  {
    "id": "n4k-fast-and-furious",
    "name": "Fast & Furious",
    "poster": "https://images.metahub.space/poster/small/tt0232500/img",
@@ -421,6 +655,23 @@
    "description": "5 movies · 9h 24m in total. When one ends, the next one starts.\nMad Max, The Road Warrior, Mad Max: Beyond Thunderdome, Mad Max: Fury Road, Furiosa: A Mad Max Saga."
   },
   {
+   "id": "n4k-the-purge",
+   "name": "The Purge",
+   "poster": "https://images.metahub.space/poster/small/tt2184339/img",
+   "background": "https://images.metahub.space/background/medium/tt2184339/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2184339/img",
+   "releaseInfo": "2013-2021",
+   "runtime": "497 min",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 17m in total. When one ends, the next one starts.\nThe Purge, The Purge: Anarchy, The Purge: Election Year, The First Purge, The Forever Purge."
+  },
+  {
    "id": "n4k-bad-boys",
    "name": "Bad Boys",
    "poster": "https://images.metahub.space/poster/small/tt0112442/img",
@@ -438,6 +689,23 @@
    "description": "4 movies · 6h 29m in total. When one ends, the next one starts.\nBad Boys, Bad Boys II, Bad Boys for Life, Bad Boys: Ride or Die."
   },
   {
+   "id": "n4k-the-hitmans-bodyguard",
+   "name": "The Hitman's Bodyguard",
+   "poster": "https://images.metahub.space/poster/small/tt1959563/img",
+   "background": "https://images.metahub.space/background/medium/tt1959563/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1959563/img",
+   "releaseInfo": "2017-2021",
+   "runtime": "235 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 55m in total. When one ends, the next one starts.\nThe Hitman's Bodyguard, Hitman's Wife's Bodyguard."
+  },
+  {
    "id": "n4k-toy-story",
    "name": "Toy Story",
    "poster": "https://images.metahub.space/poster/small/tt0114709/img",
@@ -453,6 +721,22 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "5 movies · 7h 58m in total. When one ends, the next one starts.\nToy Story, Toy Story 2, Toy Story 3, Toy Story 4, Toy Story 5."
+  },
+  {
+   "id": "n4k-sin-city",
+   "name": "Sin City",
+   "poster": "https://images.metahub.space/poster/small/tt0401792/img",
+   "background": "https://images.metahub.space/background/medium/tt0401792/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0401792/img",
+   "releaseInfo": "2005-2014",
+   "runtime": "226 min",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 46m in total. When one ends, the next one starts.\nSin City, Sin City: A Dame to Kill For."
   },
   {
    "id": "n4k-kill-bill",
@@ -489,6 +773,23 @@
    "description": "3 movies · 5h 43m in total. When one ends, the next one starts.\nBack to the Future, Back to the Future Part II, Back to the Future Part III."
   },
   {
+   "id": "n4k-the-mummy",
+   "name": "The Mummy",
+   "poster": "https://images.metahub.space/poster/small/tt0120616/img",
+   "background": "https://images.metahub.space/background/medium/tt0120616/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120616/img",
+   "releaseInfo": "1999-2008",
+   "runtime": "366 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 06m in total. When one ends, the next one starts.\nThe Mummy, The Mummy Returns, The Mummy: Tomb of the Dragon Emperor."
+  },
+  {
    "id": "n4k-top-gun",
    "name": "Top Gun",
    "poster": "https://images.metahub.space/poster/small/tt0092099/img",
@@ -503,6 +804,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "2 movies · 4h 01m in total. When one ends, the next one starts.\nTop Gun, Top Gun: Maverick."
+  },
+  {
+   "id": "n4k-deadpool",
+   "name": "Deadpool",
+   "poster": "https://images.metahub.space/poster/small/tt1431045/img",
+   "background": "https://images.metahub.space/background/medium/tt1431045/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1431045/img",
+   "releaseInfo": "2016-2024",
+   "runtime": "356 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 56m in total. When one ends, the next one starts.\nDeadpool, Deadpool 2, Deadpool & Wolverine."
   },
   {
    "id": "n4k-star-wars",
@@ -522,6 +840,23 @@
    "description": "11 movies · 24h 53m in total. When one ends, the next one starts.\nStar Wars: Episode IV - A New Hope, Star Wars: Episode V - The Empire Strikes Back, Star Wars: Episode VI - Return of the Jedi, Star Wars: Episode I - The Phantom Menace, Star Wars: Episode II - Attack of the Clones, Star Wars: Episode III - Revenge of the Sith, Star Wars: Episode VII - The Force Awakens, Rogue One: A Star Wars Story, Star Wars: Episode VIII - The Last Jedi, Solo: A Star Wars Story, Star Wars: Episode IX - The Rise of Skywalker."
   },
   {
+   "id": "n4k-creed",
+   "name": "Creed",
+   "poster": "https://images.metahub.space/poster/small/tt3076658/img",
+   "background": "https://images.metahub.space/background/medium/tt3076658/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3076658/img",
+   "releaseInfo": "2015-2023",
+   "runtime": "379 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 19m in total. When one ends, the next one starts.\nCreed, Creed II, Creed III."
+  },
+  {
    "id": "n4k-sherlock-holmes",
    "name": "Sherlock Holmes",
    "poster": "https://images.metahub.space/poster/small/tt0988045/img",
@@ -539,6 +874,21 @@
    "description": "2 movies · 4h 18m in total. When one ends, the next one starts.\nSherlock Holmes, Sherlock Holmes: A Game of Shadows."
   },
   {
+   "id": "n4k-ted",
+   "name": "Ted",
+   "poster": "https://images.metahub.space/poster/small/tt1637725/img",
+   "background": "https://images.metahub.space/background/medium/tt1637725/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1637725/img",
+   "releaseInfo": "2012-2015",
+   "runtime": "222 min",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 42m in total. When one ends, the next one starts.\nTed, Ted 2."
+  },
+  {
    "id": "n4k-indiana-jones",
    "name": "Indiana Jones",
    "poster": "https://images.metahub.space/poster/small/tt0082971/img",
@@ -552,6 +902,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "5 movies · 10h 37m in total. When one ends, the next one starts.\nRaiders of the Lost Ark, Indiana Jones and the Temple of Doom, Indiana Jones and the Last Crusade, Indiana Jones and the Kingdom of the Crystal Skull, Indiana Jones and the Dial of Destiny."
+  },
+  {
+   "id": "n4k-magic-mike",
+   "name": "Magic Mike",
+   "poster": "https://images.metahub.space/poster/small/tt1915581/img",
+   "background": "https://images.metahub.space/background/medium/tt1915581/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1915581/img",
+   "releaseInfo": "2012-2023",
+   "runtime": "337 min",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Music"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 37m in total. When one ends, the next one starts.\nMagic Mike, Magic Mike XXL, Magic Mike's Last Dance."
   },
   {
    "id": "n4k-the-godfather",
@@ -585,6 +952,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "2 movies · 4h 17m in total. When one ends, the next one starts.\nSpider-Man: Into the Spider-Verse, Spider-Man: Across the Spider-Verse."
+  },
+  {
+   "id": "n4k-kung-fu-panda",
+   "name": "Kung Fu Panda",
+   "poster": "https://images.metahub.space/poster/small/tt0441773/img",
+   "background": "https://images.metahub.space/background/medium/tt0441773/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0441773/img",
+   "releaseInfo": "2008-2024",
+   "runtime": "370 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 10m in total. When one ends, the next one starts.\nKung Fu Panda, Kung Fu Panda 2, Kung Fu Panda 3, Kung Fu Panda 4."
   },
   {
    "id": "n4k-terminator",
@@ -636,6 +1020,40 @@
    "description": "7 movies · 14h 42m in total. When one ends, the next one starts.\nJurassic Park, The Lost World: Jurassic Park, Jurassic Park III, Jurassic World, Jurassic World: Fallen Kingdom, Jurassic World: Dominion, Jurassic World: Rebirth."
   },
   {
+   "id": "n4k-minions",
+   "name": "Minions",
+   "poster": "https://images.metahub.space/poster/small/tt2293640/img",
+   "background": "https://images.metahub.space/background/medium/tt2293640/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2293640/img",
+   "releaseInfo": "2015-2022",
+   "runtime": "178 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 58m in total. When one ends, the next one starts.\nMinions, Minions: The Rise of Gru."
+  },
+  {
+   "id": "n4k-night-at-the-museum",
+   "name": "Night at the Museum",
+   "poster": "https://images.metahub.space/poster/small/tt0477347/img",
+   "background": "https://images.metahub.space/background/medium/tt0477347/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0477347/img",
+   "releaseInfo": "2006-2014",
+   "runtime": "311 min",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 11m in total. When one ends, the next one starts.\nNight at the Museum, Night at the Museum: Battle of the Smithsonian, Night at the Museum: Secret of the Tomb."
+  },
+  {
    "id": "n4k-oceans",
    "name": "Ocean's",
    "poster": "https://images.metahub.space/poster/small/tt0240772/img",
@@ -650,6 +1068,22 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "4 movies · 7h 54m in total. When one ends, the next one starts.\nOcean's Eleven, Ocean's Twelve, Ocean's Thirteen, Ocean's Eight."
+  },
+  {
+   "id": "n4k-the-shining",
+   "name": "The Shining",
+   "poster": "https://images.metahub.space/poster/small/tt0081505/img",
+   "background": "https://images.metahub.space/background/medium/tt0081505/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0081505/img",
+   "releaseInfo": "1980-2019",
+   "runtime": "296 min",
+   "genres": [
+    "Drama",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 56m in total. When one ends, the next one starts.\nThe Shining, Doctor Sleep."
   },
   {
    "id": "n4k-predator",
@@ -684,6 +1118,21 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "5 movies · 10h 49m in total. When one ends, the next one starts.\nJohn Wick, John Wick: Chapter 2, John Wick: Chapter 3 - Parabellum, John Wick: Chapter 4, Ballerina."
+  },
+  {
+   "id": "n4k-grown-ups",
+   "name": "Grown Ups",
+   "poster": "https://images.metahub.space/poster/small/tt1375670/img",
+   "background": "https://images.metahub.space/background/medium/tt1375670/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1375670/img",
+   "releaseInfo": "2010-2013",
+   "runtime": "203 min",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 23m in total. When one ends, the next one starts.\nGrown Ups, Grown Ups 2."
   },
   {
    "id": "n4k-alien",
@@ -766,6 +1215,23 @@
    "description": "3 movies · 5h 02m in total. When one ends, the next one starts.\nThe Hangover, The Hangover Part II, The Hangover Part III."
   },
   {
+   "id": "n4k-zombieland",
+   "name": "Zombieland",
+   "poster": "https://images.metahub.space/poster/small/tt1156398/img",
+   "background": "https://images.metahub.space/background/medium/tt1156398/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1156398/img",
+   "releaseInfo": "2009-2019",
+   "runtime": "187 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 07m in total. When one ends, the next one starts.\nZombieland, Zombieland: Double Tap."
+  },
+  {
    "id": "n4k-die-hard",
    "name": "Die Hard",
    "poster": "https://images.metahub.space/poster/small/tt0095016/img",
@@ -780,6 +1246,40 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "5 movies · 10h 10m in total. When one ends, the next one starts.\nDie Hard, Die Hard 2, Die Hard with a Vengeance, Live Free or Die Hard, A Good Day to Die Hard."
+  },
+  {
+   "id": "n4k-kick-ass",
+   "name": "Kick-Ass",
+   "poster": "https://images.metahub.space/poster/small/tt1250777/img",
+   "background": "https://images.metahub.space/background/medium/tt1250777/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1250777/img",
+   "releaseInfo": "2010-2013",
+   "runtime": "221 min",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 41m in total. When one ends, the next one starts.\nKick-Ass, Kick-Ass 2."
+  },
+  {
+   "id": "n4k-sonic-the-hedgehog",
+   "name": "Sonic the Hedgehog",
+   "poster": "https://images.metahub.space/poster/small/tt3794354/img",
+   "background": "https://images.metahub.space/background/medium/tt3794354/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3794354/img",
+   "releaseInfo": "2020-2024",
+   "runtime": "332 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 32m in total. When one ends, the next one starts.\nSonic the Hedgehog, Sonic the Hedgehog 2, Sonic the Hedgehog 3."
   },
   {
    "id": "n4k-final-destination",
@@ -798,6 +1298,23 @@
    "description": "6 movies · 9h 23m in total. When one ends, the next one starts.\nFinal Destination, Final Destination 2, Final Destination 3, The Final Destination, Final Destination 5, Final Destination: Bloodlines."
   },
   {
+   "id": "n4k-wonder-woman",
+   "name": "Wonder Woman",
+   "poster": "https://images.metahub.space/poster/small/tt0451279/img",
+   "background": "https://images.metahub.space/background/medium/tt0451279/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0451279/img",
+   "releaseInfo": "2017-2020",
+   "runtime": "292 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 52m in total. When one ends, the next one starts.\nWonder Woman, Wonder Woman 1984."
+  },
+  {
    "id": "n4k-saw",
    "name": "Saw",
    "poster": "https://images.metahub.space/poster/small/tt0387564/img",
@@ -813,6 +1330,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "10 movies · 16h 14m in total. When one ends, the next one starts.\nSaw, Saw II, Saw III, Saw IV, Saw V, Saw VI, Saw 3D, Jigsaw, Spiral, Saw X."
+  },
+  {
+   "id": "n4k-trolls",
+   "name": "Trolls",
+   "poster": "https://images.metahub.space/poster/small/tt1679335/img",
+   "background": "https://images.metahub.space/background/medium/tt1679335/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1679335/img",
+   "releaseInfo": "2016-2023",
+   "runtime": "274 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 34m in total. When one ends, the next one starts.\nTrolls, Trolls World Tour, Trolls Band Together."
   },
   {
    "id": "n4k-now-you-see-me",
@@ -847,6 +1381,55 @@
    "description": "5 movies · 7h 25m in total. When one ends, the next one starts.\nThe Evil Dead, Evil Dead II, Army of Darkness, Evil Dead, Evil Dead Rise."
   },
   {
+   "id": "n4k-moana",
+   "name": "Moana",
+   "poster": "https://images.metahub.space/poster/small/tt3521164/img",
+   "background": "https://images.metahub.space/background/medium/tt3521164/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3521164/img",
+   "releaseInfo": "2016-2024",
+   "runtime": "207 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 27m in total. When one ends, the next one starts.\nMoana, Moana 2."
+  },
+  {
+   "id": "n4k-joker",
+   "name": "Joker",
+   "poster": "https://images.metahub.space/poster/small/tt7286456/img",
+   "background": "https://images.metahub.space/background/medium/tt7286456/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7286456/img",
+   "releaseInfo": "2019-2024",
+   "runtime": "260 min",
+   "genres": [
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 20m in total. When one ends, the next one starts.\nJoker, Joker: Folie à Deux."
+  },
+  {
+   "id": "n4k-tron",
+   "name": "Tron",
+   "poster": "https://images.metahub.space/poster/small/tt0084827/img",
+   "background": "https://images.metahub.space/background/medium/tt0084827/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0084827/img",
+   "releaseInfo": "1982-2025",
+   "runtime": "341 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 41m in total. When one ends, the next one starts.\nTron, Tron: Legacy, Tron: Ares."
+  },
+  {
    "id": "n4k-rocky-and-creed",
    "name": "Rocky and Creed",
    "poster": "https://images.metahub.space/poster/small/tt0075148/img",
@@ -861,6 +1444,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "9 movies · 16h 53m in total. When one ends, the next one starts.\nRocky, Rocky II, Rocky III, Rocky IV, Rocky V, Rocky Balboa, Creed, Creed II, Creed III."
+  },
+  {
+   "id": "n4k-shazam",
+   "name": "Shazam!",
+   "poster": "https://images.metahub.space/poster/small/tt0448115/img",
+   "background": "https://images.metahub.space/background/medium/tt0448115/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0448115/img",
+   "releaseInfo": "2019-2023",
+   "runtime": "262 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 22m in total. When one ends, the next one starts.\nShazam!, Shazam! Fury of the Gods."
   },
   {
    "id": "n4k-sicario",
@@ -965,6 +1565,39 @@
    "description": "3 movies · 5h 04m in total. When one ends, the next one starts.\nHow to Train Your Dragon, How to Train Your Dragon 2, How to Train Your Dragon: The Hidden World."
   },
   {
+   "id": "n4k-venom",
+   "name": "Venom",
+   "poster": "https://images.metahub.space/poster/small/tt1270797/img",
+   "background": "https://images.metahub.space/background/medium/tt1270797/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1270797/img",
+   "releaseInfo": "2018-2024",
+   "runtime": "318 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 18m in total. When one ends, the next one starts.\nVenom, Venom: Let There Be Carnage, Venom: The Last Dance."
+  },
+  {
+   "id": "n4k-300",
+   "name": "300",
+   "poster": "https://images.metahub.space/poster/small/tt0416449/img",
+   "background": "https://images.metahub.space/background/medium/tt0416449/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0416449/img",
+   "releaseInfo": "2007-2014",
+   "runtime": "219 min",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 39m in total. When one ends, the next one starts.\n300, 300: Rise of an Empire."
+  },
+  {
    "id": "n4k-21-jump-street",
    "name": "21 Jump Street",
    "poster": "https://images.metahub.space/poster/small/tt1232829/img",
@@ -980,6 +1613,57 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "2 movies · 3h 41m in total. When one ends, the next one starts.\n21 Jump Street, 22 Jump Street."
+  },
+  {
+   "id": "n4k-madagascar",
+   "name": "Madagascar",
+   "poster": "https://images.metahub.space/poster/small/tt0351283/img",
+   "background": "https://images.metahub.space/background/medium/tt0351283/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0351283/img",
+   "releaseInfo": "2005-2012",
+   "runtime": "268 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 4h 28m in total. When one ends, the next one starts.\nMadagascar, Madagascar: Escape 2 Africa, Madagascar 3: Europe's Most Wanted."
+  },
+  {
+   "id": "n4k-zootopia",
+   "name": "Zootopia",
+   "poster": "https://images.metahub.space/poster/small/tt2948356/img",
+   "background": "https://images.metahub.space/background/medium/tt2948356/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2948356/img",
+   "releaseInfo": "2016-2025",
+   "runtime": "217 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 37m in total. When one ends, the next one starts.\nZootopia, Zootopia 2."
+  },
+  {
+   "id": "n4k-finding-nemo",
+   "name": "Finding Nemo",
+   "poster": "https://images.metahub.space/poster/small/tt0266543/img",
+   "background": "https://images.metahub.space/background/medium/tt0266543/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0266543/img",
+   "releaseInfo": "2003-2016",
+   "runtime": "197 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 17m in total. When one ends, the next one starts.\nFinding Nemo, Finding Dory."
   }
  ]
 }

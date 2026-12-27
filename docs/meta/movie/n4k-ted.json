@@ -1,0 +1,37 @@
+{
+ "meta": {
+  "id": "n4k-ted",
+  "name": "Ted",
+  "poster": "https://images.metahub.space/poster/small/tt1637725/img",
+  "background": "https://images.metahub.space/background/medium/tt1637725/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1637725/img",
+  "releaseInfo": "2012-2015",
+  "runtime": "222 min",
+  "genres": [
+   "Comedy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 3h 42m in total. When one ends, the next one starts.\nTed, Ted 2.",
+  "videos": [
+   {
+    "id": "tt1637725",
+    "title": "Ted",
+    "season": 1,
+    "episode": 1,
+    "released": "2012-06-29T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1637725/img",
+    "overview": "A man whose childhood wish of bringing his teddy bear to life came true must now decide whether that friendship is more important to him than his girlfriend."
+   },
+   {
+    "id": "tt2637276",
+    "title": "Ted 2",
+    "season": 1,
+    "episode": 2,
+    "released": "2015-06-26T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2637276/img",
+    "overview": "Newlywed couple Ted and Tami-Lynn want to have a baby, but in order to qualify to be a parent, Ted will have to prove he's a person in a court of law."
+   }
+  ]
+ }
+}

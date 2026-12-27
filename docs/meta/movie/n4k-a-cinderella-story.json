@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "id": "n4k-a-cinderella-story",
+  "name": "A Cinderella Story",
+  "poster": "https://images.metahub.space/poster/small/tt0356470/img",
+  "background": "https://images.metahub.space/background/medium/tt0356470/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0356470/img",
+  "releaseInfo": "2004-2016",
+  "runtime": "367 min",
+  "genres": [
+   "Comedy",
+   "Family",
+   "Romance"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\nA Cinderella Story, Another Cinderella Story, A Cinderella Story: Once Upon a Song, A Cinderella Story: If the Shoe Fits.",
+  "videos": [
+   {
+    "id": "tt0356470",
+    "title": "A Cinderella Story",
+    "season": 1,
+    "episode": 1,
+    "released": "2004-07-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0356470/img",
+    "overview": "Routinely exploited by her wicked stepmother, the downtrodden Samantha Montgomery is excited about the prospect of meeting her Internet beau at the school's Halloween dance."
+   },
+   {
+    "id": "tt1071358",
+    "title": "Another Cinderella Story",
+    "season": 1,
+    "episode": 2,
+    "released": "2008-09-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1071358/img",
+    "overview": "Mary lives with her evil stepmom/sisters and slaves for them. At the high school masquerade ball, she gets to dance with her pop idol, Joey. Running home before midnight, she drops her Zune. Joey tries to find the girl who fits th..."
+   },
+   {
+    "id": "tt1814614",
+    "title": "A Cinderella Story: Once Upon a Song",
+    "season": 1,
+    "episode": 3,
+    "released": "2011-09-06T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1814614/img",
+    "overview": "A modern, musical spin on the tale of Cinderella that follows a high school girl who falls for a boy at her Performing Arts school."
+   },
+   {
+    "id": "tt5822648",
+    "title": "A Cinderella Story: If the Shoe Fits",
+    "season": 1,
+    "episode": 4,
+    "released": "2016-09-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt5822648/img",
+    "overview": "A contemporary musical version of the classic Cinderella story in which the servant step daughter hope to compete in a musical competition for a famous pop star."
+   }
+  ]
+ }
+}

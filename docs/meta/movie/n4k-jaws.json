@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "id": "n4k-jaws",
+  "name": "Jaws",
+  "poster": "https://images.metahub.space/poster/small/tt0073195/img",
+  "background": "https://images.metahub.space/background/medium/tt0073195/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0073195/img",
+  "releaseInfo": "1975-1987",
+  "runtime": "429 min",
+  "genres": [
+   "Adventure",
+   "Drama",
+   "Horror"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "4 movies · 7h 09m in total. When one ends, the next one starts.\nJaws, Jaws 2, Jaws 3-D, Jaws: The Revenge.",
+  "videos": [
+   {
+    "id": "tt0073195",
+    "title": "Jaws",
+    "season": 1,
+    "episode": 1,
+    "released": "1975-06-20T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0073195/img",
+    "overview": "When a massive killer shark unleashes chaos on a beach community off Long Island, it's up to the local police chief, a marine biologist, and an old seafarer to hunt the beast down."
+   },
+   {
+    "id": "tt0077766",
+    "title": "Jaws 2",
+    "season": 1,
+    "episode": 2,
+    "released": "1978-06-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0077766/img",
+    "overview": "Police chief Brody must protect the citizens of Amity after a second monstrous shark begins terrorizing the waters."
+   },
+   {
+    "id": "tt0085750",
+    "title": "Jaws 3-D",
+    "season": 1,
+    "episode": 3,
+    "released": "1983-07-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0085750/img",
+    "overview": "A giant thirty-five-foot shark becomes trapped in a SeaWorld theme park and it's up to the sons of police chief Brody to rescue everyone."
+   },
+   {
+    "id": "tt0093300",
+    "title": "Jaws: The Revenge",
+    "season": 1,
+    "episode": 4,
+    "released": "1987-07-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0093300/img",
+    "overview": "Chief Brody's widow believes that her family is deliberately being targeted by another shark in search of revenge."
+   }
+  ]
+ }
+}

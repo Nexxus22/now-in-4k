@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-ant-man",
+  "name": "Ant-Man",
+  "poster": "https://images.metahub.space/poster/small/tt0478970/img",
+  "background": "https://images.metahub.space/background/medium/tt0478970/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0478970/img",
+  "releaseInfo": "2015-2023",
+  "runtime": "361 min",
+  "genres": [
+   "Action",
+   "Comedy",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 6h 01m in total. When one ends, the next one starts.\nAnt-Man, Ant-Man and the Wasp, Ant-Man and the Wasp: Quantumania.",
+  "videos": [
+   {
+    "id": "tt0478970",
+    "title": "Ant-Man",
+    "season": 1,
+    "episode": 1,
+    "released": "2015-07-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0478970/img",
+    "overview": "Armed with a super-suit with the astonishing ability to shrink in scale but increase in strength, cat burglar Scott Lang must embrace his inner hero and help his mentor, Dr. Hank Pym, pull off a plan that will save the world."
+   },
+   {
+    "id": "tt5095030",
+    "title": "Ant-Man and the Wasp",
+    "season": 1,
+    "episode": 2,
+    "released": "2018-07-06T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt5095030/img",
+    "overview": "As Scott Lang balances being both a superhero and a father, Hope van Dyne and Dr. Hank Pym present an urgent new mission that finds the Ant-Man fighting alongside The Wasp to uncover secrets from their past."
+   },
+   {
+    "id": "tt10954600",
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "season": 1,
+    "episode": 3,
+    "released": "2023-02-17T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt10954600/img",
+    "overview": "Scott Lang and Hope Van Dyne are dragged into the Quantum Realm, along with Hope's parents and Scott's daughter Cassie. Together they must find a way to escape, but what secrets is Hope's mother hiding? And who is the mysterious K..."
+   }
+  ]
+ }
+}
