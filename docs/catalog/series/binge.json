@@ -276,6 +276,24 @@
    "description": "Season 3 is complete · 8 episodes · finished Sep 20.\nCIA operative Joe McNamara and her team attempt to balance their personal and professional lives as the tip of the spear in the agency's war on terror."
   },
   {
+   "id": "tt12590266",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Cyberpunk: Edgerunners",
+   "poster": "https://images.metahub.space/poster/small/tt12590266/img",
+   "background": "https://images.metahub.space/background/medium/tt12590266/img",
+   "logo": "https://images.metahub.space/logo/medium/tt12590266/img",
+   "releaseInfo": "2022–",
+   "runtime": "27 min",
+   "imdbRating": "8.3",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "description": "Season 2 is complete · 10 episodes · finished Oct 20.\nA Street Kid trying to survive in a technology and body modification-obsessed city of the future. Having everything to lose, he chooses to stay alive by becoming an Edgerunner, a Mercenary outlaw also known as a Cyberpunk."
+  },
+  {
    "id": "tt18224594",
    "type": "series",
    "posterShape": "poster",
@@ -344,24 +362,6 @@
     "Music"
    ],
    "description": "Season 4 is complete · 28 episodes · finished Dec 16.\nThe iconic animated duo are back and dumber than ever. The '90s pop-culture phenomenons return, voiced by creator Mike Judge, to confound common sense, torment each other, and showcase some of the dumbest comedy imaginable."
-  },
-  {
-   "id": "tt12590266",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Cyberpunk: Edgerunners",
-   "poster": "https://images.metahub.space/poster/small/tt12590266/img",
-   "background": "https://images.metahub.space/background/medium/tt12590266/img",
-   "logo": "https://images.metahub.space/logo/medium/tt12590266/img",
-   "releaseInfo": "2022–",
-   "runtime": "27 min",
-   "imdbRating": "8.3",
-   "genres": [
-    "Animation",
-    "Action",
-    "Adventure"
-   ],
-   "description": "Season 2 is complete · 10 episodes · finished Oct 20.\nA Street Kid trying to survive in a technology and body modification-obsessed city of the future. Having everything to lose, he chooses to stay alive by becoming an Edgerunner, a Mercenary outlaw also known as a Cyberpunk."
   },
   {
    "id": "tt40197357",
@@ -593,6 +593,23 @@
    "description": "Season 2 is complete · 10 episodes · finished Nov 27.\nThis prequel to the Outlander series focuses on the lives and courtship of the parents of Jamie Fraser: Brian Fraser and Ellen Mackenzie as well as Claire Beauchamp's parents, Henry Beauchamp and Julia Moriston."
   },
   {
+   "id": "tt11540908",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Carrie",
+   "poster": "https://images.metahub.space/poster/small/tt11540908/img",
+   "background": "https://images.metahub.space/background/medium/tt11540908/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11540908/img",
+   "releaseInfo": "2026–",
+   "runtime": "52 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Horror"
+   ],
+   "description": "Season 1 is complete · 8 episodes · finished Oct 7.\nAfter her father's sudden death, sheltered teenager Carrie White, raised by her domineering mother, enters public high school, where she faces a viral bullying scandal and the awakening of mysterious telekinetic powers."
+  },
+  {
    "id": "tt26933824",
    "type": "series",
    "posterShape": "poster",
@@ -609,23 +626,6 @@
     "Romance"
    ],
    "description": "Season 3 is complete · 10 episodes · finished Oct 22.\nAn agnostic sex podcaster and a newly single rabbi fall in love; discovering if their relationship can survive their wildly different lives and meddling families."
-  },
-  {
-   "id": "tt11540908",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Carrie",
-   "poster": "https://images.metahub.space/poster/small/tt11540908/img",
-   "background": "https://images.metahub.space/background/medium/tt11540908/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11540908/img",
-   "releaseInfo": "2026–",
-   "runtime": "52 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Horror"
-   ],
-   "description": "Season 1 is complete · 8 episodes · finished Oct 7.\nAfter her father's sudden death, sheltered teenager Carrie White, raised by her domineering mother, enters public high school, where she faces a viral bullying scandal and the awakening of mysterious telekinetic powers."
   },
   {
    "id": "tt14466018",

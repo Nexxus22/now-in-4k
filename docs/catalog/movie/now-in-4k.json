@@ -35,19 +35,22 @@
    "description": "In 4K since Dec 23 · Dolby Vision · Atmos.\nShowcases more of Cliff Booth's backstory in his new role as a Hollywood fixer."
   },
   {
-   "id": "tt38884617",
-   "name": "Give Me Some Sugah",
-   "poster": "https://images.metahub.space/poster/small/tt38884617/img",
-   "background": "https://images.metahub.space/background/medium/tt38884617/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38884617/img",
+   "id": "tt18270542",
+   "name": "Ray Gunn",
+   "poster": "https://images.metahub.space/poster/small/tt18270542/img",
+   "background": "https://images.metahub.space/background/medium/tt18270542/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
    "releaseInfo": "2026",
-   "runtime": "99 min",
+   "runtime": "120 min",
+   "imdbRating": "7.5",
    "genres": [
-    "Drama"
+    "Animation",
+    "Action",
+    "Adventure"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 17 · Dolby Vision.\nA Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities."
+   "description": "In 4K since Dec 20 · Dolby Vision · Atmos.\nIn Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
   },
   {
    "id": "tt11995650",
@@ -63,7 +66,25 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 15 · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
+   "description": "In 4K since Dec 15 · Dolby Vision · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
+  },
+  {
+   "id": "tt34385689",
+   "name": "Paper Tiger",
+   "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+   "background": "https://images.metahub.space/background/medium/tt34385689/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
+   "releaseInfo": "2026",
+   "runtime": "115 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 15 · Dolby Vision.\nTwo brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible."
   },
   {
    "id": "tt38807532",
@@ -97,7 +118,25 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 8 · Dolby Vision · Atmos.\nBank robbers are posting their heists on social media, causing police to chase them."
+   "description": "In 4K since Dec 8 · Dolby Vision.\nBank robbers are posting their heists on social media, causing police to chase them."
+  },
+  {
+   "id": "tt34890576",
+   "name": "Clayface",
+   "poster": "https://images.metahub.space/poster/small/tt34890576/img",
+   "background": "https://images.metahub.space/background/medium/tt34890576/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34890576/img",
+   "releaseInfo": "2026",
+   "runtime": "109 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 5 · Dolby Vision.\nRising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity."
   },
   {
    "id": "tt35511966",
@@ -149,24 +188,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Nov 26 · Dolby Vision · 4K Blu-ray out.\nAn immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system."
-  },
-  {
-   "id": "tt27369017",
-   "name": "Hope",
-   "poster": "https://images.metahub.space/poster/small/tt27369017/img",
-   "background": "https://images.metahub.space/background/medium/tt27369017/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27369017/img",
-   "releaseInfo": "2026",
-   "runtime": "157 min",
-   "imdbRating": "6.9",
-   "genres": [
-    "Action",
-    "Drama",
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Nov 12 · HDR.\nA mysterious discovery is made on the outskirts of the remote harbor town. The residents find themselves in a desperate fight for survival against something they have never encountered before."
   },
   {
    "id": "tt36586020",
@@ -269,7 +290,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Oct 13 · HDR · 4K Blu-ray out.\nA former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl."
+   "description": "In 4K since Oct 13 · HDR · Atmos · 4K Blu-ray out.\nA former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl."
   },
   {
    "id": "tt2321555",
@@ -288,24 +309,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Dec 21 · Dolby Vision.\nMeet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme."
-  },
-  {
-   "id": "tt2056785",
-   "name": "Wildwood",
-   "poster": "https://images.metahub.space/poster/small/tt2056785/img",
-   "background": "https://images.metahub.space/background/medium/tt2056785/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
-   "releaseInfo": "2026",
-   "runtime": "132 min",
-   "imdbRating": "8.7",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Dec 8 · Dolby Vision · Atmos.\nThe adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother."
   }
  ]
 }
