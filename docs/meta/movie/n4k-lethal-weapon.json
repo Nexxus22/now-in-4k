@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "id": "n4k-lethal-weapon",
+  "name": "Lethal Weapon",
+  "poster": "https://images.metahub.space/poster/small/tt0093409/img",
+  "background": "https://images.metahub.space/background/medium/tt0093409/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0093409/img",
+  "releaseInfo": "1987-1998",
+  "runtime": "469 min",
+  "genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "4 movies · 7h 49m in total. When one ends, the next one starts.\nLethal Weapon, Lethal Weapon 2, Lethal Weapon 3, Lethal Weapon 4.",
+  "videos": [
+   {
+    "id": "tt0093409",
+    "title": "Lethal Weapon",
+    "season": 1,
+    "episode": 1,
+    "released": "1987-03-06T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0093409/img",
+    "overview": "Two newly paired cops who are complete opposites must put aside their differences in order to catch a gang of drug smugglers."
+   },
+   {
+    "id": "tt0097733",
+    "title": "Lethal Weapon 2",
+    "season": 1,
+    "episode": 2,
+    "released": "1989-07-07T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0097733/img",
+    "overview": "Riggs and Murtaugh are on the trail of South African diplomats who are using their immunity to engage in criminal activities."
+   },
+   {
+    "id": "tt0104714",
+    "title": "Lethal Weapon 3",
+    "season": 1,
+    "episode": 3,
+    "released": "1992-05-15T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0104714/img",
+    "overview": "Martin Riggs and Roger Murtaugh pursue a former LAPD officer who uses his knowledge of police procedure and policies to steal and sell confiscated guns and ammunition to local street gangs."
+   },
+   {
+    "id": "tt0122151",
+    "title": "Lethal Weapon 4",
+    "season": 1,
+    "episode": 4,
+    "released": "1998-07-10T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0122151/img",
+    "overview": "With personal crises and age weighing in on them, LAPD officers Riggs and Murtaugh must contend with deadly Chinese triads that are trying to free their former leaders out of prison and onto American soil."
+   }
+  ]
+ }
+}

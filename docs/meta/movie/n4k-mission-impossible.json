@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "id": "n4k-mission-impossible",
+  "name": "Mission: Impossible",
+  "poster": "https://images.metahub.space/poster/small/tt0117060/img",
+  "background": "https://images.metahub.space/background/medium/tt0117060/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0117060/img",
+  "releaseInfo": "1996-2025",
+  "runtime": "1105 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "8 movies · 18h 25m in total. When one ends, the next one starts.\nMission: Impossible, Mission: Impossible II, Mission: Impossible III, Mission: Impossible - Ghost Protocol, Mission: Impossible - Rogue Nation, Mission: Impossible - Fallout, Mission: Impossible - Dead Reckoning Part One, Mission: Impossible - The Final Reckoning.",
+  "videos": [
+   {
+    "id": "tt0117060",
+    "title": "Mission: Impossible",
+    "season": 1,
+    "episode": 1,
+    "released": "1996-05-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0117060/img",
+    "overview": "An American agent, under false suspicion of disloyalty, must discover and expose the real spy without the help of his organization."
+   },
+   {
+    "id": "tt0120755",
+    "title": "Mission: Impossible II",
+    "season": 1,
+    "episode": 2,
+    "released": "2000-05-24T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0120755/img",
+    "overview": "IMF agent Ethan Hunt is sent to Sydney to find and destroy a genetically modified disease called \"Chimera\"."
+   },
+   {
+    "id": "tt0317919",
+    "title": "Mission: Impossible III",
+    "season": 1,
+    "episode": 3,
+    "released": "2006-05-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0317919/img",
+    "overview": "IMF agent Ethan Hunt comes into conflict with a dangerous and sadistic arms dealer who threatens his life and his fiancée in response."
+   },
+   {
+    "id": "tt1229238",
+    "title": "Mission: Impossible - Ghost Protocol",
+    "season": 1,
+    "episode": 4,
+    "released": "2011-12-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1229238/img",
+    "overview": "The IMF is shut down when it's implicated in the bombing of the Kremlin, causing Ethan Hunt and his new team to go rogue to clear their organization's name."
+   },
+   {
+    "id": "tt2381249",
+    "title": "Mission: Impossible - Rogue Nation",
+    "season": 1,
+    "episode": 5,
+    "released": "2015-07-31T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2381249/img",
+    "overview": "Ethan and his team take on their most impossible mission yet when they have to eradicate an international rogue organization as highly skilled as they are and committed to destroying the IMF."
+   },
+   {
+    "id": "tt4912910",
+    "title": "Mission: Impossible - Fallout",
+    "season": 1,
+    "episode": 6,
+    "released": "2018-07-27T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt4912910/img",
+    "overview": "A group of terrorists plans to detonate three plutonium cores for a simultaneous nuclear attack on different cities. Ethan Hunt, along with his IMF team, sets out to stop the carnage."
+   },
+   {
+    "id": "tt9603212",
+    "title": "Mission: Impossible - Dead Reckoning Part One",
+    "season": 1,
+    "episode": 7,
+    "released": "2023-07-12T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt9603212/img",
+    "overview": "Ethan Hunt and his IMF team must track down a terrifying new weapon that threatens all of humanity."
+   },
+   {
+    "id": "tt9603208",
+    "title": "Mission: Impossible - The Final Reckoning",
+    "season": 1,
+    "episode": 8,
+    "released": "2025-05-23T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt9603208/img",
+    "overview": "Hunt and the IMF pursue a dangerous AI called the Entity that's infiltrated global intelligence. With governments and a figure from his past in pursuit, Hunt races to stop it from forever changing the world."
+   }
+  ]
+ }
+}

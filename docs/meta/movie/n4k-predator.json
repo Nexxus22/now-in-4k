@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "id": "n4k-predator",
+  "name": "Predator",
+  "poster": "https://images.metahub.space/poster/small/tt0093773/img",
+  "background": "https://images.metahub.space/background/medium/tt0093773/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0093773/img",
+  "releaseInfo": "1987-2025",
+  "runtime": "636 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Horror"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "6 movies · 10h 36m in total. When one ends, the next one starts.\nPredator, Predator 2, Predators, The Predator, Prey, Predator: Badlands.",
+  "videos": [
+   {
+    "id": "tt0093773",
+    "title": "Predator",
+    "season": 1,
+    "episode": 1,
+    "released": "1987-06-12T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0093773/img",
+    "overview": "A team of commandos on a mission in a Central American jungle find themselves hunted by an extraterrestrial warrior."
+   },
+   {
+    "id": "tt0100403",
+    "title": "Predator 2",
+    "season": 1,
+    "episode": 2,
+    "released": "1990-11-21T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0100403/img",
+    "overview": "Los Angeles police hunt an alien creature in 1997."
+   },
+   {
+    "id": "tt1424381",
+    "title": "Predators",
+    "season": 1,
+    "episode": 3,
+    "released": "2010-07-09T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1424381/img",
+    "overview": "A group of elite warriors parachute into an unfamiliar jungle and are hunted by members of a merciless alien race."
+   },
+   {
+    "id": "tt3829266",
+    "title": "The Predator",
+    "season": 1,
+    "episode": 4,
+    "released": "2018-09-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3829266/img",
+    "overview": "When a young boy accidentally triggers the universe's most lethal hunters' return to Earth, only a ragtag crew of ex-soldiers and a disgruntled scientist can prevent the end of the human race."
+   },
+   {
+    "id": "tt11866324",
+    "title": "Prey",
+    "season": 1,
+    "episode": 5,
+    "released": "2022-08-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt11866324/img",
+    "overview": "Naru, a skilled warrior of the Comanche Nation, fights to protect her tribe against one of the first highly-evolved Predators to land on Earth."
+   },
+   {
+    "id": "tt31227572",
+    "title": "Predator: Badlands",
+    "season": 1,
+    "episode": 6,
+    "released": "2025-11-07T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt31227572/img",
+    "overview": "A young Predator outcast from his clan finds an unlikely ally on his journey in search of the ultimate adversary."
+   }
+  ]
+ }
+}

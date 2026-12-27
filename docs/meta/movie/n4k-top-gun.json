@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "id": "n4k-top-gun",
+  "name": "Top Gun",
+  "poster": "https://images.metahub.space/poster/small/tt0092099/img",
+  "background": "https://images.metahub.space/background/medium/tt0092099/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0092099/img",
+  "releaseInfo": "1986-2022",
+  "runtime": "241 min",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 4h 01m in total. When one ends, the next one starts.\nTop Gun, Top Gun: Maverick.",
+  "videos": [
+   {
+    "id": "tt0092099",
+    "title": "Top Gun",
+    "season": 1,
+    "episode": 1,
+    "released": "1986-05-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0092099/img",
+    "overview": "The Top Gun Naval Fighter Weapons School is where the best of the best train to refine their elite flying skills. When hotshot fighter pilot Maverick is sent to the school, his reckless attitude and cocky demeanor put him at odds ..."
+   },
+   {
+    "id": "tt1745960",
+    "title": "Top Gun: Maverick",
+    "season": 1,
+    "episode": 2,
+    "released": "2022-05-27T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1745960/img",
+    "overview": "The story involves Maverick confronting his past while training a group of younger Top Gun graduates, including the son of his deceased best friend, for a dangerous mission."
+   }
+  ]
+ }
+}

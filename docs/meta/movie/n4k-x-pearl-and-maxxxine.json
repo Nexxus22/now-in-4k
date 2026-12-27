@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "id": "n4k-x-pearl-and-maxxxine",
+  "name": "X, Pearl and MaXXXine",
+  "poster": "https://images.metahub.space/poster/small/tt13560574/img",
+  "background": "https://images.metahub.space/background/medium/tt13560574/img",
+  "logo": "https://images.metahub.space/logo/medium/tt13560574/img",
+  "releaseInfo": "2022-2024",
+  "runtime": "311 min",
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 11m in total. When one ends, the next one starts.\nX, Pearl, MaXXXine.",
+  "videos": [
+   {
+    "id": "tt13560574",
+    "title": "X",
+    "season": 1,
+    "episode": 1,
+    "released": "2022-03-18T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt13560574/img",
+    "overview": "In 1979, a group of young filmmakers set out to make an adult film in a rural Texas farm, but when their reclusive, elderly hosts catch them in the act, the crew find themselves fighting for their lives."
+   },
+   {
+    "id": "tt18925334",
+    "title": "Pearl",
+    "season": 1,
+    "episode": 2,
+    "released": "2022-09-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt18925334/img",
+    "overview": "In 1918, a young woman on the brink of madness pursues stardom in a desperate attempt to escape the drudgery, isolation, and lovelessness of life on her parents' farm."
+   },
+   {
+    "id": "tt22048412",
+    "title": "MaXXXine",
+    "season": 1,
+    "episode": 3,
+    "released": "2024-07-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt22048412/img",
+    "overview": "In 1980s Hollywood, adult film star and aspiring actress Maxine Minx finally gets her big break. But as a mysterious killer stalks the starlets of Hollywood, a trail of blood threatens to reveal her sinister past."
+   }
+  ]
+ }
+}

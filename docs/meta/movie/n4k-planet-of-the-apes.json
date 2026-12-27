@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "id": "n4k-planet-of-the-apes",
+  "name": "Planet of the Apes",
+  "poster": "https://images.metahub.space/poster/small/tt1318514/img",
+  "background": "https://images.metahub.space/background/medium/tt1318514/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1318514/img",
+  "releaseInfo": "2011-2024",
+  "runtime": "520 min",
+  "genres": [
+   "Action",
+   "Drama",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "4 movies · 8h 40m in total. When one ends, the next one starts.\nRise of the Planet of the Apes, Dawn of the Planet of the Apes, War for the Planet of the Apes, Kingdom of the Planet of the Apes.",
+  "videos": [
+   {
+    "id": "tt1318514",
+    "title": "Rise of the Planet of the Apes",
+    "season": 1,
+    "episode": 1,
+    "released": "2011-08-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1318514/img",
+    "overview": "A substance designed to help the brain repair itself gives advanced intelligence to a chimpanzee who leads an ape uprising."
+   },
+   {
+    "id": "tt2103281",
+    "title": "Dawn of the Planet of the Apes",
+    "season": 1,
+    "episode": 2,
+    "released": "2014-07-11T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2103281/img",
+    "overview": "The fragile peace between apes and humans is threatened as mistrust and betrayal threaten to plunge both tribes into a war for dominance over the Earth."
+   },
+   {
+    "id": "tt3450958",
+    "title": "War for the Planet of the Apes",
+    "season": 1,
+    "episode": 3,
+    "released": "2017-07-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt3450958/img",
+    "overview": "After the apes suffer unimaginable losses, Caesar wrestles with his darker instincts and begins his own mythic quest to avenge his kind."
+   },
+   {
+    "id": "tt11389872",
+    "title": "Kingdom of the Planet of the Apes",
+    "season": 1,
+    "episode": 4,
+    "released": "2024-05-10T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt11389872/img",
+    "overview": "Many years after the reign of Caesar, a young ape goes on a journey that will lead him to question everything he's been taught about the past and make choices that will define a future for apes and humans alike."
+   }
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "meta": {
+  "id": "n4k-the-hangover",
+  "name": "The Hangover",
+  "poster": "https://images.metahub.space/poster/small/tt1119646/img",
+  "background": "https://images.metahub.space/background/medium/tt1119646/img",
+  "logo": "https://images.metahub.space/logo/medium/tt1119646/img",
+  "releaseInfo": "2009-2013",
+  "runtime": "302 min",
+  "genres": [
+   "Comedy"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "3 movies · 5h 02m in total. When one ends, the next one starts.\nThe Hangover, The Hangover Part II, The Hangover Part III.",
+  "videos": [
+   {
+    "id": "tt1119646",
+    "title": "The Hangover",
+    "season": 1,
+    "episode": 1,
+    "released": "2009-06-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1119646/img",
+    "overview": "Three buddies wake up from a bachelor party in Las Vegas with no memory of the previous night and the bachelor missing. They must make their way around the city in order to find their friend in time for his wedding."
+   },
+   {
+    "id": "tt1411697",
+    "title": "The Hangover Part II",
+    "season": 1,
+    "episode": 2,
+    "released": "2011-05-26T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1411697/img",
+    "overview": "Two years after the bachelor party in Las Vegas, Phil, Stu, Alan, and Doug jet to Thailand for Stu's wedding, but Stu's plan for subdued pre-wedding brunch goes seriously awry."
+   },
+   {
+    "id": "tt1951261",
+    "title": "The Hangover Part III",
+    "season": 1,
+    "episode": 3,
+    "released": "2013-05-23T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1951261/img",
+    "overview": "When one of their own is kidnapped by an angry gangster, the Wolf Pack must track down Mr. Chow, who has escaped from prison and is on the run."
+   }
+  ]
+ }
+}

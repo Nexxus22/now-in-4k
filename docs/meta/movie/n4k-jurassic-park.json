@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "id": "n4k-jurassic-park",
+  "name": "Jurassic Park",
+  "poster": "https://images.metahub.space/poster/small/tt0107290/img",
+  "background": "https://images.metahub.space/background/medium/tt0107290/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0107290/img",
+  "releaseInfo": "1993-2025",
+  "runtime": "882 min",
+  "genres": [
+   "Adventure",
+   "Sci-Fi"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "7 movies · 14h 42m in total. When one ends, the next one starts.\nJurassic Park, The Lost World: Jurassic Park, Jurassic Park III, Jurassic World, Jurassic World: Fallen Kingdom, Jurassic World: Dominion, Jurassic World: Rebirth.",
+  "videos": [
+   {
+    "id": "tt0107290",
+    "title": "Jurassic Park",
+    "season": 1,
+    "episode": 1,
+    "released": "1993-06-11T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0107290/img",
+    "overview": "An industrialist invites some experts to visit his theme park of cloned dinosaurs. After a power failure, the creatures run loose, putting everyone's lives, including his grandchildren's, in danger."
+   },
+   {
+    "id": "tt0119567",
+    "title": "The Lost World: Jurassic Park",
+    "season": 1,
+    "episode": 2,
+    "released": "1997-05-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0119567/img",
+    "overview": "A research team is sent to the Jurassic Park Site B island to study the dinosaurs there, while an InGen team approaches with another agenda."
+   },
+   {
+    "id": "tt0163025",
+    "title": "Jurassic Park III",
+    "season": 1,
+    "episode": 3,
+    "released": "2001-07-18T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0163025/img",
+    "overview": "A decidedly odd couple with ulterior motives convince Dr. Grant to go to Isla Sorna for a holiday, but their unexpected landing startles the island's new inhabitants."
+   },
+   {
+    "id": "tt0369610",
+    "title": "Jurassic World",
+    "season": 1,
+    "episode": 4,
+    "released": "2015-06-12T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0369610/img",
+    "overview": "A new theme park, built on the original site of Jurassic Park, creates a genetically modified hybrid dinosaur, the Indominus Rex, which escapes containment and goes on a killing spree."
+   },
+   {
+    "id": "tt4881806",
+    "title": "Jurassic World: Fallen Kingdom",
+    "season": 1,
+    "episode": 5,
+    "released": "2018-06-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt4881806/img",
+    "overview": "When the island's dormant volcano begins roaring to life, Owen and Claire mount a campaign to rescue the remaining dinosaurs from this extinction-level event."
+   },
+   {
+    "id": "tt8041270",
+    "title": "Jurassic World: Dominion",
+    "season": 1,
+    "episode": 6,
+    "released": "2022-06-10T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt8041270/img",
+    "overview": "Four years after the destruction of Isla Nublar, Biosyn operatives attempt to track down Maisie Lockwood, while Dr Ellie Sattler investigates a genetically engineered swarm of giant insects."
+   },
+   {
+    "id": "tt31036941",
+    "title": "Jurassic World: Rebirth",
+    "season": 1,
+    "episode": 7,
+    "released": "2025-07-02T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt31036941/img",
+    "overview": "Five years post-Jurassic World: Dominion (2022), an expedition braves isolated equatorial regions to extract DNA from three massive prehistoric creatures for a groundbreaking medical breakthrough."
+   }
+  ]
+ }
+}

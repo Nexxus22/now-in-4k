@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "id": "n4k-gladiator",
+  "name": "Gladiator",
+  "poster": "https://images.metahub.space/poster/small/tt0172495/img",
+  "background": "https://images.metahub.space/background/medium/tt0172495/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0172495/img",
+  "releaseInfo": "2000-2024",
+  "runtime": "303 min",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Drama"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "2 movies · 5h 03m in total. When one ends, the next one starts.\nGladiator, Gladiator II.",
+  "videos": [
+   {
+    "id": "tt0172495",
+    "title": "Gladiator",
+    "season": 1,
+    "episode": 1,
+    "released": "2000-05-05T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0172495/img",
+    "overview": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery."
+   },
+   {
+    "id": "tt9218128",
+    "title": "Gladiator II",
+    "season": 1,
+    "episode": 2,
+    "released": "2024-11-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt9218128/img",
+    "overview": "After his home is conquered by the tyrannical emperors who now lead Rome, Lucius is forced to enter the Colosseum and must look to his past to find strength to return the glory of Rome to its people."
+   }
+  ]
+ }
+}

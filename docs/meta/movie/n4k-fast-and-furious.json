@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "id": "n4k-fast-and-furious",
+  "name": "Fast & Furious",
+  "poster": "https://images.metahub.space/poster/small/tt0232500/img",
+  "background": "https://images.metahub.space/background/medium/tt0232500/img",
+  "logo": "https://images.metahub.space/logo/medium/tt0232500/img",
+  "releaseInfo": "2001-2023",
+  "runtime": "1245 min",
+  "genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ],
+  "type": "movie",
+  "posterShape": "poster",
+  "description": "10 movies · 20h 45m in total. When one ends, the next one starts.\nThe Fast and the Furious, 2 Fast 2 Furious, The Fast and the Furious: Tokyo Drift, Fast & Furious, Fast Five, Fast & Furious 6, Furious 7, The Fate of the Furious, F9: The Fast Saga, Fast X.",
+  "videos": [
+   {
+    "id": "tt0232500",
+    "title": "The Fast and the Furious",
+    "season": 1,
+    "episode": 1,
+    "released": "2001-06-22T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0232500/img",
+    "overview": "An undercover Los Angeles police officer infiltrates an illegal street racing crew suspected of high-speed cargo hijackings."
+   },
+   {
+    "id": "tt0322259",
+    "title": "2 Fast 2 Furious",
+    "season": 1,
+    "episode": 2,
+    "released": "2003-06-06T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0322259/img",
+    "overview": "Former cop Brian O'Conner is called upon to bust a dangerous criminal and he recruits the help of a former childhood friend and street racer who has a chance to redeem himself."
+   },
+   {
+    "id": "tt0463985",
+    "title": "The Fast and the Furious: Tokyo Drift",
+    "season": 1,
+    "episode": 3,
+    "released": "2006-06-16T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt0463985/img",
+    "overview": "A teenager becomes a major competitor in the world of drift racing after moving in with his father in Tokyo, Japan to avoid a jail sentence in North America."
+   },
+   {
+    "id": "tt1013752",
+    "title": "Fast & Furious",
+    "season": 1,
+    "episode": 4,
+    "released": "2009-04-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1013752/img",
+    "overview": "Brian O'Conner, back working for the FBI in Los Angeles, teams up with Dominic Toretto to bring down a heroin importer by infiltrating his operation."
+   },
+   {
+    "id": "tt1596343",
+    "title": "Fast Five",
+    "season": 1,
+    "episode": 5,
+    "released": "2011-04-29T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1596343/img",
+    "overview": "Dominic Toretto and his crew of street racers plan a massive heist to buy their freedom while in the sights of a powerful Brazilian drug lord and a dangerous federal agent."
+   },
+   {
+    "id": "tt1905041",
+    "title": "Fast & Furious 6",
+    "season": 1,
+    "episode": 6,
+    "released": "2013-05-24T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt1905041/img",
+    "overview": "Hobbs has Dominic and Brian reassemble their crew to take down a team of mercenaries, but Dominic unexpectedly gets sidetracked with facing his presumed deceased girlfriend, Letty."
+   },
+   {
+    "id": "tt2820852",
+    "title": "Furious 7",
+    "season": 1,
+    "episode": 7,
+    "released": "2015-04-03T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt2820852/img",
+    "overview": "Deckard Shaw seeks revenge against Dominic Toretto and his family for his comatose brother."
+   },
+   {
+    "id": "tt4630562",
+    "title": "The Fate of the Furious",
+    "season": 1,
+    "episode": 8,
+    "released": "2017-04-14T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt4630562/img",
+    "overview": "When a mysterious woman seduces Dominic Toretto into the world of terrorism and a betrayal of those closest to him, the crew face trials that will test them as never before."
+   },
+   {
+    "id": "tt5433138",
+    "title": "F9: The Fast Saga",
+    "season": 1,
+    "episode": 9,
+    "released": "2021-06-25T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt5433138/img",
+    "overview": "Dom and the crew must take on an international terrorist who turns out to be Dom and Mia's estranged brother."
+   },
+   {
+    "id": "tt5433140",
+    "title": "Fast X",
+    "season": 1,
+    "episode": 10,
+    "released": "2023-05-19T00:00:00.000Z",
+    "thumbnail": "https://images.metahub.space/background/medium/tt5433140/img",
+    "overview": "Dom Toretto and his family are targeted by the vengeful son of drug kingpin Hernan Reyes."
+   }
+  ]
+ }
+}
