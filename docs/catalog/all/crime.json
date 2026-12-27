@@ -180,21 +180,20 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt0773262",
+   "id": "tt5574490",
    "type": "series",
-   "name": "Dexter",
-   "poster": "https://images.metahub.space/poster/small/tt0773262/img",
-   "background": "https://images.metahub.space/background/medium/tt0773262/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0773262/img",
-   "releaseInfo": "2006–2013",
-   "runtime": "53 min",
-   "imdbRating": "8.6",
+   "name": "Animal Kingdom",
+   "poster": "https://images.metahub.space/poster/small/tt5574490/img",
+   "background": "https://images.metahub.space/background/medium/tt5574490/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5574490/img",
+   "releaseInfo": "2016–2022",
+   "runtime": "46 min",
+   "imdbRating": "8.2",
    "genres": [
     "Crime",
-    "Drama",
-    "Mystery"
+    "Drama"
    ],
-   "description": "He's smart. He's lovable. He's Dexter Morgan, America's favorite serial killer, who spends his days solving crimes and his nights committing them.",
+   "description": "Centers on a Southern California family, whose excessive lifestyle is fueled by their criminal activities.",
    "posterShape": "poster"
   },
   {
@@ -216,21 +215,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt1796960",
+   "id": "tt0773262",
    "type": "series",
-   "name": "Homeland",
-   "poster": "https://images.metahub.space/poster/small/tt1796960/img",
-   "background": "https://images.metahub.space/background/medium/tt1796960/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1796960/img",
-   "releaseInfo": "2011–2020",
+   "name": "Dexter",
+   "poster": "https://images.metahub.space/poster/small/tt0773262/img",
+   "background": "https://images.metahub.space/background/medium/tt0773262/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0773262/img",
+   "releaseInfo": "2006–2013",
    "runtime": "53 min",
-   "imdbRating": "8.3",
+   "imdbRating": "8.6",
    "genres": [
     "Crime",
     "Drama",
     "Mystery"
    ],
-   "description": "A bipolar CIA Case Officer conducts covert operations to protect her nation from terrorist acts.",
+   "description": "He's smart. He's lovable. He's Dexter Morgan, America's favorite serial killer, who spends his days solving crimes and his nights committing them.",
    "posterShape": "poster"
   },
   {
@@ -252,21 +251,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt11712058",
+   "id": "tt5675620",
    "type": "series",
-   "name": "Mayor of Kingstown",
-   "poster": "https://images.metahub.space/poster/small/tt11712058/img",
-   "background": "https://images.metahub.space/background/medium/tt11712058/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11712058/img",
-   "releaseInfo": "2021–",
-   "runtime": "48 min",
-   "imdbRating": "8.1",
+   "name": "The Punisher",
+   "poster": "https://images.metahub.space/poster/small/tt5675620/img",
+   "background": "https://images.metahub.space/background/medium/tt5675620/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5675620/img",
+   "releaseInfo": "2017–2019",
+   "runtime": "52 min",
+   "imdbRating": "8.4",
    "genres": [
+    "Action",
     "Crime",
-    "Drama",
-    "Thriller"
+    "Drama"
    ],
-   "description": "The McLusky family are power brokers tackling themes of systemic racism, corruption and inequality in Kingstown, Michigan, where the business of incarceration is the only thriving industry.",
+   "description": "After his revenge on those who murdered his family, aimless Marine veteran Frank Castle finds a new meaning in life as a vigilante known as \"The Punisher\".",
    "posterShape": "poster"
   },
   {
@@ -287,21 +286,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt5290382",
+   "id": "tt1796960",
    "type": "series",
-   "name": "Mindhunter",
-   "poster": "https://images.metahub.space/poster/small/tt5290382/img",
-   "background": "https://images.metahub.space/background/medium/tt5290382/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5290382/img",
-   "releaseInfo": "2017–2019",
-   "runtime": "54 min",
-   "imdbRating": "8.6",
+   "name": "Homeland",
+   "poster": "https://images.metahub.space/poster/small/tt1796960/img",
+   "background": "https://images.metahub.space/background/medium/tt1796960/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1796960/img",
+   "releaseInfo": "2011–2020",
+   "runtime": "53 min",
+   "imdbRating": "8.3",
    "genres": [
     "Crime",
     "Drama",
     "Mystery"
    ],
-   "description": "In the late 1970s, two FBI agents broaden the realm of criminal science by investigating the psychology behind murder and end up getting too close to real-life monsters.",
+   "description": "A bipolar CIA Case Officer conducts covert operations to protect her nation from terrorist acts.",
    "posterShape": "poster"
   },
   {
@@ -323,21 +322,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt7661390",
+   "id": "tt11712058",
    "type": "series",
-   "name": "Gangs of London",
-   "poster": "https://images.metahub.space/poster/small/tt7661390/img",
-   "background": "https://images.metahub.space/background/medium/tt7661390/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7661390/img",
-   "releaseInfo": "2020–",
-   "runtime": "54 min",
-   "imdbRating": "8.0",
+   "name": "Mayor of Kingstown",
+   "poster": "https://images.metahub.space/poster/small/tt11712058/img",
+   "background": "https://images.metahub.space/background/medium/tt11712058/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11712058/img",
+   "releaseInfo": "2021–",
+   "runtime": "48 min",
+   "imdbRating": "8.1",
    "genres": [
-    "Action",
     "Crime",
-    "Drama"
+    "Drama",
+    "Thriller"
    ],
-   "description": "Tells the story of London being torn apart by the turbulent power struggles of its international gangs and the sudden power vacuum that's created when the head of London's most powerful crime family is assassinated.",
+   "description": "The McLusky family are power brokers tackling themes of systemic racism, corruption and inequality in Kingstown, Michigan, where the business of incarceration is the only thriving industry.",
    "posterShape": "poster"
   },
   {
@@ -359,21 +358,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt2396135",
+   "id": "tt7587890",
    "type": "series",
-   "name": "Shetland",
-   "poster": "https://images.metahub.space/poster/small/tt2396135/img",
-   "background": "https://images.metahub.space/background/medium/tt2396135/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2396135/img",
-   "releaseInfo": "2013–",
-   "runtime": "59 min",
-   "imdbRating": "8.3",
+   "name": "The Rookie",
+   "poster": "https://images.metahub.space/poster/small/tt7587890/img",
+   "background": "https://images.metahub.space/background/medium/tt7587890/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7587890/img",
+   "releaseInfo": "2018–",
+   "runtime": "44 min",
+   "imdbRating": "8.0",
    "genres": [
+    "Action",
     "Crime",
-    "Drama",
-    "Mystery"
+    "Drama"
    ],
-   "description": "A local police team investigates crimes within the close-knit island community of Shetland.",
+   "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife ...",
    "posterShape": "poster"
   },
   {
@@ -395,21 +394,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt0455275",
+   "id": "tt2396135",
    "type": "series",
-   "name": "Prison Break",
-   "poster": "https://images.metahub.space/poster/small/tt0455275/img",
-   "background": "https://images.metahub.space/background/medium/tt0455275/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0455275/img",
-   "releaseInfo": "2005–2017",
-   "runtime": "45 min",
+   "name": "Shetland",
+   "poster": "https://images.metahub.space/poster/small/tt2396135/img",
+   "background": "https://images.metahub.space/background/medium/tt2396135/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2396135/img",
+   "releaseInfo": "2013–",
+   "runtime": "59 min",
    "imdbRating": "8.3",
    "genres": [
-    "Action",
     "Crime",
-    "Drama"
+    "Drama",
+    "Mystery"
    ],
-   "description": "A structural engineer installs himself in a prison his company helped design, to save his falsely accused brother from a death sentence by breaking both of them out from the inside.",
+   "description": "A local police team investigates crimes within the close-knit island community of Shetland.",
    "posterShape": "poster"
   },
   {
@@ -431,21 +430,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt5675620",
+   "id": "tt0455275",
    "type": "series",
-   "name": "The Punisher",
-   "poster": "https://images.metahub.space/poster/small/tt5675620/img",
-   "background": "https://images.metahub.space/background/medium/tt5675620/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5675620/img",
-   "releaseInfo": "2017–2019",
-   "runtime": "52 min",
-   "imdbRating": "8.4",
+   "name": "Prison Break",
+   "poster": "https://images.metahub.space/poster/small/tt0455275/img",
+   "background": "https://images.metahub.space/background/medium/tt0455275/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0455275/img",
+   "releaseInfo": "2005–2017",
+   "runtime": "45 min",
+   "imdbRating": "8.3",
    "genres": [
     "Action",
     "Crime",
     "Drama"
    ],
-   "description": "After his revenge on those who murdered his family, aimless Marine veteran Frank Castle finds a new meaning in life as a vigilante known as \"The Punisher\".",
+   "description": "A structural engineer installs himself in a prison his company helped design, to save his falsely accused brother from a death sentence by breaking both of them out from the inside.",
    "posterShape": "poster"
   },
   {
@@ -466,21 +465,20 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt2243973",
+   "id": "tt7909970",
    "type": "series",
-   "name": "Hannibal",
-   "poster": "https://images.metahub.space/poster/small/tt2243973/img",
-   "background": "https://images.metahub.space/background/medium/tt2243973/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2243973/img",
-   "releaseInfo": "2013–2015",
-   "runtime": "45 min",
-   "imdbRating": "8.5",
+   "name": "Unbelievable",
+   "poster": "https://images.metahub.space/poster/small/tt7909970/img",
+   "background": "https://images.metahub.space/background/medium/tt7909970/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7909970/img",
+   "releaseInfo": "2019",
+   "runtime": "48 min",
+   "imdbRating": "8.3",
    "genres": [
     "Crime",
-    "Drama",
-    "Horror"
+    "Drama"
    ],
-   "description": "Explores the early relationship between renowned psychiatrist Hannibal Lecter and a young FBI criminal profiler who is haunted by his ability to empathize with serial killers.",
+   "description": "A teenager is charged with lying about being raped, but two detectives follow the path to the truth.",
    "posterShape": "poster"
   },
   {
@@ -502,21 +500,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt1637727",
+   "id": "tt2243973",
    "type": "series",
-   "name": "The Killing",
-   "poster": "https://images.metahub.space/poster/small/tt1637727/img",
-   "background": "https://images.metahub.space/background/medium/tt1637727/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1637727/img",
-   "releaseInfo": "2011–2014",
-   "runtime": "50 min",
-   "imdbRating": "8.3",
+   "name": "Hannibal",
+   "poster": "https://images.metahub.space/poster/small/tt2243973/img",
+   "background": "https://images.metahub.space/background/medium/tt2243973/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2243973/img",
+   "releaseInfo": "2013–2015",
+   "runtime": "45 min",
+   "imdbRating": "8.5",
    "genres": [
     "Crime",
     "Drama",
-    "Mystery"
+    "Horror"
    ],
-   "description": "A police investigation, the saga of a grieving family, and a Seattle mayoral campaign all interlock after the body of 17-year-old Rosie Larsen is found in the trunk of a submerged car.",
+   "description": "Explores the early relationship between renowned psychiatrist Hannibal Lecter and a young FBI criminal profiler who is haunted by his ability to empathize with serial killers.",
    "posterShape": "poster"
   },
   {
@@ -538,21 +536,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt7587890",
+   "id": "tt1637727",
    "type": "series",
-   "name": "The Rookie",
-   "poster": "https://images.metahub.space/poster/small/tt7587890/img",
-   "background": "https://images.metahub.space/background/medium/tt7587890/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7587890/img",
-   "releaseInfo": "2018–",
-   "runtime": "44 min",
-   "imdbRating": "8.0",
+   "name": "The Killing",
+   "poster": "https://images.metahub.space/poster/small/tt1637727/img",
+   "background": "https://images.metahub.space/background/medium/tt1637727/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1637727/img",
+   "releaseInfo": "2011–2014",
+   "runtime": "50 min",
+   "imdbRating": "8.3",
    "genres": [
-    "Action",
     "Crime",
-    "Drama"
+    "Drama",
+    "Mystery"
    ],
-   "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife ...",
+   "description": "A police investigation, the saga of a grieving family, and a Seattle mayoral campaign all interlock after the body of 17-year-old Rosie Larsen is found in the trunk of a submerged car.",
    "posterShape": "poster"
   },
   {
@@ -573,21 +571,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt5618256",
+   "id": "tt5743796",
    "type": "series",
-   "name": "Manhunt",
-   "poster": "https://images.metahub.space/poster/small/tt5618256/img",
-   "background": "https://images.metahub.space/background/medium/tt5618256/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5618256/img",
-   "releaseInfo": "2017–2020",
-   "runtime": "44 min",
-   "imdbRating": "8.1",
+   "name": "Warrior",
+   "poster": "https://images.metahub.space/poster/small/tt5743796/img",
+   "background": "https://images.metahub.space/background/medium/tt5743796/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5743796/img",
+   "releaseInfo": "2019–2023",
+   "runtime": "51 min",
+   "imdbRating": "8.4",
    "genres": [
-    "Biography",
+    "Action",
     "Crime",
     "Drama"
    ],
-   "description": "An in-depth look at how an FBI profiler helped track down the terrorist Ted Kaczynski, the Unabomber.",
+   "description": "During the Tong Wars in the late 1800s, Ah Sahm, a martial arts prodigy from China, immigrates to San Francisco and becomes a hatchet man for the most powerful tong in Chinatown.",
    "posterShape": "poster"
   },
   {
@@ -752,20 +750,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt5875444",
+   "id": "tt1196946",
    "type": "series",
-   "name": "Slow Horses",
-   "poster": "https://images.metahub.space/poster/small/tt5875444/img",
-   "background": "https://images.metahub.space/background/medium/tt5875444/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
-   "releaseInfo": "2022–",
-   "runtime": "46 min",
-   "imdbRating": "8.4",
+   "name": "The Mentalist",
+   "poster": "https://images.metahub.space/poster/small/tt1196946/img",
+   "background": "https://images.metahub.space/background/medium/tt1196946/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1196946/img",
+   "releaseInfo": "2008–2015",
+   "runtime": "43 min",
+   "imdbRating": "8.2",
    "genres": [
+    "Crime",
     "Drama",
-    "Thriller"
+    "Mystery"
    ],
-   "description": "A dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces.",
+   "description": "Famous \"psychic\" Patrick Jane outs himself as a fake, and using his heightened observational skills and impeccable knowledge of the human psyche, he works with the police so he can find \"Red John\", the madman who killed his family.",
    "posterShape": "poster"
   },
   {
@@ -786,21 +785,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt1196946",
+   "id": "tt11016042",
    "type": "series",
-   "name": "The Mentalist",
-   "poster": "https://images.metahub.space/poster/small/tt1196946/img",
-   "background": "https://images.metahub.space/background/medium/tt1196946/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1196946/img",
-   "releaseInfo": "2008–2015",
-   "runtime": "43 min",
-   "imdbRating": "8.2",
+   "name": "Ripley",
+   "poster": "https://images.metahub.space/poster/small/tt11016042/img",
+   "background": "https://images.metahub.space/background/medium/tt11016042/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11016042/img",
+   "releaseInfo": "2024",
+   "runtime": "56 min",
+   "imdbRating": "8.1",
    "genres": [
     "Crime",
     "Drama",
-    "Mystery"
+    "Thriller"
    ],
-   "description": "Famous \"psychic\" Patrick Jane outs himself as a fake, and using his heightened observational skills and impeccable knowledge of the human psyche, he works with the police so he can find \"Red John\", the madman who killed his family.",
+   "description": "A grifter named Ripley living in New York during the 1960s is hired by a wealthy man to bring his vagabond son home from Italy.",
    "posterShape": "poster"
   },
   {
@@ -822,21 +821,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt11016042",
+   "id": "tt9288030",
    "type": "series",
-   "name": "Ripley",
-   "poster": "https://images.metahub.space/poster/small/tt11016042/img",
-   "background": "https://images.metahub.space/background/medium/tt11016042/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11016042/img",
-   "releaseInfo": "2024",
-   "runtime": "56 min",
-   "imdbRating": "8.1",
+   "name": "Reacher",
+   "poster": "https://images.metahub.space/poster/small/tt9288030/img",
+   "background": "https://images.metahub.space/background/medium/tt9288030/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9288030/img",
+   "releaseInfo": "2022–",
+   "runtime": "49 min",
+   "imdbRating": "8.0",
    "genres": [
+    "Action",
     "Crime",
-    "Drama",
-    "Thriller"
+    "Drama"
    ],
-   "description": "A grifter named Ripley living in New York during the 1960s is hired by a wealthy man to bring his vagabond son home from Italy.",
+   "description": "Itinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child.",
    "posterShape": "poster"
   },
   {
@@ -894,21 +893,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt2805096",
+   "id": "tt3920596",
    "type": "series",
-   "name": "Chicago P.D.",
-   "poster": "https://images.metahub.space/poster/small/tt2805096/img",
-   "background": "https://images.metahub.space/background/medium/tt2805096/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2805096/img",
-   "releaseInfo": "2014–",
-   "runtime": "41 min",
-   "imdbRating": "8.1",
+   "name": "Big Little Lies",
+   "poster": "https://images.metahub.space/poster/small/tt3920596/img",
+   "background": "https://images.metahub.space/background/medium/tt3920596/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3920596/img",
+   "releaseInfo": "2017–2026",
+   "runtime": "48 min",
+   "imdbRating": "8.4",
    "genres": [
-    "Action",
     "Crime",
-    "Drama"
+    "Drama",
+    "Mystery"
    ],
-   "description": "Follows the lives of the personnel of the fictional 21st District, which houses both uniformed officers and the department's elite Intelligence Unit as they fight every day to keep the city of Chicago, Illinois safe.",
+   "description": "The apparently-perfect lives of upper-class mothers of students at a prestigious elementary school unravel to the point of murder when a single mother moves to their quaint California beach town.",
    "posterShape": "poster"
   },
   {
@@ -930,21 +929,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt0914387",
+   "id": "tt2805096",
    "type": "series",
-   "name": "Damages",
-   "poster": "https://images.metahub.space/poster/small/tt0914387/img",
-   "background": "https://images.metahub.space/background/medium/tt0914387/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0914387/img",
-   "releaseInfo": "2007–2012",
-   "runtime": "60 min",
+   "name": "Chicago P.D.",
+   "poster": "https://images.metahub.space/poster/small/tt2805096/img",
+   "background": "https://images.metahub.space/background/medium/tt2805096/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2805096/img",
+   "releaseInfo": "2014–",
+   "runtime": "41 min",
    "imdbRating": "8.1",
    "genres": [
+    "Action",
     "Crime",
-    "Drama",
-    "Mystery"
+    "Drama"
    ],
-   "description": "A law school graduate becomes the protégée of a successful high-stakes litigator.",
+   "description": "Follows the lives of the personnel of the fictional 21st District, which houses both uniformed officers and the department's elite Intelligence Unit as they fight every day to keep the city of Chicago, Illinois safe.",
    "posterShape": "poster"
   },
   {
@@ -966,20 +965,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt31510819",
+   "id": "tt0914387",
    "type": "series",
-   "name": "MobLand",
-   "poster": "https://images.metahub.space/poster/small/tt31510819/img",
-   "background": "https://images.metahub.space/background/medium/tt31510819/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31510819/img",
-   "releaseInfo": "2025–",
-   "runtime": "47 min",
-   "imdbRating": "8.3",
+   "name": "Damages",
+   "poster": "https://images.metahub.space/poster/small/tt0914387/img",
+   "background": "https://images.metahub.space/background/medium/tt0914387/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0914387/img",
+   "releaseInfo": "2007–2012",
+   "runtime": "60 min",
+   "imdbRating": "8.1",
    "genres": [
     "Crime",
-    "Drama"
+    "Drama",
+    "Mystery"
    ],
-   "description": "Power is up for grabs as two warring crime families clash in a battle that threatens to topple empires. In the crossfire stands Harry Da Souza, a street-smart 'fixer' who knows too well where loyalties lie when opposing forces col...",
+   "description": "A law school graduate becomes the protégée of a successful high-stakes litigator.",
    "posterShape": "poster"
   },
   {
@@ -1001,21 +1001,21 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt0903747",
+   "id": "tt5057054",
    "type": "series",
-   "name": "Breaking Bad",
-   "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-   "background": "https://images.metahub.space/background/medium/tt0903747/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0903747/img",
-   "releaseInfo": "2008–2013",
-   "runtime": "49 min",
-   "imdbRating": "9.5",
+   "name": "Jack Ryan",
+   "poster": "https://images.metahub.space/poster/small/tt5057054/img",
+   "background": "https://images.metahub.space/background/medium/tt5057054/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5057054/img",
+   "releaseInfo": "2018–2023",
+   "runtime": "51 min",
+   "imdbRating": "8.0",
    "genres": [
+    "Action",
     "Crime",
-    "Drama",
-    "Thriller"
+    "Drama"
    ],
-   "description": "A chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine with a former student to secure his family's future.",
+   "description": "Up-and-coming CIA analyst, Jack Ryan, is thrust into dangerous field assignments.",
    "posterShape": "poster"
   },
   {
@@ -1037,21 +1037,20 @@
    "posterShape": "poster"
   },
   {
-   "id": "tt33332385",
+   "id": "tt31510819",
    "type": "series",
-   "name": "Widow's Bay",
-   "poster": "https://images.metahub.space/poster/small/tt33332385/img",
-   "background": "https://images.metahub.space/background/medium/tt33332385/img",
-   "logo": "https://images.metahub.space/logo/medium/tt33332385/img",
-   "releaseInfo": "2026–",
-   "runtime": "38 min",
-   "imdbRating": "8.1",
+   "name": "MobLand",
+   "poster": "https://images.metahub.space/poster/small/tt31510819/img",
+   "background": "https://images.metahub.space/background/medium/tt31510819/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31510819/img",
+   "releaseInfo": "2025–",
+   "runtime": "47 min",
+   "imdbRating": "8.3",
    "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
+    "Crime",
+    "Drama"
    ],
-   "description": "A skeptical mayor leads the superstitious residents of a cursed New England island.",
+   "description": "Power is up for grabs as two warring crime families clash in a battle that threatens to topple empires. In the crossfire stands Harry Da Souza, a street-smart 'fixer' who knows too well where loyalties lie when opposing forces col...",
    "posterShape": "poster"
   },
   {
