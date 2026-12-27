@@ -5,9 +5,6 @@
  "the further mis adventures of cliff booth|2026": {
   "first": "2026-12-23"
  },
- "ray gunn|2026": {
-  "first": "2026-12-20"
- },
  "i play rocky|2026": {
   "first": "2026-12-15"
  },
@@ -20,9 +17,6 @@
  "how to rob a bank|2026": {
   "first": "2026-12-08"
  },
- "clayface|2026": {
-  "first": "2026-12-05"
- },
  "la bola negra|2026": {
   "first": "2026-12-02"
  },
@@ -34,9 +28,6 @@
  },
  "you can see everything|2026": {
   "first": "2026-11-24"
- },
- "other mommy|2026": {
-  "first": "2026-11-10"
  },
  "the odyssey|2026": {
   "first": "2026-11-07"
@@ -63,10 +54,6 @@
   [
    "interstellar",
    2014
-  ],
-  [
-   "spider man brand new day",
-   2026
   ],
   [
    "oppenheimer",
@@ -119,6 +106,10 @@
   [
    "the dark knight",
    2008
+  ],
+  [
+   "spider man brand new day",
+   2026
   ],
   [
    "star wars the mandalorian and grogu",
