@@ -71,22 +71,22 @@
    "description": "Similar to Whiplash.\nWith the help of a German bounty-hunter, a freed slave sets out to rescue his wife from a brutal plantation owner in Mississippi."
   },
   {
-   "id": "tt12300742",
-   "name": "Bugonia",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12300742.jpg",
-   "background": "https://images.metahub.space/background/medium/tt12300742/img",
-   "logo": "https://images.metahub.space/logo/medium/tt12300742/img",
-   "releaseInfo": "2025",
-   "runtime": "119 min",
-   "imdbRating": "7.4",
+   "id": "tt11389872",
+   "name": "Kingdom of the Planet of the Apes",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11389872.jpg",
+   "background": "https://images.metahub.space/background/medium/tt11389872/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11389872/img",
+   "releaseInfo": "2024",
+   "runtime": "145 min",
+   "imdbRating": "6.8",
    "genres": [
-    "Comedy",
-    "Crime",
-    "Sci-Fi"
+    "Action",
+    "Adventure",
+    "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "New, and your kind of movie.\nTwo conspiracy-obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth."
+   "description": "New, and your kind of movie.\nMany years after the reign of Caesar, a young ape goes on a journey that will lead him to question everything he's been taught about the past and make choices that will define a future for apes and humans alike."
   },
   {
    "id": "tt1022603",
@@ -249,39 +249,21 @@
    "description": "Similar to John Wick.\nCoerced into working for a crime boss, a young getaway driver must face the music when a doomed heist threatens his life, love, and freedom."
   },
   {
-   "id": "tt32141377",
-   "name": "28 Years Later: The Bone Temple",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32141377.jpg",
-   "background": "https://images.metahub.space/background/medium/tt32141377/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32141377/img",
-   "releaseInfo": "2026",
-   "runtime": "109 min",
-   "imdbRating": "7.2",
+   "id": "tt30144839",
+   "name": "One Battle After Another",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30144839.jpg",
+   "background": "https://images.metahub.space/background/medium/tt30144839/img",
+   "logo": "https://images.metahub.space/logo/medium/tt30144839/img",
+   "releaseInfo": "2025",
+   "runtime": "162 min",
+   "imdbRating": "7.6",
    "genres": [
-    "Horror",
-    "Sci-Fi",
+    "Crime",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "New, and your kind of movie.\nAs Spike is inducted into Jimmy Crystal's gang on the mainland, Dr. Kelson makes a discovery that could alter the world."
-  },
-  {
-   "id": "tt13238346",
-   "name": "Past Lives",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13238346.jpg",
-   "background": "https://images.metahub.space/background/medium/tt13238346/img",
-   "logo": "https://images.metahub.space/logo/medium/tt13238346/img",
-   "releaseInfo": "2023",
-   "runtime": "106 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "New, and your kind of movie.\nNora and Hae Sung, two deeply connected childhood friends, are wrested apart after Nora's family emigrates from South Korea. Twenty years later, they are reunited for one fateful week as they confront notions of love and destiny."
+   "description": "New, and your kind of movie.\nWhen their enemy resurfaces after 16 years, a group of ex-revolutionaries reunite to rescue the daughter of one of their own."
   },
   {
    "id": "tt0381061",
@@ -302,20 +284,22 @@
    "description": "Similar to The Dark Knight.\nAfter earning a licence to kill, secret agent James Bond sets out on his first mission as 007. Bond must defeat a private banker funding terrorists in a high-stakes game of poker at Casino Royale, in Montenegro."
   },
   {
-   "id": "tt31193180",
-   "name": "Sinners",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31193180.jpg",
-   "background": "https://images.metahub.space/background/medium/tt31193180/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31193180/img",
-   "releaseInfo": "2025",
-   "runtime": "138 min",
+   "id": "tt5537002",
+   "name": "Killers of the Flower Moon",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5537002.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5537002/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5537002/img",
+   "releaseInfo": "2023",
+   "runtime": "206 min",
    "imdbRating": "7.5",
    "genres": [
-    "Horror"
+    "Crime",
+    "Drama",
+    "History"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "New, and your kind of movie.\nTrying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back."
+   "description": "New, and your kind of movie.\nWhen oil is discovered in 1920s Oklahoma under Osage Nation land, the Osage people are murdered one by one - until the FBI steps in to unravel the mystery."
   },
   {
    "id": "tt2084970",
@@ -438,6 +422,24 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "Similar to The Shawshank Redemption.\nThe aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son."
+  },
+  {
+   "id": "tt1392214",
+   "name": "Prisoners",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1392214.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1392214/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1392214/img",
+   "releaseInfo": "2013",
+   "runtime": "153 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Nightcrawler.\nA desperate father takes the law into his own hands after police fail to find two kidnapped girls."
   }
  ]
 }

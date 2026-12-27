@@ -8,17 +8,11 @@
  "i play rocky|2026": {
   "first": "2026-12-15"
  },
- "paper tiger|2026": {
-  "first": "2026-12-15"
- },
  "batman knightfall part 2 knightquest|2026": {
   "first": "2026-12-10"
  },
  "how to rob a bank|2026": {
   "first": "2026-12-08"
- },
- "clayface|2026": {
-  "first": "2026-12-05"
  },
  "la bola negra|2026": {
   "first": "2026-12-02"
@@ -29,14 +23,17 @@
  "fjord|2026": {
   "first": "2026-11-26"
  },
- "other mommy|2026": {
-  "first": "2026-11-10"
+ "you can see everything|2026": {
+  "first": "2026-11-24"
  },
  "the odyssey|2026": {
   "first": "2026-11-07"
  },
  "heart of the beast|2026": {
   "first": "2026-11-05"
+ },
+ "avatar aang the last airbender|2026": {
+  "first": "2026-11-04"
  },
  "resident evil|2026": {
   "first": "2026-11-02"
@@ -59,24 +56,20 @@
    2026
   ],
   [
-   "interstellar",
-   2014
-  ],
-  [
    "street fighter",
    2026
   ],
   [
-   "spider man brand new day",
-   2026
+   "oppenheimer",
+   2023
   ],
   [
    "project hail mary",
    2026
   ],
   [
-   "avengers infinity war",
-   2018
+   "captain america civil war",
+   2016
   ],
   [
    "tenet",
@@ -87,16 +80,20 @@
    2025
   ],
   [
+   "spider man brand new day",
+   2026
+  ],
+  [
    "star wars the mandalorian and grogu",
    2026
   ],
   [
-   "first man",
+   "mission impossible fallout",
    2018
   ],
   [
-   "mission impossible fallout",
-   2018
+   "interstellar",
+   2014
   ],
   [
    "black widow",
@@ -127,12 +124,12 @@
    2014
   ],
   [
-   "avengers endgame",
-   2019
+   "mission impossible the final reckoning",
+   2025
   ],
   [
-   "oppenheimer",
-   2023
+   "avengers endgame",
+   2019
   ],
   [
    "eternals",
@@ -149,6 +146,14 @@
   [
    "guardians of the galaxy vol 2",
    2017
+  ],
+  [
+   "avengers infinity war",
+   2018
+  ],
+  [
+   "the fantastic four first steps",
+   2025
   ],
   [
    "lightyear",
@@ -171,20 +176,12 @@
    2008
   ],
   [
-   "mission impossible the final reckoning",
-   2025
-  ],
-  [
-   "captain america brave new world",
-   2025
-  ],
-  [
    "thor love and thunder",
    2022
   ],
   [
-   "captain america civil war",
-   2016
+   "captain america brave new world",
+   2025
   ],
   [
    "doctor strange",
@@ -207,12 +204,16 @@
    2022
   ],
   [
+   "spider man far from home",
+   2019
+  ],
+  [
    "spider man no way home",
    2021
   ],
   [
-   "spider man far from home",
-   2019
+   "first man",
+   2018
   ],
   [
    "sinners",
@@ -249,10 +250,6 @@
   [
    "shang chi and the legend of the ten rings",
    2021
-  ],
-  [
-   "the fantastic four first steps",
-   2025
   ],
   [
    "transformers revenge of the fallen",
