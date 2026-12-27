@@ -53,22 +53,22 @@
 "description": "Similar to No Country for Old Men.\nIn Nazi-occupied France during World War II, a plan to assassinate Nazi leaders by a group of Jewish U.S. soldiers coincides with a theatre owner's vengeful plans for the same."
 },
 {
-"id": "tt7181546",
-"name": "Ballerina",
-"poster": "https://images.metahub.space/poster/small/tt7181546/img",
-"background": "https://images.metahub.space/background/medium/tt7181546/img",
-"logo": "https://images.metahub.space/logo/medium/tt7181546/img",
-"releaseInfo": "2025",
-"runtime": "125 min",
-"imdbRating": "6.8",
+"id": "tt7526136",
+"name": "Heart of the Beast",
+"poster": "https://images.metahub.space/poster/small/tt7526136/img",
+"background": "https://images.metahub.space/background/medium/tt7526136/img",
+"logo": "https://images.metahub.space/logo/medium/tt7526136/img",
+"releaseInfo": "2026",
+"runtime": "102 min",
+"imdbRating": "7.1",
 "genres": [
 "Action",
 "Adventure",
-"Crime"
+"Drama"
 ],
 "type": "movie",
 "posterShape": "poster",
-"description": "New, and your kind of movie.\nAn assassin trained in the traditions of the Ruska Roma organization sets out to seek revenge after her father's death."
+"description": "New, and your kind of movie.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
 },
 {
 "id": "tt1345836",
@@ -140,22 +140,22 @@
 "description": "Similar to Whiplash.\nPrior to the 2008 financial crisis, a group of investors bet against the US mortgage market and are stunned by the corruption they uncover through their research."
 },
 {
-"id": "tt7526136",
-"name": "Heart of the Beast",
-"poster": "https://images.metahub.space/poster/small/tt7526136/img",
-"background": "https://images.metahub.space/background/medium/tt7526136/img",
-"logo": "https://images.metahub.space/logo/medium/tt7526136/img",
+"id": "tt32141377",
+"name": "28 Years Later: The Bone Temple",
+"poster": "https://images.metahub.space/poster/small/tt32141377/img",
+"background": "https://images.metahub.space/background/medium/tt32141377/img",
+"logo": "https://images.metahub.space/logo/medium/tt32141377/img",
 "releaseInfo": "2026",
-"runtime": "102 min",
-"imdbRating": "7.1",
+"runtime": "109 min",
+"imdbRating": "7.2",
 "genres": [
-"Action",
-"Adventure",
-"Drama"
+"Horror",
+"Sci-Fi",
+"Thriller"
 ],
 "type": "movie",
 "posterShape": "poster",
-"description": "New, and your kind of movie.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
+"description": "New, and your kind of movie.\nAs Spike is inducted into Jimmy Crystal's gang on the mainland, Dr. Kelson makes a discovery that could alter the world."
 },
 {
 "id": "tt0469494",
@@ -227,14 +227,14 @@
 "description": "Similar to Inception.\nWith the help of a German bounty-hunter, a freed slave sets out to rescue his wife from a brutal plantation owner in Mississippi."
 },
 {
-"id": "tt32141377",
-"name": "28 Years Later: The Bone Temple",
-"poster": "https://images.metahub.space/poster/small/tt32141377/img",
-"background": "https://images.metahub.space/background/medium/tt32141377/img",
-"logo": "https://images.metahub.space/logo/medium/tt32141377/img",
+"id": "tt34890576",
+"name": "Clayface",
+"poster": "https://images.metahub.space/poster/small/tt34890576/img",
+"background": "https://images.metahub.space/background/medium/tt34890576/img",
+"logo": "https://images.metahub.space/logo/medium/tt34890576/img",
 "releaseInfo": "2026",
 "runtime": "109 min",
-"imdbRating": "7.2",
+"imdbRating": "7.4",
 "genres": [
 "Horror",
 "Sci-Fi",
@@ -242,7 +242,7 @@
 ],
 "type": "movie",
 "posterShape": "poster",
-"description": "New, and your kind of movie.\nAs Spike is inducted into Jimmy Crystal's gang on the mainland, Dr. Kelson makes a discovery that could alter the world."
+"description": "New, and your kind of movie.\nRising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity."
 },
 {
 "id": "tt0209144",
@@ -5563,16 +5563,1119 @@
 "description": "Similar to Dune.\nA man refuses all assistance from his daughter as he ages. When he tries to understand what is happening around him, he begins to doubt his loved ones, his own mind and even the fabric of his reality."
 }
 ],
+"reddit": [
+{
+"id": "tt4550098",
+"name": "Nocturnal Animals",
+"poster": "https://images.metahub.space/poster/small/tt4550098/img",
+"background": "https://images.metahub.space/background/medium/tt4550098/img",
+"logo": "https://images.metahub.space/logo/medium/tt4550098/img",
+"releaseInfo": "2016",
+"runtime": "116 min",
+"imdbRating": "7.4",
+"genres": [
+"Drama",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 19 times by Reddit's thriller fans.\nA wealthy art gallery owner is haunted by her ex-husband's novel, her memories of their relationship, and her regrets about her life."
+},
+{
+"id": "tt4062536",
+"name": "Green Room",
+"poster": "https://images.metahub.space/poster/small/tt4062536/img",
+"background": "https://images.metahub.space/background/medium/tt4062536/img",
+"logo": "https://images.metahub.space/logo/medium/tt4062536/img",
+"releaseInfo": "2016",
+"runtime": "95 min",
+"imdbRating": "6.9",
+"genres": [
+"Horror",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 19 times by Reddit's thriller fans.\nA punk rock band is forced to fight for survival after witnessing something they shouldn't have at a neo-Nazi skinhead bar."
+},
+{
+"id": "tt1588170",
+"name": "I Saw the Devil",
+"poster": "https://images.metahub.space/poster/small/tt1588170/img",
+"background": "https://images.metahub.space/background/medium/tt1588170/img",
+"logo": "https://images.metahub.space/logo/medium/tt1588170/img",
+"releaseInfo": "2010",
+"runtime": "144 min",
+"imdbRating": "7.8",
+"genres": [
+"Action",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 19 times by Reddit's thriller fans.\nA secret agent exacts revenge on a serial killer through a series of captures and releases.."
+},
+{
+"id": "tt5727208",
+"name": "Uncut Gems",
+"poster": "https://images.metahub.space/poster/small/tt5727208/img",
+"background": "https://images.metahub.space/background/medium/tt5727208/img",
+"logo": "https://images.metahub.space/logo/medium/tt5727208/img",
+"releaseInfo": "2019",
+"runtime": "136 min",
+"imdbRating": "7.4",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 18 times by Reddit's thriller fans.\nWith his debts mounting and angry collectors closing in, a fast-talking New York City jeweler risks everything in hope of staying afloat and alive."
+},
+{
+"id": "tt0454848",
+"name": "Inside Man",
+"poster": "https://images.metahub.space/poster/small/tt0454848/img",
+"background": "https://images.metahub.space/background/medium/tt0454848/img",
+"logo": "https://images.metahub.space/logo/medium/tt0454848/img",
+"releaseInfo": "2006",
+"runtime": "129 min",
+"imdbRating": "7.6",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 28 times by Reddit's thriller fans.\nA police detective, a bank robber and a high-power broker enter high-stakes negotiations after the criminal's brilliant heist spirals into a hostage situation."
+},
+{
+"id": "tt3397884",
+"name": "Sicario",
+"poster": "https://images.metahub.space/poster/small/tt3397884/img",
+"background": "https://images.metahub.space/background/medium/tt3397884/img",
+"logo": "https://images.metahub.space/logo/medium/tt3397884/img",
+"releaseInfo": "2015",
+"runtime": "122 min",
+"imdbRating": "7.7",
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 13 times by Reddit's thriller fans.\nAn FBI agent joins a covert DoD task force targeting a Mexican cartel. Operating outside legal boundaries with a CIA handler and a mysterious fixer, she discovers the mission's true purpose goes far beyond what she was told."
+},
+{
+"id": "tt5715874",
+"name": "The Killing of a Sacred Deer",
+"poster": "https://images.metahub.space/poster/small/tt5715874/img",
+"background": "https://images.metahub.space/background/medium/tt5715874/img",
+"logo": "https://images.metahub.space/logo/medium/tt5715874/img",
+"releaseInfo": "2017",
+"runtime": "121 min",
+"imdbRating": "7.0",
+"genres": [
+"Drama",
+"Horror",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 13 times by Reddit's thriller fans.\nA devious teen starts to insinuate himself into the life of a renowned surgeon and his family."
+},
+{
+"id": "tt0119174",
+"name": "The Game",
+"poster": "https://images.metahub.space/poster/small/tt0119174/img",
+"background": "https://images.metahub.space/background/medium/tt0119174/img",
+"logo": "https://images.metahub.space/logo/medium/tt0119174/img",
+"releaseInfo": "1997",
+"runtime": "129 min",
+"imdbRating": "7.7",
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 14 times by Reddit's thriller fans.\nAn arrogant, isolated investment banker is targeted by an enigmatic entertainment company, plunging into an escalating, reality-bending conspiracy orchestrated by his estranged brother to shatter his emotional detachment."
+},
+{
+"id": "tt0443706",
+"name": "Zodiac",
+"poster": "https://images.metahub.space/poster/small/tt0443706/img",
+"background": "https://images.metahub.space/background/medium/tt0443706/img",
+"logo": "https://images.metahub.space/logo/medium/tt0443706/img",
+"releaseInfo": "2007",
+"runtime": "157 min",
+"imdbRating": "7.7",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 12 times by Reddit's thriller fans.\nBetween 1968 and 1983, a San Francisco cartoonist becomes an amateur detective obsessed with tracking down the Zodiac Killer, an unidentified individual who terrorizes Northern California with a killing spree."
+},
+{
+"id": "tt0119167",
+"name": "Funny Games",
+"poster": "https://images.metahub.space/poster/small/tt0119167/img",
+"background": "https://images.metahub.space/background/medium/tt0119167/img",
+"logo": "https://images.metahub.space/logo/medium/tt0119167/img",
+"releaseInfo": "1998",
+"runtime": "109 min",
+"imdbRating": "7.5",
+"genres": [
+"Crime",
+"Drama",
+"Horror"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 11 times by Reddit's thriller fans.\nTwo violent young men take a mother, father, and son hostage in their vacation cabin and force them to play sadistic \"games\" with one another for their own amusement."
+},
+{
+"id": "tt1216496",
+"name": "Mother",
+"poster": "https://images.metahub.space/poster/small/tt1216496/img",
+"background": "https://images.metahub.space/background/medium/tt1216496/img",
+"logo": "https://images.metahub.space/logo/medium/tt1216496/img",
+"releaseInfo": "2009",
+"runtime": "129 min",
+"imdbRating": "7.7",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 13 times by Reddit's thriller fans.\nA mother desperately searches for the killer who framed her son for a girl's horrific murder."
+},
+{
+"id": "tt0180093",
+"name": "Requiem for a Dream",
+"poster": "https://images.metahub.space/poster/small/tt0180093/img",
+"background": "https://images.metahub.space/background/medium/tt0180093/img",
+"logo": "https://images.metahub.space/logo/medium/tt0180093/img",
+"releaseInfo": "2000",
+"runtime": "102 min",
+"imdbRating": "8.3",
+"genres": [
+"Drama"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 16 times by Reddit's thriller fans.\nFour Coney Island dreamers chase love, fame, and escape, but addiction and obsession begin to distort their hopes for a better life."
+},
+{
+"id": "tt1392214",
+"name": "Prisoners",
+"poster": "https://images.metahub.space/poster/small/tt1392214/img",
+"background": "https://images.metahub.space/background/medium/tt1392214/img",
+"logo": "https://images.metahub.space/logo/medium/tt1392214/img",
+"releaseInfo": "2013",
+"runtime": "153 min",
+"imdbRating": "8.2",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 12 times by Reddit's thriller fans.\nA desperate father takes the law into his own hands after police fail to find two kidnapped girls."
+},
+{
+"id": "tt0209144",
+"name": "Memento",
+"poster": "https://images.metahub.space/poster/small/tt0209144/img",
+"background": "https://images.metahub.space/background/medium/tt0209144/img",
+"logo": "https://images.metahub.space/logo/medium/tt0209144/img",
+"releaseInfo": "2001",
+"runtime": "113 min",
+"imdbRating": "8.4",
+"genres": [
+"Mystery",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 9 times by Reddit's thriller fans.\nA former insurance investigator who now suffers from anterograde amnesia uses notes and tattoos to hunt down his wife's murderer."
+},
+{
+"id": "tt1130884",
+"name": "Shutter Island",
+"poster": "https://images.metahub.space/poster/small/tt1130884/img",
+"background": "https://images.metahub.space/background/medium/tt1130884/img",
+"logo": "https://images.metahub.space/logo/medium/tt1130884/img",
+"releaseInfo": "2010",
+"runtime": "138 min",
+"imdbRating": "8.2",
+"genres": [
+"Mystery",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 11 times by Reddit's thriller fans.\nTwo US marshals are sent to a mental institution on an inhospitable island in order to investigate the disappearance of a patient."
+},
+{
+"id": "tt0114814",
+"name": "The Usual Suspects",
+"poster": "https://images.metahub.space/poster/small/tt0114814/img",
+"background": "https://images.metahub.space/background/medium/tt0114814/img",
+"logo": "https://images.metahub.space/logo/medium/tt0114814/img",
+"releaseInfo": "1995",
+"runtime": "106 min",
+"imdbRating": "8.5",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 10 times by Reddit's thriller fans.\nThe sole survivor of a pier shoot-out tells the story of how a notorious criminal influenced the events that began with five criminals meeting in a seemingly random police lineup."
+},
+{
+"id": "tt0099871",
+"name": "Jacob's Ladder",
+"poster": "https://images.metahub.space/poster/small/tt0099871/img",
+"background": "https://images.metahub.space/background/medium/tt0099871/img",
+"logo": "https://images.metahub.space/logo/medium/tt0099871/img",
+"releaseInfo": "1990",
+"runtime": "113 min",
+"imdbRating": "7.4",
+"genres": [
+"Drama",
+"Horror",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 10 times by Reddit's thriller fans.\nReminiscing about his dead son, a Vietnam War veteran attempts to uncover his past while suffering from a severe case of dissociation. To do so, he must decipher reality and life from his own dreams, delusions, and perceptions of ..."
+},
+{
+"id": "tt5362988",
+"name": "Wind River",
+"poster": "https://images.metahub.space/poster/small/tt5362988/img",
+"background": "https://images.metahub.space/background/medium/tt5362988/img",
+"logo": "https://images.metahub.space/logo/medium/tt5362988/img",
+"releaseInfo": "2017",
+"runtime": "107 min",
+"imdbRating": "7.7",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 12 times by Reddit's thriller fans.\nA wildlife officer helps a rookie FBI agent investigate the murder of a young woman on an American Indian reservation in Wyoming."
+},
+{
+"id": "tt0780536",
+"name": "In Bruges",
+"poster": "https://images.metahub.space/poster/small/tt0780536/img",
+"background": "https://images.metahub.space/background/medium/tt0780536/img",
+"logo": "https://images.metahub.space/logo/medium/tt0780536/img",
+"releaseInfo": "2008",
+"runtime": "108 min",
+"imdbRating": "7.9",
+"genres": [
+"Comedy",
+"Crime",
+"Drama"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 10 times by Reddit's thriller fans.\nAfter a job gone wrong, hitman Ray and his partner await orders from their ruthless boss in Bruges, Belgium, the last place in the world Ray wants to be."
+},
+{
+"id": "tt0096163",
+"name": "The Vanishing",
+"poster": "https://images.metahub.space/poster/small/tt0096163/img",
+"background": "https://images.metahub.space/background/medium/tt0096163/img",
+"logo": "https://images.metahub.space/logo/medium/tt0096163/img",
+"releaseInfo": "1988",
+"runtime": "106 min",
+"imdbRating": "7.6",
+"genres": [
+"Mystery",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 9 times by Reddit's thriller fans.\nRex and Saskia, a young couple in love, are on vacation. They stop at a busy service station and Saskia is abducted. After three years and no sign of Saskia, Rex begins receiving letters from the abductor."
+},
+{
+"id": "tt0264616",
+"name": "Frailty",
+"poster": "https://images.metahub.space/poster/small/tt0264616/img",
+"background": "https://images.metahub.space/background/medium/tt0264616/img",
+"logo": "https://images.metahub.space/logo/medium/tt0264616/img",
+"releaseInfo": "2002",
+"runtime": "100 min",
+"imdbRating": "7.2",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 8 times by Reddit's thriller fans.\nA mysterious man arrives at the offices of an FBI agent and recounts his childhood: how his religious fanatic father received visions telling him to destroy people who were in fact \"demons.\""
+},
+{
+"id": "tt0047396",
+"name": "Rear Window",
+"poster": "https://images.metahub.space/poster/small/tt0047396/img",
+"background": "https://images.metahub.space/background/medium/tt0047396/img",
+"logo": "https://images.metahub.space/logo/medium/tt0047396/img",
+"releaseInfo": "1954",
+"runtime": "113 min",
+"imdbRating": "8.4",
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 8 times by Reddit's thriller fans.\nA bored photographer recovering from a broken leg passes the time by watching his neighbors and begins to suspect one of them of murder."
+},
+{
+"id": "tt0327056",
+"name": "Mystic River",
+"poster": "https://images.metahub.space/poster/small/tt0327056/img",
+"background": "https://images.metahub.space/background/medium/tt0327056/img",
+"logo": "https://images.metahub.space/logo/medium/tt0327056/img",
+"releaseInfo": "2003",
+"runtime": "138 min",
+"imdbRating": "7.9",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 10 times by Reddit's thriller fans.\nThe tragic murder of a 19-year-old girl reunites three childhood friends still living in Boston--the victim's gangster father, a detective, and the disturbed man they both suspect of killing her."
+},
+{
+"id": "tt2582782",
+"name": "Hell or High Water",
+"poster": "https://images.metahub.space/poster/small/tt2582782/img",
+"background": "https://images.metahub.space/background/medium/tt2582782/img",
+"logo": "https://images.metahub.space/logo/medium/tt2582782/img",
+"releaseInfo": "2016",
+"runtime": "102 min",
+"imdbRating": "7.6",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 6 times by Reddit's thriller fans.\nA divorced father and his ex-con brother plan a series of heists against the bank that's about to foreclose on their family ranch."
+},
+{
+"id": "tt2267998",
+"name": "Gone Girl",
+"poster": "https://images.metahub.space/poster/small/tt2267998/img",
+"background": "https://images.metahub.space/background/medium/tt2267998/img",
+"logo": "https://images.metahub.space/logo/medium/tt2267998/img",
+"releaseInfo": "2014",
+"runtime": "149 min",
+"imdbRating": "8.1",
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 9 times by Reddit's thriller fans.\nThe husband of a missing woman becomes the main suspect in her disappearance."
+},
+{
+"id": "tt0120324",
+"name": "A Simple Plan",
+"poster": "https://images.metahub.space/poster/small/tt0120324/img",
+"background": "https://images.metahub.space/background/medium/tt0120324/img",
+"logo": "https://images.metahub.space/logo/medium/tt0120324/img",
+"releaseInfo": "1999",
+"runtime": "121 min",
+"imdbRating": "7.5",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 7 times by Reddit's thriller fans.\nHank Mitchell, a cautious accountant torn between morality and fear, struggles to keep stolen money hidden while mounting suspicion and escalating violence threaten to destroy his fragile control over a deal that was never truly s..."
+},
+{
+"id": "tt0092563",
+"name": "Angel Heart",
+"poster": "https://images.metahub.space/poster/small/tt0092563/img",
+"background": "https://images.metahub.space/background/medium/tt0092563/img",
+"logo": "https://images.metahub.space/logo/medium/tt0092563/img",
+"releaseInfo": "1987",
+"runtime": "113 min",
+"imdbRating": "7.2",
+"genres": [
+"Horror",
+"Mystery",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 9 times by Reddit's thriller fans.\nIn 1955 New Orleans, small-time private investigator Harry Angel is hired by a man who calls himself Louis Cypher to track down a singer named Johnny Favorite, but the investigation takes an unexpected and somber turn."
+},
+{
+"id": "tt0947798",
+"name": "Black Swan",
+"poster": "https://images.metahub.space/poster/small/tt0947798/img",
+"background": "https://images.metahub.space/background/medium/tt0947798/img",
+"logo": "https://images.metahub.space/logo/medium/tt0947798/img",
+"releaseInfo": "2010",
+"runtime": "108 min",
+"imdbRating": "8.0",
+"genres": [
+"Drama",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 7 times by Reddit's thriller fans.\nAn insecure ballerina finally gets the role she has always dreamed of, but as the pressures mount her line between reality and illusion starts to blur."
+},
+{
+"id": "tt0203119",
+"name": "Sexy Beast",
+"poster": "https://images.metahub.space/poster/small/tt0203119/img",
+"background": "https://images.metahub.space/background/medium/tt0203119/img",
+"logo": "https://images.metahub.space/logo/medium/tt0203119/img",
+"releaseInfo": "2001",
+"runtime": "89 min",
+"imdbRating": "7.3",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 7 times by Reddit's thriller fans.\nBrutal gangster Don Logan recruits \"retired\" safecracker Gal for one last job, but it goes badly for both of them."
+},
+{
+"id": "tt4263482",
+"name": "The Witch",
+"poster": "https://images.metahub.space/poster/small/tt4263482/img",
+"background": "https://images.metahub.space/background/medium/tt4263482/img",
+"logo": "https://images.metahub.space/logo/medium/tt4263482/img",
+"releaseInfo": "2016",
+"runtime": "92 min",
+"imdbRating": "7.0",
+"genres": [
+"Drama",
+"Fantasy",
+"Horror"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 7 times by Reddit's thriller fans.\nAn isolated Puritan family in 1630s New England comes unraveled by the forces of witchcraft and possession."
+},
+{
+"id": "tt27534307",
+"name": "Speak No Evil",
+"poster": "https://images.metahub.space/poster/small/tt27534307/img",
+"background": "https://images.metahub.space/background/medium/tt27534307/img",
+"logo": "https://images.metahub.space/logo/medium/tt27534307/img",
+"releaseInfo": "2024",
+"runtime": "110 min",
+"imdbRating": "6.8",
+"genres": [
+"Drama",
+"Horror",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 8 times by Reddit's thriller fans.\nA family is invited to spend a whole weekend in a lonely home in the countryside, but as the weekend progresses, they realize that a dark side lies within the family who invited them."
+},
+{
+"id": "tt4016934",
+"name": "The Handmaiden",
+"poster": "https://images.metahub.space/poster/small/tt4016934/img",
+"background": "https://images.metahub.space/background/medium/tt4016934/img",
+"logo": "https://images.metahub.space/logo/medium/tt4016934/img",
+"releaseInfo": "2017",
+"runtime": "145 min",
+"imdbRating": "8.1",
+"genres": [
+"Drama",
+"Romance",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 9 times by Reddit's thriller fans.\nIn 1930s Korea, a girl is hired as a handmaiden to a Japanese heiress who lives a secluded life on a countryside estate. But the maid has a secret: She is a pickpocket recruited by a swindler to help seduce the Lady and steal her ..."
+},
+{
+"id": "tt0230600",
+"name": "The Others",
+"poster": "https://images.metahub.space/poster/small/tt0230600/img",
+"background": "https://images.metahub.space/background/medium/tt0230600/img",
+"logo": "https://images.metahub.space/logo/medium/tt0230600/img",
+"releaseInfo": "2001",
+"runtime": "101 min",
+"imdbRating": "7.6",
+"genres": [
+"Horror",
+"Mystery",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 7 times by Reddit's thriller fans.\nIn 1945, immediately following the end of Second World War, a woman who lives with her two photosensitive children on her darkened old family estate in the Channel Islands becomes convinced that the home is haunted."
+},
+{
+"id": "tt2316411",
+"name": "Enemy",
+"poster": "https://images.metahub.space/poster/small/tt2316411/img",
+"background": "https://images.metahub.space/background/medium/tt2316411/img",
+"logo": "https://images.metahub.space/logo/medium/tt2316411/img",
+"releaseInfo": "2014",
+"runtime": "91 min",
+"imdbRating": "6.8",
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 9 times by Reddit's thriller fans.\nA mild-mannered college professor investigates the life of an actor who looks exactly like him."
+},
+{
+"id": "tt1190539",
+"name": "The Chaser",
+"poster": "https://images.metahub.space/poster/small/tt1190539/img",
+"background": "https://images.metahub.space/background/medium/tt1190539/img",
+"logo": "https://images.metahub.space/logo/medium/tt1190539/img",
+"releaseInfo": "2008",
+"runtime": "125 min",
+"imdbRating": "7.8",
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 7 times by Reddit's thriller fans.\nA disgraced ex-policeman who runs a small ring of prostitutes finds himself in a race against time when one of his women goes missing."
+},
+{
+"id": "tt0114746",
+"name": "12 Monkeys",
+"poster": "https://images.metahub.space/poster/small/tt0114746/img",
+"background": "https://images.metahub.space/background/medium/tt0114746/img",
+"logo": "https://images.metahub.space/logo/medium/tt0114746/img",
+"releaseInfo": "1996",
+"runtime": "129 min",
+"imdbRating": "8.0",
+"genres": [
+"Mystery",
+"Sci-Fi",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 6 times by Reddit's thriller fans.\nIn a future world devastated by disease, a convict is sent back in time to gather information about the man-made virus that wiped out most of the human population on the planet."
+},
+{
+"id": "tt2866360",
+"name": "Coherence",
+"poster": "https://images.metahub.space/poster/small/tt2866360/img",
+"background": "https://images.metahub.space/background/medium/tt2866360/img",
+"logo": "https://images.metahub.space/logo/medium/tt2866360/img",
+"releaseInfo": "2014",
+"runtime": "89 min",
+"imdbRating": "7.1",
+"genres": [
+"Mystery",
+"Sci-Fi",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 7 times by Reddit's thriller fans.\nStrange things begin to happen when a group of friends gather for a dinner party on an evening when a comet is passing overhead."
+},
+{
+"id": "tt1187064",
+"name": "Triangle",
+"poster": "https://images.metahub.space/poster/small/tt1187064/img",
+"background": "https://images.metahub.space/background/medium/tt1187064/img",
+"logo": "https://images.metahub.space/logo/medium/tt1187064/img",
+"releaseInfo": "2009",
+"runtime": "99 min",
+"imdbRating": "6.9",
+"genres": [
+"Fantasy",
+"Mystery",
+"Sci-Fi"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 6 times by Reddit's thriller fans.\nFive friends set sail and their yacht is overturned by a strange and sudden storm. A mysterious ship arrives to rescue them, and what happens next cannot be explained."
+},
+{
+"id": "tt4178092",
+"name": "The Gift",
+"poster": "https://images.metahub.space/poster/small/tt4178092/img",
+"background": "https://images.metahub.space/background/medium/tt4178092/img",
+"logo": "https://images.metahub.space/logo/medium/tt4178092/img",
+"releaseInfo": "2015",
+"runtime": "108 min",
+"imdbRating": "7.0",
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 7 times by Reddit's thriller fans.\nA married couple, Simon and Robyn, run into Gordo, an old classmate. Things take a turn when Gordo begins to drop in unannounced at their house and inundates them with mysterious gifts."
+},
+{
+"id": "tt0470752",
+"name": "Ex Machina",
+"poster": "https://images.metahub.space/poster/small/tt0470752/img",
+"background": "https://images.metahub.space/background/medium/tt0470752/img",
+"logo": "https://images.metahub.space/logo/medium/tt0470752/img",
+"releaseInfo": "2015",
+"runtime": "108 min",
+"imdbRating": "7.7",
+"genres": [
+"Drama",
+"Sci-Fi",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 6 times by Reddit's thriller fans.\nA young programmer is selected to participate in a ground-breaking experiment in synthetic intelligence by evaluating the human qualities of a highly advanced humanoid A.I."
+},
+{
+"id": "tt4857264",
+"name": "The Invisible Guest",
+"poster": "https://images.metahub.space/poster/small/tt4857264/img",
+"background": "https://images.metahub.space/background/medium/tt4857264/img",
+"logo": "https://images.metahub.space/logo/medium/tt4857264/img",
+"releaseInfo": "2017",
+"runtime": "107 min",
+"imdbRating": "8.0",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 8 times by Reddit's thriller fans.\nA young businessman wakes up in a hotel room locked from the inside with the dead body of his lover next to him. He hires a prestigious lawyer, and over one night they work together to clarify what happened in a frenetic race agai..."
+},
+{
+"id": "tt5215952",
+"name": "The Wailing",
+"poster": "https://images.metahub.space/poster/small/tt5215952/img",
+"background": "https://images.metahub.space/background/medium/tt5215952/img",
+"logo": "https://images.metahub.space/logo/medium/tt5215952/img",
+"releaseInfo": "2016",
+"runtime": "156 min",
+"imdbRating": "7.4",
+"genres": [
+"Drama",
+"Horror"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 8 times by Reddit's thriller fans.\nSoon after a stranger arrives in a little village, a mysterious sickness starts spreading. A policeman, drawn into the incident, is forced to solve the mystery in order to save his daughter..."
+},
+{
+"id": "tt7939766",
+"name": "I'm Thinking of Ending Things",
+"poster": "https://images.metahub.space/poster/small/tt7939766/img",
+"background": "https://images.metahub.space/background/medium/tt7939766/img",
+"logo": "https://images.metahub.space/logo/medium/tt7939766/img",
+"releaseInfo": "2020",
+"runtime": "135 min",
+"imdbRating": "6.5",
+"genres": [
+"Drama",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 7 times by Reddit's thriller fans.\nFull of misgivings, a young woman travels with her new boyfriend to his parents' secluded farm. Upon arriving, she comes to question everything she thought she knew about him, and herself."
+},
+{
+"id": "tt0309698",
+"name": "Identity",
+"poster": "https://images.metahub.space/poster/small/tt0309698/img",
+"background": "https://images.metahub.space/background/medium/tt0309698/img",
+"logo": "https://images.metahub.space/logo/medium/tt0309698/img",
+"releaseInfo": "2003",
+"runtime": "90 min",
+"imdbRating": "7.3",
+"genres": [
+"Mystery",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 7 times by Reddit's thriller fans.\nStranded at a desolate Nevada motel during a nasty rain storm, ten strangers become acquainted with each other when they realize that they're being killed off one by one."
+},
+{
+"id": "tt2397535",
+"name": "Predestination",
+"poster": "https://images.metahub.space/poster/small/tt2397535/img",
+"background": "https://images.metahub.space/background/medium/tt2397535/img",
+"logo": "https://images.metahub.space/logo/medium/tt2397535/img",
+"releaseInfo": "2015",
+"runtime": "98 min",
+"imdbRating": "7.4",
+"genres": [
+"Action",
+"Drama",
+"Sci-Fi"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 6 times by Reddit's thriller fans.\nAs his last assignment, a temporal agent is tasked to travel back in time and prevent a bomb attack in New York in 1975. The hunt, however, turns out to be beyond the bounds of possibility."
+},
+{
+"id": "tt0071315",
+"name": "Chinatown",
+"poster": "https://images.metahub.space/poster/small/tt0071315/img",
+"background": "https://images.metahub.space/background/medium/tt0071315/img",
+"logo": "https://images.metahub.space/logo/medium/tt0071315/img",
+"releaseInfo": "1974",
+"runtime": "130 min",
+"imdbRating": "8.1",
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 5 times by Reddit's thriller fans.\nA private detective hired to expose an adulterer in 1930s Los Angeles finds himself caught up in a web of deceit, corruption, and murder."
+},
+{
+"id": "tt0100157",
+"name": "Misery",
+"poster": "https://images.metahub.space/poster/small/tt0100157/img",
+"background": "https://images.metahub.space/background/medium/tt0100157/img",
+"logo": "https://images.metahub.space/logo/medium/tt0100157/img",
+"releaseInfo": "1990",
+"runtime": "107 min",
+"imdbRating": "7.8",
+"genres": [
+"Drama",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 6 times by Reddit's thriller fans.\nAfter a famous author is rescued from a car crash by a fan of his novels, he comes to realize that the care he is receiving is only the beginning of a nightmare of captivity and abuse."
+},
+{
+"id": "tt0138704",
+"name": "Pi",
+"poster": "https://images.metahub.space/poster/small/tt0138704/img",
+"background": "https://images.metahub.space/background/medium/tt0138704/img",
+"logo": "https://images.metahub.space/logo/medium/tt0138704/img",
+"releaseInfo": "1998",
+"runtime": "84 min",
+"imdbRating": "7.3",
+"genres": [
+"Drama",
+"Horror",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 6 times by Reddit's thriller fans.\nA paranoid mathematician searches for a key number that will unlock the universal patterns found in nature."
+},
+{
+"id": "tt1020530",
+"name": "Eden Lake",
+"poster": "https://images.metahub.space/poster/small/tt1020530/img",
+"background": "https://images.metahub.space/background/medium/tt1020530/img",
+"logo": "https://images.metahub.space/logo/medium/tt1020530/img",
+"releaseInfo": "2008",
+"runtime": "91 min",
+"imdbRating": "6.7",
+"genres": [
+"Horror",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 7 times by Reddit's thriller fans.\nWhen a couple goes to a remote lake for a romantic getaway, their quiet weekend is shattered by an aggressive group of kids. Rowdiness quickly turns to rage as the teens terrorize them, and a weekend outing becomes a battle for su..."
+},
+{
+"id": "tt0123948",
+"name": "Cure",
+"poster": "https://images.metahub.space/poster/small/tt0123948/img",
+"background": "https://images.metahub.space/background/medium/tt0123948/img",
+"logo": "https://images.metahub.space/logo/medium/tt0123948/img",
+"releaseInfo": "2001",
+"runtime": "111 min",
+"imdbRating": "7.5",
+"genres": [
+"Crime",
+"Horror",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 8 times by Reddit's thriller fans.\nA frustrated detective deals with the case of several gruesome murders committed by people who have no recollection of what they've done."
+},
+{
+"id": "tt0137363",
+"name": "Arlington Road",
+"poster": "https://images.metahub.space/poster/small/tt0137363/img",
+"background": "https://images.metahub.space/background/medium/tt0137363/img",
+"logo": "https://images.metahub.space/logo/medium/tt0137363/img",
+"releaseInfo": "1999",
+"runtime": "117 min",
+"imdbRating": "7.2",
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 4 times by Reddit's thriller fans.\nA man begins to suspect his neighbors are not what they appear to be and their secrets could be deadly."
+},
+{
+"id": "tt0084787",
+"name": "The Thing",
+"poster": "https://images.metahub.space/poster/small/tt0084787/img",
+"background": "https://images.metahub.space/background/medium/tt0084787/img",
+"logo": "https://images.metahub.space/logo/medium/tt0084787/img",
+"releaseInfo": "1982",
+"runtime": "109 min",
+"imdbRating": "8.2",
+"genres": [
+"Horror",
+"Mystery",
+"Sci-Fi"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 6 times by Reddit's thriller fans.\nA research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
+},
+{
+"id": "tt0435625",
+"name": "The Descent",
+"poster": "https://images.metahub.space/poster/small/tt0435625/img",
+"background": "https://images.metahub.space/background/medium/tt0435625/img",
+"logo": "https://images.metahub.space/logo/medium/tt0435625/img",
+"releaseInfo": "2006",
+"runtime": "100 min",
+"imdbRating": "7.2",
+"genres": [
+"Adventure",
+"Horror",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 6 times by Reddit's thriller fans.\nA caving expedition goes horribly wrong when six explorers become trapped and ultimately pursued by a strange breed of predators."
+},
+{
+"id": "tt0117381",
+"name": "Primal Fear",
+"poster": "https://images.metahub.space/poster/small/tt0117381/img",
+"background": "https://images.metahub.space/background/medium/tt0117381/img",
+"logo": "https://images.metahub.space/logo/medium/tt0117381/img",
+"releaseInfo": "1996",
+"runtime": "130 min",
+"imdbRating": "7.7",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 6 times by Reddit's thriller fans.\nA high-profile murder intrigues a publicity hungry lawyer."
+},
+{
+"id": "tt1568346",
+"name": "The Girl with the Dragon Tattoo",
+"poster": "https://images.metahub.space/poster/small/tt1568346/img",
+"background": "https://images.metahub.space/background/medium/tt1568346/img",
+"logo": "https://images.metahub.space/logo/medium/tt1568346/img",
+"releaseInfo": "2011",
+"runtime": "158 min",
+"imdbRating": "7.8",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 5 times by Reddit's thriller fans.\nJournalist Mikael Blomkvist is aided by eccentric hacker Lisbeth Salander in his search for a woman who has been missing for 40 years."
+},
+{
+"id": "tt0105236",
+"name": "Reservoir Dogs",
+"poster": "https://images.metahub.space/poster/small/tt0105236/img",
+"background": "https://images.metahub.space/background/medium/tt0105236/img",
+"logo": "https://images.metahub.space/logo/medium/tt0105236/img",
+"releaseInfo": "1992",
+"runtime": "99 min",
+"imdbRating": "8.2",
+"genres": [
+"Crime",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 5 times by Reddit's thriller fans.\nWhen a simple jewelry heist goes horribly wrong, the surviving criminals begin to suspect that one of them is a police informant."
+},
+{
+"id": "tt0425210",
+"name": "Lucky Number Slevin",
+"poster": "https://images.metahub.space/poster/small/tt0425210/img",
+"background": "https://images.metahub.space/background/medium/tt0425210/img",
+"logo": "https://images.metahub.space/logo/medium/tt0425210/img",
+"releaseInfo": "2006",
+"runtime": "110 min",
+"imdbRating": "7.7",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 6 times by Reddit's thriller fans.\nA case of mistaken identity lands Slevin into the middle of a war being plotted by two of the city's rival crime bosses. Under constant surveillance by Detective Brikowski and assassin Goodkat, he must get them before they get him."
+},
+{
+"id": "tt1255953",
+"name": "Incendies",
+"poster": "https://images.metahub.space/poster/small/tt1255953/img",
+"background": "https://images.metahub.space/background/medium/tt1255953/img",
+"logo": "https://images.metahub.space/logo/medium/tt1255953/img",
+"releaseInfo": "2011",
+"runtime": "131 min",
+"imdbRating": "8.3",
+"genres": [
+"Drama",
+"Mystery",
+"War"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 6 times by Reddit's thriller fans.\nTwins journey to the Middle East to discover their family history and fulfill their mother's last wishes."
+},
+{
+"id": "tt2400463",
+"name": "The Invitation",
+"poster": "https://images.metahub.space/poster/small/tt2400463/img",
+"background": "https://images.metahub.space/background/medium/tt2400463/img",
+"logo": "https://images.metahub.space/logo/medium/tt2400463/img",
+"releaseInfo": "2016",
+"runtime": "100 min",
+"imdbRating": "6.6",
+"genres": [
+"Drama",
+"Horror",
+"Mystery"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 6 times by Reddit's thriller fans.\nWhen a man accepts an invitation to a dinner party hosted by his ex-wife, the unsettling past reopens old wounds and creates new tensions."
+},
+{
+"id": "tt0166924",
+"name": "Mulholland Drive",
+"poster": "https://images.metahub.space/poster/small/tt0166924/img",
+"background": "https://images.metahub.space/background/medium/tt0166924/img",
+"logo": "https://images.metahub.space/logo/medium/tt0166924/img",
+"releaseInfo": "2001",
+"runtime": "147 min",
+"imdbRating": "7.9",
+"genres": [
+"Drama",
+"Mystery",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 5 times by Reddit's thriller fans.\nAfter a car wreck on Mulholland Drive renders a woman amnesiac, she and a Hollywood-hopeful search for clues and answers across Los Angeles in a twisting venture beyond dreams and reality."
+},
+{
+"id": "tt0840361",
+"name": "The Town",
+"poster": "https://images.metahub.space/poster/small/tt0840361/img",
+"background": "https://images.metahub.space/background/medium/tt0840361/img",
+"logo": "https://images.metahub.space/logo/medium/tt0840361/img",
+"releaseInfo": "2010",
+"runtime": "125 min",
+"imdbRating": "7.5",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"type": "movie",
+"posterShape": "poster",
+"description": "Recommended 8 times by Reddit's thriller fans.\nA proficient group of thieves rob a bank and hold the manager hostage. Things begin to get complicated when one of the crew members falls in love with her."
+}
+],
 "shows": [
 {
-"id": "tt5290382",
-"name": "Mindhunter",
-"poster": "https://images.metahub.space/poster/small/tt5290382/img",
-"background": "https://images.metahub.space/background/medium/tt5290382/img",
-"logo": "https://images.metahub.space/logo/medium/tt5290382/img",
-"releaseInfo": "2017–2019",
-"runtime": "54 min",
-"imdbRating": "8.6",
+"id": "tt0306414",
+"name": "The Wire",
+"poster": "https://images.metahub.space/poster/small/tt0306414/img",
+"background": "https://images.metahub.space/background/medium/tt0306414/img",
+"logo": "https://images.metahub.space/logo/medium/tt0306414/img",
+"releaseInfo": "2002–2008",
+"runtime": "59 min",
+"imdbRating": "9.3",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Finished, 5 seasons, about 59 hours. Similar to Breaking Bad.\nThe Baltimore drug scene, as seen through the eyes of drug dealers and law enforcement."
+},
+{
+"id": "tt5753856",
+"name": "Dark",
+"poster": "https://images.metahub.space/poster/small/tt5753856/img",
+"background": "https://images.metahub.space/background/medium/tt5753856/img",
+"logo": "https://images.metahub.space/logo/medium/tt5753856/img",
+"releaseInfo": "2017–2020",
+"runtime": "56 min",
+"imdbRating": "8.7",
 "genres": [
 "Crime",
 "Drama",
@@ -5580,7 +6683,25 @@
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Ended, 2 seasons, about 17 hours. Never got a real ending. Similar to Se7en.\nIn the late 1970s, two FBI agents broaden the realm of criminal science by investigating the psychology behind murder and end up getting too close to real-life monsters."
+"description": "Ended, 3 seasons, about 24 hours. Reddit's Breaking Bad fans recommend it.\nA family saga with a supernatural twist, set in a German town where the disappearance of two young children exposes the relationships among four families."
+},
+{
+"id": "tt2149175",
+"name": "The Americans",
+"poster": "https://images.metahub.space/poster/small/tt2149175/img",
+"background": "https://images.metahub.space/background/medium/tt2149175/img",
+"logo": "https://images.metahub.space/logo/medium/tt2149175/img",
+"releaseInfo": "2013–2018",
+"runtime": "47 min",
+"imdbRating": "8.4",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 6 seasons, about 59 hours. Reddit's Breaking Bad fans recommend it.\nAt the height of the Cold War, married KGB spies pose as Americans in Washington, D.C."
 },
 {
 "id": "tt2356777",
@@ -5601,6 +6722,24 @@
 "description": "Still going, 4 seasons, about 30 hours. New story every season, 1 is the best and 2 is the weak one. Similar to Se7en.\nAnthology series in which police investigations unearth the personal and professional secrets of those involved, both within and outside the law."
 },
 {
+"id": "tt2699128",
+"name": "The Leftovers",
+"poster": "https://images.metahub.space/poster/small/tt2699128/img",
+"background": "https://images.metahub.space/background/medium/tt2699128/img",
+"logo": "https://images.metahub.space/logo/medium/tt2699128/img",
+"releaseInfo": "2014–2017",
+"runtime": "58 min",
+"imdbRating": "8.3",
+"genres": [
+"Drama",
+"Fantasy",
+"Mystery"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 3 seasons, about 27 hours. Reddit's Breaking Bad fans recommend it.\nThree years after the disappearance of 2% of the global human population, a group of people in a small New York community try to continue their lives while coping with the tragedy of the unexplained nature of the event."
+},
+{
 "id": "tt0141842",
 "name": "The Sopranos",
 "poster": "https://images.metahub.space/poster/small/tt0141842/img",
@@ -5618,22 +6757,38 @@
 "description": "Finished, 6 seasons, about 77 hours. Similar to Breaking Bad.\nNew Jersey mob boss Tony Soprano deals with personal and professional issues in his home and business life that affect his mental state, leading him to seek professional psychiatric counseling."
 },
 {
-"id": "tt5071412",
-"name": "Ozark",
-"poster": "https://images.metahub.space/poster/small/tt5071412/img",
-"background": "https://images.metahub.space/background/medium/tt5071412/img",
-"logo": "https://images.metahub.space/logo/medium/tt5071412/img",
-"releaseInfo": "2017–2022",
+"id": "tt7660850",
+"name": "Succession",
+"poster": "https://images.metahub.space/poster/small/tt7660850/img",
+"background": "https://images.metahub.space/background/medium/tt7660850/img",
+"logo": "https://images.metahub.space/logo/medium/tt7660850/img",
+"releaseInfo": "2018–2023",
 "runtime": "61 min",
-"imdbRating": "8.4",
+"imdbRating": "8.8",
 "genres": [
-"Crime",
-"Drama",
-"Thriller"
+"Comedy",
+"Drama"
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Finished, 4 seasons, about 45 hours. Similar to Breaking Bad.\nA financial advisor drags his family from Chicago to the Missouri Ozarks, where he must launder money to appease a drug boss."
+"description": "Finished, 4 seasons, about 40 hours. Awful people, great show.\nThe Roy family is known for controlling the biggest media and entertainment company in the world. However, their world changes when their father steps down from the company."
+},
+{
+"id": "tt0979432",
+"name": "Boardwalk Empire",
+"poster": "https://images.metahub.space/poster/small/tt0979432/img",
+"background": "https://images.metahub.space/background/medium/tt0979432/img",
+"logo": "https://images.metahub.space/logo/medium/tt0979432/img",
+"releaseInfo": "2010–2014",
+"runtime": "56 min",
+"imdbRating": "8.5",
+"genres": [
+"Crime",
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Finished, 5 seasons, about 52 hours. Similar to The Sopranos.\nAn Atlantic City politician plays both sides of the law by conspiring with gangsters during the Prohibition era."
 },
 {
 "id": "tt2802850",
@@ -5654,40 +6809,21 @@
 "description": "Still going, 5 seasons, about 44 hours. New story every season. Similar to No Country for Old Men.\nVarious chronicles of deception, intrigue, and murder in and around frozen Minnesota. All of these tales mysteriously lead back one way or another to Fargo, North Dakota."
 },
 {
-"id": "tt2707408",
-"name": "Narcos",
-"poster": "https://images.metahub.space/poster/small/tt2707408/img",
-"background": "https://images.metahub.space/background/medium/tt2707408/img",
-"logo": "https://images.metahub.space/logo/medium/tt2707408/img",
-"releaseInfo": "2015–2017",
-"runtime": "52 min",
+"id": "tt0248654",
+"name": "Six Feet Under",
+"poster": "https://images.metahub.space/poster/small/tt0248654/img",
+"background": "https://images.metahub.space/background/medium/tt0248654/img",
+"logo": "https://images.metahub.space/logo/medium/tt0248654/img",
+"releaseInfo": "2001–2005",
+"runtime": "55 min",
 "imdbRating": "8.7",
 "genres": [
-"Biography",
-"Crime",
+"Comedy",
 "Drama"
 ],
 "type": "series",
 "posterShape": "poster",
-"description": "Finished, 3 seasons, about 26 hours. Similar to Breaking Bad.\nA chronicled look at the criminal exploits of Colombian drug lord Pablo Escobar, as well as the many other drug kingpins who plagued the country through the years."
-},
-{
-"id": "tt4158110",
-"name": "Mr. Robot",
-"poster": "https://images.metahub.space/poster/small/tt4158110/img",
-"background": "https://images.metahub.space/background/medium/tt4158110/img",
-"logo": "https://images.metahub.space/logo/medium/tt4158110/img",
-"releaseInfo": "2015–2019",
-"runtime": "50 min",
-"imdbRating": "8.5",
-"genres": [
-"Crime",
-"Drama",
-"Thriller"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Finished, 4 seasons, about 38 hours. Similar to Nightcrawler.\nElliot, a brilliant but unstable cyber-security engineer and vigilante hacker, becomes a key figure in a complex game of global chaos when he and his shadowy allies try to take down the corrupt corporation his company is paid to p..."
+"description": "Ended, 5 seasons, about 58 hours. Reddit's Breaking Bad fans recommend it.\nWhen death is your business, what is your life? Laced with irony and dark situational humor, the show approaches the subject of death through the eyes of the Fisher family, who owns and operates a funeral home in Los Angeles."
 },
 {
 "id": "tt0286486",
@@ -5708,6 +6844,77 @@
 "description": "Finished, 7 seasons, about 69 hours. Similar to Breaking Bad.\nA gang of corrupt Los Angeles Police Department cops uses illegal methods to maintain law and order, whilst engaging in a series of undercover dealings secretly in order to get rich."
 },
 {
+"id": "tt0348914",
+"name": "Deadwood",
+"poster": "https://images.metahub.space/poster/small/tt0348914/img",
+"background": "https://images.metahub.space/background/medium/tt0348914/img",
+"logo": "https://images.metahub.space/logo/medium/tt0348914/img",
+"releaseInfo": "2004–2006",
+"runtime": "31S min",
+"imdbRating": "8.6",
+"genres": [
+"Crime",
+"Drama",
+"History"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 3 seasons. Reddit's Breaking Bad fans recommend it.\nA show set in the late 1800s, revolving around the characters of Deadwood, South Dakota; a town of deep corruption and crime."
+},
+{
+"id": "tt4158110",
+"name": "Mr. Robot",
+"poster": "https://images.metahub.space/poster/small/tt4158110/img",
+"background": "https://images.metahub.space/background/medium/tt4158110/img",
+"logo": "https://images.metahub.space/logo/medium/tt4158110/img",
+"releaseInfo": "2015–2019",
+"runtime": "50 min",
+"imdbRating": "8.5",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Finished, 4 seasons, about 38 hours. Similar to Nightcrawler.\nElliot, a brilliant but unstable cyber-security engineer and vigilante hacker, becomes a key figure in a complex game of global chaos when he and his shadowy allies try to take down the corrupt corporation his company is paid to p..."
+},
+{
+"id": "tt1489428",
+"name": "Justified",
+"poster": "https://images.metahub.space/poster/small/tt1489428/img",
+"background": "https://images.metahub.space/background/medium/tt1489428/img",
+"logo": "https://images.metahub.space/logo/medium/tt1489428/img",
+"releaseInfo": "2010–2015",
+"runtime": "45 min",
+"imdbRating": "8.6",
+"genres": [
+"Action",
+"Crime",
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Finished, 6 seasons, about 58 hours. Similar to No Country for Old Men.\nEnforcing his own brand of justice, U.S. Marshal Raylan Givens, a strong-willed, quiet law-man haunted by his past, returns to his native town to see that justice is served to those in need."
+},
+{
+"id": "tt5875444",
+"name": "Slow Horses",
+"poster": "https://images.metahub.space/poster/small/tt5875444/img",
+"background": "https://images.metahub.space/background/medium/tt5875444/img",
+"logo": "https://images.metahub.space/logo/medium/tt5875444/img",
+"releaseInfo": "2022–",
+"runtime": "46 min",
+"imdbRating": "8.4",
+"genres": [
+"Drama",
+"Thriller"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Still going, 6 seasons, about 28 hours. A sharp spy thriller.\nA dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces."
+},
+{
 "id": "tt2017109",
 "name": "Banshee",
 "poster": "https://images.metahub.space/poster/small/tt2017109/img",
@@ -5724,6 +6931,662 @@
 "type": "series",
 "posterShape": "poster",
 "description": "Finished, 4 seasons, about 35 hours. Similar to John Wick.\nAn ex-con assumes the identity of a murdered sheriff in the small town of Banshee, Pennsylvania, where he has some unfinished business."
+},
+{
+"id": "tt7472896",
+"name": "Mr Inbetween",
+"poster": "https://images.metahub.space/poster/small/tt7472896/img",
+"background": "https://images.metahub.space/background/medium/tt7472896/img",
+"logo": "https://images.metahub.space/logo/medium/tt7472896/img",
+"releaseInfo": "2018–2021",
+"runtime": "25 min",
+"imdbRating": "8.7",
+"genres": [
+"Comedy",
+"Crime",
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 3 seasons, about 11 hours. Reddit's Breaking Bad fans recommend it.\nRay Shoesmith is a father, ex-husband, boyfriend, brother and best friend; tough roles to juggle in the modern age. Especially, when you're also a criminal for hire."
+},
+{
+"id": "tt3230854",
+"name": "The Expanse",
+"poster": "https://images.metahub.space/poster/small/tt3230854/img",
+"background": "https://images.metahub.space/background/medium/tt3230854/img",
+"logo": "https://images.metahub.space/logo/medium/tt3230854/img",
+"releaseInfo": "2015–2022",
+"runtime": "46 min",
+"imdbRating": "8.5",
+"genres": [
+"Drama",
+"Mystery",
+"Sci-Fi"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 6 seasons, about 48 hours. Reddit's Breaking Bad fans recommend it.\nThe disappearance of rich-girl-turned-political-activist links the lives of a Ceres detective, an accidental ship captain and U.N. politician. Amidst political tension between Earth, Mars and the Belt, they unravel the greatest co..."
+},
+{
+"id": "tt5071412",
+"name": "Ozark",
+"poster": "https://images.metahub.space/poster/small/tt5071412/img",
+"background": "https://images.metahub.space/background/medium/tt5071412/img",
+"logo": "https://images.metahub.space/logo/medium/tt5071412/img",
+"releaseInfo": "2017–2022",
+"runtime": "61 min",
+"imdbRating": "8.4",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Finished, 4 seasons, about 45 hours. Similar to Breaking Bad.\nA financial advisor drags his family from Chicago to the Missouri Ozarks, where he must launder money to appease a drug boss."
+},
+{
+"id": "tt14688458",
+"name": "Silo",
+"poster": "https://images.metahub.space/poster/small/tt14688458/img",
+"background": "https://images.metahub.space/background/medium/tt14688458/img",
+"logo": "https://images.metahub.space/logo/medium/tt14688458/img",
+"releaseInfo": "2023–",
+"runtime": "51 min",
+"imdbRating": "8.1",
+"genres": [
+"Adventure",
+"Drama",
+"Mystery"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Still going, 3 seasons, about 26 hours. Reddit's Breaking Bad fans recommend it.\nMen and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface."
+},
+{
+"id": "tt2375692",
+"name": "Black Sails",
+"poster": "https://images.metahub.space/poster/small/tt2375692/img",
+"background": "https://images.metahub.space/background/medium/tt2375692/img",
+"logo": "https://images.metahub.space/logo/medium/tt2375692/img",
+"releaseInfo": "2014–2017",
+"runtime": "56 min",
+"imdbRating": "8.2",
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 4 seasons, about 35 hours. Reddit's Breaking Bad fans recommend it.\nCaptain Flint and his pirates hunt treasure and fight for the survival of New Providence Island."
+},
+{
+"id": "tt0098936",
+"name": "Twin Peaks",
+"poster": "https://images.metahub.space/poster/small/tt0098936/img",
+"background": "https://images.metahub.space/background/medium/tt0098936/img",
+"logo": "https://images.metahub.space/logo/medium/tt0098936/img",
+"releaseInfo": "1990–1991",
+"runtime": "86 min",
+"imdbRating": "8.7",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 2 seasons, about 43 hours. Reddit's Breaking Bad fans recommend it.\nAn idiosyncratic FBI agent investigates the murder of a young woman in the even more idiosyncratic town of Twin Peaks."
+},
+{
+"id": "tt15435876",
+"name": "The Penguin",
+"poster": "https://images.metahub.space/poster/small/tt15435876/img",
+"background": "https://images.metahub.space/background/medium/tt15435876/img",
+"logo": "https://images.metahub.space/logo/medium/tt15435876/img",
+"releaseInfo": "2024",
+"runtime": "57 min",
+"imdbRating": "8.6",
+"genres": [
+"Crime",
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Finished, 1 season, about 8 hours. Similar to The Batman.\nFollowing the events of The Batman (2022), Oz Cobb, a.k.a. the Penguin, makes a play to seize the reins of the crime world in Gotham."
+},
+{
+"id": "tt9813792",
+"name": "From",
+"poster": "https://images.metahub.space/poster/small/tt9813792/img",
+"background": "https://images.metahub.space/background/medium/tt9813792/img",
+"logo": "https://images.metahub.space/logo/medium/tt9813792/img",
+"releaseInfo": "2022–",
+"runtime": "51 min",
+"imdbRating": "7.7",
+"genres": [
+"Drama",
+"Fantasy",
+"Horror"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Still going, 4 seasons, about 34 hours. Reddit's Breaking Bad fans recommend it.\nA town with a hidden secret experiences strange occurrences that intensify at night. Mysterious forces disrupt everyday routines as residents try to preserve stability and community while attempting to comprehend their surroundings."
+},
+{
+"id": "tt0944947",
+"name": "Game of Thrones",
+"poster": "https://images.metahub.space/poster/small/tt0944947/img",
+"background": "https://images.metahub.space/background/medium/tt0944947/img",
+"logo": "https://images.metahub.space/logo/medium/tt0944947/img",
+"releaseInfo": "2011–2019",
+"runtime": "57 min",
+"imdbRating": "9.2",
+"genres": [
+"Drama",
+"Fantasy"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Finished, 8 seasons, about 69 hours. Drops off hard in the last two seasons. Big, dark and brutal.\nNine noble families vie for control of Westeros and the Iron Throne, while an ancient threat beyond The Wall begins to stir."
+},
+{
+"id": "tt7366338",
+"name": "Chernobyl",
+"poster": "https://images.metahub.space/poster/small/tt7366338/img",
+"background": "https://images.metahub.space/background/medium/tt7366338/img",
+"logo": "https://images.metahub.space/logo/medium/tt7366338/img",
+"releaseInfo": "2019",
+"runtime": "65 min",
+"imdbRating": "9.3",
+"genres": [
+"Drama",
+"History",
+"Thriller"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Finished, 1 season, about 5 hours. Tense true story.\nIn April 1986, the city of Chernobyl in the Soviet Union suffers one of the worst nuclear disasters in the history of mankind. Consequently, many heroes put their lives on the line in the following days, weeks and months."
+},
+{
+"id": "tt4179452",
+"name": "The Last Kingdom",
+"poster": "https://images.metahub.space/poster/small/tt4179452/img",
+"background": "https://images.metahub.space/background/medium/tt4179452/img",
+"logo": "https://images.metahub.space/logo/medium/tt4179452/img",
+"releaseInfo": "2015–2022",
+"runtime": "57 min",
+"imdbRating": "8.5",
+"genres": [
+"Action",
+"Drama",
+"History"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 5 seasons, about 44 hours. Reddit's Breaking Bad fans recommend it.\nAs Alfred the Great defends his kingdom from Norse invaders, Uhtred--born a Saxon but raised by Vikings--seeks to claim his ancestral birthright."
+},
+{
+"id": "tt13406094",
+"name": "The White Lotus",
+"poster": "https://images.metahub.space/poster/small/tt13406094/img",
+"background": "https://images.metahub.space/background/medium/tt13406094/img",
+"logo": "https://images.metahub.space/logo/medium/tt13406094/img",
+"releaseInfo": "2021–",
+"runtime": "61 min",
+"imdbRating": "8.0",
+"genres": [
+"Comedy",
+"Drama",
+"Mystery"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Still going, 3 seasons, about 21 hours. Reddit's Breaking Bad fans recommend it.\nThe exploits of various guests and employees of a luxury resort over the span of a week."
+},
+{
+"id": "tt0411008",
+"name": "Lost",
+"poster": "https://images.metahub.space/poster/small/tt0411008/img",
+"background": "https://images.metahub.space/background/medium/tt0411008/img",
+"logo": "https://images.metahub.space/logo/medium/tt0411008/img",
+"releaseInfo": "2004–2010",
+"runtime": "44 min",
+"imdbRating": "8.3",
+"genres": [
+"Adventure",
+"Drama",
+"Fantasy"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 6 seasons, about 88 hours. Reddit's Breaking Bad fans recommend it.\nThe survivors of a plane crash are forced to work together in order to survive on a seemingly deserted tropical island."
+},
+{
+"id": "tt1124373",
+"name": "Sons of Anarchy",
+"poster": "https://images.metahub.space/poster/small/tt1124373/img",
+"background": "https://images.metahub.space/background/medium/tt1124373/img",
+"logo": "https://images.metahub.space/logo/medium/tt1124373/img",
+"releaseInfo": "2008–2014",
+"runtime": "52 min",
+"imdbRating": "8.5",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Finished, 7 seasons, about 80 hours. Similar to Breaking Bad.\nA biker struggles to balance being a father and being involved in an outlaw motorcycle club."
+},
+{
+"id": "tt2085059",
+"name": "Black Mirror",
+"poster": "https://images.metahub.space/poster/small/tt2085059/img",
+"background": "https://images.metahub.space/background/medium/tt2085059/img",
+"logo": "https://images.metahub.space/logo/medium/tt2085059/img",
+"releaseInfo": "2011–",
+"runtime": "59 min",
+"imdbRating": "8.7",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Still going, 7 seasons, about 31 hours. New story every episode, watch in any order. Similar to Get Out.\nFeaturing stand-alone dramas -- sharp, suspenseful, satirical tales that explore techno-paranoia -- \"Black Mirror\" is a contemporary reworking of \"The Twilight Zone\" with stories that tap into the collective unease about the moder..."
+},
+{
+"id": "tt11712058",
+"name": "Mayor of Kingstown",
+"poster": "https://images.metahub.space/poster/small/tt11712058/img",
+"background": "https://images.metahub.space/background/medium/tt11712058/img",
+"logo": "https://images.metahub.space/logo/medium/tt11712058/img",
+"releaseInfo": "2021–",
+"runtime": "48 min",
+"imdbRating": "8.1",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Still going, 4 seasons, about 32 hours. Similar to Sicario.\nThe McLusky family are power brokers tackling themes of systemic racism, corruption and inequality in Kingstown, Michigan, where the business of incarceration is the only thriving industry."
+},
+{
+"id": "tt0185906",
+"name": "Band of Brothers",
+"poster": "https://images.metahub.space/poster/small/tt0185906/img",
+"background": "https://images.metahub.space/background/medium/tt0185906/img",
+"logo": "https://images.metahub.space/logo/medium/tt0185906/img",
+"releaseInfo": "2001",
+"runtime": "63 min",
+"imdbRating": "9.4",
+"genres": [
+"Action",
+"Drama",
+"History"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 1 season, about 10 hours. Reddit's Breaking Bad fans recommend it.\nThe men of Easy Company, 506th Parachute Infantry Regiment, train for war and fight across Europe during World War II, forging bonds of brotherhood amid the brutal realities of combat."
+},
+{
+"id": "tt1796960",
+"name": "Homeland",
+"poster": "https://images.metahub.space/poster/small/tt1796960/img",
+"background": "https://images.metahub.space/background/medium/tt1796960/img",
+"logo": "https://images.metahub.space/logo/medium/tt1796960/img",
+"releaseInfo": "2011–2020",
+"runtime": "53 min",
+"imdbRating": "8.3",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 8 seasons, about 85 hours. Reddit's Breaking Bad fans recommend it.\nA bipolar CIA Case Officer conducts covert operations to protect her nation from terrorist acts."
+},
+{
+"id": "tt2707408",
+"name": "Narcos",
+"poster": "https://images.metahub.space/poster/small/tt2707408/img",
+"background": "https://images.metahub.space/background/medium/tt2707408/img",
+"logo": "https://images.metahub.space/logo/medium/tt2707408/img",
+"releaseInfo": "2015–2017",
+"runtime": "52 min",
+"imdbRating": "8.7",
+"genres": [
+"Biography",
+"Crime",
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Finished, 3 seasons, about 26 hours. Similar to Breaking Bad.\nA chronicled look at the criminal exploits of Colombian drug lord Pablo Escobar, as well as the many other drug kingpins who plagued the country through the years."
+},
+{
+"id": "tt0804503",
+"name": "Mad Men",
+"poster": "https://images.metahub.space/poster/small/tt0804503/img",
+"background": "https://images.metahub.space/background/medium/tt0804503/img",
+"logo": "https://images.metahub.space/logo/medium/tt0804503/img",
+"releaseInfo": "2007–2015",
+"runtime": "50 min",
+"imdbRating": "8.7",
+"genres": [
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 7 seasons, about 77 hours. Reddit's Breaking Bad fans recommend it.\nA drama about one of New York's most prestigious ad agencies at the beginning of the 1960s, focusing on one of the firm's most mysterious but extremely talented ad executives, Donald Draper."
+},
+{
+"id": "tt5574490",
+"name": "Animal Kingdom",
+"poster": "https://images.metahub.space/poster/small/tt5574490/img",
+"background": "https://images.metahub.space/background/medium/tt5574490/img",
+"logo": "https://images.metahub.space/logo/medium/tt5574490/img",
+"releaseInfo": "2016–2022",
+"runtime": "46 min",
+"imdbRating": "8.2",
+"genres": [
+"Crime",
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 6 seasons, about 58 hours. Reddit's Breaking Bad fans recommend it.\nCenters on a Southern California family, whose excessive lifestyle is fueled by their criminal activities."
+},
+{
+"id": "tt6048596",
+"name": "The Sinner",
+"poster": "https://images.metahub.space/poster/small/tt6048596/img",
+"background": "https://images.metahub.space/background/medium/tt6048596/img",
+"logo": "https://images.metahub.space/logo/medium/tt6048596/img",
+"releaseInfo": "2017–2021",
+"runtime": "45 min",
+"imdbRating": "7.8",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 4 seasons, about 24 hours. Reddit's Breaking Bad fans recommend it.\nDetective Ambrose employs some unusual tactics, and a deep capacity for empathy to solve his cases. His boundless dedication is driven by his dark past, leading him into powerful and often dangerously intimate bonds with his suspe..."
+},
+{
+"id": "tt2401256",
+"name": "The Night Of",
+"poster": "https://images.metahub.space/poster/small/tt2401256/img",
+"background": "https://images.metahub.space/background/medium/tt2401256/img",
+"logo": "https://images.metahub.space/logo/medium/tt2401256/img",
+"releaseInfo": "2016",
+"runtime": "66 min",
+"imdbRating": "8.4",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Finished, 1 season, about 9 hours. Similar to Se7en.\nAfter a night of partying with a woman he picked up, a man wakes up to find her stabbed to death and is charged with her murder."
+},
+{
+"id": "tt4687882",
+"name": "Patriot",
+"poster": "https://images.metahub.space/poster/small/tt4687882/img",
+"background": "https://images.metahub.space/background/medium/tt4687882/img",
+"logo": "https://images.metahub.space/logo/medium/tt4687882/img",
+"releaseInfo": "2015–2018",
+"runtime": "47 min",
+"imdbRating": "8.2",
+"genres": [
+"Comedy",
+"Drama",
+"Thriller"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 2 seasons, about 14 hours. Reddit's Breaking Bad fans recommend it.\nFollows the complicated life of intelligence officer John Tavner, whose latest assignment--to prevent Iran from going nuclear--requires him to forgo all safety nets and assume a perilous, non-official cover."
+},
+{
+"id": "tt5290382",
+"name": "Mindhunter",
+"poster": "https://images.metahub.space/poster/small/tt5290382/img",
+"background": "https://images.metahub.space/background/medium/tt5290382/img",
+"logo": "https://images.metahub.space/logo/medium/tt5290382/img",
+"releaseInfo": "2017–2019",
+"runtime": "54 min",
+"imdbRating": "8.6",
+"genres": [
+"Crime",
+"Drama",
+"Mystery"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 2 seasons, about 17 hours. Never got a real ending. Similar to Se7en.\nIn the late 1970s, two FBI agents broaden the realm of criminal science by investigating the psychology behind murder and end up getting too close to real-life monsters."
+},
+{
+"id": "tt1119644",
+"name": "Fringe",
+"poster": "https://images.metahub.space/poster/small/tt1119644/img",
+"background": "https://images.metahub.space/background/medium/tt1119644/img",
+"logo": "https://images.metahub.space/logo/medium/tt1119644/img",
+"releaseInfo": "2008–2013",
+"runtime": "2 min",
+"imdbRating": "8.4",
+"genres": [
+"Drama",
+"Mystery",
+"Sci-Fi"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 5 seasons, about 3 hours. Reddit's Breaking Bad fans recommend it.\nAn F.B.I. agent is forced to work with an institutionalized scientist and his son in order to rationalize a brewing storm of unexplained phenomena."
+},
+{
+"id": "tt10574558",
+"name": "Midnight Mass",
+"poster": "https://images.metahub.space/poster/small/tt10574558/img",
+"background": "https://images.metahub.space/background/medium/tt10574558/img",
+"logo": "https://images.metahub.space/logo/medium/tt10574558/img",
+"releaseInfo": "2021",
+"runtime": "65 min",
+"imdbRating": "7.7",
+"genres": [
+"Drama",
+"Fantasy",
+"Horror"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 1 season, about 8 hours. Reddit's Breaking Bad fans recommend it.\nAn isolated island community experiences miraculous events - and frightening omens - after the arrival of a charismatic, mysterious young priest."
+},
+{
+"id": "tt7440726",
+"name": "Your Honor",
+"poster": "https://images.metahub.space/poster/small/tt7440726/img",
+"background": "https://images.metahub.space/background/medium/tt7440726/img",
+"logo": "https://images.metahub.space/logo/medium/tt7440726/img",
+"releaseInfo": "2020–2023",
+"runtime": "56 min",
+"imdbRating": "7.6",
+"genres": [
+"Crime",
+"Drama",
+"Thriller"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Finished, 2 seasons, about 19 hours. Similar to Breaking Bad.\nA judge confronts his convictions when his son is involved in a hit-and-run that embroils an organized-crime family."
+},
+{
+"id": "tt7016936",
+"name": "Killing Eve",
+"poster": "https://images.metahub.space/poster/small/tt7016936/img",
+"background": "https://images.metahub.space/background/medium/tt7016936/img",
+"logo": "https://images.metahub.space/logo/medium/tt7016936/img",
+"releaseInfo": "2018–2022",
+"runtime": "42 min",
+"imdbRating": "8.0",
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 4 seasons, about 22 hours. Reddit's Breaking Bad fans recommend it.\nAfter a series of events, the lives of a security operative and an assassin become inextricably linked."
+},
+{
+"id": "tt1856010",
+"name": "House of Cards",
+"poster": "https://images.metahub.space/poster/small/tt1856010/img",
+"background": "https://images.metahub.space/background/medium/tt1856010/img",
+"logo": "https://images.metahub.space/logo/medium/tt1856010/img",
+"releaseInfo": "2013–2018",
+"runtime": "51 min",
+"imdbRating": "8.6",
+"genres": [
+"Drama",
+"Thriller"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 6 seasons, about 62 hours. Reddit's Breaking Bad fans recommend it.\nA Congressman works with his equally conniving wife to exact revenge on the people who betrayed him."
+},
+{
+"id": "tt2937900",
+"name": "The Knick",
+"poster": "https://images.metahub.space/poster/small/tt2937900/img",
+"background": "https://images.metahub.space/background/medium/tt2937900/img",
+"logo": "https://images.metahub.space/logo/medium/tt2937900/img",
+"releaseInfo": "2014–2015",
+"runtime": "52 min",
+"imdbRating": "8.4",
+"genres": [
+"Drama",
+"History"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 2 seasons, about 17 hours. Reddit's Breaking Bad fans recommend it.\nSet in New York in 1900, The Knick centers around the groundbreaking Knickerbocker Hospital."
+},
+{
+"id": "tt2306299",
+"name": "Vikings",
+"poster": "https://images.metahub.space/poster/small/tt2306299/img",
+"background": "https://images.metahub.space/background/medium/tt2306299/img",
+"logo": "https://images.metahub.space/logo/medium/tt2306299/img",
+"releaseInfo": "2013–2020",
+"runtime": "46 min",
+"imdbRating": "8.5",
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 6 seasons, about 68 hours. Reddit's Breaking Bad fans recommend it.\nVikings transports us to the brutal and mysterious world of Ragnar Lothbrok, a Viking warrior and farmer who yearns to explore--and raid--the distant shores across the ocean."
+},
+{
+"id": "tt12637874",
+"name": "Fallout",
+"poster": "https://images.metahub.space/poster/small/tt12637874/img",
+"background": "https://images.metahub.space/background/medium/tt12637874/img",
+"logo": "https://images.metahub.space/logo/medium/tt12637874/img",
+"releaseInfo": "2024–",
+"runtime": "56 min",
+"imdbRating": "8.3",
+"genres": [
+"Action",
+"Adventure",
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Still going, 2 seasons, about 15 hours. Similar to The Boys.\nIn a future, post-apocalyptic Los Angeles brought about by nuclear decimation, citizens must live in underground bunkers to protect themselves from radiation, mutants and bandits."
+},
+{
+"id": "tt14452776",
+"name": "The Bear",
+"poster": "https://images.metahub.space/poster/small/tt14452776/img",
+"background": "https://images.metahub.space/background/medium/tt14452776/img",
+"logo": "https://images.metahub.space/logo/medium/tt14452776/img",
+"releaseInfo": "2022–2026",
+"runtime": "35 min",
+"imdbRating": "8.5",
+"genres": [
+"Comedy",
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 5 seasons, about 27 hours. Similar to Whiplash.\nA young chef from the fine-dining world returns to Chicago to run his family's sandwich shop."
+},
+{
+"id": "tt11041332",
+"name": "Yellowjackets",
+"poster": "https://images.metahub.space/poster/small/tt11041332/img",
+"background": "https://images.metahub.space/background/medium/tt11041332/img",
+"logo": "https://images.metahub.space/logo/medium/tt11041332/img",
+"releaseInfo": "2021–",
+"runtime": "58 min",
+"imdbRating": "7.7",
+"genres": [
+"Drama",
+"Horror",
+"Mystery"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Still going, 4 seasons, about 33 hours. Reddit's Breaking Bad fans recommend it.\nA wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness."
+},
+{
+"id": "tt2183404",
+"name": "Rectify",
+"poster": "https://images.metahub.space/poster/small/tt2183404/img",
+"background": "https://images.metahub.space/background/medium/tt2183404/img",
+"logo": "https://images.metahub.space/logo/medium/tt2183404/img",
+"releaseInfo": "2013–2016",
+"runtime": "45 min",
+"imdbRating": "8.3",
+"genres": [
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 4 seasons, about 22 hours. Reddit's Breaking Bad fans recommend it.\nDaniel Holden must put his life back together after serving 19 years on Georgia's Death Row before DNA evidence calls his conviction into question."
+},
+{
+"id": "tt4301160",
+"name": "Black Bird",
+"poster": "https://images.metahub.space/poster/small/tt4301160/img",
+"background": "https://images.metahub.space/background/medium/tt4301160/img",
+"logo": "https://images.metahub.space/logo/medium/tt4301160/img",
+"releaseInfo": "2022",
+"runtime": "58 min",
+"imdbRating": "8.1",
+"genres": [
+"Biography",
+"Crime",
+"Drama"
+],
+"type": "series",
+"posterShape": "poster",
+"description": "Ended, 1 season, about 6 hours. Reddit's Breaking Bad fans recommend it.\nJimmy Keene is sentenced to 10 years in a minimum security prison but he cuts a deal with the FBI to befriend a suspected serial killer. Keene has to elicit a confession from Larry Hall to find the bodies of as many as eighteen wo..."
 },
 {
 "id": "tt13159924",
@@ -5762,23 +7625,6 @@
 "description": "Ended, 2 seasons, about 11 hours. Similar to The Boys.\nPicking up where The Suicide Squad (2021) left off, Peacemaker returns home after recovering from his encounter with Bloodsport - only to discover that his freedom comes at a price."
 },
 {
-"id": "tt15435876",
-"name": "The Penguin",
-"poster": "https://images.metahub.space/poster/small/tt15435876/img",
-"background": "https://images.metahub.space/background/medium/tt15435876/img",
-"logo": "https://images.metahub.space/logo/medium/tt15435876/img",
-"releaseInfo": "2024",
-"runtime": "57 min",
-"imdbRating": "8.6",
-"genres": [
-"Crime",
-"Drama"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Finished, 1 season, about 8 hours. Similar to The Batman.\nFollowing the events of The Batman (2022), Oz Cobb, a.k.a. the Penguin, makes a play to seize the reins of the crime world in Gotham."
-},
-{
 "id": "tt9288030",
 "name": "Reacher",
 "poster": "https://images.metahub.space/poster/small/tt9288030/img",
@@ -5813,77 +7659,6 @@
 "type": "series",
 "posterShape": "poster",
 "description": "Ended, 2 seasons, about 23 hours. Similar to John Wick.\nAfter his revenge on those who murdered his family, aimless Marine veteran Frank Castle finds a new meaning in life as a vigilante known as \"The Punisher\"."
-},
-{
-"id": "tt0979432",
-"name": "Boardwalk Empire",
-"poster": "https://images.metahub.space/poster/small/tt0979432/img",
-"background": "https://images.metahub.space/background/medium/tt0979432/img",
-"logo": "https://images.metahub.space/logo/medium/tt0979432/img",
-"releaseInfo": "2010–2014",
-"runtime": "56 min",
-"imdbRating": "8.5",
-"genres": [
-"Crime",
-"Drama"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Finished, 5 seasons, about 52 hours. Similar to The Sopranos.\nAn Atlantic City politician plays both sides of the law by conspiring with gangsters during the Prohibition era."
-},
-{
-"id": "tt0306414",
-"name": "The Wire",
-"poster": "https://images.metahub.space/poster/small/tt0306414/img",
-"background": "https://images.metahub.space/background/medium/tt0306414/img",
-"logo": "https://images.metahub.space/logo/medium/tt0306414/img",
-"releaseInfo": "2002–2008",
-"runtime": "59 min",
-"imdbRating": "9.3",
-"genres": [
-"Crime",
-"Drama",
-"Thriller"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Finished, 5 seasons, about 59 hours. Similar to Breaking Bad.\nThe Baltimore drug scene, as seen through the eyes of drug dealers and law enforcement."
-},
-{
-"id": "tt1124373",
-"name": "Sons of Anarchy",
-"poster": "https://images.metahub.space/poster/small/tt1124373/img",
-"background": "https://images.metahub.space/background/medium/tt1124373/img",
-"logo": "https://images.metahub.space/logo/medium/tt1124373/img",
-"releaseInfo": "2008–2014",
-"runtime": "52 min",
-"imdbRating": "8.5",
-"genres": [
-"Crime",
-"Drama",
-"Thriller"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Finished, 7 seasons, about 80 hours. Similar to Breaking Bad.\nA biker struggles to balance being a father and being involved in an outlaw motorcycle club."
-},
-{
-"id": "tt1489428",
-"name": "Justified",
-"poster": "https://images.metahub.space/poster/small/tt1489428/img",
-"background": "https://images.metahub.space/background/medium/tt1489428/img",
-"logo": "https://images.metahub.space/logo/medium/tt1489428/img",
-"releaseInfo": "2010–2015",
-"runtime": "45 min",
-"imdbRating": "8.6",
-"genres": [
-"Action",
-"Crime",
-"Drama"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Finished, 6 seasons, about 58 hours. Similar to No Country for Old Men.\nEnforcing his own brand of justice, U.S. Marshal Raylan Givens, a strong-willed, quiet law-man haunted by his past, returns to his native town to see that justice is served to those in need."
 },
 {
 "id": "tt2188671",
@@ -5922,41 +7697,6 @@
 "description": "Finished, 3 seasons, about 17 hours. Similar to Dexter.\nA Detective Superintendent from England investigates a politically-sensitive murder in Belfast."
 },
 {
-"id": "tt2401256",
-"name": "The Night Of",
-"poster": "https://images.metahub.space/poster/small/tt2401256/img",
-"background": "https://images.metahub.space/background/medium/tt2401256/img",
-"logo": "https://images.metahub.space/logo/medium/tt2401256/img",
-"releaseInfo": "2016",
-"runtime": "66 min",
-"imdbRating": "8.4",
-"genres": [
-"Crime",
-"Drama",
-"Mystery"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Finished, 1 season, about 9 hours. Similar to Se7en.\nAfter a night of partying with a woman he picked up, a man wakes up to find her stabbed to death and is charged with her murder."
-},
-{
-"id": "tt5875444",
-"name": "Slow Horses",
-"poster": "https://images.metahub.space/poster/small/tt5875444/img",
-"background": "https://images.metahub.space/background/medium/tt5875444/img",
-"logo": "https://images.metahub.space/logo/medium/tt5875444/img",
-"releaseInfo": "2022–",
-"runtime": "46 min",
-"imdbRating": "8.4",
-"genres": [
-"Drama",
-"Thriller"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Still going, 6 seasons, about 28 hours. A sharp spy thriller.\nA dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces."
-},
-{
 "id": "tt1475582",
 "name": "Sherlock",
 "poster": "https://images.metahub.space/poster/small/tt1475582/img",
@@ -5993,24 +7733,6 @@
 "description": "Ended, 5 seasons, about 19 hours. Similar to Dexter.\nJohn Luther is a brilliant homicide detective with a knack for getting inside the minds of murderers. Unfortunately, his unconventional methods and personal demons put him at odds with his team."
 },
 {
-"id": "tt12637874",
-"name": "Fallout",
-"poster": "https://images.metahub.space/poster/small/tt12637874/img",
-"background": "https://images.metahub.space/background/medium/tt12637874/img",
-"logo": "https://images.metahub.space/logo/medium/tt12637874/img",
-"releaseInfo": "2024–",
-"runtime": "56 min",
-"imdbRating": "8.3",
-"genres": [
-"Action",
-"Adventure",
-"Drama"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Still going, 2 seasons, about 15 hours. Similar to The Boys.\nIn a future, post-apocalyptic Los Angeles brought about by nuclear decimation, citizens must live in underground bunkers to protect themselves from radiation, mutants and bandits."
-},
-{
 "id": "tt5016504",
 "name": "Preacher",
 "poster": "https://images.metahub.space/poster/small/tt5016504/img",
@@ -6045,76 +7767,6 @@
 "type": "series",
 "posterShape": "poster",
 "description": "Finished, 1 season, about 9 hours. Similar to The Boys.\nSet in an alternate history where masked vigilantes are treated as outlaws, Watchmen embraces the nostalgia of the original groundbreaking graphic novel of the same name, while attempting to break new ground of its own."
-},
-{
-"id": "tt0944947",
-"name": "Game of Thrones",
-"poster": "https://images.metahub.space/poster/small/tt0944947/img",
-"background": "https://images.metahub.space/background/medium/tt0944947/img",
-"logo": "https://images.metahub.space/logo/medium/tt0944947/img",
-"releaseInfo": "2011–2019",
-"runtime": "57 min",
-"imdbRating": "9.2",
-"genres": [
-"Drama",
-"Fantasy"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Finished, 8 seasons, about 69 hours. Drops off hard in the last two seasons. Big, dark and brutal.\nNine noble families vie for control of Westeros and the Iron Throne, while an ancient threat beyond The Wall begins to stir."
-},
-{
-"id": "tt7366338",
-"name": "Chernobyl",
-"poster": "https://images.metahub.space/poster/small/tt7366338/img",
-"background": "https://images.metahub.space/background/medium/tt7366338/img",
-"logo": "https://images.metahub.space/logo/medium/tt7366338/img",
-"releaseInfo": "2019",
-"runtime": "65 min",
-"imdbRating": "9.3",
-"genres": [
-"Drama",
-"History",
-"Thriller"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Finished, 1 season, about 5 hours. Tense true story.\nIn April 1986, the city of Chernobyl in the Soviet Union suffers one of the worst nuclear disasters in the history of mankind. Consequently, many heroes put their lives on the line in the following days, weeks and months."
-},
-{
-"id": "tt7660850",
-"name": "Succession",
-"poster": "https://images.metahub.space/poster/small/tt7660850/img",
-"background": "https://images.metahub.space/background/medium/tt7660850/img",
-"logo": "https://images.metahub.space/logo/medium/tt7660850/img",
-"releaseInfo": "2018–2023",
-"runtime": "61 min",
-"imdbRating": "8.8",
-"genres": [
-"Comedy",
-"Drama"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Finished, 4 seasons, about 40 hours. Awful people, great show.\nThe Roy family is known for controlling the biggest media and entertainment company in the world. However, their world changes when their father steps down from the company."
-},
-{
-"id": "tt2085059",
-"name": "Black Mirror",
-"poster": "https://images.metahub.space/poster/small/tt2085059/img",
-"background": "https://images.metahub.space/background/medium/tt2085059/img",
-"logo": "https://images.metahub.space/logo/medium/tt2085059/img",
-"releaseInfo": "2011–",
-"runtime": "59 min",
-"imdbRating": "8.7",
-"genres": [
-"Crime",
-"Drama",
-"Mystery"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Still going, 7 seasons, about 31 hours. New story every episode, watch in any order. Similar to Get Out.\nFeaturing stand-alone dramas -- sharp, suspenseful, satirical tales that explore techno-paranoia -- \"Black Mirror\" is a contemporary reworking of \"The Twilight Zone\" with stories that tap into the collective unease about the moder..."
 },
 {
 "id": "tt1839578",
@@ -6171,24 +7823,6 @@
 "description": "Still going, 1 season, about 8 hours. A killer, from his side.\nThe Jackal is an elusive assassin who makes his living carrying out hits for the highest fee. He soon meets his match in a tenacious British intelligence officer who tracks him down in a thrilling cat-and-mouse chase across Europe."
 },
 {
-"id": "tt7440726",
-"name": "Your Honor",
-"poster": "https://images.metahub.space/poster/small/tt7440726/img",
-"background": "https://images.metahub.space/background/medium/tt7440726/img",
-"logo": "https://images.metahub.space/logo/medium/tt7440726/img",
-"releaseInfo": "2020–2023",
-"runtime": "56 min",
-"imdbRating": "7.6",
-"genres": [
-"Crime",
-"Drama",
-"Thriller"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Finished, 2 seasons, about 19 hours. Similar to Breaking Bad.\nA judge confronts his convictions when his son is involved in a hit-and-run that embroils an organized-crime family."
-},
-{
 "id": "tt5743796",
 "name": "Warrior",
 "poster": "https://images.metahub.space/poster/small/tt5743796/img",
@@ -6243,23 +7877,6 @@
 "description": "Still going, 1 season, about 10 hours. Big, dark and brutal.\nWhen a mysterious European ship is found marooned in a nearby Japanese fishing village, Lord Yoshii Toranaga discovers secrets that could tip the scales of power and devastate his enemies."
 },
 {
-"id": "tt14452776",
-"name": "The Bear",
-"poster": "https://images.metahub.space/poster/small/tt14452776/img",
-"background": "https://images.metahub.space/background/medium/tt14452776/img",
-"logo": "https://images.metahub.space/logo/medium/tt14452776/img",
-"releaseInfo": "2022–2026",
-"runtime": "35 min",
-"imdbRating": "8.5",
-"genres": [
-"Comedy",
-"Drama"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Ended, 5 seasons, about 27 hours. Similar to Whiplash.\nA young chef from the fine-dining world returns to Chicago to run his family's sandwich shop."
-},
-{
 "id": "tt1637727",
 "name": "The Killing",
 "poster": "https://images.metahub.space/poster/small/tt1637727/img",
@@ -6294,24 +7911,6 @@
 "type": "series",
 "posterShape": "poster",
 "description": "Still going, 4 seasons, about 26 hours. A mobster starts over.\nAfter being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma."
-},
-{
-"id": "tt11712058",
-"name": "Mayor of Kingstown",
-"poster": "https://images.metahub.space/poster/small/tt11712058/img",
-"background": "https://images.metahub.space/background/medium/tt11712058/img",
-"logo": "https://images.metahub.space/logo/medium/tt11712058/img",
-"releaseInfo": "2021–",
-"runtime": "48 min",
-"imdbRating": "8.1",
-"genres": [
-"Crime",
-"Drama",
-"Thriller"
-],
-"type": "series",
-"posterShape": "poster",
-"description": "Still going, 4 seasons, about 32 hours. Similar to Sicario.\nThe McLusky family are power brokers tackling themes of systemic racism, corruption and inequality in Kingstown, Michigan, where the business of incarceration is the only thriving industry."
 },
 {
 "id": "tt13210838",

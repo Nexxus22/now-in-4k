@@ -1,6 +1,6 @@
 """Rows from other public Stremio addons, kept in the same order, so posters.py can put ratings on them.
 
-Christmas Movies is Stremio's own list. The Marvel rows are from the Marvel Chronological addon.
+The Marvel rows are from the Marvel Chronological addon.
 """
 import json
 import sys
@@ -8,8 +8,7 @@ import sys
 from build import OUT, request, write_row
 
 MARVEL = "https://marvel-chrono-addon.houssam20.workers.dev/catalog/movie/{}.json"
-ROWS = [("christmas", "https://cinemeta-catalogs.strem.io/christmaspopular/catalog/movie/christmaspopular.json"),
-        *((f"marvel-{k}", MARVEL.format(k)) for k in ("mcu", "defenders", "xmen", "sony", "classic"))]
+ROWS = [(f"marvel-{k}", MARVEL.format(k)) for k in ("mcu", "defenders", "xmen", "sony", "classic")]
 KEEP = ("id", "type", "name", "poster", "background", "logo", "releaseInfo", "runtime", "imdbRating", "genres", "description")
 
 

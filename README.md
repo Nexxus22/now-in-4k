@@ -32,7 +32,8 @@ How it works:
 | `everything.py` | One big list for Discover, with movies and shows from every service |
 | `series_posters.py` | Series posters with average scores. IMDb from Cinemeta, the rest from Wikidata |
 | `channels.py` | TV Channels: shuffled episodes that keep playing, from `channels.json` |
-| `mirrors.py` | Christmas and Marvel rows from other public addons, so they can have rating posters |
+| `season.py` | In Season: one row that changes with the calendar, from `seasons.json` |
+| `mirrors.py` | Marvel rows from other public addons, so they can have rating posters |
 | `marathon.py` | Movie Series, from the series in `marathons.json` |
 
 The settings are at the top of each file.

@@ -158,14 +158,14 @@
    "description": "New, and your kind of movie.\nWhen their enemy resurfaces after 16 years, a group of ex-revolutionaries reunite to rescue the daughter of one of their own."
   },
   {
-   "id": "tt32141377",
-   "name": "28 Years Later: The Bone Temple",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32141377.jpg",
-   "background": "https://images.metahub.space/background/medium/tt32141377/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32141377/img",
+   "id": "tt34890576",
+   "name": "Clayface",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34890576.jpg",
+   "background": "https://images.metahub.space/background/medium/tt34890576/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34890576/img",
    "releaseInfo": "2026",
    "runtime": "109 min",
-   "imdbRating": "7.2",
+   "imdbRating": "7.4",
    "genres": [
     "Horror",
     "Sci-Fi",
@@ -173,7 +173,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "New, and your kind of movie.\nAs Spike is inducted into Jimmy Crystal's gang on the mainland, Dr. Kelson makes a discovery that could alter the world."
+   "description": "New, and your kind of movie.\nRising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity."
   },
   {
    "id": "tt0119217",
@@ -193,22 +193,22 @@
    "description": "Similar to The Shawshank Redemption.\nA therapist counsels Will Hunting, a janitor with a genius IQ."
   },
   {
-   "id": "tt7181546",
-   "name": "Ballerina",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7181546.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7181546/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7181546/img",
-   "releaseInfo": "2025",
-   "runtime": "125 min",
-   "imdbRating": "6.8",
+   "id": "tt7526136",
+   "name": "Heart of the Beast",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7526136.jpg",
+   "background": "https://images.metahub.space/background/medium/tt7526136/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7526136/img",
+   "releaseInfo": "2026",
+   "runtime": "102 min",
+   "imdbRating": "7.1",
    "genres": [
     "Action",
     "Adventure",
-    "Crime"
+    "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "New, and your kind of movie.\nAn assassin trained in the traditions of the Ruska Roma organization sets out to seek revenge after her father's death."
+   "description": "New, and your kind of movie.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
   },
   {
    "id": "tt0080684",
@@ -401,22 +401,22 @@
    "description": "Similar to Inception.\nAn astronaut stranded on Mars must rely on his ingenuity to survive and arrange a potential rescue."
   },
   {
-   "id": "tt7526136",
-   "name": "Heart of the Beast",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7526136.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7526136/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7526136/img",
+   "id": "tt32141377",
+   "name": "28 Years Later: The Bone Temple",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32141377.jpg",
+   "background": "https://images.metahub.space/background/medium/tt32141377/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32141377/img",
    "releaseInfo": "2026",
-   "runtime": "102 min",
-   "imdbRating": "7.1",
+   "runtime": "109 min",
+   "imdbRating": "7.2",
    "genres": [
-    "Action",
-    "Adventure",
-    "Drama"
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "New, and your kind of movie.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
+   "description": "New, and your kind of movie.\nAs Spike is inducted into Jimmy Crystal's gang on the mainland, Dr. Kelson makes a discovery that could alter the world."
   },
   {
    "id": "tt0365748",
