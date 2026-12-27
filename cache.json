@@ -1,9 +1,18 @@
 {
+ "club kid|2026": {
+  "first": "2026-12-25"
+ },
  "ghost soldier|2026": {
   "first": "2026-12-25"
  },
  "the further mis adventures of cliff booth|2026": {
   "first": "2026-12-23"
+ },
+ "ray gunn|2026": {
+  "first": "2026-12-20"
+ },
+ "paper tiger|2026": {
+  "first": "2026-12-16"
  },
  "i play rocky|2026": {
   "first": "2026-12-15"
@@ -14,8 +23,14 @@
  "how to rob a bank|2026": {
   "first": "2026-12-08"
  },
+ "clayface|2026": {
+  "first": "2026-12-05"
+ },
  "la bola negra|2026": {
   "first": "2026-12-02"
+ },
+ "whalefall|2026": {
+  "first": "2026-12-01"
  },
  "street fighter|2026": {
   "first": "2026-11-26"
@@ -23,10 +38,10 @@
  "fjord|2026": {
   "first": "2026-11-26"
  },
- "you can see everything|2026": {
-  "first": "2026-11-24"
- },
  "the odyssey|2026": {
+  "first": "2026-11-07"
+ },
+ "possible love|2026": {
   "first": "2026-11-07"
  },
  "heart of the beast|2026": {
@@ -47,9 +62,6 @@
  "the cat in the hat|2026": {
   "first": "2026-12-21"
  },
- "wildwood|2026": {
-  "first": "2026-12-08"
- },
  "imax": [
   [
    "the odyssey",
@@ -68,8 +80,8 @@
    2026
   ],
   [
-   "captain america civil war",
-   2016
+   "avengers infinity war",
+   2018
   ],
   [
    "tenet",
@@ -80,11 +92,11 @@
    2025
   ],
   [
-   "spider man brand new day",
-   2026
+   "the dark knight",
+   2008
   ],
   [
-   "star wars the mandalorian and grogu",
+   "spider man brand new day",
    2026
   ],
   [
@@ -110,6 +122,10 @@
   [
    "aquaman",
    2018
+  ],
+  [
+   "captain america civil war",
+   2016
   ],
   [
    "transformers age of extinction",
@@ -144,12 +160,12 @@
    2022
   ],
   [
-   "guardians of the galaxy vol 2",
-   2017
+   "star wars the mandalorian and grogu",
+   2026
   ],
   [
-   "avengers infinity war",
-   2018
+   "guardians of the galaxy vol 2",
+   2017
   ],
   [
    "the fantastic four first steps",
@@ -170,10 +186,6 @@
   [
    "the hunger games catching fire",
    2013
-  ],
-  [
-   "the dark knight",
-   2008
   ],
   [
    "thor love and thunder",
