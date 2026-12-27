@@ -1,107 +1,234 @@
 {
  "metas": [
   {
-   "id": "tt1343727",
-   "name": "Dredd",
-   "poster": "https://images.metahub.space/poster/small/tt1343727/img",
-   "background": "https://images.metahub.space/background/medium/tt1343727/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1343727/img",
-   "releaseInfo": "2012",
-   "runtime": "96 min",
-   "imdbRating": "7.1",
+   "id": "tt0840361",
+   "name": "The Town",
+   "poster": "https://images.metahub.space/poster/small/tt0840361/img",
+   "background": "https://images.metahub.space/background/medium/tt0840361/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0840361/img",
+   "releaseInfo": "2010",
+   "runtime": "125 min",
+   "imdbRating": "7.5",
    "genres": [
-    "Action",
     "Crime",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to John Wick.\nIn a violent, futuristic metropolis, a law enforcement and his rookie trainee become caught up in a high-stakes drug war."
-  },
-  {
-   "id": "tt0374900",
-   "name": "Napoleon Dynamite",
-   "poster": "https://images.metahub.space/poster/small/tt0374900/img",
-   "background": "https://images.metahub.space/background/medium/tt0374900/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0374900/img",
-   "releaseInfo": "2004",
-   "runtime": "95 min",
-   "imdbRating": "7.0",
-   "genres": [
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Superbad.\nA listless and alienated teenager helps his new friend win the class presidency in their small western high school, while dealing with his bizarre family life back home."
-  },
-  {
-   "id": "tt0114746",
-   "name": "12 Monkeys",
-   "poster": "https://images.metahub.space/poster/small/tt0114746/img",
-   "background": "https://images.metahub.space/background/medium/tt0114746/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0114746/img",
-   "releaseInfo": "1996",
-   "runtime": "129 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Mystery",
-    "Sci-Fi",
+    "Drama",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Se7en.\nIn a future world devastated by disease, a convict is sent back in time to gather information about the man-made virus that wiped out most of the human population on the planet."
+   "description": "Similar to Drive.\nA proficient group of thieves rob a bank and hold the manager hostage. Things begin to get complicated when one of the crew members falls in love with her."
   },
   {
-   "id": "tt0110632",
-   "name": "Natural Born Killers",
-   "poster": "https://images.metahub.space/poster/small/tt0110632/img",
-   "background": "https://images.metahub.space/background/medium/tt0110632/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0110632/img",
-   "releaseInfo": "1994",
-   "runtime": "119 min",
-   "imdbRating": "7.2",
-   "genres": [
-    "Crime",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Se7en.\nTwo victims of traumatized childhoods become lovers and psychopathic serial murderers irresponsibly glorified by the mass media."
-  },
-  {
-   "id": "tt2562232",
-   "name": "Birdman or (The Unexpected Virtue of Ignorance)",
-   "poster": "https://images.metahub.space/poster/small/tt2562232/img",
-   "background": "https://images.metahub.space/background/medium/tt2562232/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2562232/img",
-   "releaseInfo": "2014",
-   "runtime": "120 min",
-   "imdbRating": "7.7",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Whiplash.\nA washed-up superhero actor attempts to revive his fading career by writing, directing, and starring in a Broadway production."
-  },
-  {
-   "id": "tt1124035",
-   "name": "The Ides of March",
-   "poster": "https://images.metahub.space/poster/small/tt1124035/img",
-   "background": "https://images.metahub.space/background/medium/tt1124035/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1124035/img",
-   "releaseInfo": "2011",
-   "runtime": "101 min",
-   "imdbRating": "7.1",
+   "id": "tt0947798",
+   "name": "Black Swan",
+   "poster": "https://images.metahub.space/poster/small/tt0947798/img",
+   "background": "https://images.metahub.space/background/medium/tt0947798/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0947798/img",
+   "releaseInfo": "2010",
+   "runtime": "108 min",
+   "imdbRating": "8.0",
    "genres": [
     "Drama",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Drive.\nA campaign press secretary becomes involved in a scandal that threatens his candidate's election chances."
+   "description": "Similar to The Machinist.\nAn insecure ballerina finally gets the role she has always dreamed of, but as the pressures mount her line between reality and illusion starts to blur."
+  },
+  {
+   "id": "tt0327056",
+   "name": "Mystic River",
+   "poster": "https://images.metahub.space/poster/small/tt0327056/img",
+   "background": "https://images.metahub.space/background/medium/tt0327056/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0327056/img",
+   "releaseInfo": "2003",
+   "runtime": "138 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to The Machinist.\nThe tragic murder of a 19-year-old girl reunites three childhood friends still living in Boston--the victim's gangster father, a detective, and the disturbed man they both suspect of killing her."
+  },
+  {
+   "id": "tt2316411",
+   "name": "Enemy",
+   "poster": "https://images.metahub.space/poster/small/tt2316411/img",
+   "background": "https://images.metahub.space/background/medium/tt2316411/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2316411/img",
+   "releaseInfo": "2014",
+   "runtime": "91 min",
+   "imdbRating": "6.8",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Nightcrawler.\nA mild-mannered college professor investigates the life of an actor who looks exactly like him."
+  },
+  {
+   "id": "tt0105236",
+   "name": "Reservoir Dogs",
+   "poster": "https://images.metahub.space/poster/small/tt0105236/img",
+   "background": "https://images.metahub.space/background/medium/tt0105236/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0105236/img",
+   "releaseInfo": "1992",
+   "runtime": "99 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Se7en.\nWhen a simple jewelry heist goes horribly wrong, the surviving criminals begin to suspect that one of them is a police informant."
+  },
+  {
+   "id": "tt0765443",
+   "name": "Eastern Promises",
+   "poster": "https://images.metahub.space/poster/small/tt0765443/img",
+   "background": "https://images.metahub.space/background/medium/tt0765443/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0765443/img",
+   "releaseInfo": "2007",
+   "runtime": "100 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to No Country for Old Men.\nA teenager who dies during childbirth leaves clues in her journal that could tie her child to a rape involving a violent Russian mob family."
+  },
+  {
+   "id": "tt0120586",
+   "name": "American History X",
+   "poster": "https://images.metahub.space/poster/small/tt0120586/img",
+   "background": "https://images.metahub.space/background/medium/tt0120586/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120586/img",
+   "releaseInfo": "1998",
+   "runtime": "119 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Donnie Darko.\nA neo-Nazi is released from prison a changed man and hopes to prevent his younger brother from following in his footsteps."
+  },
+  {
+   "id": "tt3460252",
+   "name": "The Hateful Eight",
+   "poster": "https://images.metahub.space/poster/small/tt3460252/img",
+   "background": "https://images.metahub.space/background/medium/tt3460252/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3460252/img",
+   "releaseInfo": "2015",
+   "runtime": "188 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Nightcrawler.\nIn the dead of a Wyoming winter with a blizzard on the way, a bounty hunter and his prisoner find shelter in a remote stagecoach way station inhabited by a collection of nefarious characters."
+  },
+  {
+   "id": "tt0100157",
+   "name": "Misery",
+   "poster": "https://images.metahub.space/poster/small/tt0100157/img",
+   "background": "https://images.metahub.space/background/medium/tt0100157/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0100157/img",
+   "releaseInfo": "1990",
+   "runtime": "107 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to We Need to Talk About Kevin.\nAfter a famous author is rescued from a car crash by a fan of his novels, he comes to realize that the care he is receiving is only the beginning of a nightmare of captivity and abuse."
+  },
+  {
+   "id": "tt0054215",
+   "name": "Psycho",
+   "poster": "https://images.metahub.space/poster/small/tt0054215/img",
+   "background": "https://images.metahub.space/background/medium/tt0054215/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0054215/img",
+   "releaseInfo": "1960",
+   "runtime": "109 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Get Out.\nA secretary on the run for embezzlement takes refuge at a secluded California motel owned by a repressed man and his overbearing mother."
+  },
+  {
+   "id": "tt3235888",
+   "name": "It Follows",
+   "poster": "https://images.metahub.space/poster/small/tt3235888/img",
+   "background": "https://images.metahub.space/background/medium/tt3235888/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3235888/img",
+   "releaseInfo": "2015",
+   "runtime": "101 min",
+   "imdbRating": "6.8",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Get Out.\nA young woman is followed by an unknown supernatural force after a sexual encounter."
+  },
+  {
+   "id": "tt8772262",
+   "name": "Midsommar",
+   "poster": "https://images.metahub.space/poster/small/tt8772262/img",
+   "background": "https://images.metahub.space/background/medium/tt8772262/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8772262/img",
+   "releaseInfo": "2019",
+   "runtime": "147 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Get Out.\nA couple travels to Northern Europe to visit a rural hometown's fabled Swedish mid-summer festival. What begins as an idyllic retreat quickly devolves into an increasingly violent and bizarre competition at the hands of a pagan cult."
+  },
+  {
+   "id": "tt0278504",
+   "name": "Insomnia",
+   "poster": "https://images.metahub.space/poster/small/tt0278504/img",
+   "background": "https://images.metahub.space/background/medium/tt0278504/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0278504/img",
+   "releaseInfo": "2002",
+   "runtime": "118 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to The Machinist.\nA Los Angeles detective chases a murder suspect in a remote Alaskan town."
   },
   {
    "id": "tt6857112",
@@ -122,32 +249,14 @@
    "description": "Similar to Get Out.\nIn order to get away from their busy lives, the Wilson family takes a vacation to Santa Cruz, California. At night, four strangers break into Adelaide's childhood home. The family is shocked to find out that the intruders look lik..."
   },
   {
-   "id": "tt0338013",
-   "name": "Eternal Sunshine of the Spotless Mind",
-   "poster": "https://images.metahub.space/poster/small/tt0338013/img",
-   "background": "https://images.metahub.space/background/medium/tt0338013/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0338013/img",
-   "releaseInfo": "2004",
-   "runtime": "108 min",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama",
-    "Romance",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Donnie Darko.\nWhen their relationship turns sour, a couple undergoes a medical procedure to have each other erased from their memories forever."
-  },
-  {
-   "id": "tt0116282",
-   "name": "Fargo",
-   "poster": "https://images.metahub.space/poster/small/tt0116282/img",
-   "background": "https://images.metahub.space/background/medium/tt0116282/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0116282/img",
-   "releaseInfo": "1996",
-   "runtime": "98 min",
-   "imdbRating": "8.1",
+   "id": "tt0425210",
+   "name": "Lucky Number Slevin",
+   "poster": "https://images.metahub.space/poster/small/tt0425210/img",
+   "background": "https://images.metahub.space/background/medium/tt0425210/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0425210/img",
+   "releaseInfo": "2006",
+   "runtime": "110 min",
+   "imdbRating": "7.7",
    "genres": [
     "Crime",
     "Drama",
@@ -155,199 +264,95 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to No Country for Old Men.\nA car salesman's inept crime falls apart due to his and his henchmen's bungling and the persistent police work of a dogged detective."
+   "description": "Similar to The Prestige.\nA case of mistaken identity lands Slevin into the middle of a war being plotted by two of the city's rival crime bosses. Under constant surveillance by Detective Brikowski and assassin Goodkat, he must get them before they get him."
   },
   {
-   "id": "tt0887883",
-   "name": "Burn After Reading",
-   "poster": "https://images.metahub.space/poster/small/tt0887883/img",
-   "background": "https://images.metahub.space/background/medium/tt0887883/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0887883/img",
-   "releaseInfo": "2008",
-   "runtime": "96 min",
-   "imdbRating": "7.0",
+   "id": "tt1800241",
+   "name": "American Hustle",
+   "poster": "https://images.metahub.space/poster/small/tt1800241/img",
+   "background": "https://images.metahub.space/background/medium/tt1800241/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1800241/img",
+   "releaseInfo": "2013",
+   "runtime": "138 min",
+   "imdbRating": "7.2",
    "genres": [
-    "Comedy",
     "Crime",
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to No Country for Old Men.\nA disc containing mysterious information from a CIA agent ends up in the hands of two unscrupulous and daft gym employees who attempt to sell it."
+   "description": "Similar to The Place Beyond the Pines.\nTwo con artists are forced to work for a wild FBI agent who pushes them into a world of Jersey powerbrokers and the Mafia."
   },
   {
-   "id": "tt2713180",
-   "name": "Fury",
-   "poster": "https://images.metahub.space/poster/small/tt2713180/img",
-   "background": "https://images.metahub.space/background/medium/tt2713180/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2713180/img",
-   "releaseInfo": "2014",
-   "runtime": "135 min",
-   "imdbRating": "7.6",
+   "id": "tt0138704",
+   "name": "Pi",
+   "poster": "https://images.metahub.space/poster/small/tt0138704/img",
+   "background": "https://images.metahub.space/background/medium/tt0138704/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0138704/img",
+   "releaseInfo": "1998",
+   "runtime": "84 min",
+   "imdbRating": "7.3",
    "genres": [
-    "Action",
     "Drama",
-    "War"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to John Wick.\nA grizzled tank commander makes tough decisions as he and his crew fight their way across Germany in April, 1945."
-  },
-  {
-   "id": "tt0338751",
-   "name": "The Aviator",
-   "poster": "https://images.metahub.space/poster/small/tt0338751/img",
-   "background": "https://images.metahub.space/background/medium/tt0338751/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0338751/img",
-   "releaseInfo": "2004",
-   "runtime": "170 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Biography",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Catch Me If You Can.\nA biopic depicting the early years of legendary director and aviator Howard Hughes' career from the late 1920s to the mid 1940s."
-  },
-  {
-   "id": "tt0181689",
-   "name": "Minority Report",
-   "poster": "https://images.metahub.space/poster/small/tt0181689/img",
-   "background": "https://images.metahub.space/background/medium/tt0181689/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0181689/img",
-   "releaseInfo": "2002",
-   "runtime": "145 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Crime",
+    "Horror",
     "Mystery"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Catch Me If You Can.\nThe chief of a police unit that can accurately predict and prevent crimes goes on the run after he's accused of a future murder himself."
+   "description": "Similar to The Machinist.\nA paranoid mathematician searches for a key number that will unlock the universal patterns found in nature."
   },
   {
-   "id": "tt0478311",
-   "name": "Knocked Up",
-   "poster": "https://images.metahub.space/poster/small/tt0478311/img",
-   "background": "https://images.metahub.space/background/medium/tt0478311/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0478311/img",
-   "releaseInfo": "2007",
-   "runtime": "129 min",
-   "imdbRating": "6.9",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Superbad.\nFor fun-loving party animal Ben Stone, the last thing he ever expected was for his one-night stand to show up on his doorstep eight weeks later to tell him she's pregnant with his child."
-  },
-  {
-   "id": "tt5462602",
-   "name": "The Big Sick",
-   "poster": "https://images.metahub.space/poster/small/tt5462602/img",
-   "background": "https://images.metahub.space/background/medium/tt5462602/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5462602/img",
-   "releaseInfo": "2017",
-   "runtime": "120 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Get Out.\nPakistan-born comedian Kumail Nanjiani and grad student Emily Gardner fall in love but struggle as their cultures clash. When Emily contracts a mysterious illness, Kumail finds himself forced to face her feisty parents, his family..."
-  },
-  {
-   "id": "tt1120985",
-   "name": "Blue Valentine",
-   "poster": "https://images.metahub.space/poster/small/tt1120985/img",
-   "background": "https://images.metahub.space/background/medium/tt1120985/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1120985/img",
+   "id": "tt1124035",
+   "name": "The Ides of March",
+   "poster": "https://images.metahub.space/poster/small/tt1124035/img",
+   "background": "https://images.metahub.space/background/medium/tt1124035/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1124035/img",
    "releaseInfo": "2011",
-   "runtime": "112 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Drive.\nA couple cannot halt the downward spiral of their marriage."
-  },
-  {
-   "id": "tt4550098",
-   "name": "Nocturnal Animals",
-   "poster": "https://images.metahub.space/poster/small/tt4550098/img",
-   "background": "https://images.metahub.space/background/medium/tt4550098/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4550098/img",
-   "releaseInfo": "2016",
-   "runtime": "116 min",
-   "imdbRating": "7.4",
+   "runtime": "101 min",
+   "imdbRating": "7.1",
    "genres": [
     "Drama",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Nightcrawler.\nA wealthy art gallery owner is haunted by her ex-husband's novel, her memories of their relationship, and her regrets about her life."
+   "description": "Similar to The Place Beyond the Pines.\nA campaign press secretary becomes involved in a scandal that threatens his candidate's election chances."
   },
   {
-   "id": "tt0120586",
-   "name": "American History X",
-   "poster": "https://images.metahub.space/poster/small/tt0120586/img",
-   "background": "https://images.metahub.space/background/medium/tt0120586/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0120586/img",
-   "releaseInfo": "1998",
-   "runtime": "119 min",
-   "imdbRating": "8.5",
+   "id": "tt2400463",
+   "name": "The Invitation",
+   "poster": "https://images.metahub.space/poster/small/tt2400463/img",
+   "background": "https://images.metahub.space/background/medium/tt2400463/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2400463/img",
+   "releaseInfo": "2016",
+   "runtime": "100 min",
+   "imdbRating": "6.6",
    "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Get Out.\nWhen a man accepts an invitation to a dinner party hosted by his ex-wife, the unsettling past reopens old wounds and creates new tensions."
+  },
+  {
+   "id": "tt1855199",
+   "name": "End of Watch",
+   "poster": "https://images.metahub.space/poster/small/tt1855199/img",
+   "background": "https://images.metahub.space/background/medium/tt1855199/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1855199/img",
+   "releaseInfo": "2012",
+   "runtime": "109 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
     "Crime",
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Se7en.\nA neo-Nazi is released from prison a changed man and hopes to prevent his younger brother from following in his footsteps."
-  },
-  {
-   "id": "tt0362227",
-   "name": "The Terminal",
-   "poster": "https://images.metahub.space/poster/small/tt0362227/img",
-   "background": "https://images.metahub.space/background/medium/tt0362227/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0362227/img",
-   "releaseInfo": "2004",
-   "runtime": "128 min",
-   "imdbRating": "7.4",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Catch Me If You Can.\nAn Eastern European tourist unexpectedly finds himself stranded at JFK airport and must take up temporary residence there."
-  },
-  {
-   "id": "tt0405422",
-   "name": "The 40-Year-Old Virgin",
-   "poster": "https://images.metahub.space/poster/small/tt0405422/img",
-   "background": "https://images.metahub.space/background/medium/tt0405422/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0405422/img",
-   "releaseInfo": "2005",
-   "runtime": "116 min",
-   "imdbRating": "7.1",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Superbad.\nGuided by his buddies, a nerdy guy who's never \"done the deed\" only finds the pressure mounting when he meets a single mother."
+   "description": "Similar to The Place Beyond the Pines.\nShot documentary-style, this film follows the daily grind of two young police officers in LA who are partners and close friends."
   }
  ]
 }

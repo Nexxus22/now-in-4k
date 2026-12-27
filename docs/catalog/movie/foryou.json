@@ -106,56 +106,56 @@
    "description": "Similar to Whiplash.\nPrior to the 2008 financial crisis, a group of investors bet against the US mortgage market and are stunned by the corruption they uncover through their research."
   },
   {
-   "id": "tt0133093",
-   "name": "The Matrix",
-   "poster": "https://images.metahub.space/poster/small/tt0133093/img",
-   "background": "https://images.metahub.space/background/medium/tt0133093/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0133093/img",
-   "releaseInfo": "1999",
-   "runtime": "136 min",
-   "imdbRating": "8.7",
+   "id": "tt0407887",
+   "name": "The Departed",
+   "poster": "https://images.metahub.space/poster/small/tt0407887/img",
+   "background": "https://images.metahub.space/background/medium/tt0407887/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0407887/img",
+   "releaseInfo": "2006",
+   "runtime": "151 min",
+   "imdbRating": "8.5",
    "genres": [
-    "Action",
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to No Country for Old Men.\nAn undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston."
+  },
+  {
+   "id": "tt0107290",
+   "name": "Jurassic Park",
+   "poster": "https://images.metahub.space/poster/small/tt0107290/img",
+   "background": "https://images.metahub.space/background/medium/tt0107290/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0107290/img",
+   "releaseInfo": "1993",
+   "runtime": "127 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Adventure",
     "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Inception.\nA computer hacker discovers that his life is nothing more than an elaborate simulation run by an evil AI."
+   "description": "Similar to Forrest Gump.\nAn industrialist invites some experts to visit his theme park of cloned dinosaurs. After a power failure, the creatures run loose, putting everyone's lives, including his grandchildren's, in danger."
   },
   {
-   "id": "tt8946378",
-   "name": "Knives Out",
-   "poster": "https://images.metahub.space/poster/small/tt8946378/img",
-   "background": "https://images.metahub.space/background/medium/tt8946378/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8946378/img",
-   "releaseInfo": "2019",
-   "runtime": "131 min",
-   "imdbRating": "7.9",
+   "id": "tt30144839",
+   "name": "One Battle After Another",
+   "poster": "https://images.metahub.space/poster/small/tt30144839/img",
+   "background": "https://images.metahub.space/background/medium/tt30144839/img",
+   "logo": "https://images.metahub.space/logo/medium/tt30144839/img",
+   "releaseInfo": "2025",
+   "runtime": "162 min",
+   "imdbRating": "7.6",
    "genres": [
-    "Comedy",
     "Crime",
-    "Drama"
+    "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Get Out.\nWhen renowned crime novelist Harlan Thrombey is found dead at his estate just after his 85th birthday, the inquisitive and debonair Detective Benoit Blanc is mysteriously enlisted to investigate."
-  },
-  {
-   "id": "tt38058097",
-   "name": "Club Kid",
-   "poster": "https://images.metahub.space/poster/small/tt38058097/img",
-   "background": "https://images.metahub.space/background/medium/tt38058097/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38058097/img",
-   "releaseInfo": "2026",
-   "runtime": "122 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "New, and your kind of movie.\nA hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+   "description": "New, and your kind of movie.\nWhen their enemy resurfaces after 16 years, a group of ex-revolutionaries reunite to rescue the daughter of one of their own."
   },
   {
    "id": "tt32141377",
@@ -211,39 +211,39 @@
    "description": "New, and your kind of movie.\nAn assassin trained in the traditions of the Ruska Roma organization sets out to seek revenge after her father's death."
   },
   {
-   "id": "tt12300742",
-   "name": "Bugonia",
-   "poster": "https://images.metahub.space/poster/small/tt12300742/img",
-   "background": "https://images.metahub.space/background/medium/tt12300742/img",
-   "logo": "https://images.metahub.space/logo/medium/tt12300742/img",
-   "releaseInfo": "2025",
-   "runtime": "119 min",
+   "id": "tt16419074",
+   "name": "Air",
+   "poster": "https://images.metahub.space/poster/small/tt16419074/img",
+   "background": "https://images.metahub.space/background/medium/tt16419074/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16419074/img",
+   "releaseInfo": "2023",
+   "runtime": "112 min",
    "imdbRating": "7.4",
    "genres": [
-    "Comedy",
-    "Crime",
-    "Sci-Fi"
+    "Drama",
+    "Sport"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "New, and your kind of movie.\nTwo conspiracy-obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth."
+   "description": "New, and your kind of movie.\nThe history of the game-changing partnership between a then undiscovered Michael Jordan and Nike's fledgling basketball division which revolutionized the world of sports and culture with the Air Jordan brand."
   },
   {
-   "id": "tt0240772",
-   "name": "Ocean's Eleven",
-   "poster": "https://images.metahub.space/poster/small/tt0240772/img",
-   "background": "https://images.metahub.space/background/medium/tt0240772/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0240772/img",
-   "releaseInfo": "2001",
-   "runtime": "116 min",
-   "imdbRating": "7.7",
+   "id": "tt7784604",
+   "name": "Hereditary",
+   "poster": "https://images.metahub.space/poster/small/tt7784604/img",
+   "background": "https://images.metahub.space/background/medium/tt7784604/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7784604/img",
+   "releaseInfo": "2018",
+   "runtime": "128 min",
+   "imdbRating": "7.3",
    "genres": [
-    "Crime",
-    "Thriller"
+    "Drama",
+    "Horror",
+    "Mystery"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Catch Me If You Can.\nA thief and his team of associates plan a sophisticated heist to rob three Las Vegas casinos at the same time."
+   "description": "Similar to Get Out.\nA grieving family is haunted by tragic and disturbing occurrences."
   },
   {
    "id": "tt0469494",
@@ -262,22 +262,22 @@
    "description": "Similar to No Country for Old Men.\nA story of family, religion, hatred, oil and madness, focusing on a turn-of-the-century prospector in the early days of the business."
   },
   {
-   "id": "tt2267998",
-   "name": "Gone Girl",
-   "poster": "https://images.metahub.space/poster/small/tt2267998/img",
-   "background": "https://images.metahub.space/background/medium/tt2267998/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2267998/img",
-   "releaseInfo": "2014",
-   "runtime": "149 min",
-   "imdbRating": "8.1",
+   "id": "tt2543164",
+   "name": "Arrival",
+   "poster": "https://images.metahub.space/poster/small/tt2543164/img",
+   "background": "https://images.metahub.space/background/medium/tt2543164/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2543164/img",
+   "releaseInfo": "2016",
+   "runtime": "116 min",
+   "imdbRating": "7.9",
    "genres": [
     "Drama",
     "Mystery",
-    "Thriller"
+    "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Nightcrawler.\nThe husband of a missing woman becomes the main suspect in her disappearance."
+   "description": "Similar to Get Out.\nLinguist Louise Banks leads a team of investigators when gigantic spaceships touch down around the world. As nations teeter on the verge of global war, Banks and her crew must find a way to communicate with the extraterrestrial vi..."
   },
   {
    "id": "tt1010048",
@@ -315,22 +315,22 @@
    "description": "Similar to No Country for Old Men.\nIn Nazi-occupied France during World War II, a plan to assassinate Nazi leaders by a group of Jewish U.S. soldiers coincides with a theatre owner's vengeful plans for the same."
   },
   {
-   "id": "tt0088763",
-   "name": "Back to the Future",
-   "poster": "https://images.metahub.space/poster/small/tt0088763/img",
-   "background": "https://images.metahub.space/background/medium/tt0088763/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0088763/img",
-   "releaseInfo": "1985",
-   "runtime": "116 min",
-   "imdbRating": "8.5",
+   "id": "tt6644200",
+   "name": "A Quiet Place",
+   "poster": "https://images.metahub.space/poster/small/tt6644200/img",
+   "background": "https://images.metahub.space/background/medium/tt6644200/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6644200/img",
+   "releaseInfo": "2018",
+   "runtime": "91 min",
+   "imdbRating": "7.5",
    "genres": [
-    "Adventure",
-    "Comedy",
+    "Drama",
+    "Horror",
     "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Forrest Gump.\nMarty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown."
+   "description": "Similar to Get Out.\nA family struggles for survival in a world invaded by blind alien creatures with ultra-sensitive hearing."
   },
   {
    "id": "tt1853728",
@@ -350,40 +350,39 @@
    "description": "Similar to Inception.\nWith the help of a German bounty-hunter, a freed slave sets out to rescue his wife from a brutal plantation owner in Mississippi."
   },
   {
-   "id": "tt0910936",
-   "name": "Pineapple Express",
-   "poster": "https://images.metahub.space/poster/small/tt0910936/img",
-   "background": "https://images.metahub.space/background/medium/tt0910936/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0910936/img",
-   "releaseInfo": "2008",
-   "runtime": "112 min",
-   "imdbRating": "6.9",
+   "id": "tt0454921",
+   "name": "The Pursuit of Happyness",
+   "poster": "https://images.metahub.space/poster/small/tt0454921/img",
+   "background": "https://images.metahub.space/background/medium/tt0454921/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0454921/img",
+   "releaseInfo": "2006",
+   "runtime": "117 min",
+   "imdbRating": "8.0",
    "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
+    "Biography",
+    "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Superbad.\nA process server and his marijuana dealer wind up on the run from hitmen and a corrupt police officer after he witnesses his dealer's boss murder a competitor while trying to serve papers on him."
+   "description": "Similar to Get Out.\nA struggling salesman takes custody of his son as he's poised to begin a life-changing professional career."
   },
   {
-   "id": "tt2543164",
-   "name": "Arrival",
-   "poster": "https://images.metahub.space/poster/small/tt2543164/img",
-   "background": "https://images.metahub.space/background/medium/tt2543164/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2543164/img",
-   "releaseInfo": "2016",
-   "runtime": "116 min",
-   "imdbRating": "7.9",
+   "id": "tt3659388",
+   "name": "The Martian",
+   "poster": "https://images.metahub.space/poster/small/tt3659388/img",
+   "background": "https://images.metahub.space/background/medium/tt3659388/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3659388/img",
+   "releaseInfo": "2015",
+   "runtime": "141 min",
+   "imdbRating": "8.0",
    "genres": [
+    "Adventure",
     "Drama",
-    "Mystery",
     "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Get Out.\nLinguist Louise Banks leads a team of investigators when gigantic spaceships touch down around the world. As nations teeter on the verge of global war, Banks and her crew must find a way to communicate with the extraterrestrial vi..."
+   "description": "Similar to Inception.\nAn astronaut stranded on Mars must rely on his ingenuity to survive and arrange a potential rescue."
   },
   {
    "id": "tt7526136",
@@ -421,21 +420,21 @@
    "description": "Similar to Zombieland.\nThe uneventful, aimless lives of a London electronics salesman and his layabout roommate are disrupted by the zombie apocalypse."
   },
   {
-   "id": "tt0081505",
-   "name": "The Shining",
-   "poster": "https://images.metahub.space/poster/small/tt0081505/img",
-   "background": "https://images.metahub.space/background/medium/tt0081505/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0081505/img",
-   "releaseInfo": "1980",
-   "runtime": "144 min",
-   "imdbRating": "8.4",
+   "id": "tt0416449",
+   "name": "300",
+   "poster": "https://images.metahub.space/poster/small/tt0416449/img",
+   "background": "https://images.metahub.space/background/medium/tt0416449/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0416449/img",
+   "releaseInfo": "2007",
+   "runtime": "117 min",
+   "imdbRating": "7.6",
    "genres": [
-    "Drama",
-    "Horror"
+    "Action",
+    "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to No Country for Old Men.\nA family heads to an isolated hotel for the winter, where a sinister presence influences the father into violence. At the same time, his psychic son sees horrifying forebodings from both the past and the future."
+   "description": "Similar to Avatar.\nIn the ancient battle of Thermopylae, King Leonidas and 300 Spartans fight against Xerxes and his massive Persian army."
   }
  ]
 }

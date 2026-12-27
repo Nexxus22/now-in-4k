@@ -1,354 +1,358 @@
 {
  "metas": [
   {
-   "id": "tt0084787",
-   "name": "The Thing",
-   "poster": "https://images.metahub.space/poster/small/tt0084787/img",
-   "background": "https://images.metahub.space/background/medium/tt0084787/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0084787/img",
-   "releaseInfo": "1982",
-   "runtime": "109 min",
-   "imdbRating": "8.2",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nA research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
-  },
-  {
-   "id": "tt0166924",
-   "name": "Mulholland Drive",
-   "poster": "https://images.metahub.space/poster/small/tt0166924/img",
-   "background": "https://images.metahub.space/background/medium/tt0166924/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0166924/img",
-   "releaseInfo": "2001",
-   "runtime": "147 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nAfter a car wreck on Mulholland Drive renders a woman amnesiac, she and a Hollywood-hopeful search for clues and answers across Los Angeles in a twisting venture beyond dreams and reality."
-  },
-  {
-   "id": "tt1125849",
-   "name": "The Wrestler",
-   "poster": "https://images.metahub.space/poster/small/tt1125849/img",
-   "background": "https://images.metahub.space/background/medium/tt1125849/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1125849/img",
-   "releaseInfo": "2009",
-   "runtime": "109 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
-    "Sport"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nA faded professional wrestler must retire, but finds his quest for a new life outside the ring a dispiriting struggle."
-  },
-  {
-   "id": "tt1663202",
-   "name": "The Revenant",
-   "poster": "https://images.metahub.space/poster/small/tt1663202/img",
-   "background": "https://images.metahub.space/background/medium/tt1663202/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1663202/img",
-   "releaseInfo": "2016",
-   "runtime": "157 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Drama",
-    "Western"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nA frontiersman on a fur trading expedition in the 1820s fights for survival after being mauled by a bear and left for dead by members of his own hunting team."
-  },
-  {
-   "id": "tt5013056",
-   "name": "Dunkirk",
-   "poster": "https://images.metahub.space/poster/small/tt5013056/img",
-   "background": "https://images.metahub.space/background/medium/tt5013056/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5013056/img",
-   "releaseInfo": "2017",
-   "runtime": "107 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Drama",
-    "History"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nAllied soldiers from Belgium, the British Commonwealth and Empire, and France are surrounded by the German Army and evacuated during a fierce battle in World War II."
-  },
-  {
-   "id": "tt2024544",
-   "name": "12 Years a Slave",
-   "poster": "https://images.metahub.space/poster/small/tt2024544/img",
-   "background": "https://images.metahub.space/background/medium/tt2024544/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2024544/img",
-   "releaseInfo": "2013",
-   "runtime": "134 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Biography",
-    "Drama",
-    "History"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nIn the antebellum United States, Solomon Northup, a free black man from upstate New York, is abducted and sold into slavery."
-  },
-  {
-   "id": "tt0457430",
-   "name": "Pan's Labyrinth",
-   "poster": "https://images.metahub.space/poster/small/tt0457430/img",
-   "background": "https://images.metahub.space/background/medium/tt0457430/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0457430/img",
-   "releaseInfo": "2007",
-   "runtime": "118 min",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "War"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nIn 1944 Francoist Spain, an imaginative young girl meets a faun who tells her she's a princess and that she must prove her worthiness by completing three dangerous tasks."
-  },
-  {
-   "id": "tt0050986",
-   "name": "Wild Strawberries",
-   "poster": "https://images.metahub.space/poster/small/tt0050986/img",
-   "background": "https://images.metahub.space/background/medium/tt0050986/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0050986/img",
-   "releaseInfo": "1959",
-   "runtime": "91 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nAfter living a life marked by coldness, an aging professor is forced to confront the emptiness of his existence."
-  },
-  {
-   "id": "tt1016150",
-   "name": "All Quiet on the Western Front",
-   "poster": "https://images.metahub.space/poster/small/tt1016150/img",
-   "background": "https://images.metahub.space/background/medium/tt1016150/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1016150/img",
-   "releaseInfo": "2022",
-   "runtime": "147 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "History",
-    "War"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nA young German soldier's eagerness to serve his country quickly fades when he witnesses the horrors of combat on the Western Front during World War I."
-  },
-  {
-   "id": "tt0058946",
-   "name": "The Battle of Algiers",
-   "poster": "https://images.metahub.space/poster/small/tt0058946/img",
-   "background": "https://images.metahub.space/background/medium/tt0058946/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0058946/img",
-   "releaseInfo": "1967",
+   "id": "tt3397884",
+   "name": "Sicario",
+   "poster": "https://images.metahub.space/poster/small/tt3397884/img",
+   "background": "https://images.metahub.space/background/medium/tt3397884/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3397884/img",
+   "releaseInfo": "2015",
    "runtime": "122 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "War"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nIn the 1950s, fear and violence escalate as the people of Algiers fight for independence from the French government."
-  },
-  {
-   "id": "tt8613070",
-   "name": "Portrait of a Lady on Fire",
-   "poster": "https://images.metahub.space/poster/small/tt8613070/img",
-   "background": "https://images.metahub.space/background/medium/tt8613070/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8613070/img",
-   "releaseInfo": "2020",
-   "runtime": "121 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nOn an isolated island in Brittany at the end of the eighteenth century, a female painter is obliged to paint a wedding portrait of a young woman."
-  },
-  {
-   "id": "tt2106476",
-   "name": "The Hunt",
-   "poster": "https://images.metahub.space/poster/small/tt2106476/img",
-   "background": "https://images.metahub.space/background/medium/tt2106476/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2106476/img",
-   "releaseInfo": "2012",
-   "runtime": "116 min",
-   "imdbRating": "8.3",
-   "genres": [
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nA teacher lives a lonely life, all the while struggling over his son's custody. His life slowly gets better as he finds love and receives good news from his son, but his new luck is about to be brutally shattered by an innocent li..."
-  },
-  {
-   "id": "tt1220719",
-   "name": "Ip Man",
-   "poster": "https://images.metahub.space/poster/small/tt1220719/img",
-   "background": "https://images.metahub.space/background/medium/tt1220719/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1220719/img",
-   "releaseInfo": "2008",
-   "runtime": "106 min",
-   "imdbRating": "8.0",
+   "imdbRating": "7.7",
    "genres": [
     "Action",
-    "Biography",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nDuring the Japanese invasion of China, a wealthy martial artist is forced to leave his home when his city is occupied. With little means of providing for themselves, Ip Man and the remaining members of the city must find a way to ..."
-  },
-  {
-   "id": "tt0086250",
-   "name": "Scarface",
-   "poster": "https://images.metahub.space/poster/small/tt0086250/img",
-   "background": "https://images.metahub.space/background/medium/tt0086250/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0086250/img",
-   "releaseInfo": "1983",
-   "runtime": "170 min",
-   "imdbRating": "8.3",
-   "genres": [
     "Crime",
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Outside your usual.\nIn the 1980s, a determined criminal-minded Cuban immigrant becomes the biggest drug smuggler in Miami, and is eventually undone by his own drug addiction."
+   "description": "Directed by Denis Villeneuve.\nAn FBI agent joins a covert DoD task force targeting a Mexican cartel. Operating outside legal boundaries with a CIA handler and a mysterious fixer, she discovers the mission's true purpose goes far beyond what she was told."
   },
   {
-   "id": "tt8579674",
-   "name": "1917",
-   "poster": "https://images.metahub.space/poster/small/tt8579674/img",
-   "background": "https://images.metahub.space/background/medium/tt8579674/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8579674/img",
-   "releaseInfo": "2020",
-   "runtime": "119 min",
-   "imdbRating": "8.2",
+   "id": "tt1403865",
+   "name": "True Grit",
+   "poster": "https://images.metahub.space/poster/small/tt1403865/img",
+   "background": "https://images.metahub.space/background/medium/tt1403865/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1403865/img",
+   "releaseInfo": "2010",
+   "runtime": "110 min",
+   "imdbRating": "7.6",
    "genres": [
-    "Drama",
-    "War"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nApril 6th, 1917. As an infantry battalion assembles to wage war deep in enemy territory, two soldiers are assigned to race against time and deliver a message that will stop 1,600 men from walking straight into a deadly trap."
-  },
-  {
-   "id": "tt1979320",
-   "name": "Rush",
-   "poster": "https://images.metahub.space/poster/small/tt1979320/img",
-   "background": "https://images.metahub.space/background/medium/tt1979320/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1979320/img",
-   "releaseInfo": "2013",
-   "runtime": "123 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Biography",
-    "Drama",
-    "Sport"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nJames Hunt and Niki Lauda, two extremely skilled Formula One racers, have an intense rivalry with each other. However, it is their enmity that pushes them to their limits."
-  },
-  {
-   "id": "tt0796366",
-   "name": "Star Trek",
-   "poster": "https://images.metahub.space/poster/small/tt0796366/img",
-   "background": "https://images.metahub.space/background/medium/tt0796366/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0796366/img",
-   "releaseInfo": "2009",
-   "runtime": "127 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Outside your usual.\nThe brash James T. Kirk tries to live up to his father's legacy with Mr. Spock keeping him in check as a vengeful Romulan from the future creates black holes to destroy the Federation one planet at a time."
-  },
-  {
-   "id": "tt0099348",
-   "name": "Dances with Wolves",
-   "poster": "https://images.metahub.space/poster/small/tt0099348/img",
-   "background": "https://images.metahub.space/background/medium/tt0099348/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0099348/img",
-   "releaseInfo": "1990",
-   "runtime": "181 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Adventure",
     "Drama",
     "Western"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Outside your usual.\nA lieutenant assigned to a remote Civil War outpost starts questioning his purpose after making contact with a neighboring Sioux settlement."
+   "description": "Directed by Ethan Coen.\nA stubborn teenager enlists the help of a tough U.S. Marshal to track down her father's murderer."
   },
   {
-   "id": "tt5726616",
-   "name": "Call Me by Your Name",
-   "poster": "https://images.metahub.space/poster/small/tt5726616/img",
-   "background": "https://images.metahub.space/background/medium/tt5726616/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5726616/img",
-   "releaseInfo": "2018",
-   "runtime": "132 min",
-   "imdbRating": "7.8",
+   "id": "tt0443706",
+   "name": "Zodiac",
+   "poster": "https://images.metahub.space/poster/small/tt0443706/img",
+   "background": "https://images.metahub.space/background/medium/tt0443706/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0443706/img",
+   "releaseInfo": "2007",
+   "runtime": "157 min",
+   "imdbRating": "7.7",
    "genres": [
+    "Crime",
     "Drama",
-    "Romance"
+    "Mystery"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Outside your usual.\nIn the summer of 1983, 17-year-old Elio is spending the days with his family at their villa in Lombardy, Italy. He soon meets 24-year-old Oliver, an intern working for Elio's father. They discover the heady beauty of awakening des..."
+   "description": "Directed by David Fincher.\nBetween 1968 and 1983, a San Francisco cartoonist becomes an amateur detective obsessed with tracking down the Zodiac Killer, an unidentified individual who terrorizes Northern California with a killing spree."
   },
   {
-   "id": "tt0063522",
-   "name": "Rosemary's Baby",
-   "poster": "https://images.metahub.space/poster/small/tt0063522/img",
-   "background": "https://images.metahub.space/background/medium/tt0063522/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0063522/img",
-   "releaseInfo": "1968",
-   "runtime": "138 min",
-   "imdbRating": "8.0",
+   "id": "tt1255953",
+   "name": "Incendies",
+   "poster": "https://images.metahub.space/poster/small/tt1255953/img",
+   "background": "https://images.metahub.space/background/medium/tt1255953/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1255953/img",
+   "releaseInfo": "2011",
+   "runtime": "131 min",
+   "imdbRating": "8.3",
    "genres": [
     "Drama",
+    "Mystery",
+    "War"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Denis Villeneuve.\nTwins journey to the Middle East to discover their family history and fulfill their mother's last wishes."
+  },
+  {
+   "id": "tt0120689",
+   "name": "The Green Mile",
+   "poster": "https://images.metahub.space/poster/small/tt0120689/img",
+   "background": "https://images.metahub.space/background/medium/tt0120689/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120689/img",
+   "releaseInfo": "1999",
+   "runtime": "189 min",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Frank Darabont.\nA death row guard learns that a gentle giant in his charge possesses a mysterious gift."
+  },
+  {
+   "id": "tt1542344",
+   "name": "127 Hours",
+   "poster": "https://images.metahub.space/poster/small/tt1542344/img",
+   "background": "https://images.metahub.space/background/medium/tt1542344/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1542344/img",
+   "releaseInfo": "2011",
+   "runtime": "94 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Danny Boyle.\nA mountain climber becomes trapped under a boulder while canyoneering alone near Moab, Utah and resorts to desperate measures in order to survive."
+  },
+  {
+   "id": "tt0154506",
+   "name": "Following",
+   "poster": "https://images.metahub.space/poster/small/tt0154506/img",
+   "background": "https://images.metahub.space/background/medium/tt0154506/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0154506/img",
+   "releaseInfo": "1999",
+   "runtime": "69 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Christopher Nolan.\nA young writer who follows strangers for material meets a thief who takes him under his wing."
+  },
+  {
+   "id": "tt0209144",
+   "name": "Memento",
+   "poster": "https://images.metahub.space/poster/small/tt0209144/img",
+   "background": "https://images.metahub.space/background/medium/tt0209144/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0209144/img",
+   "releaseInfo": "2001",
+   "runtime": "113 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Christopher Nolan.\nA former insurance investigator who now suffers from anterograde amnesia uses notes and tattoos to hunt down his wife's murderer."
+  },
+  {
+   "id": "tt1228987",
+   "name": "Let Me In",
+   "poster": "https://images.metahub.space/poster/small/tt1228987/img",
+   "background": "https://images.metahub.space/background/medium/tt1228987/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1228987/img",
+   "releaseInfo": "2010",
+   "runtime": "116 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Drama",
+    "Fantasy",
     "Horror"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Outside your usual.\nA young woman suspects her neighbors have sinister plans for her pregnancy."
+   "description": "Directed by Matt Reeves.\nA bullied young boy befriends a young female vampire who lives in secrecy with her guardian."
+  },
+  {
+   "id": "tt0887883",
+   "name": "Burn After Reading",
+   "poster": "https://images.metahub.space/poster/small/tt0887883/img",
+   "background": "https://images.metahub.space/background/medium/tt0887883/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0887883/img",
+   "releaseInfo": "2008",
+   "runtime": "96 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Ethan Coen.\nA disc containing mysterious information from a CIA agent ends up in the hands of two unscrupulous and daft gym employees who attempt to sell it."
+  },
+  {
+   "id": "tt0088763",
+   "name": "Back to the Future",
+   "poster": "https://images.metahub.space/poster/small/tt0088763/img",
+   "background": "https://images.metahub.space/background/medium/tt0088763/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0088763/img",
+   "releaseInfo": "1985",
+   "runtime": "116 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Robert Zemeckis.\nMarty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown."
+  },
+  {
+   "id": "tt0265086",
+   "name": "Black Hawk Down",
+   "poster": "https://images.metahub.space/poster/small/tt0265086/img",
+   "background": "https://images.metahub.space/background/medium/tt0265086/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0265086/img",
+   "releaseInfo": "2002",
+   "runtime": "145 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Ridley Scott.\nThe story of one hundred and sixty elite U.S. soldiers who dropped into Mogadishu in October 1993 to capture two top lieutenants of a renegade warlord, but found themselves in a desperate battle with a large force of heavily armed..."
+  },
+  {
+   "id": "tt0078748",
+   "name": "Alien",
+   "poster": "https://images.metahub.space/poster/small/tt0078748/img",
+   "background": "https://images.metahub.space/background/medium/tt0078748/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0078748/img",
+   "releaseInfo": "1979",
+   "runtime": "117 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Ridley Scott.\nAfter investigating a mysterious transmission of unknown origin, the crew of a commercial spacecraft encounters a deadly lifeform."
+  },
+  {
+   "id": "tt0118715",
+   "name": "The Big Lebowski",
+   "poster": "https://images.metahub.space/poster/small/tt0118715/img",
+   "background": "https://images.metahub.space/background/medium/tt0118715/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0118715/img",
+   "releaseInfo": "1998",
+   "runtime": "117 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Joel Coen.\nJeff \"The Dude\" Lebowski, mistaken for a millionaire of the same name, seeks restitution for his ruined rug and enlists his bowling buddies to help get it."
+  },
+  {
+   "id": "tt6723592",
+   "name": "Tenet",
+   "poster": "https://images.metahub.space/poster/small/tt6723592/img",
+   "background": "https://images.metahub.space/background/medium/tt6723592/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6723592/img",
+   "releaseInfo": "2020",
+   "runtime": "150 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Christopher Nolan.\nArmed with only the word \"Tenet,\" and fighting for the survival of the entire world, CIA operative, The Protagonist, journeys through a twilight world of international espionage on a global mission that unfolds beyond real time."
+  },
+  {
+   "id": "tt0100150",
+   "name": "Miller's Crossing",
+   "poster": "https://images.metahub.space/poster/small/tt0100150/img",
+   "background": "https://images.metahub.space/background/medium/tt0100150/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0100150/img",
+   "releaseInfo": "1990",
+   "runtime": "115 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Joel Coen.\nTom Reagan, an advisor to a Prohibition-era crime boss, tries to keep the peace between warring mobs but gets caught in divided loyalties."
+  },
+  {
+   "id": "tt0884328",
+   "name": "The Mist",
+   "poster": "https://images.metahub.space/poster/small/tt0884328/img",
+   "background": "https://images.metahub.space/background/medium/tt0884328/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0884328/img",
+   "releaseInfo": "2007",
+   "runtime": "126 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Frank Darabont.\nIn the small town of Bridgton, Maine, people become trapped inside a supermarket after a mysterious mist envelops the town."
+  },
+  {
+   "id": "tt15791034",
+   "name": "Barbarian",
+   "poster": "https://images.metahub.space/poster/small/tt15791034/img",
+   "background": "https://images.metahub.space/background/medium/tt15791034/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15791034/img",
+   "releaseInfo": "2022",
+   "runtime": "103 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Zach Cregger.\nA woman staying at an Airbnb discovers that the house she has rented is not what it seems."
+  },
+  {
+   "id": "tt0409459",
+   "name": "Watchmen",
+   "poster": "https://images.metahub.space/poster/small/tt0409459/img",
+   "background": "https://images.metahub.space/background/medium/tt0409459/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0409459/img",
+   "releaseInfo": "2009",
+   "runtime": "163 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Zack Snyder.\nIn a version of 1985 where superheroes exist, the murder of a colleague sends active vigilante Rorschach on the trail of a conspiracy that will change the course of history."
+  },
+  {
+   "id": "tt1060277",
+   "name": "Cloverfield",
+   "poster": "https://images.metahub.space/poster/small/tt1060277/img",
+   "background": "https://images.metahub.space/background/medium/tt1060277/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1060277/img",
+   "releaseInfo": "2008",
+   "runtime": "85 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Directed by Matt Reeves.\nA group of friends venture deep into the streets of New York on a rescue mission during a rampaging monster attack."
   }
  ]
 }

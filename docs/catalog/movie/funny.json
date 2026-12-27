@@ -1,0 +1,347 @@
+{
+ "metas": [
+  {
+   "id": "tt2802144",
+   "name": "Kingsman: The Secret Service",
+   "poster": "https://images.metahub.space/poster/small/tt2802144/img",
+   "background": "https://images.metahub.space/background/medium/tt2802144/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2802144/img",
+   "releaseInfo": "2015",
+   "runtime": "129 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to 21 Jump Street.\nA spy organisation recruits a promising street kid into the agency's training program, while a global threat emerges from a twisted tech genius."
+  },
+  {
+   "id": "tt0449059",
+   "name": "Little Miss Sunshine",
+   "poster": "https://images.metahub.space/poster/small/tt0449059/img",
+   "background": "https://images.metahub.space/background/medium/tt0449059/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0449059/img",
+   "releaseInfo": "2006",
+   "runtime": "102 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Superbad.\nA family determined to get their young daughter into the finals of a beauty pageant take a cross-country trip in their VW bus."
+  },
+  {
+   "id": "tt0163651",
+   "name": "American Pie",
+   "poster": "https://images.metahub.space/poster/small/tt0163651/img",
+   "background": "https://images.metahub.space/background/medium/tt0163651/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0163651/img",
+   "releaseInfo": "1999",
+   "runtime": "95 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Superbad.\nFour teenage boys enter a pact to lose their virginity by prom night."
+  },
+  {
+   "id": "tt0357413",
+   "name": "Anchorman: The Legend of Ron Burgundy",
+   "poster": "https://images.metahub.space/poster/small/tt0357413/img",
+   "background": "https://images.metahub.space/background/medium/tt0357413/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0357413/img",
+   "releaseInfo": "2004",
+   "runtime": "95 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Superbad.\nIn the 1970s, an anchorman's stint as San Diego's top-rated newsreader is challenged when an ambitious newswoman becomes his co-anchor."
+  },
+  {
+   "id": "tt2704998",
+   "name": "Game Night",
+   "poster": "https://images.metahub.space/poster/small/tt2704998/img",
+   "background": "https://images.metahub.space/background/medium/tt2704998/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2704998/img",
+   "releaseInfo": "2018",
+   "runtime": "100 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to 22 Jump Street.\nA group of friends who meet regularly for game nights find themselves entangled in a real-life mystery when the shady brother of one of them is seemingly kidnapped by dangerous gangsters."
+  },
+  {
+   "id": "tt1386588",
+   "name": "The Other Guys",
+   "poster": "https://images.metahub.space/poster/small/tt1386588/img",
+   "background": "https://images.metahub.space/background/medium/tt1386588/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1386588/img",
+   "releaseInfo": "2010",
+   "runtime": "107 min",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to 21 Jump Street.\nTwo mismatched New York City detectives seize an opportunity to step up like the city's top cops, whom they idolize, only things don't quite go as planned."
+  },
+  {
+   "id": "tt0448115",
+   "name": "Shazam!",
+   "poster": "https://images.metahub.space/poster/small/tt0448115/img",
+   "background": "https://images.metahub.space/background/medium/tt0448115/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0448115/img",
+   "releaseInfo": "2019",
+   "runtime": "132 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Zombieland: Double Tap.\nA newly fostered young boy in search of his mother instead finds unexpected super powers and soon gains a powerful enemy."
+  },
+  {
+   "id": "tt8367814",
+   "name": "The Gentlemen",
+   "poster": "https://images.metahub.space/poster/small/tt8367814/img",
+   "background": "https://images.metahub.space/background/medium/tt8367814/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8367814/img",
+   "releaseInfo": "2020",
+   "runtime": "113 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to War Dogs.\nAn American expat tries to sell off his highly profitable marijuana empire in London, triggering plots, schemes, bribery and blackmail in an attempt to steal his domain out from under him."
+  },
+  {
+   "id": "tt1723121",
+   "name": "We're the Millers",
+   "poster": "https://images.metahub.space/poster/small/tt1723121/img",
+   "background": "https://images.metahub.space/background/medium/tt1723121/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1723121/img",
+   "releaseInfo": "2013",
+   "runtime": "110 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to 22 Jump Street.\nA veteran pot dealer creates a fake family as part of his plan to move a huge shipment of weed into the U.S. from Mexico."
+  },
+  {
+   "id": "tt1245492",
+   "name": "This Is the End",
+   "poster": "https://images.metahub.space/poster/small/tt1245492/img",
+   "background": "https://images.metahub.space/background/medium/tt1245492/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1245492/img",
+   "releaseInfo": "2013",
+   "runtime": "106 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to 22 Jump Street.\nSix Los Angeles celebrities are stuck in James Franco's house after a series of devastating events just destroyed the city. Inside, the group not only have to face the apocalypse, but themselves."
+  },
+  {
+   "id": "tt1499658",
+   "name": "Horrible Bosses",
+   "poster": "https://images.metahub.space/poster/small/tt1499658/img",
+   "background": "https://images.metahub.space/background/medium/tt1499658/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1499658/img",
+   "releaseInfo": "2011",
+   "runtime": "98 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to 21 Jump Street.\nThree friends conspire to murder their awful bosses when they realize they are standing in the way of their happiness."
+  },
+  {
+   "id": "tt0373469",
+   "name": "Kiss Kiss Bang Bang",
+   "poster": "https://images.metahub.space/poster/small/tt0373469/img",
+   "background": "https://images.metahub.space/background/medium/tt0373469/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0373469/img",
+   "releaseInfo": "2005",
+   "runtime": "103 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to 21 Jump Street.\nAfter being mistaken for an actor, a New York thief is sent to Hollywood to train under a private eye for a potential movie role, but the duo are thrown together with a struggling actress into a murder mystery."
+  },
+  {
+   "id": "tt1637725",
+   "name": "Ted",
+   "poster": "https://images.metahub.space/poster/small/tt1637725/img",
+   "background": "https://images.metahub.space/background/medium/tt1637725/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1637725/img",
+   "releaseInfo": "2012",
+   "runtime": "107 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to 21 Jump Street.\nA man whose childhood wish of bringing his teddy bear to life came true must now decide whether that friendship is more important to him than his girlfriend."
+  },
+  {
+   "id": "tt0838283",
+   "name": "Step Brothers",
+   "poster": "https://images.metahub.space/poster/small/tt0838283/img",
+   "background": "https://images.metahub.space/background/medium/tt0838283/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0838283/img",
+   "releaseInfo": "2008",
+   "runtime": "98 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Superbad.\nTwo aimless middle-aged losers still living at home are forced against their will to become roommates when their parents marry."
+  },
+  {
+   "id": "tt2283362",
+   "name": "Jumanji: Welcome to the Jungle",
+   "poster": "https://images.metahub.space/poster/small/tt2283362/img",
+   "background": "https://images.metahub.space/background/medium/tt2283362/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2283362/img",
+   "releaseInfo": "2017",
+   "runtime": "119 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to 21 Jump Street.\nFour teenagers are sucked into a magical video game, and the only way they can escape is to work together to finish the game."
+  },
+  {
+   "id": "tt0356150",
+   "name": "EuroTrip",
+   "poster": "https://images.metahub.space/poster/small/tt0356150/img",
+   "background": "https://images.metahub.space/background/medium/tt0356150/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0356150/img",
+   "releaseInfo": "2004",
+   "runtime": "92 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Project X.\nDumped by his girlfriend, a high school grad decides to embark on an overseas adventure in Europe with his friends."
+  },
+  {
+   "id": "tt0302886",
+   "name": "Old School",
+   "poster": "https://images.metahub.space/poster/small/tt0302886/img",
+   "background": "https://images.metahub.space/background/medium/tt0302886/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0302886/img",
+   "releaseInfo": "2003",
+   "runtime": "92 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Superbad.\nThree friends attempt to recapture their glory days by opening up a fraternity near their alma mater."
+  },
+  {
+   "id": "tt1931533",
+   "name": "Seven Psychopaths",
+   "poster": "https://images.metahub.space/poster/small/tt1931533/img",
+   "background": "https://images.metahub.space/background/medium/tt1931533/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1931533/img",
+   "releaseInfo": "2012",
+   "runtime": "110 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Zombieland.\nA struggling screenwriter inadvertently becomes entangled in the Los Angeles criminal underworld after his oddball friends kidnap a gangster's beloved Shih Tzu."
+  },
+  {
+   "id": "tt1588173",
+   "name": "Warm Bodies",
+   "poster": "https://images.metahub.space/poster/small/tt1588173/img",
+   "background": "https://images.metahub.space/background/medium/tt1588173/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1588173/img",
+   "releaseInfo": "2013",
+   "runtime": "98 min",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Kick-Ass 2.\nAfter a highly unusual zombie saves a still-living girl from an attack, the two form a relationship that sets in motion events that might transform the entire lifeless world."
+  },
+  {
+   "id": "tt1478338",
+   "name": "Bridesmaids",
+   "poster": "https://images.metahub.space/poster/small/tt1478338/img",
+   "background": "https://images.metahub.space/background/medium/tt1478338/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1478338/img",
+   "releaseInfo": "2011",
+   "runtime": "125 min",
+   "imdbRating": "6.8",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to 21 Jump Street.\nCompetition between the maid of honor and a bridesmaid, over who is the bride's best friend, threatens to upend the life of an out-of-work pastry chef."
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-"""Five hand-off rows. The lists in foryou.json are ranked elsewhere; this only picks a fresh set from them each day.
+"""Personal rows. The lists in foryou.json are ranked elsewhere; this only picks a fresh set from them each day.
 
 The better a title ranks, the more often it shows up. No title is in two rows on the same day.
 """
@@ -6,7 +6,8 @@ import json
 
 from build import HERE, OUT, daily_shuffle
 
-ROWS = [("foryou", "movie", 25), ("shows", "series", 20), ("similar", "movie", 20), ("gems", "movie", 20), ("different", "movie", 20)]
+ROWS = [("foryou", "movie", 25), ("shows", "series", 20), ("similar", "movie", 20), ("funny", "movie", 20), ("mind", "movie", 20),
+        ("different", "movie", 20), ("gems", "movie", 20)]  # "similar" is the dark one, "different" is by director
 
 
 def main():
