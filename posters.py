@@ -6,6 +6,7 @@ normal poster. Runs last, after the rows are made.
 import datetime as dt
 import json
 import sys
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
@@ -28,10 +29,22 @@ def has_poster(imdb):
         return None  # no answer is not the same as no poster
 
 
+def save(path, text):
+    """Write next to the file, then swap, so stopping halfway never leaves half a file."""
+    new = path.with_suffix(".new")
+    new.write_text(text, "utf8")
+    new.replace(path)
+
+
 def main():
     today = dt.date.today()
     known = json.loads(CACHE.read_text("utf8")) if CACHE.exists() else {}  # id -> True, or the day it was missing
-    files = {f: json.loads(f.read_text("utf8")) for f in (OUT / "catalog").rglob("*.json")}
+    files = {}
+    for f in (OUT / "catalog").rglob("*.json"):
+        try:
+            files[f] = json.loads(f.read_text("utf8"))
+        except ValueError:
+            print("unreadable, left alone:", f.name, file=sys.stderr)
     big = lambda f: "everything" in f.parts
     page = lambda f: int(f.stem.split("skip=")[1]) if "skip=" in f.stem else 0
     order = sorted(files, key=lambda f: (big(f), page(f)))  # rows on Home first, then the first pages of the big list
@@ -47,8 +60,8 @@ def main():
             if known.get(m["id"]) is True:
                 m["poster"] = URL.format(m["id"])
                 done += 1
-        f.write_text(json.dumps(j, ensure_ascii=False, indent=None if big(f) else 1), "utf8")
-    CACHE.write_text(json.dumps(dict(sorted(known.items())), indent=0), "utf8")
+        save(f, json.dumps(j, ensure_ascii=False, indent=None if big(f) else 1))
+    save(CACHE, json.dumps(dict(sorted(known.items())), indent=0))
     print(f"Rating posters: {done} tiles, {sum(known.get(i) is True for i in ids)} of {len(ids)} titles")
     if ids and not any(known.get(i) is True for i in ids):
         sys.exit("No rating posters at all, something is wrong.")
