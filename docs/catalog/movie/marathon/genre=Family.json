@@ -1,23 +1,6 @@
 {
  "metas": [
   {
-   "id": "n4k-harry-potter",
-   "name": "Harry Potter",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-harry-potter.jpg?v=524ce3a7",
-   "background": "https://images.metahub.space/background/medium/tt0241527/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0241527/img",
-   "releaseInfo": "2001-2011",
-   "genres": [
-    "Adventure",
-    "Family",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "8 movies · 19h 38m in total. When one ends, the next one starts.\nHarry Potter and the Sorcerer's Stone, Harry Potter and the Chamber of Secrets, Harry Potter and the Prisoner of Azkaban, Harry Potter and the Goblet of Fire, Harry Potter and the Order of the Phoenix, Harry Potter and the Half-Blood Prince, Harry Potter and the Deathly Hallows: Part 1, Harry Potter and the Deathly Hallows: Part 2.",
-   "imdbRating": "7.7"
-  },
-  {
    "id": "n4k-night-at-the-museum",
    "name": "Night at the Museum",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-night-at-the-museum.jpg?v=4580db57",
@@ -33,6 +16,23 @@
    "posterShape": "poster",
    "description": "3 movies · 5h 11m in total. When one ends, the next one starts.\nNight at the Museum, Night at the Museum: Battle of the Smithsonian, Night at the Museum: Secret of the Tomb.",
    "imdbRating": "6.2"
+  },
+  {
+   "id": "n4k-harry-potter",
+   "name": "Harry Potter",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-harry-potter.jpg?v=524ce3a7",
+   "background": "https://images.metahub.space/background/medium/tt0241527/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0241527/img",
+   "releaseInfo": "2001-2011",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "8 movies · 19h 38m in total. When one ends, the next one starts.\nHarry Potter and the Sorcerer's Stone, Harry Potter and the Chamber of Secrets, Harry Potter and the Prisoner of Azkaban, Harry Potter and the Goblet of Fire, Harry Potter and the Order of the Phoenix, Harry Potter and the Half-Blood Prince, Harry Potter and the Deathly Hallows: Part 1, Harry Potter and the Deathly Hallows: Part 2.",
+   "imdbRating": "7.7"
   },
   {
    "id": "n4k-fantastic-beasts",

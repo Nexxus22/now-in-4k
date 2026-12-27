@@ -1,154 +1,6 @@
 {
  "metas": [
   {
-   "id": "n4k-trainspotting",
-   "name": "Trainspotting",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-trainspotting.jpg?v=a350f728",
-   "background": "https://images.metahub.space/background/medium/tt0117951/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0117951/img",
-   "releaseInfo": "1996-2017",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 3h 31m in total. When one ends, the next one starts.\nTrainspotting, T2 Trainspotting.",
-   "imdbRating": "7.6"
-  },
-  {
-   "id": "n4k-batman-1989-to-1997",
-   "name": "Batman (1989 to 1997)",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-batman-1989-to-1997.jpg?v=f4ba9ec0",
-   "background": "https://images.metahub.space/background/medium/tt0096895/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0096895/img",
-   "releaseInfo": "1989-1997",
-   "genres": [
-    "Crime"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "4 movies · 8h 18m in total. When one ends, the next one starts.\nBatman, Batman Returns, Batman Forever, Batman & Robin.",
-   "imdbRating": "6.0"
-  },
-  {
-   "id": "n4k-the-accountant",
-   "name": "The Accountant",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-accountant.jpg?v=44ad9f5",
-   "background": "https://images.metahub.space/background/medium/tt2140479/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2140479/img",
-   "releaseInfo": "2016-2025",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 4h 21m in total. When one ends, the next one starts.\nThe Accountant, The Accountant 2.",
-   "imdbRating": "6.9"
-  },
-  {
-   "id": "n4k-den-of-thieves",
-   "name": "Den of Thieves",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-den-of-thieves.jpg?v=47b1ca3f",
-   "background": "https://images.metahub.space/background/medium/tt1259528/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1259528/img",
-   "releaseInfo": "2018-2025",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 4h 44m in total. When one ends, the next one starts.\nDen of Thieves, Den of Thieves: Pantera.",
-   "imdbRating": "6.7"
-  },
-  {
-   "id": "n4k-the-dark-knight",
-   "name": "The Dark Knight",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-dark-knight.jpg?v=794ca04c",
-   "background": "https://images.metahub.space/background/medium/tt0372784/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0372784/img",
-   "releaseInfo": "2005-2012",
-   "genres": [
-    "Crime"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "3 movies · 7h 37m in total. When one ends, the next one starts.\nBatman Begins, The Dark Knight, The Dark Knight Rises.",
-   "imdbRating": "8.6"
-  },
-  {
-   "id": "n4k-nobody",
-   "name": "Nobody",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-nobody.jpg?v=804fa42c",
-   "background": "https://images.metahub.space/background/medium/tt7888964/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7888964/img",
-   "releaseInfo": "2021-2025",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 3h 00m in total. When one ends, the next one starts.\nNobody, Nobody 2.",
-   "imdbRating": "6.8"
-  },
-  {
-   "id": "n4k-hannibal-lecter",
-   "name": "Hannibal Lecter",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-hannibal-lecter.jpg?v=7bbd3799",
-   "background": "https://images.metahub.space/background/medium/tt0091474/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0091474/img",
-   "releaseInfo": "1986-2007",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "5 movies · 10h 15m in total. When one ends, the next one starts.\nManhunter, The Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising.",
-   "imdbRating": "7.2"
-  },
-  {
-   "id": "n4k-enola-holmes",
-   "name": "Enola Holmes",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-enola-holmes.jpg?v=f0efc69f",
-   "background": "https://images.metahub.space/background/medium/tt7846844/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7846844/img",
-   "releaseInfo": "2020-2022",
-   "genres": [
-    "Adventure",
-    "Crime",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 4h 15m in total. When one ends, the next one starts.\nEnola Holmes, Enola Holmes 2.",
-   "imdbRating": "6.8"
-  },
-  {
-   "id": "n4k-extraction",
-   "name": "Extraction",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-extraction.jpg?v=34032055",
-   "background": "https://images.metahub.space/background/medium/tt8936646/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8936646/img",
-   "releaseInfo": "2020-2023",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 3h 58m in total. When one ends, the next one starts.\nExtraction, Extraction II.",
-   "imdbRating": "6.9"
-  },
-  {
    "id": "n4k-knives-out",
    "name": "Knives Out",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-knives-out.jpg?v=7a9cd8c3",
@@ -164,23 +16,6 @@
    "posterShape": "poster",
    "description": "3 movies · 6h 56m in total. When one ends, the next one starts.\nKnives Out, Glass Onion, Wake Up Dead Man.",
    "imdbRating": "7.4"
-  },
-  {
-   "id": "n4k-the-equalizer",
-   "name": "The Equalizer",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-equalizer.jpg?v=8d5f18cc",
-   "background": "https://images.metahub.space/background/medium/tt0455944/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0455944/img",
-   "releaseInfo": "2014-2023",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "3 movies · 6h 02m in total. When one ends, the next one starts.\nThe Equalizer, The Equalizer 2, The Equalizer 3.",
-   "imdbRating": "6.9"
   },
   {
    "id": "n4k-fast-and-furious",
@@ -200,87 +35,55 @@
    "imdbRating": "6.4"
   },
   {
-   "id": "n4k-bad-boys",
-   "name": "Bad Boys",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-bad-boys.jpg?v=21346bfd",
-   "background": "https://images.metahub.space/background/medium/tt0112442/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0112442/img",
-   "releaseInfo": "1995-2024",
+   "id": "n4k-john-wick",
+   "name": "John Wick",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-john-wick.jpg?v=f010f6a9",
+   "background": "https://images.metahub.space/background/medium/tt2911666/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2911666/img",
+   "releaseInfo": "2014-2025",
    "genres": [
     "Action",
-    "Comedy",
-    "Crime"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "4 movies · 6h 29m in total. When one ends, the next one starts.\nBad Boys, Bad Boys II, Bad Boys for Life, Bad Boys: Ride or Die.",
-   "imdbRating": "6.6"
-  },
-  {
-   "id": "n4k-the-hitmans-bodyguard",
-   "name": "The Hitman's Bodyguard",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-hitmans-bodyguard.jpg?v=85760867",
-   "background": "https://images.metahub.space/background/medium/tt1959563/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1959563/img",
-   "releaseInfo": "2017-2021",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 3h 55m in total. When one ends, the next one starts.\nThe Hitman's Bodyguard, Hitman's Wife's Bodyguard.",
-   "imdbRating": "6.5"
-  },
-  {
-   "id": "n4k-sin-city",
-   "name": "Sin City",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-sin-city.jpg?v=588c6f51",
-   "background": "https://images.metahub.space/background/medium/tt0401792/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0401792/img",
-   "releaseInfo": "2005-2014",
-   "genres": [
     "Crime",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 46m in total. When one ends, the next one starts.\nSin City, Sin City: A Dame to Kill For.",
+   "description": "5 movies · 10h 49m in total. When one ends, the next one starts.\nJohn Wick, John Wick: Chapter 2, John Wick: Chapter 3 - Parabellum, John Wick: Chapter 4, Ballerina.",
+   "imdbRating": "7.3"
+  },
+  {
+   "id": "n4k-lethal-weapon",
+   "name": "Lethal Weapon",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-lethal-weapon.jpg?v=8c1098d2",
+   "background": "https://images.metahub.space/background/medium/tt0093409/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0093409/img",
+   "releaseInfo": "1987-1998",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 49m in total. When one ends, the next one starts.\nLethal Weapon, Lethal Weapon 2, Lethal Weapon 3, Lethal Weapon 4.",
+   "imdbRating": "7.0"
+  },
+  {
+   "id": "n4k-hannibal-lecter",
+   "name": "Hannibal Lecter",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-hannibal-lecter.jpg?v=7bbd3799",
+   "background": "https://images.metahub.space/background/medium/tt0091474/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0091474/img",
+   "releaseInfo": "1986-2007",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 10h 15m in total. When one ends, the next one starts.\nManhunter, The Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising.",
    "imdbRating": "7.2"
-  },
-  {
-   "id": "n4k-kill-bill",
-   "name": "Kill Bill",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-kill-bill.jpg?v=c3bd9484",
-   "background": "https://images.metahub.space/background/medium/tt0266697/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0266697/img",
-   "releaseInfo": "2003-2004",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 4h 07m in total. When one ends, the next one starts.\nKill Bill: Vol. 1, Kill Bill: Vol. 2.",
-   "imdbRating": "8.1"
-  },
-  {
-   "id": "n4k-the-godfather",
-   "name": "The Godfather",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-godfather.jpg?v=ec63e64b",
-   "background": "https://images.metahub.space/background/medium/tt0068646/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0068646/img",
-   "releaseInfo": "1972-1990",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "3 movies · 8h 59m in total. When one ends, the next one starts.\nThe Godfather, The Godfather Part II, The Godfather Part III.",
-   "imdbRating": "8.6"
   },
   {
    "id": "n4k-oceans",
@@ -299,12 +102,12 @@
    "imdbRating": "6.8"
   },
   {
-   "id": "n4k-john-wick",
-   "name": "John Wick",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-john-wick.jpg?v=f010f6a9",
-   "background": "https://images.metahub.space/background/medium/tt2911666/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2911666/img",
-   "releaseInfo": "2014-2025",
+   "id": "n4k-the-equalizer",
+   "name": "The Equalizer",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-equalizer.jpg?v=8d5f18cc",
+   "background": "https://images.metahub.space/background/medium/tt0455944/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0455944/img",
+   "releaseInfo": "2014-2023",
    "genres": [
     "Action",
     "Crime",
@@ -312,16 +115,16 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 10h 49m in total. When one ends, the next one starts.\nJohn Wick, John Wick: Chapter 2, John Wick: Chapter 3 - Parabellum, John Wick: Chapter 4, Ballerina.",
-   "imdbRating": "7.3"
+   "description": "3 movies · 6h 02m in total. When one ends, the next one starts.\nThe Equalizer, The Equalizer 2, The Equalizer 3.",
+   "imdbRating": "6.9"
   },
   {
-   "id": "n4k-kick-ass",
-   "name": "Kick-Ass",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-kick-ass.jpg?v=df23d338",
-   "background": "https://images.metahub.space/background/medium/tt1250777/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1250777/img",
-   "releaseInfo": "2010-2013",
+   "id": "n4k-bad-boys",
+   "name": "Bad Boys",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-bad-boys.jpg?v=21346bfd",
+   "background": "https://images.metahub.space/background/medium/tt0112442/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0112442/img",
+   "releaseInfo": "1995-2024",
    "genres": [
     "Action",
     "Comedy",
@@ -329,8 +132,42 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 41m in total. When one ends, the next one starts.\nKick-Ass, Kick-Ass 2.",
-   "imdbRating": "7.0"
+   "description": "4 movies · 6h 29m in total. When one ends, the next one starts.\nBad Boys, Bad Boys II, Bad Boys for Life, Bad Boys: Ride or Die.",
+   "imdbRating": "6.6"
+  },
+  {
+   "id": "n4k-nobody",
+   "name": "Nobody",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-nobody.jpg?v=804fa42c",
+   "background": "https://images.metahub.space/background/medium/tt7888964/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7888964/img",
+   "releaseInfo": "2021-2025",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 00m in total. When one ends, the next one starts.\nNobody, Nobody 2.",
+   "imdbRating": "6.8"
+  },
+  {
+   "id": "n4k-extraction",
+   "name": "Extraction",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-extraction.jpg?v=34032055",
+   "background": "https://images.metahub.space/background/medium/tt8936646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8936646/img",
+   "releaseInfo": "2020-2023",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 58m in total. When one ends, the next one starts.\nExtraction, Extraction II.",
+   "imdbRating": "6.9"
   },
   {
    "id": "n4k-now-you-see-me",
@@ -367,12 +204,93 @@
    "imdbRating": "7.4"
   },
   {
-   "id": "n4k-lethal-weapon",
-   "name": "Lethal Weapon",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-lethal-weapon.jpg?v=8c1098d2",
-   "background": "https://images.metahub.space/background/medium/tt0093409/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0093409/img",
-   "releaseInfo": "1987-1998",
+   "id": "n4k-the-accountant",
+   "name": "The Accountant",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-accountant.jpg?v=44ad9f5",
+   "background": "https://images.metahub.space/background/medium/tt2140479/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2140479/img",
+   "releaseInfo": "2016-2025",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 21m in total. When one ends, the next one starts.\nThe Accountant, The Accountant 2.",
+   "imdbRating": "6.9"
+  },
+  {
+   "id": "n4k-trainspotting",
+   "name": "Trainspotting",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-trainspotting.jpg?v=a350f728",
+   "background": "https://images.metahub.space/background/medium/tt0117951/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0117951/img",
+   "releaseInfo": "1996-2017",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 31m in total. When one ends, the next one starts.\nTrainspotting, T2 Trainspotting.",
+   "imdbRating": "7.6"
+  },
+  {
+   "id": "n4k-sin-city",
+   "name": "Sin City",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-sin-city.jpg?v=588c6f51",
+   "background": "https://images.metahub.space/background/medium/tt0401792/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0401792/img",
+   "releaseInfo": "2005-2014",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 46m in total. When one ends, the next one starts.\nSin City, Sin City: A Dame to Kill For.",
+   "imdbRating": "7.2"
+  },
+  {
+   "id": "n4k-the-dark-knight",
+   "name": "The Dark Knight",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-dark-knight.jpg?v=794ca04c",
+   "background": "https://images.metahub.space/background/medium/tt0372784/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0372784/img",
+   "releaseInfo": "2005-2012",
+   "genres": [
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 7h 37m in total. When one ends, the next one starts.\nBatman Begins, The Dark Knight, The Dark Knight Rises.",
+   "imdbRating": "8.6"
+  },
+  {
+   "id": "n4k-kick-ass",
+   "name": "Kick-Ass",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-kick-ass.jpg?v=df23d338",
+   "background": "https://images.metahub.space/background/medium/tt1250777/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1250777/img",
+   "releaseInfo": "2010-2013",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 41m in total. When one ends, the next one starts.\nKick-Ass, Kick-Ass 2.",
+   "imdbRating": "7.0"
+  },
+  {
+   "id": "n4k-kill-bill",
+   "name": "Kill Bill",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-kill-bill.jpg?v=c3bd9484",
+   "background": "https://images.metahub.space/background/medium/tt0266697/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0266697/img",
+   "releaseInfo": "2003-2004",
    "genres": [
     "Action",
     "Crime",
@@ -380,8 +298,25 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 7h 49m in total. When one ends, the next one starts.\nLethal Weapon, Lethal Weapon 2, Lethal Weapon 3, Lethal Weapon 4.",
-   "imdbRating": "7.0"
+   "description": "2 movies · 4h 07m in total. When one ends, the next one starts.\nKill Bill: Vol. 1, Kill Bill: Vol. 2.",
+   "imdbRating": "8.1"
+  },
+  {
+   "id": "n4k-den-of-thieves",
+   "name": "Den of Thieves",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-den-of-thieves.jpg?v=47b1ca3f",
+   "background": "https://images.metahub.space/background/medium/tt1259528/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1259528/img",
+   "releaseInfo": "2018-2025",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 44m in total. When one ends, the next one starts.\nDen of Thieves, Den of Thieves: Pantera.",
+   "imdbRating": "6.7"
   },
   {
    "id": "n4k-21-jump-street",
@@ -399,6 +334,71 @@
    "posterShape": "poster",
    "description": "2 movies · 3h 41m in total. When one ends, the next one starts.\n21 Jump Street, 22 Jump Street.",
    "imdbRating": "7.1"
+  },
+  {
+   "id": "n4k-the-hitmans-bodyguard",
+   "name": "The Hitman's Bodyguard",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-hitmans-bodyguard.jpg?v=85760867",
+   "background": "https://images.metahub.space/background/medium/tt1959563/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1959563/img",
+   "releaseInfo": "2017-2021",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 55m in total. When one ends, the next one starts.\nThe Hitman's Bodyguard, Hitman's Wife's Bodyguard.",
+   "imdbRating": "6.5"
+  },
+  {
+   "id": "n4k-the-godfather",
+   "name": "The Godfather",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-godfather.jpg?v=ec63e64b",
+   "background": "https://images.metahub.space/background/medium/tt0068646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0068646/img",
+   "releaseInfo": "1972-1990",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 8h 59m in total. When one ends, the next one starts.\nThe Godfather, The Godfather Part II, The Godfather Part III.",
+   "imdbRating": "8.6"
+  },
+  {
+   "id": "n4k-batman-1989-to-1997",
+   "name": "Batman (1989 to 1997)",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-batman-1989-to-1997.jpg?v=f4ba9ec0",
+   "background": "https://images.metahub.space/background/medium/tt0096895/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096895/img",
+   "releaseInfo": "1989-1997",
+   "genres": [
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 8h 18m in total. When one ends, the next one starts.\nBatman, Batman Returns, Batman Forever, Batman & Robin.",
+   "imdbRating": "6.0"
+  },
+  {
+   "id": "n4k-enola-holmes",
+   "name": "Enola Holmes",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-enola-holmes.jpg?v=f0efc69f",
+   "background": "https://images.metahub.space/background/medium/tt7846844/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7846844/img",
+   "releaseInfo": "2020-2022",
+   "genres": [
+    "Adventure",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 15m in total. When one ends, the next one starts.\nEnola Holmes, Enola Holmes 2.",
+   "imdbRating": "6.8"
   },
   {
    "id": "n4k-death-trilogy",

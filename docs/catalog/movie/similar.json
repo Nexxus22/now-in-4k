@@ -1,39 +1,58 @@
 {
  "metas": [
   {
-   "id": "tt0327056",
-   "name": "Mystic River",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0327056.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0327056/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0327056/img",
-   "releaseInfo": "2003",
-   "runtime": "138 min",
-   "imdbRating": "7.9",
+   "id": "tt7784604",
+   "name": "Hereditary",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7784604.jpg",
+   "background": "https://images.metahub.space/background/medium/tt7784604/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7784604/img",
+   "releaseInfo": "2018",
+   "runtime": "128 min",
+   "imdbRating": "7.3",
    "genres": [
-    "Crime",
     "Drama",
+    "Horror",
     "Mystery"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to The Machinist.\nThe tragic murder of a 19-year-old girl reunites three childhood friends still living in Boston--the victim's gangster father, a detective, and the disturbed man they both suspect of killing her."
+   "description": "Similar to Get Out.\nA grieving family is haunted by tragic and disturbing occurrences."
   },
   {
-   "id": "tt0120586",
-   "name": "American History X",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120586.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0120586/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0120586/img",
-   "releaseInfo": "1998",
-   "runtime": "119 min",
-   "imdbRating": "8.5",
+   "id": "tt1895587",
+   "name": "Spotlight",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1895587.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1895587/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1895587/img",
+   "releaseInfo": "2015",
+   "runtime": "129 min",
+   "imdbRating": "8.1",
    "genres": [
+    "Biography",
     "Crime",
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Donnie Darko.\nA neo-Nazi is released from prison a changed man and hopes to prevent his younger brother from following in his footsteps."
+   "description": "Similar to Nightcrawler.\nThe true story of how the Boston Globe uncovered the massive scandal of child molestation and cover-up within the local Catholic Archdiocese, shaking the entire Catholic Church to its core."
+  },
+  {
+   "id": "tt0278504",
+   "name": "Insomnia",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0278504.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0278504/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0278504/img",
+   "releaseInfo": "2002",
+   "runtime": "118 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to The Machinist.\nA Los Angeles detective chases a murder suspect in a remote Alaskan town."
   },
   {
    "id": "tt1124035",
@@ -53,93 +72,22 @@
    "description": "Similar to The Place Beyond the Pines.\nA campaign press secretary becomes involved in a scandal that threatens his candidate's election chances."
   },
   {
-   "id": "tt2316411",
-   "name": "Enemy",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2316411.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2316411/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2316411/img",
-   "releaseInfo": "2014",
-   "runtime": "91 min",
-   "imdbRating": "6.8",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to The Place Beyond the Pines.\nA mild-mannered college professor investigates the life of an actor who looks exactly like him."
-  },
-  {
-   "id": "tt3235888",
-   "name": "It Follows",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3235888.jpg",
-   "background": "https://images.metahub.space/background/medium/tt3235888/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3235888/img",
+   "id": "tt4178092",
+   "name": "The Gift",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4178092.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4178092/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4178092/img",
    "releaseInfo": "2015",
-   "runtime": "101 min",
-   "imdbRating": "6.8",
+   "runtime": "108 min",
+   "imdbRating": "7.0",
    "genres": [
-    "Horror",
+    "Drama",
     "Mystery",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Get Out.\nA young woman is followed by an unknown supernatural force after a sexual encounter."
-  },
-  {
-   "id": "tt1675192",
-   "name": "Take Shelter",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1675192.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1675192/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1675192/img",
-   "releaseInfo": "2011",
-   "runtime": "120 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to We Need to Talk About Kevin.\nFrightening visions convince an Ohio man that disaster looms on the horizon."
-  },
-  {
-   "id": "tt1855199",
-   "name": "End of Watch",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1855199.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1855199/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1855199/img",
-   "releaseInfo": "2012",
-   "runtime": "109 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to The Place Beyond the Pines.\nShot documentary-style, this film follows the daily grind of two young police officers in LA who are partners and close friends."
-  },
-  {
-   "id": "tt0138704",
-   "name": "Pi",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0138704.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0138704/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0138704/img",
-   "releaseInfo": "1998",
-   "runtime": "84 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to The Machinist.\nA paranoid mathematician searches for a key number that will unlock the universal patterns found in nature."
+   "description": "Similar to We Need to Talk About Kevin.\nA married couple, Simon and Robyn, run into Gordo, an old classmate. Things take a turn when Gordo begins to drop in unannounced at their house and inundates them with mysterious gifts."
   },
   {
    "id": "tt0116282",
@@ -160,48 +108,32 @@
    "description": "Similar to No Country for Old Men.\nA car salesman's inept crime falls apart due to his and his henchmen's bungling and the persistent police work of a dogged detective."
   },
   {
-   "id": "tt0309698",
-   "name": "Identity",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0309698.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0309698/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0309698/img",
-   "releaseInfo": "2003",
-   "runtime": "90 min",
-   "imdbRating": "7.3",
+   "id": "tt5362988",
+   "name": "Wind River",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5362988.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5362988/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5362988/img",
+   "releaseInfo": "2017",
+   "runtime": "107 min",
+   "imdbRating": "7.7",
    "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to The Machinist.\nStranded at a desolate Nevada motel during a nasty rain storm, ten strangers become acquainted with each other when they realize that they're being killed off one by one."
-  },
-  {
-   "id": "tt3170832",
-   "name": "Room",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3170832.jpg",
-   "background": "https://images.metahub.space/background/medium/tt3170832/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3170832/img",
-   "releaseInfo": "2016",
-   "runtime": "118 min",
-   "imdbRating": "8.1",
-   "genres": [
+    "Crime",
     "Drama",
-    "Thriller"
+    "Mystery"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to We Need to Talk About Kevin.\nA little boy is held captive in a room with his mother since his birth, so he has never known the world outside."
+   "description": "Similar to The Place Beyond the Pines.\nA wildlife officer helps a rookie FBI agent investigate the murder of a young woman on an American Indian reservation in Wyoming."
   },
   {
-   "id": "tt7784604",
-   "name": "Hereditary",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7784604.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7784604/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7784604/img",
-   "releaseInfo": "2018",
-   "runtime": "128 min",
-   "imdbRating": "7.3",
+   "id": "tt0054215",
+   "name": "Psycho",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0054215.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0054215/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0054215/img",
+   "releaseInfo": "1960",
+   "runtime": "109 min",
+   "imdbRating": "8.5",
    "genres": [
     "Drama",
     "Horror",
@@ -209,34 +141,50 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Get Out.\nA grieving family is haunted by tragic and disturbing occurrences."
+   "description": "Similar to We Need to Talk About Kevin.\nA secretary on the run for embezzlement takes refuge at a secluded California motel owned by a repressed man and his overbearing mother."
   },
   {
-   "id": "tt2980592",
-   "name": "The Guest",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2980592.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2980592/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2980592/img",
-   "releaseInfo": "2014",
-   "runtime": "101 min",
-   "imdbRating": "6.7",
+   "id": "tt0898367",
+   "name": "The Road",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0898367.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0898367/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0898367/img",
+   "releaseInfo": "2009",
+   "runtime": "111 min",
+   "imdbRating": "7.2",
    "genres": [
-    "Action",
-    "Mystery",
+    "Drama",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to The Place Beyond the Pines.\nA soldier introduces himself to the Peterson family, claiming to be a friend of their son who died in action. After the young man is welcomed into their home, a series of accidental deaths seem to be connected to his presence."
+   "description": "Similar to We Need to Talk About Kevin.\nIn a dangerous post-apocalyptic world, an ailing father defends his son as they slowly travel to the sea."
   },
   {
-   "id": "tt0381849",
-   "name": "3:10 to Yuma",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0381849.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0381849/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0381849/img",
-   "releaseInfo": "2007",
-   "runtime": "122 min",
+   "id": "tt0947798",
+   "name": "Black Swan",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0947798.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0947798/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0947798/img",
+   "releaseInfo": "2010",
+   "runtime": "108 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to We Need to Talk About Kevin.\nAn insecure ballerina finally gets the role she has always dreamed of, but as the pressures mount her line between reality and illusion starts to blur."
+  },
+  {
+   "id": "tt1855199",
+   "name": "End of Watch",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1855199.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1855199/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1855199/img",
+   "releaseInfo": "2012",
+   "runtime": "109 min",
    "imdbRating": "7.6",
    "genres": [
     "Action",
@@ -245,43 +193,42 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to No Country for Old Men.\nA small-time solely rancher agrees to hold a captured outlaw who's awaiting a train to go to court in Yuma. A battle of wills ensues as the outlaw tries to psych out the rancher."
+   "description": "Similar to The Place Beyond the Pines.\nShot documentary-style, this film follows the daily grind of two young police officers in LA who are partners and close friends."
   },
   {
-   "id": "tt5715874",
-   "name": "The Killing of a Sacred Deer",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5715874.jpg",
-   "background": "https://images.metahub.space/background/medium/tt5715874/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5715874/img",
-   "releaseInfo": "2017",
-   "runtime": "121 min",
-   "imdbRating": "7.0",
+   "id": "tt2582782",
+   "name": "Hell or High Water",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2582782.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2582782/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2582782/img",
+   "releaseInfo": "2016",
+   "runtime": "102 min",
+   "imdbRating": "7.6",
    "genres": [
+    "Crime",
     "Drama",
-    "Horror",
-    "Mystery"
+    "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to We Need to Talk About Kevin.\nA devious teen starts to insinuate himself into the life of a renowned surgeon and his family."
+   "description": "Similar to The Place Beyond the Pines.\nA divorced father and his ex-con brother plan a series of heists against the bank that's about to foreclose on their family ranch."
   },
   {
-   "id": "tt5109784",
-   "name": "Mother!",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5109784.jpg",
-   "background": "https://images.metahub.space/background/medium/tt5109784/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5109784/img",
-   "releaseInfo": "2017",
-   "runtime": "121 min",
-   "imdbRating": "6.6",
+   "id": "tt1675192",
+   "name": "Take Shelter",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1675192.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1675192/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1675192/img",
+   "releaseInfo": "2011",
+   "runtime": "120 min",
+   "imdbRating": "7.3",
    "genres": [
     "Drama",
-    "Horror",
-    "Mystery"
+    "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to We Need to Talk About Kevin.\nA couple's relationship is tested when uninvited guests arrive at their home, disrupting their tranquil existence."
+   "description": "Similar to We Need to Talk About Kevin.\nFrightening visions convince an Ohio man that disaster looms on the horizon."
   },
   {
    "id": "tt0840361",
@@ -302,56 +249,111 @@
    "description": "Similar to The Place Beyond the Pines.\nA proficient group of thieves rob a bank and hold the manager hostage. Things begin to get complicated when one of the crew members falls in love with her."
   },
   {
-   "id": "tt0086250",
-   "name": "Scarface",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0086250.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0086250/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0086250/img",
-   "releaseInfo": "1983",
-   "runtime": "170 min",
-   "imdbRating": "8.3",
+   "id": "tt2316411",
+   "name": "Enemy",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2316411.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2316411/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2316411/img",
+   "releaseInfo": "2014",
+   "runtime": "91 min",
+   "imdbRating": "6.8",
    "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to The Place Beyond the Pines.\nA mild-mannered college professor investigates the life of an actor who looks exactly like him."
+  },
+  {
+   "id": "tt0139654",
+   "name": "Training Day",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0139654.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0139654/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0139654/img",
+   "releaseInfo": "2001",
+   "runtime": "122 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to American Psycho.\nA rookie cop spends his first day as a Los Angeles narcotics officer with a rogue detective who isn't what he appears to be."
+  },
+  {
+   "id": "tt0945513",
+   "name": "Source Code",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0945513.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0945513/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0945513/img",
+   "releaseInfo": "2011",
+   "runtime": "93 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to The Machinist.\nA soldier wakes up in someone else's body and discovers he's part of an experimental government program to find the bomber of a commuter train within 8 minutes."
+  },
+  {
+   "id": "tt0381849",
+   "name": "3:10 to Yuma",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0381849.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0381849/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0381849/img",
+   "releaseInfo": "2007",
+   "runtime": "122 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
     "Crime",
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to American Psycho.\nIn the 1980s, a determined criminal-minded Cuban immigrant becomes the biggest drug smuggler in Miami, and is eventually undone by his own drug addiction."
+   "description": "Similar to No Country for Old Men.\nA small-time solely rancher agrees to hold a captured outlaw who's awaiting a train to go to court in Yuma. A battle of wills ensues as the outlaw tries to psych out the rancher."
   },
   {
-   "id": "tt8772262",
-   "name": "Midsommar",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8772262.jpg",
-   "background": "https://images.metahub.space/background/medium/tt8772262/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8772262/img",
-   "releaseInfo": "2019",
-   "runtime": "147 min",
-   "imdbRating": "7.1",
+   "id": "tt0113277",
+   "name": "Heat",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0113277.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0113277/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0113277/img",
+   "releaseInfo": "1995",
+   "runtime": "170 min",
+   "imdbRating": "8.3",
    "genres": [
-    "Drama",
-    "Horror",
-    "Mystery"
+    "Action",
+    "Crime",
+    "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Get Out.\nA couple travels to Northern Europe to visit a rural hometown's fabled Swedish mid-summer festival. What begins as an idyllic retreat quickly devolves into an increasingly violent and bizarre competition at the hands of a pagan cult."
+   "description": "Similar to Se7en.\nA group of high-end professional thieves start to feel the heat from the LAPD when they unknowingly leave a verbal clue at their latest heist."
   },
   {
-   "id": "tt0401792",
-   "name": "Sin City",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0401792.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0401792/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0401792/img",
-   "releaseInfo": "2005",
-   "runtime": "124 min",
-   "imdbRating": "8.0",
+   "id": "tt3170832",
+   "name": "Room",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3170832.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3170832/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3170832/img",
+   "releaseInfo": "2016",
+   "runtime": "118 min",
+   "imdbRating": "8.1",
    "genres": [
-    "Crime",
+    "Drama",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to The Machinist.\nAn exploration of the dark and miserable Basin City and three of its residents, all of whom are caught up in violent corruption."
+   "description": "Similar to We Need to Talk About Kevin.\nA little boy is held captive in a room with his mother since his birth, so he has never known the world outside."
   }
  ]
 }

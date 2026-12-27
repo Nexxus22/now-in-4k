@@ -19,201 +19,22 @@
    "description": "Finished, 5 seasons, about 59 hours. Similar to Breaking Bad.\nThe Baltimore drug scene, as seen through the eyes of drug dealers and law enforcement."
   },
   {
-   "id": "tt7661390",
-   "name": "Gangs of London",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7661390.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7661390/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7661390/img",
-   "releaseInfo": "2020–",
-   "runtime": "54 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Still going, 3 seasons, about 22 hours. Similar to John Wick.\nTells the story of London being torn apart by the turbulent power struggles of its international gangs and the sudden power vacuum that's created when the head of London's most powerful crime family is assassinated."
-  },
-  {
-   "id": "tt1489428",
-   "name": "Justified",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1489428.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1489428/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1489428/img",
-   "releaseInfo": "2010–2015",
-   "runtime": "45 min",
-   "imdbRating": "8.6",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Finished, 6 seasons, about 58 hours. Similar to No Country for Old Men.\nEnforcing his own brand of justice, U.S. Marshal Raylan Givens, a strong-willed, quiet law-man haunted by his past, returns to his native town to see that justice is served to those in need."
-  },
-  {
-   "id": "tt2356777",
-   "name": "True Detective",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2356777.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2356777/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2356777/img",
-   "releaseInfo": "2014–",
-   "runtime": "61 min",
-   "imdbRating": "8.8",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Still going, 4 seasons, about 30 hours. New story every season, 1 is the best and 2 is the weak one. Similar to Se7en.\nAnthology series in which police investigations unearth the personal and professional secrets of those involved, both within and outside the law."
-  },
-  {
-   "id": "tt0348914",
-   "name": "Deadwood",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0348914.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0348914/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0348914/img",
-   "releaseInfo": "2004–2006",
-   "runtime": "31S min",
-   "imdbRating": "8.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "History"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Ended, 3 seasons. Reddit's Breaking Bad fans recommend it.\nA show set in the late 1800s, revolving around the characters of Deadwood, South Dakota; a town of deep corruption and crime."
-  },
-  {
-   "id": "tt5743796",
-   "name": "Warrior",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5743796.jpg",
-   "background": "https://images.metahub.space/background/medium/tt5743796/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5743796/img",
-   "releaseInfo": "2019–2023",
-   "runtime": "51 min",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Ended, 3 seasons, about 26 hours. Similar to John Wick.\nDuring the Tong Wars in the late 1800s, Ah Sahm, a martial arts prodigy from China, immigrates to San Francisco and becomes a hatchet man for the most powerful tong in Chinatown."
-  },
-  {
-   "id": "tt11712058",
-   "name": "Mayor of Kingstown",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11712058.jpg",
-   "background": "https://images.metahub.space/background/medium/tt11712058/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11712058/img",
-   "releaseInfo": "2021–",
-   "runtime": "48 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Still going, 4 seasons, about 32 hours. Similar to Sicario.\nThe McLusky family are power brokers tackling themes of systemic racism, corruption and inequality in Kingstown, Michigan, where the business of incarceration is the only thriving industry."
-  },
-  {
-   "id": "tt0286486",
-   "name": "The Shield",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0286486.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0286486/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0286486/img",
-   "releaseInfo": "2002–2008",
-   "runtime": "47 min",
+   "id": "tt0098936",
+   "name": "Twin Peaks",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0098936.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0098936/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0098936/img",
+   "releaseInfo": "1990–1991",
+   "runtime": "86 min",
    "imdbRating": "8.7",
    "genres": [
     "Crime",
     "Drama",
-    "Thriller"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Finished, 7 seasons, about 69 hours. Similar to Breaking Bad.\nA gang of corrupt Los Angeles Police Department cops uses illegal methods to maintain law and order, whilst engaging in a series of undercover dealings secretly in order to get rich."
-  },
-  {
-   "id": "tt1839578",
-   "name": "Person of Interest",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1839578.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1839578/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1839578/img",
-   "releaseInfo": "2011–2016",
-   "runtime": "43 min",
-   "imdbRating": "8.5",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Finished, 5 seasons, about 74 hours. Similar to The Mentalist.\nAn off-the-grid and presumed-dead former CIA agent, John Reese, is hired by a mysterious tech billionaire software genius, Harold Finch, to prevent violent crimes before they happen in New York City via an advanced surveillance so..."
-  },
-  {
-   "id": "tt0944947",
-   "name": "Game of Thrones",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0944947.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0944947/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0944947/img",
-   "releaseInfo": "2011–2019",
-   "runtime": "57 min",
-   "imdbRating": "9.2",
-   "genres": [
-    "Drama",
-    "Fantasy"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Finished, 8 seasons, about 69 hours. Drops off hard in the last two seasons. Big, dark and brutal.\nNine noble families vie for control of Westeros and the Iron Throne, while an ancient threat beyond The Wall begins to stir."
-  },
-  {
-   "id": "tt2375692",
-   "name": "Black Sails",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2375692.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2375692/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2375692/img",
-   "releaseInfo": "2014–2017",
-   "runtime": "56 min",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Ended, 4 seasons, about 35 hours. Reddit's Breaking Bad fans recommend it.\nCaptain Flint and his pirates hunt treasure and fight for the survival of New Providence Island."
-  },
-  {
-   "id": "tt2149175",
-   "name": "The Americans",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2149175.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2149175/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2149175/img",
-   "releaseInfo": "2013–2018",
-   "runtime": "47 min",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Drama",
     "Mystery"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Ended, 6 seasons, about 59 hours. Reddit's Breaking Bad fans recommend it.\nAt the height of the Cold War, married KGB spies pose as Americans in Washington, D.C."
+   "description": "Ended, 2 seasons, about 43 hours. Reddit's Breaking Bad fans recommend it.\nAn idiosyncratic FBI agent investigates the murder of a young woman in the even more idiosyncratic town of Twin Peaks."
   },
   {
    "id": "tt0141842",
@@ -231,112 +52,6 @@
    "type": "series",
    "posterShape": "poster",
    "description": "Finished, 6 seasons, about 77 hours. Similar to Breaking Bad.\nNew Jersey mob boss Tony Soprano deals with personal and professional issues in his home and business life that affect his mental state, leading him to seek professional psychiatric counseling."
-  },
-  {
-   "id": "tt5875444",
-   "name": "Slow Horses",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5875444.jpg",
-   "background": "https://images.metahub.space/background/medium/tt5875444/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
-   "releaseInfo": "2022–",
-   "runtime": "46 min",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Still going, 6 seasons, about 28 hours. A sharp spy thriller.\nA dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces."
-  },
-  {
-   "id": "tt7660850",
-   "name": "Succession",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7660850.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7660850/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7660850/img",
-   "releaseInfo": "2018–2023",
-   "runtime": "61 min",
-   "imdbRating": "8.8",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Finished, 4 seasons, about 40 hours. Awful people, great show.\nThe Roy family is known for controlling the biggest media and entertainment company in the world. However, their world changes when their father steps down from the company."
-  },
-  {
-   "id": "tt12637874",
-   "name": "Fallout",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12637874.jpg",
-   "background": "https://images.metahub.space/background/medium/tt12637874/img",
-   "logo": "https://images.metahub.space/logo/medium/tt12637874/img",
-   "releaseInfo": "2024–",
-   "runtime": "56 min",
-   "imdbRating": "8.3",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Still going, 2 seasons, about 15 hours. Similar to The Boys.\nIn a future, post-apocalyptic Los Angeles brought about by nuclear decimation, citizens must live in underground bunkers to protect themselves from radiation, mutants and bandits."
-  },
-  {
-   "id": "tt2707408",
-   "name": "Narcos",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2707408.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2707408/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2707408/img",
-   "releaseInfo": "2015–2017",
-   "runtime": "52 min",
-   "imdbRating": "8.7",
-   "genres": [
-    "Biography",
-    "Crime",
-    "Drama"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Finished, 3 seasons, about 26 hours. Similar to Breaking Bad.\nA chronicled look at the criminal exploits of Colombian drug lord Pablo Escobar, as well as the many other drug kingpins who plagued the country through the years."
-  },
-  {
-   "id": "tt2017109",
-   "name": "Banshee",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2017109.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2017109/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2017109/img",
-   "releaseInfo": "2013–2016",
-   "runtime": "55 min",
-   "imdbRating": "8.4",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Finished, 4 seasons, about 35 hours. Similar to John Wick.\nAn ex-con assumes the identity of a murdered sheriff in the small town of Banshee, Pennsylvania, where he has some unfinished business."
-  },
-  {
-   "id": "tt7366338",
-   "name": "Chernobyl",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7366338.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7366338/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7366338/img",
-   "releaseInfo": "2019",
-   "runtime": "65 min",
-   "imdbRating": "9.3",
-   "genres": [
-    "Drama",
-    "History",
-    "Thriller"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Finished, 1 season, about 5 hours. Tense true story.\nIn April 1986, the city of Chernobyl in the Soviet Union suffers one of the worst nuclear disasters in the history of mankind. Consequently, many heroes put their lives on the line in the following days, weeks and months."
   },
   {
    "id": "tt2699128",
@@ -357,22 +72,219 @@
    "description": "Ended, 3 seasons, about 27 hours. Reddit's Breaking Bad fans recommend it.\nThree years after the disappearance of 2% of the global human population, a group of people in a small New York community try to continue their lives while coping with the tragedy of the unexplained nature of the event."
   },
   {
-   "id": "tt9813792",
-   "name": "From",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9813792.jpg",
-   "background": "https://images.metahub.space/background/medium/tt9813792/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9813792/img",
-   "releaseInfo": "2022–",
-   "runtime": "51 min",
-   "imdbRating": "7.7",
+   "id": "tt11712058",
+   "name": "Mayor of Kingstown",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11712058.jpg",
+   "background": "https://images.metahub.space/background/medium/tt11712058/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11712058/img",
+   "releaseInfo": "2021–",
+   "runtime": "48 min",
+   "imdbRating": "8.1",
    "genres": [
+    "Crime",
     "Drama",
-    "Fantasy",
-    "Horror"
+    "Thriller"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Still going, 4 seasons, about 34 hours. Reddit's Breaking Bad fans recommend it.\nA town with a hidden secret experiences strange occurrences that intensify at night. Mysterious forces disrupt everyday routines as residents try to preserve stability and community while attempting to comprehend their surroundings."
+   "description": "Still going, 4 seasons, about 32 hours. Similar to Sicario.\nThe McLusky family are power brokers tackling themes of systemic racism, corruption and inequality in Kingstown, Michigan, where the business of incarceration is the only thriving industry."
+  },
+  {
+   "id": "tt14688458",
+   "name": "Silo",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14688458.jpg",
+   "background": "https://images.metahub.space/background/medium/tt14688458/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14688458/img",
+   "releaseInfo": "2023–",
+   "runtime": "51 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Still going, 3 seasons, about 26 hours. Reddit's Breaking Bad fans recommend it.\nMen and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface."
+  },
+  {
+   "id": "tt2085059",
+   "name": "Black Mirror",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2085059.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2085059/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2085059/img",
+   "releaseInfo": "2011–",
+   "runtime": "59 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Still going, 7 seasons, about 31 hours. New story every episode, watch in any order. Similar to Get Out.\nFeaturing stand-alone dramas -- sharp, suspenseful, satirical tales that explore techno-paranoia -- \"Black Mirror\" is a contemporary reworking of \"The Twilight Zone\" with stories that tap into the collective unease about the moder..."
+  },
+  {
+   "id": "tt2802850",
+   "name": "Fargo",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2802850.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2802850/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2802850/img",
+   "releaseInfo": "2014–2024",
+   "runtime": "52 min",
+   "imdbRating": "8.8",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Still going, 5 seasons, about 44 hours. New story every season. Similar to No Country for Old Men.\nVarious chronicles of deception, intrigue, and murder in and around frozen Minnesota. All of these tales mysteriously lead back one way or another to Fargo, North Dakota."
+  },
+  {
+   "id": "tt0185906",
+   "name": "Band of Brothers",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0185906.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0185906/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0185906/img",
+   "releaseInfo": "2001",
+   "runtime": "63 min",
+   "imdbRating": "9.4",
+   "genres": [
+    "Action",
+    "Drama",
+    "History"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Ended, 1 season, about 10 hours. Reddit's Breaking Bad fans recommend it.\nThe men of Easy Company, 506th Parachute Infantry Regiment, train for war and fight across Europe during World War II, forging bonds of brotherhood amid the brutal realities of combat."
+  },
+  {
+   "id": "tt11041332",
+   "name": "Yellowjackets",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11041332.jpg",
+   "background": "https://images.metahub.space/background/medium/tt11041332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
+   "releaseInfo": "2021–",
+   "runtime": "58 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Still going, 4 seasons, about 33 hours. Reddit's Breaking Bad fans recommend it.\nA wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness."
+  },
+  {
+   "id": "tt0348914",
+   "name": "Deadwood",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0348914.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0348914/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0348914/img",
+   "releaseInfo": "2004–2006",
+   "runtime": "31S min",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "History"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Ended, 3 seasons. Reddit's Breaking Bad fans recommend it.\nA show set in the late 1800s, revolving around the characters of Deadwood, South Dakota; a town of deep corruption and crime."
+  },
+  {
+   "id": "tt0944947",
+   "name": "Game of Thrones",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0944947.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0944947/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0944947/img",
+   "releaseInfo": "2011–2019",
+   "runtime": "57 min",
+   "imdbRating": "9.2",
+   "genres": [
+    "Drama",
+    "Fantasy"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Finished, 8 seasons, about 69 hours. Drops off hard in the last two seasons. Big, dark and brutal.\nNine noble families vie for control of Westeros and the Iron Throne, while an ancient threat beyond The Wall begins to stir."
+  },
+  {
+   "id": "tt2149175",
+   "name": "The Americans",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2149175.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2149175/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2149175/img",
+   "releaseInfo": "2013–2018",
+   "runtime": "47 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Ended, 6 seasons, about 59 hours. Reddit's Breaking Bad fans recommend it.\nAt the height of the Cold War, married KGB spies pose as Americans in Washington, D.C."
+  },
+  {
+   "id": "tt2294189",
+   "name": "The Fall",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2294189.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2294189/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2294189/img",
+   "releaseInfo": "2013–2016",
+   "runtime": "61 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Finished, 3 seasons, about 17 hours. Similar to Dexter.\nA Detective Superintendent from England investigates a politically-sensitive murder in Belfast."
+  },
+  {
+   "id": "tt2707408",
+   "name": "Narcos",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2707408.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2707408/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2707408/img",
+   "releaseInfo": "2015–2017",
+   "runtime": "52 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Finished, 3 seasons, about 26 hours. Similar to Breaking Bad.\nA chronicled look at the criminal exploits of Colombian drug lord Pablo Escobar, as well as the many other drug kingpins who plagued the country through the years."
+  },
+  {
+   "id": "tt5675620",
+   "name": "The Punisher",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5675620.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5675620/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5675620/img",
+   "releaseInfo": "2017–2019",
+   "runtime": "52 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Ended, 2 seasons, about 23 hours. Similar to John Wick.\nAfter his revenge on those who murdered his family, aimless Marine veteran Frank Castle finds a new meaning in life as a vigilante known as \"The Punisher\"."
   },
   {
    "id": "tt0979432",
@@ -390,6 +302,23 @@
    "type": "series",
    "posterShape": "poster",
    "description": "Finished, 5 seasons, about 52 hours. Similar to The Sopranos.\nAn Atlantic City politician plays both sides of the law by conspiring with gangsters during the Prohibition era."
+  },
+  {
+   "id": "tt5875444",
+   "name": "Slow Horses",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5875444.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5875444/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
+   "releaseInfo": "2022–",
+   "runtime": "46 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Still going, 6 seasons, about 28 hours. A sharp spy thriller.\nA dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces."
   },
   {
    "id": "tt4179452",
@@ -410,13 +339,64 @@
    "description": "Ended, 5 seasons, about 44 hours. Reddit's Breaking Bad fans recommend it.\nAs Alfred the Great defends his kingdom from Norse invaders, Uhtred--born a Saxon but raised by Vikings--seeks to claim his ancestral birthright."
   },
   {
-   "id": "tt1796960",
-   "name": "Homeland",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1796960.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1796960/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1796960/img",
-   "releaseInfo": "2011–2020",
-   "runtime": "53 min",
+   "id": "tt1489428",
+   "name": "Justified",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1489428.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1489428/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1489428/img",
+   "releaseInfo": "2010–2015",
+   "runtime": "45 min",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Finished, 6 seasons, about 58 hours. Similar to No Country for Old Men.\nEnforcing his own brand of justice, U.S. Marshal Raylan Givens, a strong-willed, quiet law-man haunted by his past, returns to his native town to see that justice is served to those in need."
+  },
+  {
+   "id": "tt0804503",
+   "name": "Mad Men",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0804503.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0804503/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0804503/img",
+   "releaseInfo": "2007–2015",
+   "runtime": "50 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Ended, 7 seasons, about 77 hours. Reddit's Breaking Bad fans recommend it.\nA drama about one of New York's most prestigious ad agencies at the beginning of the 1960s, focusing on one of the firm's most mysterious but extremely talented ad executives, Donald Draper."
+  },
+  {
+   "id": "tt15435876",
+   "name": "The Penguin",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15435876.jpg",
+   "background": "https://images.metahub.space/background/medium/tt15435876/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15435876/img",
+   "releaseInfo": "2024",
+   "runtime": "57 min",
+   "imdbRating": "8.6",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Finished, 1 season, about 8 hours. Similar to The Batman.\nFollowing the events of The Batman (2022), Oz Cobb, a.k.a. the Penguin, makes a play to seize the reins of the crime world in Gotham."
+  },
+  {
+   "id": "tt1637727",
+   "name": "The Killing",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1637727.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1637727/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1637727/img",
+   "releaseInfo": "2011–2014",
+   "runtime": "50 min",
    "imdbRating": "8.3",
    "genres": [
     "Crime",
@@ -425,25 +405,42 @@
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Ended, 8 seasons, about 85 hours. Reddit's Breaking Bad fans recommend it.\nA bipolar CIA Case Officer conducts covert operations to protect her nation from terrorist acts."
+   "description": "Finished, 4 seasons, about 37 hours. Similar to Se7en.\nA police investigation, the saga of a grieving family, and a Seattle mayoral campaign all interlock after the body of 17-year-old Rosie Larsen is found in the trunk of a submerged car."
   },
   {
-   "id": "tt5071412",
-   "name": "Ozark",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5071412.jpg",
-   "background": "https://images.metahub.space/background/medium/tt5071412/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5071412/img",
-   "releaseInfo": "2017–2022",
-   "runtime": "61 min",
+   "id": "tt2937900",
+   "name": "The Knick",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2937900.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2937900/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2937900/img",
+   "releaseInfo": "2014–2015",
+   "runtime": "52 min",
    "imdbRating": "8.4",
    "genres": [
-    "Crime",
     "Drama",
-    "Thriller"
+    "History"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Finished, 4 seasons, about 45 hours. Similar to Breaking Bad.\nA financial advisor drags his family from Chicago to the Missouri Ozarks, where he must launder money to appease a drug boss."
+   "description": "Ended, 2 seasons, about 17 hours. Reddit's Breaking Bad fans recommend it.\nSet in New York in 1900, The Knick centers around the groundbreaking Knickerbocker Hospital."
+  },
+  {
+   "id": "tt2375692",
+   "name": "Black Sails",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2375692.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2375692/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2375692/img",
+   "releaseInfo": "2014–2017",
+   "runtime": "56 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Ended, 4 seasons, about 35 hours. Reddit's Breaking Bad fans recommend it.\nCaptain Flint and his pirates hunt treasure and fight for the survival of New Providence Island."
   }
  ]
 }

@@ -18,21 +18,21 @@
    "imdbRating": "7.1"
   },
   {
-   "id": "n4k-smile",
-   "name": "Smile",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-smile.jpg?v=be462828",
-   "background": "https://images.metahub.space/background/medium/tt15474916/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15474916/img",
-   "releaseInfo": "2022-2024",
+   "id": "n4k-hannibal-lecter",
+   "name": "Hannibal Lecter",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-hannibal-lecter.jpg?v=7bbd3799",
+   "background": "https://images.metahub.space/background/medium/tt0091474/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0091474/img",
+   "releaseInfo": "1986-2007",
    "genres": [
-    "Horror",
+    "Crime",
     "Mystery",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nSmile, Smile 2.",
-   "imdbRating": "6.6"
+   "description": "5 movies · 10h 15m in total. When one ends, the next one starts.\nManhunter, The Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising.",
+   "imdbRating": "7.2"
   },
   {
    "id": "n4k-x-pearl-and-maxxxine",
@@ -52,21 +52,21 @@
    "imdbRating": "6.6"
   },
   {
-   "id": "n4k-hannibal-lecter",
-   "name": "Hannibal Lecter",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-hannibal-lecter.jpg?v=7bbd3799",
-   "background": "https://images.metahub.space/background/medium/tt0091474/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0091474/img",
-   "releaseInfo": "1986-2007",
+   "id": "n4k-the-conjuring",
+   "name": "The Conjuring",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-conjuring.jpg?v=bc98e340",
+   "background": "https://images.metahub.space/background/medium/tt1457767/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1457767/img",
+   "releaseInfo": "2013-2025",
    "genres": [
-    "Crime",
+    "Horror",
     "Mystery",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 10h 15m in total. When one ends, the next one starts.\nManhunter, The Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising.",
-   "imdbRating": "7.2"
+   "description": "4 movies · 8h 13m in total. When one ends, the next one starts.\nThe Conjuring, The Conjuring 2, The Conjuring: The Devil Made Me Do It, The Conjuring: Last Rites.",
+   "imdbRating": "6.8"
   },
   {
    "id": "n4k-sherlock-holmes",
@@ -86,6 +86,23 @@
    "imdbRating": "7.5"
   },
   {
+   "id": "n4k-now-you-see-me",
+   "name": "Now You See Me",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-now-you-see-me.jpg?v=4eb3bf5e",
+   "background": "https://images.metahub.space/background/medium/tt1670345/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1670345/img",
+   "releaseInfo": "2013-2025",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 57m in total. When one ends, the next one starts.\nNow You See Me, Now You See Me 2, Now You See Me: Now You Don't.",
+   "imdbRating": "6.5"
+  },
+  {
    "id": "n4k-scream",
    "name": "Scream",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-scream.jpg?v=7766172b",
@@ -102,21 +119,21 @@
    "imdbRating": "6.3"
   },
   {
-   "id": "n4k-the-conjuring",
-   "name": "The Conjuring",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-conjuring.jpg?v=bc98e340",
-   "background": "https://images.metahub.space/background/medium/tt1457767/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1457767/img",
-   "releaseInfo": "2013-2025",
+   "id": "n4k-jason-bourne",
+   "name": "Jason Bourne",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-jason-bourne.jpg?v=7ab3db3e",
+   "background": "https://images.metahub.space/background/medium/tt0258463/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0258463/img",
+   "releaseInfo": "2002-2016",
    "genres": [
-    "Horror",
+    "Action",
     "Mystery",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 8h 13m in total. When one ends, the next one starts.\nThe Conjuring, The Conjuring 2, The Conjuring: The Devil Made Me Do It, The Conjuring: Last Rites.",
-   "imdbRating": "6.8"
+   "description": "5 movies · 10h 00m in total. When one ends, the next one starts.\nThe Bourne Identity, The Bourne Supremacy, The Bourne Ultimatum, The Bourne Legacy, Jason Bourne.",
+   "imdbRating": "7.3"
   },
   {
    "id": "n4k-saw",
@@ -136,38 +153,21 @@
    "imdbRating": "6.1"
   },
   {
-   "id": "n4k-now-you-see-me",
-   "name": "Now You See Me",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-now-you-see-me.jpg?v=4eb3bf5e",
-   "background": "https://images.metahub.space/background/medium/tt1670345/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1670345/img",
-   "releaseInfo": "2013-2025",
+   "id": "n4k-smile",
+   "name": "Smile",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-smile.jpg?v=be462828",
+   "background": "https://images.metahub.space/background/medium/tt15474916/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15474916/img",
+   "releaseInfo": "2022-2024",
    "genres": [
-    "Crime",
+    "Horror",
     "Mystery",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 57m in total. When one ends, the next one starts.\nNow You See Me, Now You See Me 2, Now You See Me: Now You Don't.",
-   "imdbRating": "6.5"
-  },
-  {
-   "id": "n4k-jason-bourne",
-   "name": "Jason Bourne",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-jason-bourne.jpg?v=7ab3db3e",
-   "background": "https://images.metahub.space/background/medium/tt0258463/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0258463/img",
-   "releaseInfo": "2002-2016",
-   "genres": [
-    "Action",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "5 movies · 10h 00m in total. When one ends, the next one starts.\nThe Bourne Identity, The Bourne Supremacy, The Bourne Ultimatum, The Bourne Legacy, Jason Bourne.",
-   "imdbRating": "7.3"
+   "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nSmile, Smile 2.",
+   "imdbRating": "6.6"
   },
   {
    "id": "n4k-star-trek",
