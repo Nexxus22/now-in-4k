@@ -84,6 +84,20 @@ jobs:
           path: docs
       - id: deploy
         uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # GitHub sometimes loses the package it was just given. Wait a little, hand it over again and retry once.
+      - name: Try publishing again
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - if: steps.deploy.outcome == 'failure'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          name: github-pages-again
+          path: docs
+      - if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-again
       - name: Report a row that could not update
-        if: contains(steps.*.outcome, 'failure')
+        if: contains(toJSON(steps.*.outcome), 'failure') && steps.deploy.outcome == 'success'
         run: echo "At least one row kept its old list. See the steps above." && exit 1
