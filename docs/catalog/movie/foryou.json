@@ -124,21 +124,21 @@
    "description": "Similar to No Country for Old Men.\nAn undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston."
   },
   {
-   "id": "tt0107290",
-   "name": "Jurassic Park",
-   "poster": "https://images.metahub.space/poster/small/tt0107290/img",
-   "background": "https://images.metahub.space/background/medium/tt0107290/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0107290/img",
-   "releaseInfo": "1993",
-   "runtime": "127 min",
-   "imdbRating": "8.2",
+   "id": "tt0416449",
+   "name": "300",
+   "poster": "https://images.metahub.space/poster/small/tt0416449/img",
+   "background": "https://images.metahub.space/background/medium/tt0416449/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0416449/img",
+   "releaseInfo": "2007",
+   "runtime": "117 min",
+   "imdbRating": "7.6",
    "genres": [
-    "Adventure",
-    "Sci-Fi"
+    "Action",
+    "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Forrest Gump.\nAn industrialist invites some experts to visit his theme park of cloned dinosaurs. After a power failure, the creatures run loose, putting everyone's lives, including his grandchildren's, in danger."
+   "description": "Similar to Avatar.\nIn the ancient battle of Thermopylae, King Leonidas and 300 Spartans fight against Xerxes and his massive Persian army."
   },
   {
    "id": "tt30144839",
@@ -211,39 +211,40 @@
    "description": "New, and your kind of movie.\nAn assassin trained in the traditions of the Ruska Roma organization sets out to seek revenge after her father's death."
   },
   {
-   "id": "tt16419074",
-   "name": "Air",
-   "poster": "https://images.metahub.space/poster/small/tt16419074/img",
-   "background": "https://images.metahub.space/background/medium/tt16419074/img",
-   "logo": "https://images.metahub.space/logo/medium/tt16419074/img",
-   "releaseInfo": "2023",
-   "runtime": "112 min",
-   "imdbRating": "7.4",
+   "id": "tt0080684",
+   "name": "Star Wars: Episode V - The Empire Strikes Back",
+   "poster": "https://images.metahub.space/poster/small/tt0080684/img",
+   "background": "https://images.metahub.space/background/medium/tt0080684/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0080684/img",
+   "releaseInfo": "1980",
+   "runtime": "124 min",
+   "imdbRating": "8.7",
    "genres": [
-    "Drama",
-    "Sport"
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "New, and your kind of movie.\nThe history of the game-changing partnership between a then undiscovered Michael Jordan and Nike's fledgling basketball division which revolutionized the world of sports and culture with the Air Jordan brand."
+   "description": "Similar to The Dark Knight.\nAfter the Empire overpowers the Rebel Alliance, Luke Skywalker begins training with Jedi Master Yoda, while Darth Vader and bounty hunter Boba Fett pursue his friends across the galaxy."
   },
   {
-   "id": "tt7784604",
-   "name": "Hereditary",
-   "poster": "https://images.metahub.space/poster/small/tt7784604/img",
-   "background": "https://images.metahub.space/background/medium/tt7784604/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7784604/img",
-   "releaseInfo": "2018",
-   "runtime": "128 min",
-   "imdbRating": "7.3",
+   "id": "tt11389872",
+   "name": "Kingdom of the Planet of the Apes",
+   "poster": "https://images.metahub.space/poster/small/tt11389872/img",
+   "background": "https://images.metahub.space/background/medium/tt11389872/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11389872/img",
+   "releaseInfo": "2024",
+   "runtime": "145 min",
+   "imdbRating": "6.8",
    "genres": [
-    "Drama",
-    "Horror",
-    "Mystery"
+    "Action",
+    "Adventure",
+    "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Get Out.\nA grieving family is haunted by tragic and disturbing occurrences."
+   "description": "New, and your kind of movie.\nMany years after the reign of Caesar, a young ape goes on a journey that will lead him to question everything he's been taught about the past and make choices that will define a future for apes and humans alike."
   },
   {
    "id": "tt0469494",
@@ -280,22 +281,20 @@
    "description": "Similar to Get Out.\nLinguist Louise Banks leads a team of investigators when gigantic spaceships touch down around the world. As nations teeter on the verge of global war, Banks and her crew must find a way to communicate with the extraterrestrial vi..."
   },
   {
-   "id": "tt1010048",
-   "name": "Slumdog Millionaire",
-   "poster": "https://images.metahub.space/poster/small/tt1010048/img",
-   "background": "https://images.metahub.space/background/medium/tt1010048/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1010048/img",
-   "releaseInfo": "2008",
-   "runtime": "121 min",
-   "imdbRating": "8.0",
+   "id": "tt1205489",
+   "name": "Gran Torino",
+   "poster": "https://images.metahub.space/poster/small/tt1205489/img",
+   "background": "https://images.metahub.space/background/medium/tt1205489/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1205489/img",
+   "releaseInfo": "2009",
+   "runtime": "116 min",
+   "imdbRating": "8.1",
    "genres": [
-    "Crime",
-    "Drama",
-    "Romance"
+    "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Avatar.\nWhen a teenager from the slums of Mumbai is interrogated about his suspicious performance on a quiz show, he revisits various events from his past to explain how he knew all the answers."
+   "description": "Similar to No Country for Old Men.\nAfter a Hmong teenager tries to steal his prized 1972 Gran Torino, a disgruntled, prejudiced Korean War veteran seeks to redeem both the boy and himself."
   },
   {
    "id": "tt0361748",
@@ -315,22 +314,21 @@
    "description": "Similar to No Country for Old Men.\nIn Nazi-occupied France during World War II, a plan to assassinate Nazi leaders by a group of Jewish U.S. soldiers coincides with a theatre owner's vengeful plans for the same."
   },
   {
-   "id": "tt6644200",
-   "name": "A Quiet Place",
-   "poster": "https://images.metahub.space/poster/small/tt6644200/img",
-   "background": "https://images.metahub.space/background/medium/tt6644200/img",
-   "logo": "https://images.metahub.space/logo/medium/tt6644200/img",
-   "releaseInfo": "2018",
-   "runtime": "91 min",
-   "imdbRating": "7.5",
+   "id": "tt13238346",
+   "name": "Past Lives",
+   "poster": "https://images.metahub.space/poster/small/tt13238346/img",
+   "background": "https://images.metahub.space/background/medium/tt13238346/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13238346/img",
+   "releaseInfo": "2023",
+   "runtime": "106 min",
+   "imdbRating": "7.8",
    "genres": [
     "Drama",
-    "Horror",
-    "Sci-Fi"
+    "Romance"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Get Out.\nA family struggles for survival in a world invaded by blind alien creatures with ultra-sensitive hearing."
+   "description": "New, and your kind of movie.\nNora and Hae Sung, two deeply connected childhood friends, are wrested apart after Nora's family emigrates from South Korea. Twenty years later, they are reunited for one fateful week as they confront notions of love and destiny."
   },
   {
    "id": "tt1853728",
@@ -350,21 +348,39 @@
    "description": "Similar to Inception.\nWith the help of a German bounty-hunter, a freed slave sets out to rescue his wife from a brutal plantation owner in Mississippi."
   },
   {
-   "id": "tt0454921",
-   "name": "The Pursuit of Happyness",
-   "poster": "https://images.metahub.space/poster/small/tt0454921/img",
-   "background": "https://images.metahub.space/background/medium/tt0454921/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0454921/img",
-   "releaseInfo": "2006",
-   "runtime": "117 min",
-   "imdbRating": "8.0",
+   "id": "tt0910936",
+   "name": "Pineapple Express",
+   "poster": "https://images.metahub.space/poster/small/tt0910936/img",
+   "background": "https://images.metahub.space/background/medium/tt0910936/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0910936/img",
+   "releaseInfo": "2008",
+   "runtime": "112 min",
+   "imdbRating": "6.9",
    "genres": [
-    "Biography",
-    "Drama"
+    "Action",
+    "Comedy",
+    "Crime"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Get Out.\nA struggling salesman takes custody of his son as he's poised to begin a life-changing professional career."
+   "description": "Similar to Superbad.\nA process server and his marijuana dealer wind up on the run from hitmen and a corrupt police officer after he witnesses his dealer's boss murder a competitor while trying to serve papers on him."
+  },
+  {
+   "id": "tt0120338",
+   "name": "Titanic",
+   "poster": "https://images.metahub.space/poster/small/tt0120338/img",
+   "background": "https://images.metahub.space/background/medium/tt0120338/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120338/img",
+   "releaseInfo": "1997",
+   "runtime": "194 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Avatar.\nA young aristocrat falls in love with a poor artist aboard the luxurious, ill-fated RMS Titanic."
   },
   {
    "id": "tt3659388",
@@ -418,23 +434,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "Similar to Zombieland.\nThe uneventful, aimless lives of a London electronics salesman and his layabout roommate are disrupted by the zombie apocalypse."
-  },
-  {
-   "id": "tt0416449",
-   "name": "300",
-   "poster": "https://images.metahub.space/poster/small/tt0416449/img",
-   "background": "https://images.metahub.space/background/medium/tt0416449/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0416449/img",
-   "releaseInfo": "2007",
-   "runtime": "117 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Avatar.\nIn the ancient battle of Thermopylae, King Leonidas and 300 Spartans fight against Xerxes and his massive Persian army."
   }
  ]
 }

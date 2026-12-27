@@ -144,40 +144,39 @@
    "description": "Similar to Gattaca.\nFour friends/fledgling entrepreneurs, knowing that there's something bigger and more innovative than the different error-checking devices they've built, wrestle over their new invention."
   },
   {
-   "id": "tt1535108",
-   "name": "Elysium",
-   "poster": "https://images.metahub.space/poster/small/tt1535108/img",
-   "background": "https://images.metahub.space/background/medium/tt1535108/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1535108/img",
-   "releaseInfo": "2013",
-   "runtime": "109 min",
+   "id": "tt0368447",
+   "name": "The Village",
+   "poster": "https://images.metahub.space/poster/small/tt0368447/img",
+   "background": "https://images.metahub.space/background/medium/tt0368447/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0368447/img",
+   "releaseInfo": "2004",
+   "runtime": "108 min",
    "imdbRating": "6.6",
    "genres": [
-    "Action",
     "Drama",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Blade Runner 2049.\nIn the year 2154, the very wealthy live on a man-made space station while the rest of the population resides on a ruined Earth. A man takes on a mission that could bring equality to the polarized worlds."
-  },
-  {
-   "id": "tt0088846",
-   "name": "Brazil",
-   "poster": "https://images.metahub.space/poster/small/tt0088846/img",
-   "background": "https://images.metahub.space/background/medium/tt0088846/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0088846/img",
-   "releaseInfo": "1985",
-   "runtime": "143 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Drama",
-    "Sci-Fi",
+    "Mystery",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Gattaca.\nA bureaucrat in a dystopic society becomes an enemy of the state as he pursues the woman of his dreams."
+   "description": "Similar to The Prestige.\nA series of events tests the beliefs of a small isolated countryside village."
+  },
+  {
+   "id": "tt0066921",
+   "name": "A Clockwork Orange",
+   "poster": "https://images.metahub.space/poster/small/tt0066921/img",
+   "background": "https://images.metahub.space/background/medium/tt0066921/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0066921/img",
+   "releaseInfo": "1972",
+   "runtime": "137 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Donnie Darko.\nAlex DeLarge and his droogs barbarize a decaying near-future."
   },
   {
    "id": "tt1670345",
@@ -198,22 +197,22 @@
    "description": "Similar to Limitless.\nAn FBI agent and an Interpol detective track a team of illusionists who pull off bank heists during their performances, and reward their audiences with the money."
   },
   {
-   "id": "tt0118971",
-   "name": "The Devil's Advocate",
-   "poster": "https://images.metahub.space/poster/small/tt0118971/img",
-   "background": "https://images.metahub.space/background/medium/tt0118971/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0118971/img",
-   "releaseInfo": "1997",
-   "runtime": "144 min",
-   "imdbRating": "7.5",
+   "id": "tt0084787",
+   "name": "The Thing",
+   "poster": "https://images.metahub.space/poster/small/tt0084787/img",
+   "background": "https://images.metahub.space/background/medium/tt0084787/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0084787/img",
+   "releaseInfo": "1982",
+   "runtime": "109 min",
+   "imdbRating": "8.2",
    "genres": [
-    "Drama",
-    "Fantasy",
-    "Mystery"
+    "Horror",
+    "Mystery",
+    "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Gattaca.\nAn exceptionally adept Florida lawyer is offered a job at a high-end New York City law firm with a high-end boss - the biggest opportunity of his career to date."
+   "description": "Similar to Blade Runner 2049.\nA research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
   },
   {
    "id": "tt0100802",
@@ -234,22 +233,22 @@
    "description": "Similar to Gattaca.\nWhen a man goes in to have virtual vacation memories of the planet Mars implanted in his mind, an unexpected and harrowing series of events forces him to go to the planet for real - or is he?"
   },
   {
-   "id": "tt0084787",
-   "name": "The Thing",
-   "poster": "https://images.metahub.space/poster/small/tt0084787/img",
-   "background": "https://images.metahub.space/background/medium/tt0084787/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0084787/img",
-   "releaseInfo": "1982",
-   "runtime": "109 min",
-   "imdbRating": "8.2",
+   "id": "tt5362988",
+   "name": "Wind River",
+   "poster": "https://images.metahub.space/poster/small/tt5362988/img",
+   "background": "https://images.metahub.space/background/medium/tt5362988/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5362988/img",
+   "releaseInfo": "2017",
+   "runtime": "107 min",
+   "imdbRating": "7.7",
    "genres": [
-    "Horror",
-    "Mystery",
-    "Sci-Fi"
+    "Crime",
+    "Drama",
+    "Mystery"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Blade Runner 2049.\nA research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
+   "description": "Similar to Blade Runner 2049.\nA wildlife officer helps a rookie FBI agent investigate the murder of a young woman on an American Indian reservation in Wyoming."
   },
   {
    "id": "tt2397535",
@@ -342,22 +341,22 @@
    "description": "Similar to Limitless.\nCriminal syndicates use illegal time travel to send targets into the past to be assassinated by hitmen known as Loopers."
   },
   {
-   "id": "tt1401152",
-   "name": "Unknown",
-   "poster": "https://images.metahub.space/poster/small/tt1401152/img",
-   "background": "https://images.metahub.space/background/medium/tt1401152/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1401152/img",
-   "releaseInfo": "2011",
-   "runtime": "113 min",
+   "id": "tt0399201",
+   "name": "The Island",
+   "poster": "https://images.metahub.space/poster/small/tt0399201/img",
+   "background": "https://images.metahub.space/background/medium/tt0399201/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0399201/img",
+   "releaseInfo": "2005",
+   "runtime": "136 min",
    "imdbRating": "6.8",
    "genres": [
     "Action",
-    "Mystery",
+    "Sci-Fi",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Limitless.\nWhen a man awakens from a coma only to discover that someone has taken on his identity, he teams up with a young woman to prove who he is."
+   "description": "Similar to Gattaca.\nIn 2019, a mercenary pursues a man and woman who escaped a research facility after learning their true fate."
   }
  ]
 }

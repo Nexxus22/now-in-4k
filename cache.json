@@ -26,6 +26,9 @@
  "fjord|2026": {
   "first": "2026-11-26"
  },
+ "hope|2026": {
+  "first": "2026-11-12"
+ },
  "the odyssey|2026": {
   "first": "2026-11-07"
  },
@@ -48,6 +51,10 @@
   "first": "2026-12-21"
  },
  "imax": [
+  [
+   "mission impossible the final reckoning",
+   2025
+  ],
   [
    "interstellar",
    2014
@@ -159,10 +166,6 @@
   [
    "the dark knight rises",
    2012
-  ],
-  [
-   "mission impossible the final reckoning",
-   2025
   ],
   [
    "eternals",

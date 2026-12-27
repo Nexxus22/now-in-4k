@@ -1,20 +1,22 @@
 {
  "metas": [
   {
-   "id": "tt1396484",
-   "name": "It",
-   "poster": "https://images.metahub.space/poster/small/tt1396484/img",
-   "background": "https://images.metahub.space/background/medium/tt1396484/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1396484/img",
-   "releaseInfo": "2017",
-   "runtime": "135 min",
-   "imdbRating": "7.3",
+   "id": "tt6644200",
+   "name": "A Quiet Place",
+   "poster": "https://images.metahub.space/poster/small/tt6644200/img",
+   "background": "https://images.metahub.space/background/medium/tt6644200/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6644200/img",
+   "releaseInfo": "2018",
+   "runtime": "91 min",
+   "imdbRating": "7.5",
    "genres": [
-    "Horror"
+    "Drama",
+    "Horror",
+    "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Hidden gem · similar to Get Out.\nIn the summer of 1989, a group of bullied kids band together to destroy a shape-shifting monster, which disguises itself as a clown and preys on the children of Derry, their small Maine town."
+   "description": "Hidden gem · similar to Get Out.\nA family struggles for survival in a world invaded by blind alien creatures with ultra-sensitive hearing."
   },
   {
    "id": "tt8721424",
@@ -35,76 +37,75 @@
    "description": "Hidden gem.\nOn the brink of turning 30, a promising theater composer navigates love, friendship and the pressure to create something great before time runs out."
   },
   {
-   "id": "tt4244994",
-   "name": "The Last Duel",
-   "poster": "https://images.metahub.space/poster/small/tt4244994/img",
-   "background": "https://images.metahub.space/background/medium/tt4244994/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4244994/img",
-   "releaseInfo": "2021",
-   "runtime": "153 min",
-   "imdbRating": "7.3",
+   "id": "tt9484998",
+   "name": "Palm Springs",
+   "poster": "https://images.metahub.space/poster/small/tt9484998/img",
+   "background": "https://images.metahub.space/background/medium/tt9484998/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9484998/img",
+   "releaseInfo": "2020",
+   "runtime": "90 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Hidden gem.\nNyles and Sarah find themselves stuck in a time loop and living the same day over and over again. They are drawn to each other, but certain revelations threaten their budding romance."
+  },
+  {
+   "id": "tt4550098",
+   "name": "Nocturnal Animals",
+   "poster": "https://images.metahub.space/poster/small/tt4550098/img",
+   "background": "https://images.metahub.space/background/medium/tt4550098/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4550098/img",
+   "releaseInfo": "2016",
+   "runtime": "116 min",
+   "imdbRating": "7.4",
    "genres": [
     "Drama",
-    "History",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Hidden gem.\nThe knight Jean de Carrouges must settle the dispute over his wife Marguerite by challenging his former friend to a duel to the death."
+   "description": "Hidden gem · similar to Nightcrawler.\nA wealthy art gallery owner is haunted by her ex-husband's novel, her memories of their relationship, and her regrets about her life."
   },
   {
-   "id": "tt9243946",
-   "name": "El Camino",
-   "poster": "https://images.metahub.space/poster/small/tt9243946/img",
-   "background": "https://images.metahub.space/background/medium/tt9243946/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9243946/img",
-   "releaseInfo": "2019",
-   "runtime": "123 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Hidden gem.\nFugitive Jesse Pinkman runs from his captors, the law, and his past."
-  },
-  {
-   "id": "tt12593682",
-   "name": "Bullet Train",
-   "poster": "https://images.metahub.space/poster/small/tt12593682/img",
-   "background": "https://images.metahub.space/background/medium/tt12593682/img",
-   "logo": "https://images.metahub.space/logo/medium/tt12593682/img",
-   "releaseInfo": "2022",
-   "runtime": "126 min",
-   "imdbRating": "7.3",
+   "id": "tt3532216",
+   "name": "American Made",
+   "poster": "https://images.metahub.space/poster/small/tt3532216/img",
+   "background": "https://images.metahub.space/background/medium/tt3532216/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3532216/img",
+   "releaseInfo": "2017",
+   "runtime": "115 min",
+   "imdbRating": "7.2",
    "genres": [
     "Action",
     "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Hidden gem.\nThe story of Barry Seal, an American pilot who became a drug-runner for the CIA in the 1980s in a clandestine operation that would be exposed as the Iran-Contra Affair."
+  },
+  {
+   "id": "tt6723592",
+   "name": "Tenet",
+   "poster": "https://images.metahub.space/poster/small/tt6723592/img",
+   "background": "https://images.metahub.space/background/medium/tt6723592/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6723592/img",
+   "releaseInfo": "2020",
+   "runtime": "150 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Sci-Fi",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Hidden gem.\nFive assassins aboard a swiftly-moving bullet train find out that their missions have something in common."
-  },
-  {
-   "id": "tt3774114",
-   "name": "Snowden",
-   "poster": "https://images.metahub.space/poster/small/tt3774114/img",
-   "background": "https://images.metahub.space/background/medium/tt3774114/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3774114/img",
-   "releaseInfo": "2016",
-   "runtime": "135 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Biography",
-    "Crime",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Hidden gem.\nThe NSA's illegal surveillance techniques are leaked to the public by one of the agency's employees, Edward Snowden, in the form of thousands of classified documents distributed to the press."
+   "description": "Hidden gem.\nArmed with only the word \"Tenet,\" and fighting for the survival of the entire world, CIA operative, The Protagonist, journeys through a twilight world of international espionage on a global mission that unfolds beyond real time."
   },
   {
    "id": "tt0102685",
@@ -143,40 +144,40 @@
    "description": "Hidden gem.\nA docile family man slowly reveals his true character after his house gets burgled by two petty thieves, which, coincidentally, leads him into a bloody war with a Russian crime boss."
   },
   {
-   "id": "tt2140479",
-   "name": "The Accountant",
-   "poster": "https://images.metahub.space/poster/small/tt2140479/img",
-   "background": "https://images.metahub.space/background/medium/tt2140479/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2140479/img",
-   "releaseInfo": "2016",
-   "runtime": "128 min",
+   "id": "tt0437086",
+   "name": "Alita: Battle Angel",
+   "poster": "https://images.metahub.space/poster/small/tt0437086/img",
+   "background": "https://images.metahub.space/background/medium/tt0437086/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0437086/img",
+   "releaseInfo": "2019",
+   "runtime": "122 min",
    "imdbRating": "7.3",
    "genres": [
     "Action",
-    "Crime",
-    "Drama"
+    "Adventure",
+    "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Hidden gem · similar to John Wick.\nAs a math savant uncooks the books for a new client, the treasury department closes in on his activities and the body count starts to rise."
+   "description": "Hidden gem.\nA deactivated cyborg's revived, but can't remember anything of her past and goes on a quest to find out who she is."
   },
   {
-   "id": "tt2179136",
-   "name": "American Sniper",
-   "poster": "https://images.metahub.space/poster/small/tt2179136/img",
-   "background": "https://images.metahub.space/background/medium/tt2179136/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2179136/img",
-   "releaseInfo": "2015",
-   "runtime": "133 min",
+   "id": "tt7984734",
+   "name": "The Lighthouse",
+   "poster": "https://images.metahub.space/poster/small/tt7984734/img",
+   "background": "https://images.metahub.space/background/medium/tt7984734/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7984734/img",
+   "releaseInfo": "2019",
+   "runtime": "109 min",
    "imdbRating": "7.3",
    "genres": [
-    "Action",
-    "Biography",
-    "Drama"
+    "Drama",
+    "Fantasy",
+    "Horror"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Hidden gem · similar to John Wick.\nNavy S.E.A.L. sniper Chris Kyle's pinpoint accuracy saves countless lives on the battlefield and turns him into a legend. Back home with his family after four tours of duty, however, Chris finds that it is the war he can't leave b..."
+   "description": "Hidden gem · similar to American Psycho.\nTwo lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s."
   },
   {
    "id": "tt6334354",
@@ -197,49 +198,14 @@
    "description": "Hidden gem.\nSupervillains Harley Quinn, Bloodsport, Peacemaker, and a collection of nutty cons at Belle Reve prison join the super-secret, super-shady Task Force X as they are dropped off at the remote, enemy-infused island of Corto Maltese."
   },
   {
-   "id": "tt1120985",
-   "name": "Blue Valentine",
-   "poster": "https://images.metahub.space/poster/small/tt1120985/img",
-   "background": "https://images.metahub.space/background/medium/tt1120985/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1120985/img",
-   "releaseInfo": "2011",
-   "runtime": "112 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Hidden gem · similar to The Place Beyond the Pines.\nA couple cannot halt the downward spiral of their marriage."
-  },
-  {
-   "id": "tt0437086",
-   "name": "Alita: Battle Angel",
-   "poster": "https://images.metahub.space/poster/small/tt0437086/img",
-   "background": "https://images.metahub.space/background/medium/tt0437086/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0437086/img",
+   "id": "tt9243946",
+   "name": "El Camino",
+   "poster": "https://images.metahub.space/poster/small/tt9243946/img",
+   "background": "https://images.metahub.space/background/medium/tt9243946/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9243946/img",
    "releaseInfo": "2019",
-   "runtime": "122 min",
+   "runtime": "123 min",
    "imdbRating": "7.3",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Hidden gem.\nA deactivated cyborg's revived, but can't remember anything of her past and goes on a quest to find out who she is."
-  },
-  {
-   "id": "tt5727208",
-   "name": "Uncut Gems",
-   "poster": "https://images.metahub.space/poster/small/tt5727208/img",
-   "background": "https://images.metahub.space/background/medium/tt5727208/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5727208/img",
-   "releaseInfo": "2019",
-   "runtime": "136 min",
-   "imdbRating": "7.4",
    "genres": [
     "Crime",
     "Drama",
@@ -247,7 +213,42 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Hidden gem · similar to Nightcrawler.\nWith his debts mounting and angry collectors closing in, a fast-talking New York City jeweler risks everything in hope of staying afloat and alive."
+   "description": "Hidden gem.\nFugitive Jesse Pinkman runs from his captors, the law, and his past."
+  },
+  {
+   "id": "tt3799694",
+   "name": "The Nice Guys",
+   "poster": "https://images.metahub.space/poster/small/tt3799694/img",
+   "background": "https://images.metahub.space/background/medium/tt3799694/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3799694/img",
+   "releaseInfo": "2016",
+   "runtime": "116 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Hidden gem · similar to Drive.\nIn 1970s Los Angeles, a mismatched pair of private eyes investigate a missing girl and the mysterious death of a porn star."
+  },
+  {
+   "id": "tt11813216",
+   "name": "The Banshees of Inisherin",
+   "poster": "https://images.metahub.space/poster/small/tt11813216/img",
+   "background": "https://images.metahub.space/background/medium/tt11813216/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11813216/img",
+   "releaseInfo": "2022",
+   "runtime": "114 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Hidden gem.\nTwo lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them."
   },
   {
    "id": "tt1950186",
@@ -268,22 +269,22 @@
    "description": "Hidden gem.\nAmerican car designer Carroll Shelby and driver Ken Miles battle corporate interference and the laws of physics to build a revolutionary race car for Ford in order to defeat Ferrari at the 24 Hours of Le Mans in 1966."
   },
   {
-   "id": "tt8009428",
-   "name": "Hustle",
-   "poster": "https://images.metahub.space/poster/small/tt8009428/img",
-   "background": "https://images.metahub.space/background/medium/tt8009428/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8009428/img",
-   "releaseInfo": "2022",
-   "runtime": "117 min",
+   "id": "tt1798684",
+   "name": "Southpaw",
+   "poster": "https://images.metahub.space/poster/small/tt1798684/img",
+   "background": "https://images.metahub.space/background/medium/tt1798684/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1798684/img",
+   "releaseInfo": "2015",
+   "runtime": "123 min",
    "imdbRating": "7.3",
    "genres": [
-    "Comedy",
+    "Action",
     "Drama",
     "Sport"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Hidden gem.\nA basketball scout discovers a phenomenal street ball player while in Spain and sees the prospect as his opportunity to get back into the NBA."
+   "description": "Hidden gem · similar to Nightcrawler.\nAfter a fatal incident sends him on a rampant path of destruction, a champion boxer fights to get custody of his daughter and revive his professional career."
   },
   {
    "id": "tt7984766",
@@ -304,56 +305,56 @@
    "description": "Hidden gem.\nYoung Henry V encounters deceit, war and treachery after becoming King of England in the 15th century, in the aftermath of his brother's death."
   },
   {
-   "id": "tt3065204",
-   "name": "The Conjuring 2",
-   "poster": "https://images.metahub.space/poster/small/tt3065204/img",
-   "background": "https://images.metahub.space/background/medium/tt3065204/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3065204/img",
-   "releaseInfo": "2016",
+   "id": "tt2906216",
+   "name": "Dungeons & Dragons: Honor Among Thieves",
+   "poster": "https://images.metahub.space/poster/small/tt2906216/img",
+   "background": "https://images.metahub.space/background/medium/tt2906216/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2906216/img",
+   "releaseInfo": "2023",
    "runtime": "134 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Hidden gem.\nA charming thief and a band of unlikely adventurers embark on an epic quest to retrieve a lost relic, but things go dangerously awry when they run afoul of the wrong people."
+  },
+  {
+   "id": "tt1120985",
+   "name": "Blue Valentine",
+   "poster": "https://images.metahub.space/poster/small/tt1120985/img",
+   "background": "https://images.metahub.space/background/medium/tt1120985/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1120985/img",
+   "releaseInfo": "2011",
+   "runtime": "112 min",
    "imdbRating": "7.3",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Hidden gem · similar to Get Out.\nEd and Lorraine Warren travel to North London to help a single mother raising four children alone in a house plagued by a supernatural spirit."
-  },
-  {
-   "id": "tt11813216",
-   "name": "The Banshees of Inisherin",
-   "poster": "https://images.metahub.space/poster/small/tt11813216/img",
-   "background": "https://images.metahub.space/background/medium/tt11813216/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11813216/img",
-   "releaseInfo": "2022",
-   "runtime": "114 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Hidden gem.\nTwo lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them."
-  },
-  {
-   "id": "tt2582846",
-   "name": "The Fault in Our Stars",
-   "poster": "https://images.metahub.space/poster/small/tt2582846/img",
-   "background": "https://images.metahub.space/background/medium/tt2582846/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2582846/img",
-   "releaseInfo": "2014",
-   "runtime": "126 min",
-   "imdbRating": "7.6",
    "genres": [
     "Drama",
     "Romance"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Hidden gem.\nHazel and Gus are teenagers who meet at a cancer support group and fall in love. They both share the same acerbic wit and a love of books, especially \"An Imperial Affliction\", so they embark on a journey to visit an author in Amst..."
+   "description": "Hidden gem · similar to The Place Beyond the Pines.\nA couple cannot halt the downward spiral of their marriage."
+  },
+  {
+   "id": "tt1465522",
+   "name": "Tucker and Dale vs Evil",
+   "poster": "https://images.metahub.space/poster/small/tt1465522/img",
+   "background": "https://images.metahub.space/background/medium/tt1465522/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1465522/img",
+   "releaseInfo": "2010",
+   "runtime": "89 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Hidden gem · similar to Zombieland.\nAffable hillbillies Tucker and Dale are on vacation at their dilapidated mountain cabin when they are mistaken for murderers by a group of preppy college students."
   }
  ]
 }
