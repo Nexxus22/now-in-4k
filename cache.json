@@ -20,9 +20,6 @@
  "clayface|2026": {
   "first": "2026-12-05"
  },
- "the man with the bag|2026": {
-  "first": "2026-12-02"
- },
  "la bola negra|2026": {
   "first": "2026-12-02"
  },
@@ -31,9 +28,6 @@
  },
  "fjord|2026": {
   "first": "2026-11-26"
- },
- "you can see everything|2026": {
-  "first": "2026-11-24"
  },
  "hope|2026": {
   "first": "2026-11-12"
@@ -142,6 +136,10 @@
    2022
   ],
   [
+   "batman v superman dawn of justice",
+   2016
+  ],
+  [
    "ant man and the wasp quantumania",
    2023
   ],
@@ -188,10 +186,6 @@
   [
    "guardians of the galaxy vol 2",
    2017
-  ],
-  [
-   "tron ares",
-   2025
   ],
   [
    "lightyear",
@@ -242,12 +236,12 @@
    2021
   ],
   [
-   "star trek into darkness",
-   2013
+   "tron ares",
+   2025
   ],
   [
-   "batman v superman dawn of justice",
-   2016
+   "star trek into darkness",
+   2013
   ],
   [
    "shang chi and the legend of the ten rings",
