@@ -1,6 +1,40 @@
 {
  "metas": [
   {
+   "id": "n4k-zootopia",
+   "name": "Zootopia",
+   "poster": "https://images.metahub.space/poster/small/tt2948356/img",
+   "background": "https://images.metahub.space/background/medium/tt2948356/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2948356/img",
+   "releaseInfo": "2016-2025",
+   "runtime": "217 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 37m in total. When one ends, the next one starts.\nZootopia, Zootopia 2."
+  },
+  {
+   "id": "n4k-finding-nemo",
+   "name": "Finding Nemo",
+   "poster": "https://images.metahub.space/poster/small/tt0266543/img",
+   "background": "https://images.metahub.space/background/medium/tt0266543/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0266543/img",
+   "releaseInfo": "2003-2016",
+   "runtime": "197 min",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 17m in total. When one ends, the next one starts.\nFinding Nemo, Finding Dory."
+  },
+  {
    "id": "n4k-lady-and-the-tramp",
    "name": "Lady and the Tramp",
    "poster": "https://images.metahub.space/poster/small/tt0048280/img",
@@ -1641,40 +1675,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "2 movies · 2h 42m in total. When one ends, the next one starts.\nStuart Little, Stuart Little 2."
-  },
-  {
-   "id": "n4k-pitch-perfect",
-   "name": "Pitch Perfect",
-   "poster": "https://images.metahub.space/poster/small/tt1981677/img",
-   "background": "https://images.metahub.space/background/medium/tt1981677/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1981677/img",
-   "releaseInfo": "2012-2017",
-   "runtime": "320 min",
-   "genres": [
-    "Comedy",
-    "Music",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "3 movies · 5h 20m in total. When one ends, the next one starts.\nPitch Perfect, Pitch Perfect 2, Pitch Perfect 3."
-  },
-  {
-   "id": "n4k-underworld",
-   "name": "Underworld",
-   "poster": "https://images.metahub.space/poster/small/tt0320691/img",
-   "background": "https://images.metahub.space/background/medium/tt0320691/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0320691/img",
-   "releaseInfo": "2003-2017",
-   "runtime": "301 min",
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "3 movies · 5h 01m in total. When one ends, the next one starts.\nUnderworld, Underworld: Awakening, Underworld: Blood Wars."
   }
  ]
 }

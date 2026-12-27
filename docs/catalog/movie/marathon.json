@@ -404,19 +404,19 @@
   {
    "id": "n4k-hannibal-lecter",
    "name": "Hannibal Lecter",
-   "poster": "https://images.metahub.space/poster/small/tt0102926/img",
-   "background": "https://images.metahub.space/background/medium/tt0102926/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0102926/img",
-   "releaseInfo": "1991-2007",
-   "runtime": "495 min",
+   "poster": "https://images.metahub.space/poster/small/tt0091474/img",
+   "background": "https://images.metahub.space/background/medium/tt0091474/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0091474/img",
+   "releaseInfo": "1986-2007",
+   "runtime": "615 min",
    "genres": [
     "Crime",
-    "Drama",
-    "Horror"
+    "Mystery",
+    "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "4 movies · 8h 15m in total. When one ends, the next one starts.\nThe Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising."
+   "description": "5 movies · 10h 15m in total. When one ends, the next one starts.\nManhunter, The Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising."
   },
   {
    "id": "n4k-enola-holmes",
@@ -937,6 +937,23 @@
    "description": "3 movies · 8h 59m in total. When one ends, the next one starts.\nThe Godfather, The Godfather Part II, The Godfather Part III."
   },
   {
+   "id": "n4k-superman",
+   "name": "Superman",
+   "poster": "https://images.metahub.space/poster/small/tt0078346/img",
+   "background": "https://images.metahub.space/background/medium/tt0078346/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0078346/img",
+   "releaseInfo": "1978-1987",
+   "runtime": "486 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 8h 06m in total. When one ends, the next one starts.\nSuperman, Superman II, Superman III, Superman IV: The Quest for Peace."
+  },
+  {
    "id": "n4k-spider-verse",
    "name": "Spider-Verse",
    "poster": "https://images.metahub.space/poster/small/tt4633694/img",
@@ -1198,6 +1215,22 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "3 movies · 4h 52m in total. When one ends, the next one starts.\nMen in Black, Men in Black II, Men in Black 3."
+  },
+  {
+   "id": "n4k-planet-of-the-apes-originals",
+   "name": "Planet of the Apes (originals)",
+   "poster": "https://images.metahub.space/poster/small/tt0063442/img",
+   "background": "https://images.metahub.space/background/medium/tt0063442/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0063442/img",
+   "releaseInfo": "1968-2001",
+   "runtime": "606 min",
+   "genres": [
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 10h 06m in total. When one ends, the next one starts.\nPlanet of the Apes, Beneath the Planet of the Apes, Escape from the Planet of the Apes, Conquest of the Planet of the Apes, Battle for the Planet of the Apes, Planet of the Apes."
   },
   {
    "id": "n4k-the-hangover",
@@ -1630,40 +1663,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "3 movies · 4h 28m in total. When one ends, the next one starts.\nMadagascar, Madagascar: Escape 2 Africa, Madagascar 3: Europe's Most Wanted."
-  },
-  {
-   "id": "n4k-zootopia",
-   "name": "Zootopia",
-   "poster": "https://images.metahub.space/poster/small/tt2948356/img",
-   "background": "https://images.metahub.space/background/medium/tt2948356/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2948356/img",
-   "releaseInfo": "2016-2025",
-   "runtime": "217 min",
-   "genres": [
-    "Animation",
-    "Action",
-    "Adventure"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 3h 37m in total. When one ends, the next one starts.\nZootopia, Zootopia 2."
-  },
-  {
-   "id": "n4k-finding-nemo",
-   "name": "Finding Nemo",
-   "poster": "https://images.metahub.space/poster/small/tt0266543/img",
-   "background": "https://images.metahub.space/background/medium/tt0266543/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0266543/img",
-   "releaseInfo": "2003-2016",
-   "runtime": "197 min",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 3h 17m in total. When one ends, the next one starts.\nFinding Nemo, Finding Dory."
   }
  ]
 }

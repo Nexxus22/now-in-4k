@@ -35,23 +35,6 @@
    "description": "3 movies · 5h 11m in total. When one ends, the next one starts.\nX, Pearl, MaXXXine."
   },
   {
-   "id": "n4k-hannibal-lecter",
-   "name": "Hannibal Lecter",
-   "poster": "https://images.metahub.space/poster/small/tt0102926/img",
-   "background": "https://images.metahub.space/background/medium/tt0102926/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0102926/img",
-   "releaseInfo": "1991-2007",
-   "runtime": "495 min",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "4 movies · 8h 15m in total. When one ends, the next one starts.\nThe Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising."
-  },
-  {
    "id": "n4k-28-days-later",
    "name": "28 Days Later",
    "poster": "https://images.metahub.space/poster/small/tt0289043/img",

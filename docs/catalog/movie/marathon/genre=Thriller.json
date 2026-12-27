@@ -35,6 +35,23 @@
    "description": "3 movies · 5h 11m in total. When one ends, the next one starts.\nX, Pearl, MaXXXine."
   },
   {
+   "id": "n4k-hannibal-lecter",
+   "name": "Hannibal Lecter",
+   "poster": "https://images.metahub.space/poster/small/tt0091474/img",
+   "background": "https://images.metahub.space/background/medium/tt0091474/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0091474/img",
+   "releaseInfo": "1986-2007",
+   "runtime": "615 min",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 10h 15m in total. When one ends, the next one starts.\nManhunter, The Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising."
+  },
+  {
    "id": "n4k-extraction",
    "name": "Extraction",
    "poster": "https://images.metahub.space/poster/small/tt8936646/img",

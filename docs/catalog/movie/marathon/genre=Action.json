@@ -526,6 +526,23 @@
    "description": "2 movies · 4h 18m in total. When one ends, the next one starts.\nSherlock Holmes, Sherlock Holmes: A Game of Shadows."
   },
   {
+   "id": "n4k-superman",
+   "name": "Superman",
+   "poster": "https://images.metahub.space/poster/small/tt0078346/img",
+   "background": "https://images.metahub.space/background/medium/tt0078346/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0078346/img",
+   "releaseInfo": "1978-1987",
+   "runtime": "486 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 8h 06m in total. When one ends, the next one starts.\nSuperman, Superman II, Superman III, Superman IV: The Quest for Peace."
+  },
+  {
    "id": "n4k-spider-verse",
    "name": "Spider-Verse",
    "poster": "https://images.metahub.space/poster/small/tt4633694/img",
@@ -1674,23 +1691,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "2 movies · 3h 46m in total. When one ends, the next one starts.\nMortal Kombat, Mortal Kombat II."
-  },
-  {
-   "id": "n4k-underworld",
-   "name": "Underworld",
-   "poster": "https://images.metahub.space/poster/small/tt0320691/img",
-   "background": "https://images.metahub.space/background/medium/tt0320691/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0320691/img",
-   "releaseInfo": "2003-2017",
-   "runtime": "301 min",
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "3 movies · 5h 01m in total. When one ends, the next one starts.\nUnderworld, Underworld: Awakening, Underworld: Blood Wars."
   }
  ]
 }

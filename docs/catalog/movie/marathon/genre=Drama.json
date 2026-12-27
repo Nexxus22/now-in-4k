@@ -187,23 +187,6 @@
    "description": "2 movies · 4h 42m in total. When one ends, the next one starts.\nBlade Runner, Blade Runner 2049."
   },
   {
-   "id": "n4k-hannibal-lecter",
-   "name": "Hannibal Lecter",
-   "poster": "https://images.metahub.space/poster/small/tt0102926/img",
-   "background": "https://images.metahub.space/background/medium/tt0102926/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0102926/img",
-   "releaseInfo": "1991-2007",
-   "runtime": "495 min",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "4 movies · 8h 15m in total. When one ends, the next one starts.\nThe Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising."
-  },
-  {
    "id": "n4k-enola-holmes",
    "name": "Enola Holmes",
    "poster": "https://images.metahub.space/poster/small/tt7846844/img",
