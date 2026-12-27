@@ -1,0 +1,441 @@
+{
+ "metas": [
+  {
+   "id": "tt0470752",
+   "name": "Ex Machina",
+   "poster": "https://images.metahub.space/poster/small/tt0470752/img",
+   "background": "https://images.metahub.space/background/medium/tt0470752/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0470752/img",
+   "releaseInfo": "2015",
+   "runtime": "108 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Nightcrawler.\nA young programmer is selected to participate in a ground-breaking experiment in synthetic intelligence by evaluating the human qualities of a highly advanced humanoid A.I."
+  },
+  {
+   "id": "tt1392214",
+   "name": "Prisoners",
+   "poster": "https://images.metahub.space/poster/small/tt1392214/img",
+   "background": "https://images.metahub.space/background/medium/tt1392214/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1392214/img",
+   "releaseInfo": "2013",
+   "runtime": "153 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Nightcrawler.\nA desperate father takes the law into his own hands after police fail to find two kidnapped girls."
+  },
+  {
+   "id": "tt0110912",
+   "name": "Pulp Fiction",
+   "poster": "https://images.metahub.space/poster/small/tt0110912/img",
+   "background": "https://images.metahub.space/background/medium/tt0110912/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0110912/img",
+   "releaseInfo": "1994",
+   "runtime": "154 min",
+   "imdbRating": "8.8",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to The Shawshank Redemption.\nThe lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption."
+  },
+  {
+   "id": "tt1345836",
+   "name": "The Dark Knight Rises",
+   "poster": "https://images.metahub.space/poster/small/tt1345836/img",
+   "background": "https://images.metahub.space/background/medium/tt1345836/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1345836/img",
+   "releaseInfo": "2012",
+   "runtime": "165 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to The Dark Knight.\nBane, an imposing terrorist, attacks Gotham City and disrupts its eight-year-long period of peace. This forces Bruce Wayne to come out of hiding and don the cape and cowl of Batman again."
+  },
+  {
+   "id": "tt1130884",
+   "name": "Shutter Island",
+   "poster": "https://images.metahub.space/poster/small/tt1130884/img",
+   "background": "https://images.metahub.space/background/medium/tt1130884/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1130884/img",
+   "releaseInfo": "2010",
+   "runtime": "138 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Inception.\nTwo US marshals are sent to a mental institution on an inhospitable island in order to investigate the disappearance of a patient."
+  },
+  {
+   "id": "tt1596363",
+   "name": "The Big Short",
+   "poster": "https://images.metahub.space/poster/small/tt1596363/img",
+   "background": "https://images.metahub.space/background/medium/tt1596363/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1596363/img",
+   "releaseInfo": "2015",
+   "runtime": "131 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Biography",
+    "Comedy",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Whiplash.\nPrior to the 2008 financial crisis, a group of investors bet against the US mortgage market and are stunned by the corruption they uncover through their research."
+  },
+  {
+   "id": "tt0133093",
+   "name": "The Matrix",
+   "poster": "https://images.metahub.space/poster/small/tt0133093/img",
+   "background": "https://images.metahub.space/background/medium/tt0133093/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0133093/img",
+   "releaseInfo": "1999",
+   "runtime": "136 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Inception.\nA computer hacker discovers that his life is nothing more than an elaborate simulation run by an evil AI."
+  },
+  {
+   "id": "tt8946378",
+   "name": "Knives Out",
+   "poster": "https://images.metahub.space/poster/small/tt8946378/img",
+   "background": "https://images.metahub.space/background/medium/tt8946378/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8946378/img",
+   "releaseInfo": "2019",
+   "runtime": "131 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Get Out.\nWhen renowned crime novelist Harlan Thrombey is found dead at his estate just after his 85th birthday, the inquisitive and debonair Detective Benoit Blanc is mysteriously enlisted to investigate."
+  },
+  {
+   "id": "tt38058097",
+   "name": "Club Kid",
+   "poster": "https://images.metahub.space/poster/small/tt38058097/img",
+   "background": "https://images.metahub.space/background/medium/tt38058097/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38058097/img",
+   "releaseInfo": "2026",
+   "runtime": "122 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "New, and your kind of movie.\nA hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+  },
+  {
+   "id": "tt32141377",
+   "name": "28 Years Later: The Bone Temple",
+   "poster": "https://images.metahub.space/poster/small/tt32141377/img",
+   "background": "https://images.metahub.space/background/medium/tt32141377/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32141377/img",
+   "releaseInfo": "2026",
+   "runtime": "109 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "New, and your kind of movie.\nAs Spike is inducted into Jimmy Crystal's gang on the mainland, Dr. Kelson makes a discovery that could alter the world."
+  },
+  {
+   "id": "tt0119217",
+   "name": "Good Will Hunting",
+   "poster": "https://images.metahub.space/poster/small/tt0119217/img",
+   "background": "https://images.metahub.space/background/medium/tt0119217/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0119217/img",
+   "releaseInfo": "1998",
+   "runtime": "127 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to The Shawshank Redemption.\nA therapist counsels Will Hunting, a janitor with a genius IQ."
+  },
+  {
+   "id": "tt7181546",
+   "name": "Ballerina",
+   "poster": "https://images.metahub.space/poster/small/tt7181546/img",
+   "background": "https://images.metahub.space/background/medium/tt7181546/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7181546/img",
+   "releaseInfo": "2025",
+   "runtime": "125 min",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "New, and your kind of movie.\nAn assassin trained in the traditions of the Ruska Roma organization sets out to seek revenge after her father's death."
+  },
+  {
+   "id": "tt12300742",
+   "name": "Bugonia",
+   "poster": "https://images.metahub.space/poster/small/tt12300742/img",
+   "background": "https://images.metahub.space/background/medium/tt12300742/img",
+   "logo": "https://images.metahub.space/logo/medium/tt12300742/img",
+   "releaseInfo": "2025",
+   "runtime": "119 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "New, and your kind of movie.\nTwo conspiracy-obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth."
+  },
+  {
+   "id": "tt0240772",
+   "name": "Ocean's Eleven",
+   "poster": "https://images.metahub.space/poster/small/tt0240772/img",
+   "background": "https://images.metahub.space/background/medium/tt0240772/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0240772/img",
+   "releaseInfo": "2001",
+   "runtime": "116 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Catch Me If You Can.\nA thief and his team of associates plan a sophisticated heist to rob three Las Vegas casinos at the same time."
+  },
+  {
+   "id": "tt0469494",
+   "name": "There Will Be Blood",
+   "poster": "https://images.metahub.space/poster/small/tt0469494/img",
+   "background": "https://images.metahub.space/background/medium/tt0469494/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0469494/img",
+   "releaseInfo": "2008",
+   "runtime": "158 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to No Country for Old Men.\nA story of family, religion, hatred, oil and madness, focusing on a turn-of-the-century prospector in the early days of the business."
+  },
+  {
+   "id": "tt2267998",
+   "name": "Gone Girl",
+   "poster": "https://images.metahub.space/poster/small/tt2267998/img",
+   "background": "https://images.metahub.space/background/medium/tt2267998/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2267998/img",
+   "releaseInfo": "2014",
+   "runtime": "149 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Nightcrawler.\nThe husband of a missing woman becomes the main suspect in her disappearance."
+  },
+  {
+   "id": "tt1010048",
+   "name": "Slumdog Millionaire",
+   "poster": "https://images.metahub.space/poster/small/tt1010048/img",
+   "background": "https://images.metahub.space/background/medium/tt1010048/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1010048/img",
+   "releaseInfo": "2008",
+   "runtime": "121 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Avatar.\nWhen a teenager from the slums of Mumbai is interrogated about his suspicious performance on a quiz show, he revisits various events from his past to explain how he knew all the answers."
+  },
+  {
+   "id": "tt0361748",
+   "name": "Inglourious Basterds",
+   "poster": "https://images.metahub.space/poster/small/tt0361748/img",
+   "background": "https://images.metahub.space/background/medium/tt0361748/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0361748/img",
+   "releaseInfo": "2009",
+   "runtime": "153 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "War"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to No Country for Old Men.\nIn Nazi-occupied France during World War II, a plan to assassinate Nazi leaders by a group of Jewish U.S. soldiers coincides with a theatre owner's vengeful plans for the same."
+  },
+  {
+   "id": "tt0088763",
+   "name": "Back to the Future",
+   "poster": "https://images.metahub.space/poster/small/tt0088763/img",
+   "background": "https://images.metahub.space/background/medium/tt0088763/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0088763/img",
+   "releaseInfo": "1985",
+   "runtime": "116 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Forrest Gump.\nMarty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown."
+  },
+  {
+   "id": "tt1853728",
+   "name": "Django Unchained",
+   "poster": "https://images.metahub.space/poster/small/tt1853728/img",
+   "background": "https://images.metahub.space/background/medium/tt1853728/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1853728/img",
+   "releaseInfo": "2012",
+   "runtime": "165 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Inception.\nWith the help of a German bounty-hunter, a freed slave sets out to rescue his wife from a brutal plantation owner in Mississippi."
+  },
+  {
+   "id": "tt0910936",
+   "name": "Pineapple Express",
+   "poster": "https://images.metahub.space/poster/small/tt0910936/img",
+   "background": "https://images.metahub.space/background/medium/tt0910936/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0910936/img",
+   "releaseInfo": "2008",
+   "runtime": "112 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Superbad.\nA process server and his marijuana dealer wind up on the run from hitmen and a corrupt police officer after he witnesses his dealer's boss murder a competitor while trying to serve papers on him."
+  },
+  {
+   "id": "tt2543164",
+   "name": "Arrival",
+   "poster": "https://images.metahub.space/poster/small/tt2543164/img",
+   "background": "https://images.metahub.space/background/medium/tt2543164/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2543164/img",
+   "releaseInfo": "2016",
+   "runtime": "116 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Get Out.\nLinguist Louise Banks leads a team of investigators when gigantic spaceships touch down around the world. As nations teeter on the verge of global war, Banks and her crew must find a way to communicate with the extraterrestrial vi..."
+  },
+  {
+   "id": "tt7526136",
+   "name": "Heart of the Beast",
+   "poster": "https://images.metahub.space/poster/small/tt7526136/img",
+   "background": "https://images.metahub.space/background/medium/tt7526136/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7526136/img",
+   "releaseInfo": "2026",
+   "runtime": "102 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "New, and your kind of movie.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
+  },
+  {
+   "id": "tt0365748",
+   "name": "Shaun of the Dead",
+   "poster": "https://images.metahub.space/poster/small/tt0365748/img",
+   "background": "https://images.metahub.space/background/medium/tt0365748/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0365748/img",
+   "releaseInfo": "2004",
+   "runtime": "99 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Zombieland.\nThe uneventful, aimless lives of a London electronics salesman and his layabout roommate are disrupted by the zombie apocalypse."
+  },
+  {
+   "id": "tt0081505",
+   "name": "The Shining",
+   "poster": "https://images.metahub.space/poster/small/tt0081505/img",
+   "background": "https://images.metahub.space/background/medium/tt0081505/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0081505/img",
+   "releaseInfo": "1980",
+   "runtime": "144 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to No Country for Old Men.\nA family heads to an isolated hotel for the winter, where a sinister presence influences the father into violence. At the same time, his psychic son sees horrifying forebodings from both the past and the future."
+  }
+ ]
+}

@@ -27,6 +27,7 @@ How it works:
 | `binge.py` | Ready to Binge |
 | `crime.py` | Crime & Thrillers |
 | `showcase.py` | Shows Off Your TV, from the counts in `showcase.json` |
+| `foryou.py` | A fresh daily pick from the ranked lists in `foryou.json`, made with [EASE](https://arxiv.org/abs/1905.03375) and the [MovieLens 32M](https://grouplens.org/datasets/movielens/32m/) ratings (Harper and Konstan, 2015, https://doi.org/10.1145/2827872). Lists are for non-commercial use, under the MovieLens terms |
 | `marathon.py` | Movie Series, from the series in `marathons.json` |
 
 The settings are at the top of each file.
