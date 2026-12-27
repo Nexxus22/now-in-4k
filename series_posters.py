@@ -19,9 +19,9 @@ FOLDER = OUT / "posters"
 SCORES = HERE / "cache-scores.json"
 MADE = HERE / "cache-series-posters.json"
 FONT = "C\\:/Windows/Fonts/arial.ttf"
-W, H, BAR, ICON, SIZE = 580, 859, 83, 44, 40
+W, H, SIZE = 580, 859, 40
 EM = {".": .278, "/": .278, "%": .889}
-STYLE = 2  # raise this to draw them all again
+STYLE = 4  # raise this to draw them all again
 QUIET = {"creationflags": getattr(subprocess, "CREATE_NO_WINDOW", 0)}
 
 
@@ -50,21 +50,23 @@ def average(values, total):
 
 
 def draw(job):
+    """Rounded pills, the same shape and place as the ones RatingPosterDB draws."""
     name, art, items = job
     try:
-        width = lambda t: sum(EM.get(c, .556) for c in t) * SIZE
-        full = sum(ICON + 14 + width(t) for _, t in items)
-        gap = min(33, (W - full) / (len(items) + 1))
-        x = (W - full - gap * (len(items) - 1)) / 2
-        top = H - BAR
-        steps = [f"[0]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,drawbox=0:{top}:{W}:{BAR}:0x1e1f29:fill[b0]"]
-        for n, (icon, text) in enumerate(items, 1):
-            text = text.replace("%", "\\\\\\%")
-            steps.append(f"[b{n-1}][{n}]overlay={x:.0f}:{top + 20},drawtext=fontfile='{FONT}':text='{text}':expansion=none:fontsize={SIZE}:fontcolor=white"
-                         .replace(":expansion=none", "") + f":x={x + ICON + 14:.0f}:y={top + BAR / 2 - 14:.0f}+(28-ascent)[b{n}]")
-            x += ICON + 14 + width(items[n - 1][1]) + gap
+        wide = [round(81 + sum(EM.get(c, .556) for c in t) * SIZE) for k, t in items]
+        sizes = {"imdb": (133, 155), "mc": (139, 161, 183), "rt": (139, 161, 183)}
+        wide = [min(sizes[k], key=lambda s: abs(s - w)) for (k, _), w in zip(items, wide)]
+        gap = min(31, (W - sum(wide) - 20) / max(len(items) - 1, 1))
+        x, steps = (W - sum(wide) - gap * (len(items) - 1)) / 2, []
+        steps.append(f"[0]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[b0]")
+        for n, ((_, text), w) in enumerate(zip(items, wide), 1):
+            shown = text.replace("%", "\\\\\\%")
+            steps.append(f"[b{n-1}][{n}]overlay={x:.0f}:787,drawtext=fontfile='{FONT}':text='{shown}':fontsize={SIZE}:fontcolor=white"
+                         f":x={x + 68:.0f}:y=818-14+(28-ascent)[b{n}]")
+            x += w + gap
         steps.append(f"[b{len(items)}]scale=400:-2[out]")
-        cmd = ["ffmpeg", "-v", "error", "-y", "-i", "pipe:0", *sum((["-i", str(HERE / f"icons/{i}.png")] for i, _ in items), []),
+        pills = [str(HERE / f"icons/{k}_{w}.png") for (k, _), w in zip(items, wide)]
+        cmd = ["ffmpeg", "-v", "error", "-y", "-i", "pipe:0", *sum((["-i", p] for p in pills), []),
                "-filter_complex", ";".join(steps), "-map", "[out]", "-frames:v", "1", "-q:v", "4", str(FOLDER / f"{name}.jpg")]
         r = subprocess.run(cmd, input=get(art), capture_output=True, **QUIET)
         return name, None if r.returncode == 0 else r.stderr.decode()[:200]
@@ -90,8 +92,8 @@ def main():
         ids = [v["id"] for v in p["videos"]]
         imdb = p.get("imdbRating")
         mc, rt = (average([scores[k].get(i) for i in ids], len(ids)) for k in ("mc", "rt"))
-        items = ([("imdb", f"{float(imdb):.1f}/10")] if imdb else []) + ([("mc", f"{mc:.0f}%")] if mc is not None else [])
-        items += [("fresh" if rt >= 59.5 else "rotten", f"{rt:.0f}%")] if rt is not None else []
+        items = ([("imdb", f"{float(imdb):.1f}")] if imdb else []) + ([("mc", f"{mc:.0f}%")] if mc is not None else [])
+        items += [("rt", f"{rt:.0f}%")] if rt is not None else []
         art = f"https://images.metahub.space/poster/medium/{ids[0]}/img"
         marks[name] = hashlib.md5(json.dumps([STYLE, art, items]).encode()).hexdigest()[:8]
         if items and (only and name in only or not only and (made.get(name) != marks[name] or not (FOLDER / f"{name}.jpg").exists())):

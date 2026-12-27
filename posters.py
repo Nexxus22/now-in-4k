@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from build import HERE, OUT
 
-URL = "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/{}.jpg"
+URL = "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/{}.jpg"
 CACHE = HERE / "cache-posters.json"
 AT_ONCE = 1200  # new titles to ask about in one run, to go easy on a free service
 RETRY_DAYS = 3  # ask again this often about titles it did not have
