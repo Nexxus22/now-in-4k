@@ -60,6 +60,10 @@ jobs:
         id: foryou
         run: python foryou.py
         continue-on-error: true
+      - name: Rating posters
+        id: posters
+        run: python posters.py
+        continue-on-error: true
       - name: Save it
         run: |
           git config user.name "github-actions[bot]"

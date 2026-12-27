@@ -1,0 +1,54 @@
+"""Swap the posters in every row for ones with IMDb, Metacritic and Rotten Tomatoes scores on them.
+
+Uses the free, shared tier of RatingPosterDB (https://ratingposterdb.com/examples/). A title it does not have keeps its
+normal poster. Runs last, after the rows are made.
+"""
+import datetime as dt
+import json
+import sys
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+
+from build import HERE, OUT
+
+URL = "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/{}.jpg"
+CACHE = HERE / "cache-posters.json"
+RETRY_DAYS = 3  # ask again this often about titles it did not have
+
+
+def has_poster(imdb):
+    try:
+        ask = urllib.request.Request(URL.format(imdb), headers={"User-Agent": "Mozilla/5.0 (now-in-4k)"}, method="HEAD")
+        with urllib.request.urlopen(ask, timeout=20) as r:
+            return r.status == 200 and r.headers.get("Content-Type", "").startswith("image/") and "ratingposterdb" in r.url
+    except urllib.error.HTTPError as e:
+        return False if e.code == 404 else None
+    except Exception:
+        return None  # no answer is not the same as no poster
+
+
+def main():
+    today = dt.date.today()
+    known = json.loads(CACHE.read_text("utf8")) if CACHE.exists() else {}  # id -> True, or the day it was missing
+    files = {f: json.loads(f.read_text("utf8")) for f in (OUT / "catalog").rglob("*.json")}
+    ids = {m["id"] for j in files.values() for m in j["metas"] if m["id"].startswith("tt")}
+    ask = [i for i in sorted(ids) if known.get(i) is not True and (i not in known or (today - dt.date.fromisoformat(known[i])).days >= RETRY_DAYS)]
+    with ThreadPoolExecutor(4) as pool:
+        for i, ok in zip(ask, pool.map(has_poster, ask)):
+            if ok is not None:
+                known[i] = True if ok else str(today)
+    done = 0
+    for f, j in files.items():
+        for m in j["metas"]:
+            if known.get(m["id"]) is True:
+                m["poster"] = URL.format(m["id"])
+                done += 1
+        f.write_text(json.dumps(j, ensure_ascii=False, indent=1), "utf8")
+    CACHE.write_text(json.dumps(dict(sorted(known.items())), indent=0), "utf8")
+    print(f"Rating posters: {done} tiles, {sum(known.get(i) is True for i in ids)} of {len(ids)} titles")
+    if ids and not any(known.get(i) is True for i in ids):
+        sys.exit("No rating posters at all, something is wrong.")
+
+
+if __name__ == "__main__":
+    main()
