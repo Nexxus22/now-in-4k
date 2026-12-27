@@ -8,14 +8,14 @@
  "the further mis adventures of cliff booth|2026": {
   "first": "2026-12-23"
  },
- "ray gunn|2026": {
-  "first": "2026-12-20"
- },
  "paper tiger|2026": {
   "first": "2026-12-16"
  },
  "i play rocky|2026": {
   "first": "2026-12-15"
+ },
+ "bad day|2026": {
+  "first": "2026-12-11"
  },
  "batman knightfall part 2 knightquest|2026": {
   "first": "2026-12-10"
@@ -23,14 +23,11 @@
  "how to rob a bank|2026": {
   "first": "2026-12-08"
  },
- "clayface|2026": {
-  "first": "2026-12-05"
+ "the man with the bag|2026": {
+  "first": "2026-12-02"
  },
  "la bola negra|2026": {
   "first": "2026-12-02"
- },
- "whalefall|2026": {
-  "first": "2026-12-01"
  },
  "street fighter|2026": {
   "first": "2026-11-26"
@@ -39,9 +36,6 @@
   "first": "2026-11-26"
  },
  "the odyssey|2026": {
-  "first": "2026-11-07"
- },
- "possible love|2026": {
   "first": "2026-11-07"
  },
  "heart of the beast|2026": {
@@ -64,24 +58,12 @@
  },
  "imax": [
   [
+   "sinners",
+   2025
+  ],
+  [
    "the odyssey",
    2026
-  ],
-  [
-   "street fighter",
-   2026
-  ],
-  [
-   "oppenheimer",
-   2023
-  ],
-  [
-   "project hail mary",
-   2026
-  ],
-  [
-   "avengers infinity war",
-   2018
   ],
   [
    "tenet",
@@ -92,43 +74,47 @@
    2025
   ],
   [
+   "project hail mary",
+   2026
+  ],
+  [
    "the dark knight",
    2008
   ],
   [
-   "spider man brand new day",
-   2026
+   "first man",
+   2018
   ],
   [
    "mission impossible fallout",
    2018
   ],
   [
-   "interstellar",
-   2014
+   "star trek into darkness",
+   2013
+  ],
+  [
+   "tron legacy",
+   2010
+  ],
+  [
+   "star wars the mandalorian and grogu",
+   2026
   ],
   [
    "black widow",
    2021
   ],
   [
-   "ant man and the wasp quantumania",
-   2023
-  ],
-  [
    "dunkirk",
    2017
   ],
   [
-   "aquaman",
-   2018
+   "avengers endgame",
+   2019
   ],
   [
-   "captain america civil war",
-   2016
-  ],
-  [
-   "transformers age of extinction",
+   "guardians of the galaxy",
    2014
   ],
   [
@@ -136,40 +122,40 @@
    2012
   ],
   [
-   "guardians of the galaxy",
+   "transformers age of extinction",
    2014
   ],
   [
-   "mission impossible the final reckoning",
-   2025
+   "interstellar",
+   2014
   ],
   [
-   "avengers endgame",
-   2019
+   "oppenheimer",
+   2023
   ],
   [
-   "eternals",
-   2021
+   "avengers infinity war",
+   2018
   ],
   [
    "iron man",
    2008
   ],
   [
+   "eternals",
+   2021
+  ],
+  [
    "doctor strange in the multiverse of madness",
    2022
   ],
   [
-   "star wars the mandalorian and grogu",
-   2026
+   "top gun maverick",
+   2022
   ],
   [
    "guardians of the galaxy vol 2",
    2017
-  ],
-  [
-   "the fantastic four first steps",
-   2025
   ],
   [
    "lightyear",
@@ -180,28 +166,40 @@
    2018
   ],
   [
-   "top gun maverick",
-   2022
+   "captain america civil war",
+   2016
   ],
   [
    "the hunger games catching fire",
    2013
   ],
   [
-   "thor love and thunder",
-   2022
+   "aquaman",
+   2018
+  ],
+  [
+   "mission impossible the final reckoning",
+   2025
   ],
   [
    "captain america brave new world",
    2025
   ],
   [
-   "doctor strange",
-   2016
+   "thor love and thunder",
+   2022
   ],
   [
    "wonder woman 1984",
    2020
+  ],
+  [
+   "doctor strange",
+   2016
+  ],
+  [
+   "the fantastic four first steps",
+   2025
   ],
   [
    "avatar the way of water",
@@ -212,32 +210,32 @@
    2022
   ],
   [
+   "ant man and the wasp quantumania",
+   2023
+  ],
+  [
    "nope",
    2022
+  ],
+  [
+   "street fighter",
+   2026
   ],
   [
    "spider man far from home",
    2019
   ],
   [
+   "spider man brand new day",
+   2026
+  ],
+  [
    "spider man no way home",
    2021
   ],
   [
-   "first man",
-   2018
-  ],
-  [
-   "sinners",
-   2025
-  ],
-  [
    "guardians of the galaxy vol 3",
    2023
-  ],
-  [
-   "tron legacy",
-   2010
   ],
   [
    "the conjuring last rites",
@@ -254,10 +252,6 @@
   [
    "tron ares",
    2025
-  ],
-  [
-   "star trek into darkness",
-   2013
   ],
   [
    "shang chi and the legend of the ten rings",
