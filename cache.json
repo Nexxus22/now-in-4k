@@ -29,6 +29,9 @@
  "fjord|2026": {
   "first": "2026-11-26"
  },
+ "you can see everything|2026": {
+  "first": "2026-11-24"
+ },
  "hope|2026": {
   "first": "2026-11-12"
  },
@@ -61,10 +64,6 @@
   ],
   [
    "street fighter",
-   2026
-  ],
-  [
-   "spider man brand new day",
    2026
   ],
   [
@@ -106,6 +105,10 @@
   [
    "the dark knight",
    2008
+  ],
+  [
+   "spider man brand new day",
+   2026
   ],
   [
    "star wars the mandalorian and grogu",
