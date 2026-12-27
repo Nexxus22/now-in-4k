@@ -8,6 +8,7 @@ import json
 import re
 import shutil
 import sys
+import urllib.parse
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
@@ -76,7 +77,23 @@ def page(name, movies):
         "id": m["id"], "title": m["name"] + (f" · ★ {m['imdbRating']}" if m.get("imdbRating") else ""), "season": 1, "episode": n, "released": m.get("released"),
         "thumbnail": m.get("background") or m.get("poster"), "overview": (f"{minutes(m) // 60}h {minutes(m) % 60:02d}m. " if minutes(m) else "") + (m.get("description") or ""),
     } for n, m in enumerate(movies, 1)]
-    return tile, {**tile, "videos": videos}
+    # One tap on a movie's name opens its own page: same series on the side, but its own art, rating and length.
+    jump = [{"name": m["name"], "category": "Movies", "url": f"stremio:///detail/movie/{slug}--{n}/{m['id']}"} for n, m in enumerate(movies, 1)]
+    pages = {slug: {**tile, "videos": videos, "links": badge(tile.get("imdbRating"), first["id"]) + jump + genre_links(tile)}}
+    for n, m in enumerate(movies, 1):
+        own = {**to_row(m, m.get("description") or ""), "id": f"{slug}--{n}"}
+        pages[own["id"]] = {**own, "videos": videos, "links": badge(m.get("imdbRating"), m["id"]) + jump + genre_links(own)}
+    return tile, pages
+
+
+def badge(score, imdb):
+    """Stremio only shows the IMDb badge when it comes with a link to IMDb."""
+    return [{"name": score, "category": "imdb", "url": f"https://imdb.com/title/{imdb}"}] if score else []
+
+
+def genre_links(m):
+    here = urllib.parse.quote("https://nexxus22.github.io/now-in-4k/manifest.json", safe="")
+    return [{"name": g, "category": "Genres", "url": f"stremio:///discover/{here}/movie/marathon?genre={urllib.parse.quote(g)}"} for g in m.get("genres") or []]
 
 
 def all_series(wanted, movies, known):
@@ -98,7 +115,7 @@ def all_series(wanted, movies, known):
             return None
         slugs.add(tile["id"])
         covered.update(m["id"] for m in found)
-        chosen.append({"tile": tile, "meta": meta, "picked": picked, "fame": fame, "score": sum(map(rating, found)) / len(found)})
+        chosen.append({"tile": tile, "pages": meta, "picked": picked, "fame": fame, "score": sum(map(rating, found)) / len(found)})
 
     for name, keys in wanted.items():
         add(name, keys, True, 0)
@@ -164,13 +181,14 @@ def main():
     for old in folder.glob("n4k-*.json"):
         old.unlink()
     for s in chosen:
-        (folder / f"{s['tile']['id']}.json").write_text(json.dumps({"meta": s["meta"]}, ensure_ascii=False, indent=1), "utf8")
+        for name, meta in s["pages"].items():
+            (folder / f"{name}.json").write_text(json.dumps({"meta": meta}, ensure_ascii=False), "utf8")
     picked = [s for s in chosen if s["picked"]]
     rest = sorted((s for s in chosen if not s["picked"]), key=lambda s: -s["fame"])
     score = {s["tile"]["id"]: s["score"] for s in picked}
     write_pages(daily_shuffle([s["tile"] for s in picked], lambda t: score[t["id"]], "marathon") + [s["tile"] for s in rest])
     CACHE.write_text(json.dumps({"movies": movies, "out": known}, ensure_ascii=False, indent=0), "utf8")
-    print("Movie Series:", len(chosen), "series,", sum(len(s["meta"]["videos"]) for s in chosen), "movies")
+    print("Movie Series:", len(chosen), "series,", sum(len(s["pages"]) - 1 for s in chosen), "movies")
 
 
 if __name__ == "__main__":
