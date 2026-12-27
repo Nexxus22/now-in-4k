@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt2140479/img",
   "logo": "https://images.metahub.space/logo/medium/tt2140479/img",
   "releaseInfo": "2016-2025",
-  "runtime": "261 min",
   "genres": [
    "Action",
    "Crime",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2016-10-14T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt2140479/img",
-    "overview": "As a math savant uncooks the books for a new client, the treasury department closes in on his activities and the body count starts to rise."
+    "overview": "2h 08m. As a math savant uncooks the books for a new client, the treasury department closes in on his activities and the body count starts to rise."
    },
    {
     "id": "tt7068946",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2025-04-25T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt7068946/img",
-    "overview": "Christian Wolff applies his brilliant mind and illegal methods to reconstruct the unsolved puzzle of a Treasury chief's murder."
+    "overview": "2h 13m. Christian Wolff applies his brilliant mind and illegal methods to reconstruct the unsolved puzzle of a Treasury chief's murder."
    }
   ]
  }

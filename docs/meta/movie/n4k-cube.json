@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0123755/img",
   "logo": "https://images.metahub.space/logo/medium/tt0123755/img",
   "releaseInfo": "1997-2005",
-  "runtime": "281 min",
   "genres": [
    "Horror",
    "Mystery",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1997-12-10T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0123755/img",
-    "overview": "A group of strangers awaken to find themselves placed in a giant cube. Each one of them is gifted with a special skill and they must work together to escape an endless maze of deadly traps."
+    "overview": "1h 30m. A group of strangers awaken to find themselves placed in a giant cube. Each one of them is gifted with a special skill and they must work together to escape an endless maze of deadly traps."
    },
    {
     "id": "tt0285492",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2003-04-15T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0285492/img",
-    "overview": "Eight strangers awaken with no memory, in a puzzling cube-shaped room where the laws of physics do not always apply."
+    "overview": "1h 34m. Eight strangers awaken with no memory, in a puzzling cube-shaped room where the laws of physics do not always apply."
    },
    {
     "id": "tt0377713",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2005-02-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0377713/img",
-    "overview": "A young programmer whose job is to watch over the reality-warping Cube defies orders to rescue an innocent mother trapped in one of its rooms."
+    "overview": "1h 37m. A young programmer whose job is to watch over the reality-warping Cube defies orders to rescue an innocent mother trapped in one of its rooms."
    }
   ]
  }

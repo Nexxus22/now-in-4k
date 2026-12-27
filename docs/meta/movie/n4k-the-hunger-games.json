@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt1392170/img",
   "logo": "https://images.metahub.space/logo/medium/tt1392170/img",
   "releaseInfo": "2012-2023",
-  "runtime": "705 min",
   "genres": [
    "Action",
    "Adventure",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2012-03-23T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1392170/img",
-    "overview": "Katniss Everdeen voluntarily takes her younger sister's place in the Hunger Games: a televised competition in which two teenagers from each of the twelve Districts of Panem are chosen at random to fight to the death."
+    "overview": "2h 22m. Katniss Everdeen voluntarily takes her younger sister's place in the Hunger Games: a televised competition in which two teenagers from each of the twelve Districts of Panem are chosen at random to fight to the death."
    },
    {
     "id": "tt1951264",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2013-11-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1951264/img",
-    "overview": "Katniss Everdeen and Peeta Mellark become targets of the Capitol after their victory in the 74th Hunger Games sparks a rebellion in the Districts of Panem."
+    "overview": "2h 26m. Katniss Everdeen and Peeta Mellark become targets of the Capitol after their victory in the 74th Hunger Games sparks a rebellion in the Districts of Panem."
    },
    {
     "id": "tt1951265",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2014-11-21T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1951265/img",
-    "overview": "Katniss Everdeen is in District 13 after she shatters the games forever. Under the leadership of President Coin and the advice of her trusted friends, Katniss spreads her wings as she fights to save Peeta and a nation moved by her..."
+    "overview": "2h 03m. Katniss Everdeen is in District 13 after she shatters the games forever. Under the leadership of President Coin and the advice of her trusted friends, Katniss spreads her wings as she fights to save Peeta and a nation moved by her..."
    },
    {
     "id": "tt1951266",
@@ -51,7 +50,7 @@
     "episode": 4,
     "released": "2015-11-20T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1951266/img",
-    "overview": "Katniss and a team of rebels from District 13 prepare for the final battle that will decide the fate of Panem."
+    "overview": "2h 17m. Katniss and a team of rebels from District 13 prepare for the final battle that will decide the fate of Panem."
    },
    {
     "id": "tt10545296",
@@ -60,7 +59,7 @@
     "episode": 5,
     "released": "2023-11-17T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt10545296/img",
-    "overview": "Coriolanus Snow mentors and develops feelings for the female District 12 tribute during the 10th Hunger Games."
+    "overview": "2h 37m. Coriolanus Snow mentors and develops feelings for the female District 12 tribute during the 10th Hunger Games."
    }
   ]
  }

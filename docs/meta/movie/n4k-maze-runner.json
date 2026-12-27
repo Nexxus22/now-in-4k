@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt1790864/img",
   "logo": "https://images.metahub.space/logo/medium/tt1790864/img",
   "releaseInfo": "2014-2018",
-  "runtime": "387 min",
   "genres": [
    "Action",
    "Mystery",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2014-09-19T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1790864/img",
-    "overview": "A teen with no memory of the outside world awakens in a gigantic maze guarded by deadly creatures, and plots a daring escape."
+    "overview": "1h 53m. A teen with no memory of the outside world awakens in a gigantic maze guarded by deadly creatures, and plots a daring escape."
    },
    {
     "id": "tt4046784",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2015-09-18T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt4046784/img",
-    "overview": "After having escaped the Maze, the Gladers face a new set of challenges on the open roads of a desolate landscape filled with unimaginable obstacles."
+    "overview": "2h 11m. After having escaped the Maze, the Gladers face a new set of challenges on the open roads of a desolate landscape filled with unimaginable obstacles."
    },
    {
     "id": "tt4500922",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2018-01-26T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt4500922/img",
-    "overview": "In a desperate attempt to save their friends, the Gladers try to infiltrate a fortified city and make it out alive."
+    "overview": "2h 23m. In a desperate attempt to save their friends, the Gladers try to infiltrate a fortified city and make it out alive."
    }
   ]
  }

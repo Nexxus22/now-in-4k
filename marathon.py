@@ -65,15 +65,16 @@ def page(name, movies):
     slug = "n4k-" + norm(name).replace(" ", "-")
     tile = {
         **to_row(first, f"{length}. When one ends, the next one starts.\n" + ", ".join(m["name"] for m in movies) + "."),
-        "id": slug, "name": name, "releaseInfo": f"{min(years)}-{max(years)}", "runtime": f"{total} min",
+        "id": slug, "name": name, "releaseInfo": f"{min(years)}-{max(years)}",
     }
+    tile.pop("runtime", None)  # Stremio would show it on every movie; the total is in the description
     tile.pop("imdbRating", None)  # that is the first movie's rating; show the average of the series instead
     rated = [float(m["imdbRating"]) for m in movies if re.fullmatch(r"\d+(\.\d+)?", str(m.get("imdbRating") or ""))]
     if rated:
         tile["imdbRating"] = f"{sum(rated) / len(rated):.1f}"
     videos = [{
         "id": m["id"], "title": m["name"] + (f" · ★ {m['imdbRating']}" if m.get("imdbRating") else ""), "season": 1, "episode": n, "released": m.get("released"),
-        "thumbnail": m.get("background") or m.get("poster"), "overview": m.get("description") or "",
+        "thumbnail": m.get("background") or m.get("poster"), "overview": (f"{minutes(m) // 60}h {minutes(m) % 60:02d}m. " if minutes(m) else "") + (m.get("description") or ""),
     } for n, m in enumerate(movies, 1)]
     return tile, {**tile, "videos": videos}
 

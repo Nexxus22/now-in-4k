@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0065377/img",
   "logo": "https://images.metahub.space/logo/medium/tt0065377/img",
   "releaseInfo": "1970-1979",
-  "runtime": "478 min",
   "genres": [
    "Action",
    "Drama",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1970-03-19T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0065377/img",
-    "overview": "A bomber on board an airplane, an airport almost closed by snow, and various personal problems of the people involved."
+    "overview": "2h 17m. A bomber on board an airplane, an airport almost closed by snow, and various personal problems of the people involved."
    },
    {
     "id": "tt0071110",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1974-10-18T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0071110/img",
-    "overview": "A 747 in flight collides with a small plane, and is rendered pilotless. Somehow the control tower must get a pilot aboard so the jet can land."
+    "overview": "1h 45m. A 747 in flight collides with a small plane, and is rendered pilotless. Somehow the control tower must get a pilot aboard so the jet can land."
    },
    {
     "id": "tt0075648",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "1977-03-25T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0075648/img",
-    "overview": "Art thieves hijack a 747, hit fog and crash into the ocean, trapping them and the passengers under one hundred feet of water."
+    "overview": "1h 53m. Art thieves hijack a 747, hit fog and crash into the ocean, trapping them and the passengers under one hundred feet of water."
    },
    {
     "id": "tt0078740",
@@ -51,7 +50,7 @@
     "episode": 4,
     "released": "1979-08-17T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0078740/img",
-    "overview": "A supersonic airborne disaster. In order to survive a flight headed for the Moscow Olympics, passengers of the Concorde must endure aerial acrobatics to dodge missiles and survive a device that decompresses the plane."
+    "overview": "2h 03m. A supersonic airborne disaster. In order to survive a flight headed for the Moscow Olympics, passengers of the Concorde must endure aerial acrobatics to dodge missiles and survive a device that decompresses the plane."
    }
   ]
  }

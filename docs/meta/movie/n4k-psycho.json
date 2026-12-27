@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0086154/img",
   "logo": "https://images.metahub.space/logo/medium/tt0086154/img",
   "releaseInfo": "1983-1998",
-  "runtime": "406 min",
   "genres": [
    "Crime",
    "Horror",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1983-06-03T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0086154/img",
-    "overview": "After twenty-two years of psychiatric care, Norman Bates attempts to return to a life of solitude, but the specters of his crimes - and his mother - continue to haunt him."
+    "overview": "1h 53m. After twenty-two years of psychiatric care, Norman Bates attempts to return to a life of solitude, but the specters of his crimes - and his mother - continue to haunt him."
    },
    {
     "id": "tt0091799",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1986-07-02T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0091799/img",
-    "overview": "Norman Bates falls in love with a fallen nun who stays at the Bates Motel alongside a drifter and a curious reporter. Meanwhile, \"Mother\" is still watching."
+    "overview": "1h 33m. Norman Bates falls in love with a fallen nun who stays at the Bates Motel alongside a drifter and a curious reporter. Meanwhile, \"Mother\" is still watching."
    },
    {
     "id": "tt0102724",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "1990-11-10T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0102724/img",
-    "overview": "Norman Bates recalls his childhood with his abusive mother while fearing that his unborn child will inherit his dissociative identity disorder."
+    "overview": "1h 36m. Norman Bates recalls his childhood with his abusive mother while fearing that his unborn child will inherit his dissociative identity disorder."
    },
    {
     "id": "tt0155975",
@@ -51,7 +50,7 @@
     "episode": 4,
     "released": "1998-12-04T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0155975/img",
-    "overview": "In Gus Van Sant's remake of Alfred Hitchcock's classic, young female bank employee Marion Crane steals money from her boss in Phoenix, flees town, and arrives at Fairvale, California's rundown Bates Motel, which has secrets of its..."
+    "overview": "1h 44m. In Gus Van Sant's remake of Alfred Hitchcock's classic, young female bank employee Marion Crane steals money from her boss in Phoenix, flees town, and arrives at Fairvale, California's rundown Bates Motel, which has secrets of its..."
    }
   ]
  }

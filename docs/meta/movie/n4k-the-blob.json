@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0051418/img",
   "logo": "https://images.metahub.space/logo/medium/tt0051418/img",
   "releaseInfo": "1958-1988",
-  "runtime": "264 min",
   "genres": [
    "Horror",
    "Sci-Fi"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "1958-09-10T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0051418/img",
-    "overview": "An alien lifeform consumes everything in its path as it grows and grows."
+    "overview": "1h 22m. An alien lifeform consumes everything in its path as it grows and grows."
    },
    {
     "id": "tt0068271",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "1972-06-21T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0068271/img",
-    "overview": "A technician brings a frozen specimen of the original Blob back from the North Pole. When his wife accidentally defrosts the thing, it terrorizes the populace, including the local hippies, kittens, and bowlers."
+    "overview": "1h 27m. A technician brings a frozen specimen of the original Blob back from the North Pole. When his wife accidentally defrosts the thing, it terrorizes the populace, including the local hippies, kittens, and bowlers."
    },
    {
     "id": "tt0094761",
@@ -41,7 +40,7 @@
     "episode": 3,
     "released": "1988-08-05T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0094761/img",
-    "overview": "A deadly entity from space crash-lands near a small town, and begins consuming anyone in its path. Panic ensues, as shady government scientists try to contain the horrific creature."
+    "overview": "1h 35m. A deadly entity from space crash-lands near a small town, and begins consuming anyone in its path. Panic ensues, as shady government scientists try to contain the horrific creature."
    }
   ]
  }

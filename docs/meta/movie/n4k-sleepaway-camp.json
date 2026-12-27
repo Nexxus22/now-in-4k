@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0086320/img",
   "logo": "https://images.metahub.space/logo/medium/tt0086320/img",
   "releaseInfo": "1983-2008",
-  "runtime": "330 min",
   "genres": [
    "Horror"
   ],
@@ -22,7 +21,7 @@
     "episode": 1,
     "released": "1983-11-18T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0086320/img",
-    "overview": "Bunks and showers are a mad stabber's beat at a summer camp strictly for teens."
+    "overview": "1h 25m. Bunks and showers are a mad stabber's beat at a summer camp strictly for teens."
    },
    {
     "id": "tt0096118",
@@ -31,7 +30,7 @@
     "episode": 2,
     "released": "1990-03-03T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0096118/img",
-    "overview": "A sex-changed slasher returns as a camp counselor."
+    "overview": "1h 20m. A sex-changed slasher returns as a camp counselor."
    },
    {
     "id": "tt0096119",
@@ -40,7 +39,7 @@
     "episode": 3,
     "released": "1989-08-04T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0096119/img",
-    "overview": "Slasher Angela's back, posing as a camper."
+    "overview": "1h 19m. Slasher Angela's back, posing as a camper."
    },
    {
     "id": "tt0382943",
@@ -49,7 +48,7 @@
     "episode": 4,
     "released": "2010-10-10T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0382943/img",
-    "overview": "Camp Manabe is where kids torment each other but people soon start turning up dead."
+    "overview": "1h 26m. Camp Manabe is where kids torment each other but people soon start turning up dead."
    }
   ]
  }

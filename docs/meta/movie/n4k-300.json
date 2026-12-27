@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0416449/img",
   "logo": "https://images.metahub.space/logo/medium/tt0416449/img",
   "releaseInfo": "2007-2014",
-  "runtime": "219 min",
   "genres": [
    "Action",
    "Drama"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "2007-03-09T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0416449/img",
-    "overview": "In the ancient battle of Thermopylae, King Leonidas and 300 Spartans fight against Xerxes and his massive Persian army."
+    "overview": "1h 57m. In the ancient battle of Thermopylae, King Leonidas and 300 Spartans fight against Xerxes and his massive Persian army."
    },
    {
     "id": "tt1253863",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "2014-03-07T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1253863/img",
-    "overview": "Greek general Themistocles of Athens leads the naval charge against invading Persian forces led by mortal-turned-god Xerxes and Artemisia, vengeful commander of the Persian navy."
+    "overview": "1h 42m. Greek general Themistocles of Athens leads the naval charge against invading Persian forces led by mortal-turned-god Xerxes and Artemisia, vengeful commander of the Persian navy."
    }
   ]
  }

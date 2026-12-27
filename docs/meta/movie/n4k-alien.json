@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0078748/img",
   "logo": "https://images.metahub.space/logo/medium/tt0078748/img",
   "releaseInfo": "1979-2024",
-  "runtime": "842 min",
   "genres": [
    "Sci-Fi"
   ],
@@ -22,7 +21,7 @@
     "episode": 1,
     "released": "1979-06-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0078748/img",
-    "overview": "After investigating a mysterious transmission of unknown origin, the crew of a commercial spacecraft encounters a deadly lifeform."
+    "overview": "1h 57m. After investigating a mysterious transmission of unknown origin, the crew of a commercial spacecraft encounters a deadly lifeform."
    },
    {
     "id": "tt0090605",
@@ -31,7 +30,7 @@
     "episode": 2,
     "released": "1986-07-18T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0090605/img",
-    "overview": "Decades after surviving the Nostromo incident, Ellen Ripley is sent out to re-establish contact with a terraforming colony but finds herself battling the Alien Queen and her offspring."
+    "overview": "2h 17m. Decades after surviving the Nostromo incident, Ellen Ripley is sent out to re-establish contact with a terraforming colony but finds herself battling the Alien Queen and her offspring."
    },
    {
     "id": "tt0103644",
@@ -40,7 +39,7 @@
     "episode": 3,
     "released": "1992-05-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0103644/img",
-    "overview": "Returning from LV-426, Ellen Ripley crash-lands on the maximum-security prison Fiorina 161, where she discovers that she has unwittingly brought along an unwelcome visitor."
+    "overview": "1h 54m. Returning from LV-426, Ellen Ripley crash-lands on the maximum-security prison Fiorina 161, where she discovers that she has unwittingly brought along an unwelcome visitor."
    },
    {
     "id": "tt0118583",
@@ -49,7 +48,7 @@
     "episode": 4,
     "released": "1997-11-26T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0118583/img",
-    "overview": "Two centuries after her death, a powerful human/alien hybrid clone of Ellen Ripley aids a crew of space pirates in stopping the aliens from reaching Earth."
+    "overview": "1h 49m. Two centuries after her death, a powerful human/alien hybrid clone of Ellen Ripley aids a crew of space pirates in stopping the aliens from reaching Earth."
    },
    {
     "id": "tt1446714",
@@ -58,7 +57,7 @@
     "episode": 5,
     "released": "2012-06-08T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1446714/img",
-    "overview": "Following clues to the origin of mankind, a team finds a structure on a distant moon, but they soon realize they are not alone."
+    "overview": "2h 04m. Following clues to the origin of mankind, a team finds a structure on a distant moon, but they soon realize they are not alone."
    },
    {
     "id": "tt2316204",
@@ -67,7 +66,7 @@
     "episode": 6,
     "released": "2017-05-19T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt2316204/img",
-    "overview": "The crew of a colony ship, bound for a remote planet, discover an uncharted paradise with a threat beyond their imagination, and must attempt a harrowing escape."
+    "overview": "2h 02m. The crew of a colony ship, bound for a remote planet, discover an uncharted paradise with a threat beyond their imagination, and must attempt a harrowing escape."
    },
    {
     "id": "tt18412256",
@@ -76,7 +75,7 @@
     "episode": 7,
     "released": "2024-08-16T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt18412256/img",
-    "overview": "While scavenging the deep ends of a derelict space station, a group of young space colonists come face to face with the most terrifying life form in the universe."
+    "overview": "1h 59m. While scavenging the deep ends of a derelict space station, a group of young space colonists come face to face with the most terrifying life form in the universe."
    }
   ]
  }

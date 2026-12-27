@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0095925/img",
   "logo": "https://images.metahub.space/logo/medium/tt0095925/img",
   "releaseInfo": "1989-2006",
-  "runtime": "269 min",
   "genres": [
    "Fantasy",
    "Horror"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "1989-01-13T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0095925/img",
-    "overview": "After a tragic accident, a man conjures up a towering, vengeful demon called Pumpkinhead to destroy a group of unsuspecting teenagers."
+    "overview": "1h 26m. After a tragic accident, a man conjures up a towering, vengeful demon called Pumpkinhead to destroy a group of unsuspecting teenagers."
    },
    {
     "id": "tt0110913",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "1994-03-16T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0110913/img",
-    "overview": "Thrill-seeking teenagers resurrect a demon from his grave and a bloody rampage for revenge begins."
+    "overview": "1h 28m. Thrill-seeking teenagers resurrect a demon from his grave and a bloody rampage for revenge begins."
    },
    {
     "id": "tt0780593",
@@ -41,7 +40,7 @@
     "episode": 3,
     "released": "2006-10-28T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0780593/img",
-    "overview": "Residents of a small backwoods community summon the murderous demon of vengeance himself for revenge against a local mortician who wronged their deceased loved ones, while a town physician seeks to kill those involved in its summo..."
+    "overview": "1h 35m. Residents of a small backwoods community summon the murderous demon of vengeance himself for revenge against a local mortician who wronged their deceased loved ones, while a town physician seeks to kill those involved in its summo..."
    }
   ]
  }

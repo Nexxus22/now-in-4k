@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0338852/img",
   "logo": "https://images.metahub.space/logo/medium/tt0338852/img",
   "releaseInfo": "2003-2008",
-  "runtime": "275 min",
   "genres": [
    "Comedy",
    "Drama",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2003-08-15T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0338852/img",
-    "overview": "Four teens face the challenges of growing up as they sing and dance their way toward an elusive record deal as a girl group."
+    "overview": "1h 29m. Four teens face the challenges of growing up as they sing and dance their way toward an elusive record deal as a girl group."
    },
    {
     "id": "tt0800318",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2006-08-25T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0800318/img",
-    "overview": "The girl group return for more adventures, this time traveling to Spain to take part in a music festival."
+    "overview": "1h 36m. The girl group return for more adventures, this time traveling to Spain to take part in a music festival."
    },
    {
     "id": "tt1013542",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2008-08-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1013542/img",
-    "overview": "The girl group travels to India to star in a Bollywood movie - but end up competing for the same part."
+    "overview": "1h 30m. The girl group travels to India to star in a Bollywood movie - but end up competing for the same part."
    }
   ]
  }

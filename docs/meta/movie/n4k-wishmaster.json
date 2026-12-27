@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0120524/img",
   "logo": "https://images.metahub.space/logo/medium/tt0120524/img",
   "releaseInfo": "1997-1999",
-  "runtime": "186 min",
   "genres": [
    "Fantasy",
    "Horror"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "1997-09-19T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0120524/img",
-    "overview": "A demonic djinn attempts to grant its owner three wishes, which will allow him to summon his brethren to Earth."
+    "overview": "1h 30m. A demonic djinn attempts to grant its owner three wishes, which will allow him to summon his brethren to Earth."
    },
    {
     "id": "tt0156182",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "1999-09-17T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0156182/img",
-    "overview": "The evil Djinn is awakened once more, and must collect 1001 souls to begin the Apocalypse."
+    "overview": "1h 36m. The evil Djinn is awakened once more, and must collect 1001 souls to begin the Apocalypse."
    }
   ]
  }

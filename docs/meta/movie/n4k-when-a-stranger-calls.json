@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0080130/img",
   "logo": "https://images.metahub.space/logo/medium/tt0080130/img",
   "releaseInfo": "1979-2006",
-  "runtime": "184 min",
   "genres": [
    "Horror",
    "Mystery",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1979-10-26T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0080130/img",
-    "overview": "A psychopathic killer terrorizes a babysitter, then returns seven years later to menace her again."
+    "overview": "1h 37m. A psychopathic killer terrorizes a babysitter, then returns seven years later to menace her again."
    },
    {
     "id": "tt0455857",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2006-02-03T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0455857/img",
-    "overview": "During a babysitting gig, a high-school student is harassed by an increasingly threatening prank caller."
+    "overview": "1h 27m. During a babysitting gig, a high-school student is harassed by an increasingly threatening prank caller."
    }
   ]
  }

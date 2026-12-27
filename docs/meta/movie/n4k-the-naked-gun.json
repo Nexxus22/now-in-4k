@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0095705/img",
   "logo": "https://images.metahub.space/logo/medium/tt0095705/img",
   "releaseInfo": "1988-2025",
-  "runtime": "339 min",
   "genres": [
    "Comedy",
    "Crime"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "1988-12-02T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0095705/img",
-    "overview": "Incompetent police Detective Frank Drebin must foil an attempt to assassinate Queen Elizabeth II."
+    "overview": "1h 26m. Incompetent police Detective Frank Drebin must foil an attempt to assassinate Queen Elizabeth II."
    },
    {
     "id": "tt0102510",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "1991-06-28T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0102510/img",
-    "overview": "Lieutenant Frank Drebin discovers that his ex-girlfriend's new beau is involved in a plot to kidnap a scientist who advocates solar energy."
+    "overview": "1h 25m. Lieutenant Frank Drebin discovers that his ex-girlfriend's new beau is involved in a plot to kidnap a scientist who advocates solar energy."
    },
    {
     "id": "tt0110622",
@@ -41,7 +40,7 @@
     "episode": 3,
     "released": "1994-03-18T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0110622/img",
-    "overview": "Frank Drebin comes out of retirement to help Police Squad infiltrate a gang of terrorists planning to detonate a bomb at the Academy Awards."
+    "overview": "1h 23m. Frank Drebin comes out of retirement to help Police Squad infiltrate a gang of terrorists planning to detonate a bomb at the Academy Awards."
    },
    {
     "id": "tt3402138",
@@ -50,7 +49,7 @@
     "episode": 4,
     "released": "2025-08-01T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt3402138/img",
-    "overview": "Following in his father's footsteps, a detective works to solve a murder case and save his police department from closure."
+    "overview": "1h 25m. Following in his father's footsteps, a detective works to solve a murder case and save his police department from closure."
    }
   ]
  }

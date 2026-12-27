@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0090190/img",
   "logo": "https://images.metahub.space/logo/medium/tt0090190/img",
   "releaseInfo": "1984-2008",
-  "runtime": "416 min",
   "genres": [
    "Action",
    "Comedy",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1986-04-11T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0090190/img",
-    "overview": "In Tromaville, the toxic waste capital of America, a bullied young janitor in a popular gym falls into a vat of toxic waste. He turns into a super strong disfigured man, and begins cleaning up the streets from evildoers."
+    "overview": "1h 50m. In Tromaville, the toxic waste capital of America, a bullied young janitor in a popular gym falls into a vat of toxic waste. He turns into a super strong disfigured man, and begins cleaning up the streets from evildoers."
    },
    {
     "id": "tt0098503",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1989-02-24T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0098503/img",
-    "overview": "The Toxic Avenger is tricked into traveling to Tokyo to search for his estranged father, leaving Tromaville open to complete domination by an evil corporation."
+    "overview": "1h 35m. The Toxic Avenger is tricked into traveling to Tokyo to search for his estranged father, leaving Tromaville open to complete domination by an evil corporation."
    },
    {
     "id": "tt0098502",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "1989-11-24T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0098502/img",
-    "overview": "Toxie finds he has nothing to do as a superhero, as he has ridden his city of evil. He decides to go to work for a major corporation, which he discovers may be the evilest of all his adversaries."
+    "overview": "1h 42m. Toxie finds he has nothing to do as a superhero, as he has ridden his city of evil. He decides to go to work for a major corporation, which he discovers may be the evilest of all his adversaries."
    },
    {
     "id": "tt0212879",
@@ -51,7 +50,7 @@
     "episode": 4,
     "released": "2008-08-26T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0212879/img",
-    "overview": "The Toxic Avenger must defend his friends from his own evil alternate universe doppelgänger, The Noxious Offender."
+    "overview": "1h 49m. The Toxic Avenger must defend his friends from his own evil alternate universe doppelgänger, The Noxious Offender."
    }
   ]
  }

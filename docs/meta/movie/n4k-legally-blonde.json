@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0250494/img",
   "logo": "https://images.metahub.space/logo/medium/tt0250494/img",
   "releaseInfo": "2001-2003",
-  "runtime": "191 min",
   "genres": [
    "Comedy",
    "Romance"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "2001-07-13T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0250494/img",
-    "overview": "Fashionable sorority queen Elle Woods follows her ex-boyfriend to law school, where she discovers that there is more to her than just looks."
+    "overview": "1h 36m. Fashionable sorority queen Elle Woods follows her ex-boyfriend to law school, where she discovers that there is more to her than just looks."
    },
    {
     "id": "tt0333780",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "2003-07-02T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0333780/img",
-    "overview": "Elle Woods heads to Washington, D.C. to join the staff of a Representative in order to pass a bill to ban animal testing."
+    "overview": "1h 35m. Elle Woods heads to Washington, D.C. to join the staff of a Representative in order to pass a bill to ban animal testing."
    }
   ]
  }

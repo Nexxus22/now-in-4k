@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0458339/img",
   "logo": "https://images.metahub.space/logo/medium/tt0458339/img",
   "releaseInfo": "2011-2025",
-  "runtime": "526 min",
   "genres": [
    "Action",
    "Adventure",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2011-07-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0458339/img",
-    "overview": "Steve Rogers, a rejected military soldier, transforms into Captain America after taking a dose of a \"Super-Soldier serum\". But being Captain America comes at a price as he attempts to take down a warmonger and a terrorist organiza..."
+    "overview": "2h 04m. Steve Rogers, a rejected military soldier, transforms into Captain America after taking a dose of a \"Super-Soldier serum\". But being Captain America comes at a price as he attempts to take down a warmonger and a terrorist organiza..."
    },
    {
     "id": "tt1843866",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2014-04-04T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1843866/img",
-    "overview": "As Steve Rogers struggles to embrace his role in the modern world, he teams up with a fellow Avenger and S.H.I.E.L.D agent, Black Widow, to battle a new threat from history: an assassin known as the Winter Soldier."
+    "overview": "2h 16m. As Steve Rogers struggles to embrace his role in the modern world, he teams up with a fellow Avenger and S.H.I.E.L.D agent, Black Widow, to battle a new threat from history: an assassin known as the Winter Soldier."
    },
    {
     "id": "tt3498820",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2016-05-06T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt3498820/img",
-    "overview": "Political involvement in the Avengers' affairs causes a rift between Captain America and Iron Man."
+    "overview": "2h 27m. Political involvement in the Avengers' affairs causes a rift between Captain America and Iron Man."
    },
    {
     "id": "tt14513804",
@@ -51,7 +50,7 @@
     "episode": 4,
     "released": "2025-02-14T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt14513804/img",
-    "overview": "Sam Wilson, the new Captain America, finds himself in the middle of an international incident and must discover the motive behind a nefarious global plan."
+    "overview": "1h 59m. Sam Wilson, the new Captain America, finds himself in the middle of an international incident and must discover the motive behind a nefarious global plan."
    }
   ]
  }

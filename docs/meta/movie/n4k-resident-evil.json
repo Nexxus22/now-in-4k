@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0120804/img",
   "logo": "https://images.metahub.space/logo/medium/tt0120804/img",
   "releaseInfo": "2002-2026",
-  "runtime": "788 min",
   "genres": [
    "Action",
    "Horror",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2002-03-15T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0120804/img",
-    "overview": "A special military unit fights a powerful, out-of-control supercomputer and hundreds of scientists who have mutated into flesh-eating creatures after a laboratory accident."
+    "overview": "1h 40m. A special military unit fights a powerful, out-of-control supercomputer and hundreds of scientists who have mutated into flesh-eating creatures after a laboratory accident."
    },
    {
     "id": "tt0318627",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2004-09-10T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0318627/img",
-    "overview": "Alice wakes up in the Raccoon City hospital after the area has been overrun by zombies, and must now make it out of the city before a nuclear bomb is dropped."
+    "overview": "1h 34m. Alice wakes up in the Raccoon City hospital after the area has been overrun by zombies, and must now make it out of the city before a nuclear bomb is dropped."
    },
    {
     "id": "tt0432021",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2007-09-21T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0432021/img",
-    "overview": "Survivors of the Raccoon City catastrophe travel across the Nevada desert, hoping to make it to Alaska. Alice joins the caravan and their fight against the evil Umbrella Corp."
+    "overview": "1h 34m. Survivors of the Raccoon City catastrophe travel across the Nevada desert, hoping to make it to Alaska. Alice joins the caravan and their fight against the evil Umbrella Corp."
    },
    {
     "id": "tt1220634",
@@ -51,7 +50,7 @@
     "episode": 4,
     "released": "2010-09-10T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1220634/img",
-    "overview": "Alice and her friends keep her promise to see Umbrella in Japan. After that, she continues her search for Arcadia, which leads her to LA, where she finds a small group of survivors trapped in a prison."
+    "overview": "1h 37m. Alice and her friends keep her promise to see Umbrella in Japan. After that, she continues her search for Arcadia, which leads her to LA, where she finds a small group of survivors trapped in a prison."
    },
    {
     "id": "tt1855325",
@@ -60,7 +59,7 @@
     "episode": 5,
     "released": "2012-09-14T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1855325/img",
-    "overview": "Alice fights alongside a resistance movement to regain her freedom from an Umbrella Corporation testing facility."
+    "overview": "1h 35m. Alice fights alongside a resistance movement to regain her freedom from an Umbrella Corporation testing facility."
    },
    {
     "id": "tt2592614",
@@ -69,7 +68,7 @@
     "episode": 6,
     "released": "2017-01-27T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt2592614/img",
-    "overview": "Alice returns to where the nightmare began: The Hive in Raccoon City, where the Umbrella Corporation is gathering its forces for a final strike against the only remaining survivors of the apocalypse."
+    "overview": "1h 47m. Alice returns to where the nightmare began: The Hive in Raccoon City, where the Umbrella Corporation is gathering its forces for a final strike against the only remaining survivors of the apocalypse."
    },
    {
     "id": "tt6920084",
@@ -78,7 +77,7 @@
     "episode": 7,
     "released": "2021-11-24T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt6920084/img",
-    "overview": "Set in 1998, this origin story explores the secrets of the mysterious Spencer Mansion and the ill-fated Raccoon City."
+    "overview": "1h 47m. Set in 1998, this origin story explores the secrets of the mysterious Spencer Mansion and the ill-fated Raccoon City."
    },
    {
     "id": "tt35538033",
@@ -87,7 +86,7 @@
     "episode": 8,
     "released": "2026-09-18T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt35538033/img",
-    "overview": "Follows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive."
+    "overview": "1h 34m. Follows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive."
    }
   ]
  }

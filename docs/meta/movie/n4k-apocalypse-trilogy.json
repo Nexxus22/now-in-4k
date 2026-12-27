@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0084787/img",
   "logo": "https://images.metahub.space/logo/medium/tt0084787/img",
   "releaseInfo": "1982-1995",
-  "runtime": "306 min",
   "genres": [
    "Horror",
    "Mystery",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1982-06-25T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0084787/img",
-    "overview": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
+    "overview": "1h 49m. A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
    },
    {
     "id": "tt0093777",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1987-10-23T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0093777/img",
-    "overview": "A group of graduate students and scientists uncover an ancient canister in an abandoned church, but when they open the container, they inadvertently unleash a strange liquid and an evil force on all humanity."
+    "overview": "1h 42m. A group of graduate students and scientists uncover an ancient canister in an abandoned church, but when they open the container, they inadvertently unleash a strange liquid and an evil force on all humanity."
    },
    {
     "id": "tt0113409",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "1995-02-03T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0113409/img",
-    "overview": "An insurance investigator begins discovering that the impact a horror writer's books have on his fans is more than inspirational."
+    "overview": "1h 35m. An insurance investigator begins discovering that the impact a horror writer's books have on his fans is more than inspirational."
    }
   ]
  }

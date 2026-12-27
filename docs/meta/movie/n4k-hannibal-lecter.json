@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0091474/img",
   "logo": "https://images.metahub.space/logo/medium/tt0091474/img",
   "releaseInfo": "1986-2007",
-  "runtime": "615 min",
   "genres": [
    "Crime",
    "Mystery",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1986-08-15T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0091474/img",
-    "overview": "Former FBI profiler Will Graham returns to service to pursue a deranged serial killer dubbed \"the Tooth Fairy\" by the media."
+    "overview": "2h 00m. Former FBI profiler Will Graham returns to service to pursue a deranged serial killer dubbed \"the Tooth Fairy\" by the media."
    },
    {
     "id": "tt0102926",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1991-02-14T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0102926/img",
-    "overview": "A young FBI cadet is aided by a manipulative cannibal killer in her pursuit of a madman who skins his victims."
+    "overview": "1h 59m. A young FBI cadet is aided by a manipulative cannibal killer in her pursuit of a madman who skins his victims."
    },
    {
     "id": "tt0212985",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2001-02-09T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0212985/img",
-    "overview": "Living in exile, Dr. Hannibal Lecter tries to reconnect with now disgraced F.B.I. Agent Clarice Starling, and finds himself a target of revenge from a powerful victim."
+    "overview": "2h 11m. Living in exile, Dr. Hannibal Lecter tries to reconnect with now disgraced F.B.I. Agent Clarice Starling, and finds himself a target of revenge from a powerful victim."
    },
    {
     "id": "tt0289765",
@@ -51,7 +50,7 @@
     "episode": 4,
     "released": "2002-10-04T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0289765/img",
-    "overview": "A retired FBI agent with psychological gifts is assigned to help track down \"The Tooth Fairy\", a mysterious serial killer. Aiding him is imprisoned forensic psychiatrist Dr. Hannibal \"The Cannibal\" Lecter."
+    "overview": "2h 04m. A retired FBI agent with psychological gifts is assigned to help track down \"The Tooth Fairy\", a mysterious serial killer. Aiding him is imprisoned forensic psychiatrist Dr. Hannibal \"The Cannibal\" Lecter."
    },
    {
     "id": "tt0367959",
@@ -60,7 +59,7 @@
     "episode": 5,
     "released": "2007-02-09T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0367959/img",
-    "overview": "Trauma and tragedy during World War II warp young Hannibal Lecter's mind."
+    "overview": "2h 01m. Trauma and tragedy during World War II warp young Hannibal Lecter's mind."
    }
   ]
  }

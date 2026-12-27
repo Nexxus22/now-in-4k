@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0112453/img",
   "logo": "https://images.metahub.space/logo/medium/tt0112453/img",
   "releaseInfo": "1995-2004",
-  "runtime": "231 min",
   "genres": [
    "Animation",
    "Adventure",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1995-12-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0112453/img",
-    "overview": "An outcast Husky risks his life with other sled dogs to prevent a deadly epidemic from ravaging Nome, Alaska."
+    "overview": "1h 18m. An outcast Husky risks his life with other sled dogs to prevent a deadly epidemic from ravaging Nome, Alaska."
    },
    {
     "id": "tt0281634",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2002-02-19T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0281634/img",
-    "overview": "Balto and his daughter Aleu embark on a journey of adventure and self discovery."
+    "overview": "1h 15m. Balto and his daughter Aleu embark on a journey of adventure and self discovery."
    },
    {
     "id": "tt0423849",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2004-09-30T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0423849/img",
-    "overview": "The mail in the north used to be delivered by dogsled, but the success of airplane delivery leaves Balto and the other sled dogs feeling neglected. However, when a delivery plane crashes on..."
+    "overview": "1h 18m. The mail in the north used to be delivered by dogsled, but the success of airplane delivery leaves Balto and the other sled dogs feeling neglected. However, when a delivery plane crashes on..."
    }
   ]
  }

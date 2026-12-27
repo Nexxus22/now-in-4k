@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0119654/img",
   "logo": "https://images.metahub.space/logo/medium/tt0119654/img",
   "releaseInfo": "1997-2012",
-  "runtime": "292 min",
   "genres": [
    "Action",
    "Adventure",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1997-07-02T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0119654/img",
-    "overview": "An agent from a secret organization that monitors alien activity on Earth recruits a street-smart NYPD cop to help him recover an item that has been stolen by an intergalactic criminal."
+    "overview": "1h 38m. An agent from a secret organization that monitors alien activity on Earth recruits a street-smart NYPD cop to help him recover an item that has been stolen by an intergalactic criminal."
    },
    {
     "id": "tt0120912",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2002-07-03T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0120912/img",
-    "overview": "Agent J is sent to find Agent K and restore his memory after the re-appearance of a case from K's past."
+    "overview": "1h 28m. Agent J is sent to find Agent K and restore his memory after the re-appearance of a case from K's past."
    },
    {
     "id": "tt1409024",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2012-05-25T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1409024/img",
-    "overview": "Agent J travels in time to M.I.B.'s early days in 1969 to stop an alien from assassinating his friend Agent K and changing history."
+    "overview": "1h 46m. Agent J travels in time to M.I.B.'s early days in 1969 to stop an alien from assassinating his friend Agent K and changing history."
    }
   ]
  }

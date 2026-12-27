@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0112471/img",
   "logo": "https://images.metahub.space/logo/medium/tt0112471/img",
   "releaseInfo": "1995-2013",
-  "runtime": "290 min",
   "genres": [
    "Comedy",
    "Drama",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1995-01-27T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0112471/img",
-    "overview": "A young man and woman meet on a train in Europe, and wind up spending one evening together in Vienna. Unfortunately, both know that this will probably be their only night together."
+    "overview": "1h 41m. A young man and woman meet on a train in Europe, and wind up spending one evening together in Vienna. Unfortunately, both know that this will probably be their only night together."
    },
    {
     "id": "tt0381681",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2004-07-30T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0381681/img",
-    "overview": "Nine years after Jesse and Celine first met, they encounter each other again on the French leg of Jesse's book tour."
+    "overview": "1h 20m. Nine years after Jesse and Celine first met, they encounter each other again on the French leg of Jesse's book tour."
    },
    {
     "id": "tt2209418",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2013-06-14T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt2209418/img",
-    "overview": "We meet Jesse and Celine nine years on in Greece. Almost two decades have passed since their first meeting on that train bound for Vienna."
+    "overview": "1h 49m. We meet Jesse and Celine nine years on in Greece. Almost two decades have passed since their first meeting on that train bound for Vienna."
    }
   ]
  }

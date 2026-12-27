@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0371746/img",
   "logo": "https://images.metahub.space/logo/medium/tt0371746/img",
   "releaseInfo": "2008-2013",
-  "runtime": "380 min",
   "genres": [
    "Action",
    "Adventure",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2008-05-02T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0371746/img",
-    "overview": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil."
+    "overview": "2h 06m. After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil."
    },
    {
     "id": "tt1228705",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2010-05-07T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1228705/img",
-    "overview": "With the world now aware of his identity as Iron Man, Tony Stark must contend with both his declining health and a vengeful madman with ties to his father's legacy."
+    "overview": "2h 04m. With the world now aware of his identity as Iron Man, Tony Stark must contend with both his declining health and a vengeful madman with ties to his father's legacy."
    },
    {
     "id": "tt1300854",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2013-05-03T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1300854/img",
-    "overview": "When Tony Stark's world is torn apart by a formidable terrorist called the Mandarin, he starts an odyssey of rebuilding and retribution."
+    "overview": "2h 10m. When Tony Stark's world is torn apart by a formidable terrorist called the Mandarin, he starts an odyssey of rebuilding and retribution."
    }
   ]
  }

@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0088763/img",
   "logo": "https://images.metahub.space/logo/medium/tt0088763/img",
   "releaseInfo": "1985-1990",
-  "runtime": "343 min",
   "genres": [
    "Adventure",
    "Comedy",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1985-07-03T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0088763/img",
-    "overview": "Marty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown."
+    "overview": "1h 56m. Marty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown."
    },
    {
     "id": "tt0096874",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1989-11-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0096874/img",
-    "overview": "After visiting 2015, Marty McFly must repeat his visit to 1955 to prevent disastrous changes to 1985, without interfering with his first trip."
+    "overview": "1h 48m. After visiting 2015, Marty McFly must repeat his visit to 1955 to prevent disastrous changes to 1985, without interfering with his first trip."
    },
    {
     "id": "tt0099088",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "1990-05-25T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0099088/img",
-    "overview": "Stranded in 1955, Marty McFly learns about the death of Doc Brown in 1885 and must travel back in time to save him. With no fuel readily available for the DeLorean, the two must figure how to escape the Old West before Emmett is m..."
+    "overview": "1h 59m. Stranded in 1955, Marty McFly learns about the death of Doc Brown in 1885 and must travel back in time to save him. With no fuel readily available for the DeLorean, the two must figure how to escape the Old West before Emmett is m..."
    }
   ]
  }

@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0050280/img",
   "logo": "https://images.metahub.space/logo/medium/tt0050280/img",
   "releaseInfo": "1957-1974",
-  "runtime": "643 min",
   "genres": [
    "Horror",
    "Sci-Fi",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1957-06-25T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0050280/img",
-    "overview": "While awaiting execution for murder, Baron Victor Frankenstein tells the story of a creature he built and brought to life - only for it to behave not as he intended."
+    "overview": "1h 23m. While awaiting execution for murder, Baron Victor Frankenstein tells the story of a creature he built and brought to life - only for it to behave not as he intended."
    },
    {
     "id": "tt0050894",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1958-09-05T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0050894/img",
-    "overview": "Having escaped execution and assumed an alias, Baron Frankenstein transplants his deformed underling's brain into a perfect body, but the result proves to be mortally perilous."
+    "overview": "1h 30m. Having escaped execution and assumed an alias, Baron Frankenstein transplants his deformed underling's brain into a perfect body, but the result proves to be mortally perilous."
    },
    {
     "id": "tt0058073",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "1964-05-08T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0058073/img",
-    "overview": "Upon returning to his home village to continue his experimental research, the destitute Dr. Frankenstein revives his old creature, but a hypnotist wants the monster to control for himself."
+    "overview": "1h 27m. Upon returning to his home village to continue his experimental research, the destitute Dr. Frankenstein revives his old creature, but a hypnotist wants the monster to control for himself."
    },
    {
     "id": "tt0061683",
@@ -51,7 +50,7 @@
     "episode": 4,
     "released": "1967-03-15T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0061683/img",
-    "overview": "After being reanimated, Baron Frankenstein transfers the soul of an executed young man into the body of his lover, prompting her to kill the men who wronged them."
+    "overview": "1h 32m. After being reanimated, Baron Frankenstein transfers the soul of an executed young man into the body of his lover, prompting her to kill the men who wronged them."
    },
    {
     "id": "tt0065738",
@@ -60,7 +59,7 @@
     "episode": 5,
     "released": "1970-02-11T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0065738/img",
-    "overview": "Baron Frankenstein, with the aid of a young doctor and his fiancée, kidnaps the mentally sick Dr. Brandt in order to perform the first brain transplant operation."
+    "overview": "1h 41m. Baron Frankenstein, with the aid of a young doctor and his fiancée, kidnaps the mentally sick Dr. Brandt in order to perform the first brain transplant operation."
    },
    {
     "id": "tt0065851",
@@ -69,7 +68,7 @@
     "episode": 6,
     "released": "1971-06-17T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0065851/img",
-    "overview": "Brilliant but arrogant scientist Victor Frankenstein builds a man from spare body parts, only for the monster to come alive and wreak havoc."
+    "overview": "1h 35m. Brilliant but arrogant scientist Victor Frankenstein builds a man from spare body parts, only for the monster to come alive and wreak havoc."
    },
    {
     "id": "tt0071519",
@@ -78,7 +77,7 @@
     "episode": 7,
     "released": "1974-05-12T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0071519/img",
-    "overview": "Baron Frankenstein works with a mental patient to reanimate the dead."
+    "overview": "1h 35m. Baron Frankenstein works with a mental patient to reanimate the dead."
    }
   ]
  }

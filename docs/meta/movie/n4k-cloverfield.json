@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt1060277/img",
   "logo": "https://images.metahub.space/logo/medium/tt1060277/img",
   "releaseInfo": "2008-2018",
-  "runtime": "291 min",
   "genres": [
    "Action",
    "Horror",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2008-01-18T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1060277/img",
-    "overview": "A group of friends venture deep into the streets of New York on a rescue mission during a rampaging monster attack."
+    "overview": "1h 25m. A group of friends venture deep into the streets of New York on a rescue mission during a rampaging monster attack."
    },
    {
     "id": "tt1179933",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2016-03-11T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1179933/img",
-    "overview": "A young woman is held in an underground bunker by a man who insists that a hostile event has left the surface of the Earth uninhabitable."
+    "overview": "1h 44m. A young woman is held in an underground bunker by a man who insists that a hostile event has left the surface of the Earth uninhabitable."
    },
    {
     "id": "tt2548396",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2018-02-04T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt2548396/img",
-    "overview": "Orbiting a planet on the brink of war, scientists test a device to solve an energy crisis, and end up face-to-face with a dark alternate reality."
+    "overview": "1h 42m. Orbiting a planet on the brink of war, scientists test a device to solve an energy crisis, and end up face-to-face with a dark alternate reality."
    }
   ]
  }

@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0401792/img",
   "logo": "https://images.metahub.space/logo/medium/tt0401792/img",
   "releaseInfo": "2005-2014",
-  "runtime": "226 min",
   "genres": [
    "Crime",
    "Thriller"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "2005-04-01T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0401792/img",
-    "overview": "An exploration of the dark and miserable Basin City and three of its residents, all of whom are caught up in violent corruption."
+    "overview": "2h 04m. An exploration of the dark and miserable Basin City and three of its residents, all of whom are caught up in violent corruption."
    },
    {
     "id": "tt0458481",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "2014-08-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0458481/img",
-    "overview": "Some of Sin City's most hard-boiled citizens cross paths with a few of its more reviled inhabitants."
+    "overview": "1h 42m. Some of Sin City's most hard-boiled citizens cross paths with a few of its more reviled inhabitants."
    }
   ]
  }

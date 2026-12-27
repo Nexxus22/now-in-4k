@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0077681/img",
   "logo": "https://images.metahub.space/logo/medium/tt0077681/img",
   "releaseInfo": "1977-1984",
-  "runtime": "180 min",
   "genres": [
    "Horror",
    "Thriller"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "1977-07-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0077681/img",
-    "overview": "On the way to California, a family has the misfortune to have their car break down in an area closed to the public, and inhabited by violent savages ready to attack."
+    "overview": "1h 30m. On the way to California, a family has the misfortune to have their car break down in an area closed to the public, and inhabited by violent savages ready to attack."
    },
    {
     "id": "tt0089274",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "1985-08-02T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0089274/img",
-    "overview": "A group of bikers, heading to a race, become stranded in the desert and find themselves fighting off a family of inbred cannibals who live off the land."
+    "overview": "1h 30m. A group of bikers, heading to a race, become stranded in the desert and find themselves fighting off a family of inbred cannibals who live off the land."
    }
   ]
  }

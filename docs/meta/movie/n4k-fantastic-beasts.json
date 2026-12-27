@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt3183660/img",
   "logo": "https://images.metahub.space/logo/medium/tt3183660/img",
   "releaseInfo": "2016-2022",
-  "runtime": "409 min",
   "genres": [
    "Adventure",
    "Family",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2016-11-18T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt3183660/img",
-    "overview": "In 1926, magizoologist Newt Scamander arrives in New York during his worldwide tour to research and rescue magical creatures as something mysterious leaves trails of destruction in the city, threatening to expose the wizarding world."
+    "overview": "2h 13m. In 1926, magizoologist Newt Scamander arrives in New York during his worldwide tour to research and rescue magical creatures as something mysterious leaves trails of destruction in the city, threatening to expose the wizarding world."
    },
    {
     "id": "tt4123430",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2018-11-16T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt4123430/img",
-    "overview": "Gellert Grindelwald plans to raise an army of wizards to rule over non-magical beings. In response, Newt Scamander's former professor, Albus Dumbledore, seeks his help to stop him."
+    "overview": "2h 14m. Gellert Grindelwald plans to raise an army of wizards to rule over non-magical beings. In response, Newt Scamander's former professor, Albus Dumbledore, seeks his help to stop him."
    },
    {
     "id": "tt4123432",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2022-04-15T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt4123432/img",
-    "overview": "Albus Dumbledore knows that Gellert Grindelwald is moving to take control of the wizarding world. Unable to stop him alone, he asks Newt Scamander to lead an intrepid team on a dangerous mission."
+    "overview": "2h 22m. Albus Dumbledore knows that Gellert Grindelwald is moving to take control of the wizarding world. Unable to stop him alone, he asks Newt Scamander to lead an intrepid team on a dangerous mission."
    }
   ]
  }

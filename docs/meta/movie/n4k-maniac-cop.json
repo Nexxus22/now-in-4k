@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0095583/img",
   "logo": "https://images.metahub.space/logo/medium/tt0095583/img",
   "releaseInfo": "1988-1992",
-  "runtime": "257 min",
   "genres": [
    "Action",
    "Crime",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1988-05-13T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0095583/img",
-    "overview": "A killer dressed in a police uniform begins murdering innocent people on the streets of New York City."
+    "overview": "1h 25m. A killer dressed in a police uniform begins murdering innocent people on the streets of New York City."
    },
    {
     "id": "tt0100107",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1990-07-18T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0100107/img",
-    "overview": "A supernatural, maniac killer cop teams up with a Times Square serial killer."
+    "overview": "1h 27m. A supernatural, maniac killer cop teams up with a Times Square serial killer."
    },
    {
     "id": "tt0104808",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "1992-12-10T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0104808/img",
-    "overview": "A priest practicing the Voodoo arts resurrects Matt Cordell, who takes his badge and comes back from the dead to do his bidding."
+    "overview": "1h 25m. A priest practicing the Voodoo arts resurrects Matt Cordell, who takes his badge and comes back from the dead to do his bidding."
    }
   ]
  }

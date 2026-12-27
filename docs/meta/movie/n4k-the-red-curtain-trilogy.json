@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0105488/img",
   "logo": "https://images.metahub.space/logo/medium/tt0105488/img",
   "releaseInfo": "1993-2001",
-  "runtime": "342 min",
   "genres": [
    "Comedy",
    "Drama",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1993-02-12T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0105488/img",
-    "overview": "A maverick dancer risks his career by performing an unusual routine and sets out to succeed with a new partner."
+    "overview": "1h 34m. A maverick dancer risks his career by performing an unusual routine and sets out to succeed with a new partner."
    },
    {
     "id": "tt0117509",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1996-11-01T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0117509/img",
-    "overview": "Shakespeare's famous play is updated to the hip modern suburb of Verona still retaining its original dialogue."
+    "overview": "2h 00m. Shakespeare's famous play is updated to the hip modern suburb of Verona still retaining its original dialogue."
    },
    {
     "id": "tt0203009",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2001-06-01T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0203009/img",
-    "overview": "A poor Bohemian poet in 1890s Paris falls for a beautiful courtesan and nightclub star coveted by a jealous duke."
+    "overview": "2h 08m. A poor Bohemian poet in 1890s Paris falls for a beautiful courtesan and nightclub star coveted by a jealous duke."
    }
   ]
  }

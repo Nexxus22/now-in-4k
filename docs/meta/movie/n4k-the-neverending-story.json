@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0088323/img",
   "logo": "https://images.metahub.space/logo/medium/tt0088323/img",
   "releaseInfo": "1984-1996",
-  "runtime": "286 min",
   "genres": [
    "Adventure",
    "Drama",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1984-07-20T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0088323/img",
-    "overview": "Bastian finds a magical book in an old bookstore that takes him on an adventure into the land of Fantasia."
+    "overview": "1h 41m. Bastian finds a magical book in an old bookstore that takes him on an adventure into the land of Fantasia."
    },
    {
     "id": "tt0100240",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1991-02-08T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0100240/img",
-    "overview": "A young boy with a distant father enters a world of make-believe and magic through a portal within an antique book."
+    "overview": "1h 30m. A young boy with a distant father enters a world of make-believe and magic through a portal within an antique book."
    },
    {
     "id": "tt0110647",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "1996-02-02T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0110647/img",
-    "overview": "A young boy must restore order when a group of bullies steal the magical book that acts as a portal between Earth and the imaginary world of Fantasia."
+    "overview": "1h 35m. A young boy must restore order when a group of bullies steal the magical book that acts as a portal between Earth and the imaginary world of Fantasia."
    }
   ]
  }

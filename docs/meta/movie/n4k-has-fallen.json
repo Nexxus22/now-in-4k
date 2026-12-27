@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt2302755/img",
   "logo": "https://images.metahub.space/logo/medium/tt2302755/img",
   "releaseInfo": "2013-2019",
-  "runtime": "341 min",
   "genres": [
    "Action",
    "Thriller"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "2013-03-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt2302755/img",
-    "overview": "Secret Service agent Mike Banning finds himself trapped inside the White House in the wake of a terrorist attack and works with national security to rescue the President from his kidnappers."
+    "overview": "2h 00m. Secret Service agent Mike Banning finds himself trapped inside the White House in the wake of a terrorist attack and works with national security to rescue the President from his kidnappers."
    },
    {
     "id": "tt3300542",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "2016-03-04T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt3300542/img",
-    "overview": "Whilst in London, England for the British Prime Minister's funeral, Mike Banning is caught up in a terrorist plot to assassinate all the attending world leaders in one strike."
+    "overview": "1h 39m. Whilst in London, England for the British Prime Minister's funeral, Mike Banning is caught up in a terrorist plot to assassinate all the attending world leaders in one strike."
    },
    {
     "id": "tt6189022",
@@ -41,7 +40,7 @@
     "episode": 3,
     "released": "2019-08-23T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt6189022/img",
-    "overview": "Mike Banning is framed for the attempted assassination of the President, and now must evade his own agency, and the FBI, as he tries to uncover the real threat."
+    "overview": "2h 02m. Mike Banning is framed for the attempted assassination of the President, and now must evade his own agency, and the FBI, as he tries to uncover the real threat."
    }
   ]
  }

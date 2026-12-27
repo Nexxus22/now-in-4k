@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0239395/img",
   "logo": "https://images.metahub.space/logo/medium/tt0239395/img",
   "releaseInfo": "2001-2010",
-  "runtime": "169 min",
   "genres": [
    "Action",
    "Adventure",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2001-07-04T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0239395/img",
-    "overview": "A look at the top-secret, high-tech espionage war going on between cats and dogs, of which their human owners are blissfully unaware."
+    "overview": "1h 27m. A look at the top-secret, high-tech espionage war going on between cats and dogs, of which their human owners are blissfully unaware."
    },
    {
     "id": "tt1287468",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2010-07-30T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1287468/img",
-    "overview": "The on-going war between the canine and feline species is put on hold when they join forces to thwart a rogue cat spy with her own sinister plans for conquest."
+    "overview": "1h 22m. The on-going war between the canine and feline species is put on hold when they join forces to thwart a rogue cat spy with her own sinister plans for conquest."
    }
   ]
  }

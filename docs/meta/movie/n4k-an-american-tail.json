@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0090633/img",
   "logo": "https://images.metahub.space/logo/medium/tt0090633/img",
   "releaseInfo": "1986-1999",
-  "runtime": "311 min",
   "genres": [
    "Animation",
    "Adventure",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1986-11-21T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0090633/img",
-    "overview": "While emigrating to the United States, a young Russian mouse gets separated from his family and must locate them while trying to survive in a new country."
+    "overview": "1h 20m. While emigrating to the United States, a young Russian mouse gets separated from his family and must locate them while trying to survive in a new country."
    },
    {
     "id": "tt0101329",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1991-11-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0101329/img",
-    "overview": "Fievel's family decides to move out to the West, unaware that they are falling into a trap perpetrated by a smooth-talking cat."
+    "overview": "1h 15m. Fievel's family decides to move out to the West, unaware that they are falling into a trap perpetrated by a smooth-talking cat."
    },
    {
     "id": "tt0166973",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2000-02-15T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0166973/img",
-    "overview": "The Fievel mouse discovers the secret world of mice lying deep beneath the city."
+    "overview": "1h 18m. The Fievel mouse discovers the secret world of mice lying deep beneath the city."
    },
    {
     "id": "tt0197230",
@@ -51,7 +50,7 @@
     "episode": 4,
     "released": "2000-07-25T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0197230/img",
-    "overview": "Fievel and other mice haunt the monster, with the result they want to track him down."
+    "overview": "1h 18m. Fievel and other mice haunt the monster, with the result they want to track him down."
    }
   ]
  }

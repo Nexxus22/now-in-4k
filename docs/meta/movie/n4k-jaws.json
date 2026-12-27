@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0073195/img",
   "logo": "https://images.metahub.space/logo/medium/tt0073195/img",
   "releaseInfo": "1975-1987",
-  "runtime": "429 min",
   "genres": [
    "Adventure",
    "Drama",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1975-06-20T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0073195/img",
-    "overview": "When a massive killer shark unleashes chaos on a beach community off Long Island, it's up to the local police chief, a marine biologist, and an old seafarer to hunt the beast down."
+    "overview": "2h 04m. When a massive killer shark unleashes chaos on a beach community off Long Island, it's up to the local police chief, a marine biologist, and an old seafarer to hunt the beast down."
    },
    {
     "id": "tt0077766",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1978-06-16T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0077766/img",
-    "overview": "Police chief Brody must protect the citizens of Amity after a second monstrous shark begins terrorizing the waters."
+    "overview": "1h 57m. Police chief Brody must protect the citizens of Amity after a second monstrous shark begins terrorizing the waters."
    },
    {
     "id": "tt0085750",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "1983-07-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0085750/img",
-    "overview": "A giant thirty-five-foot shark becomes trapped in a SeaWorld theme park and it's up to the sons of police chief Brody to rescue everyone."
+    "overview": "1h 39m. A giant thirty-five-foot shark becomes trapped in a SeaWorld theme park and it's up to the sons of police chief Brody to rescue everyone."
    },
    {
     "id": "tt0093300",
@@ -51,7 +50,7 @@
     "episode": 4,
     "released": "1987-07-17T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0093300/img",
-    "overview": "Chief Brody's widow believes that her family is deliberately being targeted by another shark in search of revenge."
+    "overview": "1h 29m. Chief Brody's widow believes that her family is deliberately being targeted by another shark in search of revenge."
    }
   ]
  }

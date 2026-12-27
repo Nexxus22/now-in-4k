@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0048280/img",
   "logo": "https://images.metahub.space/logo/medium/tt0048280/img",
   "releaseInfo": "1955-2001",
-  "runtime": "145 min",
   "genres": [
    "Animation",
    "Adventure",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1955-06-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0048280/img",
-    "overview": "The romantic tale of a sheltered uptown Cocker Spaniel dog and a streetwise downtown Mutt."
+    "overview": "1h 16m. The romantic tale of a sheltered uptown Cocker Spaniel dog and a streetwise downtown Mutt."
    },
    {
     "id": "tt0249677",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2001-02-27T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0249677/img",
-    "overview": "Seeking the freedom to be a wild dog, the son of Lady and the Tramp runs away to join a gang of junkyard dogs."
+    "overview": "1h 09m. Seeking the freedom to be a wild dog, the son of Lady and the Tramp runs away to join a gang of junkyard dogs."
    }
   ]
  }

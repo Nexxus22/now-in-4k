@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0082971/img",
   "logo": "https://images.metahub.space/logo/medium/tt0082971/img",
   "releaseInfo": "1981-2023",
-  "runtime": "637 min",
   "genres": [
    "Adventure"
   ],
@@ -22,7 +21,7 @@
     "episode": 1,
     "released": "1981-06-12T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0082971/img",
-    "overview": "In 1936, archaeologist Indiana Jones is tasked by Army Intelligence to help locate a legendary ancient power, the Ark of Covenant, before the Nazis get it first."
+    "overview": "1h 55m. In 1936, archaeologist Indiana Jones is tasked by Army Intelligence to help locate a legendary ancient power, the Ark of Covenant, before the Nazis get it first."
    },
    {
     "id": "tt0087469",
@@ -31,7 +30,7 @@
     "episode": 2,
     "released": "1984-05-23T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0087469/img",
-    "overview": "In 1935, Indiana Jones is tasked by Indian villagers with reclaiming a sacred stone stolen from them by a secret cult."
+    "overview": "1h 58m. In 1935, Indiana Jones is tasked by Indian villagers with reclaiming a sacred stone stolen from them by a secret cult."
    },
    {
     "id": "tt0097576",
@@ -40,7 +39,7 @@
     "episode": 3,
     "released": "1989-05-24T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0097576/img",
-    "overview": "In 1938, after his father goes missing while pursuing the Holy Grail, Indiana Jones finds himself up against the Nazis again to stop them from obtaining its powers."
+    "overview": "2h 07m. In 1938, after his father goes missing while pursuing the Holy Grail, Indiana Jones finds himself up against the Nazis again to stop them from obtaining its powers."
    },
    {
     "id": "tt0367882",
@@ -49,7 +48,7 @@
     "episode": 4,
     "released": "2008-05-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0367882/img",
-    "overview": "In 1957, Indiana Jones is called back into action when he becomes entangled in a Soviet plot to uncover the secret behind mysterious artifacts known as the Crystal Skulls."
+    "overview": "2h 02m. In 1957, Indiana Jones is called back into action when he becomes entangled in a Soviet plot to uncover the secret behind mysterious artifacts known as the Crystal Skulls."
    },
    {
     "id": "tt1462764",
@@ -58,7 +57,7 @@
     "episode": 5,
     "released": "2023-06-30T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1462764/img",
-    "overview": "Archaeologist Indiana Jones races against time to retrieve a legendary artifact that can change the course of history."
+    "overview": "2h 35m. Archaeologist Indiana Jones races against time to retrieve a legendary artifact that can change the course of history."
    }
   ]
  }

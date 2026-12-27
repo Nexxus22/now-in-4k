@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt1014775/img",
   "logo": "https://images.metahub.space/logo/medium/tt1014775/img",
   "releaseInfo": "2008-2011",
-  "runtime": "175 min",
   "genres": [
    "Adventure",
    "Comedy",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2008-10-03T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1014775/img",
-    "overview": "While on vacation in Mexico, Chloe, a ritzy Beverly Hills chihuahua, finds herself lost and in need of assistance in order to get back home."
+    "overview": "1h 31m. While on vacation in Mexico, Chloe, a ritzy Beverly Hills chihuahua, finds herself lost and in need of assistance in order to get back home."
    },
    {
     "id": "tt1482393",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2011-02-01T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1482393/img",
-    "overview": "Papi and Chloe prove family always sticks together."
+    "overview": "1h 24m. Papi and Chloe prove family always sticks together."
    }
   ]
  }

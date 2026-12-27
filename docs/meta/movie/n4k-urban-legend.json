@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0146336/img",
   "logo": "https://images.metahub.space/logo/medium/tt0146336/img",
   "releaseInfo": "1998-2005",
-  "runtime": "291 min",
   "genres": [
    "Horror",
    "Mystery",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1998-09-25T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0146336/img",
-    "overview": "A college student suspects a series of bizarre deaths are connected to certain urban legends."
+    "overview": "1h 40m. A college student suspects a series of bizarre deaths are connected to certain urban legends."
    },
    {
     "id": "tt0192731",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2000-09-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0192731/img",
-    "overview": "A film school is the center of a fresh spate of killings based on urban legends."
+    "overview": "1h 38m. A film school is the center of a fresh spate of killings based on urban legends."
    },
    {
     "id": "tt0451957",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2005-07-19T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0451957/img",
-    "overview": "On a prom-night dare, a trio of high school friends chant an incantation, unleashing an evil spirit from the past with deadly consequences."
+    "overview": "1h 33m. On a prom-night dare, a trio of high school friends chant an incantation, unleashing an evil spirit from the past with deadly consequences."
    }
   ]
  }

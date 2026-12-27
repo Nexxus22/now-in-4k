@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0381971/img",
   "logo": "https://images.metahub.space/logo/medium/tt0381971/img",
   "releaseInfo": "2006-2015",
-  "runtime": "249 min",
   "genres": [
    "Animation",
    "Adventure",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2006-02-10T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0381971/img",
-    "overview": "The Man in the Yellow Hat is an oddball museum employee who looks after his pet monkey, an inquisitive and wonderful creature whose enthusiasm often gets the best of him."
+    "overview": "1h 27m. The Man in the Yellow Hat is an oddball museum employee who looks after his pet monkey, an inquisitive and wonderful creature whose enthusiasm often gets the best of him."
    },
    {
     "id": "tt1350484",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2009-07-10T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1350484/img",
-    "overview": "George embarks on a cross-country trip to reunite a baby elephant with her family."
+    "overview": "1h 21m. George embarks on a cross-country trip to reunite a baby elephant with her family."
    },
    {
     "id": "tt4622340",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2015-07-16T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt4622340/img",
-    "overview": "Curious George goes on an epic adventure to space that crash lands in the jungles of Africa leading to an unforgettable journey with some new animal friends."
+    "overview": "1h 21m. Curious George goes on an epic adventure to space that crash lands in the jungles of Africa leading to an unforgettable journey with some new animal friends."
    }
   ]
  }

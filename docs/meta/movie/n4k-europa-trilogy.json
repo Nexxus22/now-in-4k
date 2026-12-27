@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0087280/img",
   "logo": "https://images.metahub.space/logo/medium/tt0087280/img",
   "releaseInfo": "1984-1991",
-  "runtime": "323 min",
   "genres": [
    "Crime",
    "Drama",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1984-05-14T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0087280/img",
-    "overview": "A cop in a dystopian Europe investigates a serial killings suspect using controversial methods written by his now disgraced former mentor."
+    "overview": "1h 44m. A cop in a dystopian Europe investigates a serial killings suspect using controversial methods written by his now disgraced former mentor."
    },
    {
     "id": "tt0092972",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1987-09-11T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0092972/img",
-    "overview": "A director and screenwriter pen a script and, in the process, blur the line between fiction and reality."
+    "overview": "1h 46m. A director and screenwriter pen a script and, in the process, blur the line between fiction and reality."
    },
    {
     "id": "tt0101829",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "1991-06-27T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0101829/img",
-    "overview": "Just after World War II, an American takes a railway job in Germany, but finds his position politically sensitive with various people trying to use him."
+    "overview": "1h 53m. Just after World War II, an American takes a railway job in Germany, but finds his position politically sensitive with various people trying to use him."
    }
   ]
  }

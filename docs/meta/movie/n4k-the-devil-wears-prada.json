@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0458352/img",
   "logo": "https://images.metahub.space/logo/medium/tt0458352/img",
   "releaseInfo": "2006-2026",
-  "runtime": "228 min",
   "genres": [
    "Comedy",
    "Drama"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "2006-06-30T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0458352/img",
-    "overview": "An aspiring journalist starts working as an assistant to the cruel editor-in-chief of a high-fashion magazine."
+    "overview": "1h 49m. An aspiring journalist starts working as an assistant to the cruel editor-in-chief of a high-fashion magazine."
    },
    {
     "id": "tt33612209",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "2026-05-01T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt33612209/img",
-    "overview": "Andy Sachs reunites with Miranda Priestly as they navigate their careers amid the decline of traditional magazine publishing."
+    "overview": "1h 59m. Andy Sachs reunites with Miranda Priestly as they navigate their careers amid the decline of traditional magazine publishing."
    }
   ]
  }

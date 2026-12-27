@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0243155/img",
   "logo": "https://images.metahub.space/logo/medium/tt0243155/img",
   "releaseInfo": "2001-2025",
-  "runtime": "452 min",
   "genres": [
    "Comedy",
    "Drama",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2001-04-13T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0243155/img",
-    "overview": "Bridget Jones is determined to improve herself while she looks for love in a year in which she keeps a personal diary."
+    "overview": "1h 37m. Bridget Jones is determined to improve herself while she looks for love in a year in which she keeps a personal diary."
    },
    {
     "id": "tt0317198",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2004-11-19T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0317198/img",
-    "overview": "After finding love, Bridget Jones questions if she really has everything she'd ever dreamed of having."
+    "overview": "1h 48m. After finding love, Bridget Jones questions if she really has everything she'd ever dreamed of having."
    },
    {
     "id": "tt1473832",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2016-09-16T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1473832/img",
-    "overview": "Bridget Jones' focus on her single and professional life is interrupted when she discovers she is pregnant, but is unsure of the identity of the father."
+    "overview": "2h 03m. Bridget Jones' focus on her single and professional life is interrupted when she discovers she is pregnant, but is unsure of the identity of the father."
    },
    {
     "id": "tt32063050",
@@ -51,7 +50,7 @@
     "episode": 4,
     "released": "2025-02-13T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt32063050/img",
-    "overview": "After jumping back into the dating pool, single mother Bridget Jones finds herself caught between a younger man and her son's science teacher."
+    "overview": "2h 04m. After jumping back into the dating pool, single mother Bridget Jones finds herself caught between a younger man and her son's science teacher."
    }
   ]
  }

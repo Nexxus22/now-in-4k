@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0100814/img",
   "logo": "https://images.metahub.space/logo/medium/tt0100814/img",
   "releaseInfo": "1990-2018",
-  "runtime": "598 min",
   "genres": [
    "Comedy",
    "Horror"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "1990-01-19T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0100814/img",
-    "overview": "Inhabitants of a small isolated town defend themselves against strange underground creatures which are killing them one by one."
+    "overview": "1h 36m. Inhabitants of a small isolated town defend themselves against strange underground creatures which are killing them one by one."
    },
    {
     "id": "tt0114720",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "1996-04-09T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0114720/img",
-    "overview": "Earl Bassett, now a washed-up ex-celebrity, is hired by a Mexican oil company to eradicate a Graboid epidemic that's killing more people each day. However, the humans aren't the only one with a new battle plan."
+    "overview": "1h 40m. Earl Bassett, now a washed-up ex-celebrity, is hired by a Mexican oil company to eradicate a Graboid epidemic that's killing more people each day. However, the humans aren't the only one with a new battle plan."
    },
    {
     "id": "tt0259685",
@@ -41,7 +40,7 @@
     "episode": 3,
     "released": "2001-10-02T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0259685/img",
-    "overview": "The now famous Burt Gummer returns to his hometown of Perfection, Nevada for the first time in years, but the deadliest Graboid evolution yet forces him to save the town he swore to protect."
+    "overview": "1h 44m. The now famous Burt Gummer returns to his hometown of Perfection, Nevada for the first time in years, but the deadliest Graboid evolution yet forces him to save the town he swore to protect."
    },
    {
     "id": "tt0334541",
@@ -50,7 +49,7 @@
     "episode": 4,
     "released": "2004-01-02T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0334541/img",
-    "overview": "A prequel to Tremors (1990), this movie tells us about how the town of Perfection, Nevada became founded and how they defended it against the Graboids with the help of Burt Gummer's ancestor, Hiram."
+    "overview": "1h 41m. A prequel to Tremors (1990), this movie tells us about how the town of Perfection, Nevada became founded and how they defended it against the Graboids with the help of Burt Gummer's ancestor, Hiram."
    },
    {
     "id": "tt4180514",
@@ -59,7 +58,7 @@
     "episode": 5,
     "released": "2015-10-06T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt4180514/img",
-    "overview": "Burt and Travis battle ass-blasters and graboids in South Africa."
+    "overview": "1h 39m. Burt and Travis battle ass-blasters and graboids in South Africa."
    },
    {
     "id": "tt6086082",
@@ -68,7 +67,7 @@
     "episode": 6,
     "released": "2018-05-01T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt6086082/img",
-    "overview": "The new sequel finds Burt Gummer, who's dying from Graboid poison, and his son Travis at a remote research station in Canada's Nunavut Territory, where they must go up against a new batch of Graboids to save Burt's life."
+    "overview": "1h 38m. The new sequel finds Burt Gummer, who's dying from Graboid poison, and his son Travis at a remote research station in Canada's Nunavut Territory, where they must go up against a new batch of Graboids to save Burt's life."
    }
   ]
  }

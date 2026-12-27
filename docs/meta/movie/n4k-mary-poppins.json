@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0058331/img",
   "logo": "https://images.metahub.space/logo/medium/tt0058331/img",
   "releaseInfo": "1965-2018",
-  "runtime": "270 min",
   "genres": [
    "Comedy",
    "Family",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1965-06-18T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0058331/img",
-    "overview": "In turn of the century London, a magical nanny employs music and adventure to help two neglected children become closer to their father."
+    "overview": "2h 19m. In turn of the century London, a magical nanny employs music and adventure to help two neglected children become closer to their father."
    },
    {
     "id": "tt5028340",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2018-12-19T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt5028340/img",
-    "overview": "A few decades after her original visit, Mary Poppins, the magical nanny, returns to help the Banks siblings and Michael's children through a difficult time in their lives."
+    "overview": "2h 11m. A few decades after her original visit, Mary Poppins, the magical nanny, returns to help the Banks siblings and Michael's children through a difficult time in their lives."
    }
   ]
  }

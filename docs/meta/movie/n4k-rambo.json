@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0083944/img",
   "logo": "https://images.metahub.space/logo/medium/tt0083944/img",
   "releaseInfo": "1982-2019",
-  "runtime": "472 min",
   "genres": [
    "Action",
    "Adventure",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1982-10-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0083944/img",
-    "overview": "A drifting veteran must weaponize the wilderness to survive a relentless manhunt led by a small-town sheriff who pushed his fragile psyche past the point of no return."
+    "overview": "1h 33m. A drifting veteran must weaponize the wilderness to survive a relentless manhunt led by a small-town sheriff who pushed his fragile psyche past the point of no return."
    },
    {
     "id": "tt0089880",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1985-05-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0089880/img",
-    "overview": "Ex-Green Beret goes on a reconnaissance mission to spring MIAs from a Viet Cong prison."
+    "overview": "1h 36m. Ex-Green Beret goes on a reconnaissance mission to spring MIAs from a Viet Cong prison."
    },
    {
     "id": "tt0095956",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "1988-05-25T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0095956/img",
-    "overview": "Loner Rambo leaves a Buddhist monastery to free his Green Beret mentor from Soviets in Afghanistan."
+    "overview": "1h 42m. Loner Rambo leaves a Buddhist monastery to free his Green Beret mentor from Soviets in Afghanistan."
    },
    {
     "id": "tt0462499",
@@ -51,7 +50,7 @@
     "episode": 4,
     "released": "2008-01-25T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0462499/img",
-    "overview": "In Thailand, John Rambo joins a group of mercenaries to venture into war-torn Burma, and rescue a group of Christian aid workers who were kidnapped by the ruthless local infantry unit."
+    "overview": "1h 32m. In Thailand, John Rambo joins a group of mercenaries to venture into war-torn Burma, and rescue a group of Christian aid workers who were kidnapped by the ruthless local infantry unit."
    },
    {
     "id": "tt1206885",
@@ -60,7 +59,7 @@
     "episode": 5,
     "released": "2019-09-20T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1206885/img",
-    "overview": "Rambo must confront his past and unearth his ruthless combat skills to exact revenge in a final mission."
+    "overview": "1h 29m. Rambo must confront his past and unearth his ruthless combat skills to exact revenge in a final mission."
    }
   ]
  }

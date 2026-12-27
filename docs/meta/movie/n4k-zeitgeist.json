@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt1166827/img",
   "logo": "https://images.metahub.space/logo/medium/tt1166827/img",
   "releaseInfo": "2007-2011",
-  "runtime": "402 min",
   "genres": [
    "Documentary",
    "History"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "2007-06-01T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1166827/img",
-    "overview": "Mythology and belief in society today, presenting uncommon perspectives of common cultural issues."
+    "overview": "1h 58m. Mythology and belief in society today, presenting uncommon perspectives of common cultural issues."
    },
    {
     "id": "tt1332128",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "2008-10-02T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1332128/img",
-    "overview": "Zeitgeist: Addendum attempts to locate the root causes of the pervasive social corruption, while also offering a solution."
+    "overview": "2h 03m. Zeitgeist: Addendum attempts to locate the root causes of the pervasive social corruption, while also offering a solution."
    },
    {
     "id": "tt1781069",
@@ -41,7 +40,7 @@
     "episode": 3,
     "released": "2011-01-15T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1781069/img",
-    "overview": "A feature length documentary work which presents a case for a needed transition out of the current socioeconomic monetary paradigm which governs the entire world society."
+    "overview": "2h 41m. A feature length documentary work which presents a case for a needed transition out of the current socioeconomic monetary paradigm which governs the entire world society."
    }
   ]
  }

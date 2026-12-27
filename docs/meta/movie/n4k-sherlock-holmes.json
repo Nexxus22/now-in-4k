@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0988045/img",
   "logo": "https://images.metahub.space/logo/medium/tt0988045/img",
   "releaseInfo": "2009-2011",
-  "runtime": "258 min",
   "genres": [
    "Action",
    "Adventure",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2009-12-25T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0988045/img",
-    "overview": "Detective Sherlock Holmes and his stalwart partner Watson engage in a battle of wits and brawn with a nemesis whose plot is a threat to all of England."
+    "overview": "2h 09m. Detective Sherlock Holmes and his stalwart partner Watson engage in a battle of wits and brawn with a nemesis whose plot is a threat to all of England."
    },
    {
     "id": "tt1515091",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2011-12-16T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1515091/img",
-    "overview": "Detective Sherlock Holmes is on the trail of criminal mastermind Professor Moriarty, who is carrying out a string of random crimes across Europe."
+    "overview": "2h 09m. Detective Sherlock Holmes is on the trail of criminal mastermind Professor Moriarty, who is carrying out a string of random crimes across Europe."
    }
   ]
  }

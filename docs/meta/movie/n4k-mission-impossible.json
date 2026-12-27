@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0117060/img",
   "logo": "https://images.metahub.space/logo/medium/tt0117060/img",
   "releaseInfo": "1996-2025",
-  "runtime": "1105 min",
   "genres": [
    "Action",
    "Adventure",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1996-05-22T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0117060/img",
-    "overview": "An American agent, under false suspicion of disloyalty, must discover and expose the real spy without the help of his organization."
+    "overview": "1h 51m. An American agent, under false suspicion of disloyalty, must discover and expose the real spy without the help of his organization."
    },
    {
     "id": "tt0120755",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2000-05-24T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0120755/img",
-    "overview": "IMF agent Ethan Hunt is sent to Sydney to find and destroy a genetically modified disease called \"Chimera\"."
+    "overview": "2h 03m. IMF agent Ethan Hunt is sent to Sydney to find and destroy a genetically modified disease called \"Chimera\"."
    },
    {
     "id": "tt0317919",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2006-05-05T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0317919/img",
-    "overview": "IMF agent Ethan Hunt comes into conflict with a dangerous and sadistic arms dealer who threatens his life and his fiancée in response."
+    "overview": "2h 06m. IMF agent Ethan Hunt comes into conflict with a dangerous and sadistic arms dealer who threatens his life and his fiancée in response."
    },
    {
     "id": "tt1229238",
@@ -51,7 +50,7 @@
     "episode": 4,
     "released": "2011-12-21T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1229238/img",
-    "overview": "The IMF is shut down when it's implicated in the bombing of the Kremlin, causing Ethan Hunt and his new team to go rogue to clear their organization's name."
+    "overview": "2h 13m. The IMF is shut down when it's implicated in the bombing of the Kremlin, causing Ethan Hunt and his new team to go rogue to clear their organization's name."
    },
    {
     "id": "tt2381249",
@@ -60,7 +59,7 @@
     "episode": 5,
     "released": "2015-07-31T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt2381249/img",
-    "overview": "Ethan and his team take on their most impossible mission yet when they have to eradicate an international rogue organization as highly skilled as they are and committed to destroying the IMF."
+    "overview": "2h 11m. Ethan and his team take on their most impossible mission yet when they have to eradicate an international rogue organization as highly skilled as they are and committed to destroying the IMF."
    },
    {
     "id": "tt4912910",
@@ -69,7 +68,7 @@
     "episode": 6,
     "released": "2018-07-27T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt4912910/img",
-    "overview": "A group of terrorists plans to detonate three plutonium cores for a simultaneous nuclear attack on different cities. Ethan Hunt, along with his IMF team, sets out to stop the carnage."
+    "overview": "2h 27m. A group of terrorists plans to detonate three plutonium cores for a simultaneous nuclear attack on different cities. Ethan Hunt, along with his IMF team, sets out to stop the carnage."
    },
    {
     "id": "tt9603212",
@@ -78,7 +77,7 @@
     "episode": 7,
     "released": "2023-07-12T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt9603212/img",
-    "overview": "Ethan Hunt and his IMF team must track down a terrifying new weapon that threatens all of humanity."
+    "overview": "2h 44m. Ethan Hunt and his IMF team must track down a terrifying new weapon that threatens all of humanity."
    },
    {
     "id": "tt9603208",
@@ -87,7 +86,7 @@
     "episode": 8,
     "released": "2025-05-23T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt9603208/img",
-    "overview": "Hunt and the IMF pursue a dangerous AI called the Entity that's infiltrated global intelligence. With governments and a figure from his past in pursuit, Hunt races to stop it from forever changing the world."
+    "overview": "2h 50m. Hunt and the IMF pursue a dangerous AI called the Entity that's infiltrated global intelligence. With governments and a figure from his past in pursuit, Hunt races to stop it from forever changing the world."
    }
   ]
  }

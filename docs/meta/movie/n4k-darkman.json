@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0099365/img",
   "logo": "https://images.metahub.space/logo/medium/tt0099365/img",
   "releaseInfo": "1990-1996",
-  "runtime": "275 min",
   "genres": [
    "Action",
    "Sci-Fi",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "1990-08-24T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0099365/img",
-    "overview": "A brilliant scientist left for dead returns to exact revenge on the people who burned him alive."
+    "overview": "1h 35m. A brilliant scientist left for dead returns to exact revenge on the people who burned him alive."
    },
    {
     "id": "tt0109552",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "1995-07-11T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0109552/img",
-    "overview": "Darkman and Durant return and they hate each other as much as ever. This time, Durant has plans to take over the city's drug trade using high-tech weaponry. Darkman must step in and try to stop Durant once and for all."
+    "overview": "1h 33m. Darkman and Durant return and they hate each other as much as ever. This time, Durant has plans to take over the city's drug trade using high-tech weaponry. Darkman must step in and try to stop Durant once and for all."
    },
    {
     "id": "tt0116033",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "1996-08-20T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0116033/img",
-    "overview": "When he double-crosses a drug kingpin, Darkman must free himself of his remote-control clutches."
+    "overview": "1h 27m. When he double-crosses a drug kingpin, Darkman must free himself of his remote-control clutches."
    }
   ]
  }

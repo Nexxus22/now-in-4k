@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0159273/img",
   "logo": "https://images.metahub.space/logo/medium/tt0159273/img",
   "releaseInfo": "2001-2009",
-  "runtime": "296 min",
   "genres": [
    "Action",
    "Drama",
@@ -24,7 +23,7 @@
     "episode": 1,
     "released": "2001-11-30T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0159273/img",
-    "overview": "A disillusioned navigator, shot down over war-torn Bosnia, goes on the run from the local military as well as an assassin, while his commanding officer risks all to save him."
+    "overview": "1h 46m. A disillusioned navigator, shot down over war-torn Bosnia, goes on the run from the local military as well as an assassin, while his commanding officer risks all to save him."
    },
    {
     "id": "tt0497329",
@@ -33,7 +32,7 @@
     "episode": 2,
     "released": "2006-10-17T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0497329/img",
-    "overview": "Navy SEALS, headed by Lt. Bobby James, are dispatched to North Korea on a covert mission, all in an effort to take out a missile site..."
+    "overview": "1h 36m. Navy SEALS, headed by Lt. Bobby James, are dispatched to North Korea on a covert mission, all in an effort to take out a missile site..."
    },
    {
     "id": "tt1208647",
@@ -42,7 +41,7 @@
     "episode": 3,
     "released": "2009-01-06T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt1208647/img",
-    "overview": "Navy SEALS mount an attack on Colombian special forces to clear their names and rescue a hostage."
+    "overview": "1h 34m. Navy SEALS mount an attack on Colombian special forces to clear their names and rescue a hostage."
    }
   ]
  }

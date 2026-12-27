@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0068646/img",
   "logo": "https://images.metahub.space/logo/medium/tt0068646/img",
   "releaseInfo": "1972-1990",
-  "runtime": "539 min",
   "genres": [
    "Crime",
    "Drama"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "1972-03-24T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0068646/img",
-    "overview": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son."
+    "overview": "2h 55m. The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son."
    },
    {
     "id": "tt0071562",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "1974-12-18T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0071562/img",
-    "overview": "The early life and career of Vito Corleone in 1920s New York City is portrayed, while his son, Michael, expands and tightens his grip on the family crime syndicate."
+    "overview": "3h 22m. The early life and career of Vito Corleone in 1920s New York City is portrayed, while his son, Michael, expands and tightens his grip on the family crime syndicate."
    },
    {
     "id": "tt0099674",
@@ -41,7 +40,7 @@
     "episode": 3,
     "released": "1990-12-25T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0099674/img",
-    "overview": "Follows Michael Corleone, now in his 60s, as he seeks to free his family from crime and find a suitable successor to his empire."
+    "overview": "2h 42m. Follows Michael Corleone, now in his 60s, as he seeks to free his family from crime and find a suitable successor to his empire."
    }
   ]
  }

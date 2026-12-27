@@ -6,7 +6,6 @@
   "background": "https://images.metahub.space/background/medium/tt0095895/img",
   "logo": "https://images.metahub.space/logo/medium/tt0095895/img",
   "releaseInfo": "1988-2003",
-  "runtime": "189 min",
   "genres": [
    "Documentary",
    "Music"
@@ -23,7 +22,7 @@
     "episode": 1,
     "released": "1988-06-02T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0095895/img",
-    "overview": "An exploration of technologically developing nations and the effect the transition to Western-style modernization has had on them."
+    "overview": "1h 40m. An exploration of technologically developing nations and the effect the transition to Western-style modernization has had on them."
    },
    {
     "id": "tt0145937",
@@ -32,7 +31,7 @@
     "episode": 2,
     "released": "2003-01-21T00:00:00.000Z",
     "thumbnail": "https://images.metahub.space/background/medium/tt0145937/img",
-    "overview": "A visual montage portrait of our contemporary world dominated by globalized technology and violence."
+    "overview": "1h 29m. A visual montage portrait of our contemporary world dominated by globalized technology and violence."
    }
   ]
  }
