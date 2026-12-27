@@ -1,0 +1,184 @@
+{
+ "metas": [
+  {
+   "id": "tt3322312",
+   "type": "series",
+   "name": "Daredevil",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3322312.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3322312/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3322312/img",
+   "releaseInfo": "2015–2018",
+   "runtime": "53 min",
+   "imdbRating": "8.6",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "#1 in Marvel — Defenders Saga & Marvel TV — 2015–2018, Hell's Kitchen\n\nA blind lawyer by day, vigilante by night. Matt Murdock fights the crime of New York as Daredevil.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2357547",
+   "type": "series",
+   "name": "Jessica Jones",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2357547.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2357547/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2357547/img",
+   "releaseInfo": "2015–2019",
+   "runtime": "51 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "#2 in Marvel — Defenders Saga & Marvel TV — Starts after Daredevil S1\n\nFollowing the tragic end of her brief superhero career, Jessica Jones tries to rebuild her life as a private investigator, dealing with cases involving people with remarkable abilities in New York City.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt3322314",
+   "type": "series",
+   "name": "Luke Cage",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3322314.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3322314/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3322314/img",
+   "releaseInfo": "2016–2018",
+   "runtime": "56 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "#3 in Marvel — Defenders Saga & Marvel TV — After Jessica Jones S1\n\nWhen a sabotaged experiment gives him super strength and unbreakable skin, Luke Cage becomes a fugitive attempting to rebuild his life in Harlem and must confront his past and fight a battle for the heart of his city.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt3322310",
+   "type": "series",
+   "name": "Iron Fist",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3322310.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3322310/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3322310/img",
+   "releaseInfo": "2017–2018",
+   "runtime": "53 min",
+   "imdbRating": "6.4",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ],
+   "description": "#4 in Marvel — Defenders Saga & Marvel TV — After Luke Cage S1\n\nA young man is bestowed with incredible martial arts skills and a mystical force known as the Iron Fist.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt4230076",
+   "type": "series",
+   "name": "The Defenders",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4230076.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4230076/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4230076/img",
+   "releaseInfo": "2017",
+   "runtime": "49 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ],
+   "description": "#5 in Marvel — Defenders Saga & Marvel TV — Crossover — the four meet\n\nSet a few months after the events of the second season of Daredevil, and a month after the events of Iron Fist, the vigilantes Daredevil, Jessica Jones, Luke Cage, and Iron Fist team up in New York City to fight a common enemy: Th...",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt5675620",
+   "type": "series",
+   "name": "The Punisher",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5675620.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5675620/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5675620/img",
+   "releaseInfo": "2017–2019",
+   "runtime": "52 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "#6 in Marvel — Defenders Saga & Marvel TV — After Daredevil S2 / The Defenders\n\nAfter his revenge on those who murdered his family, aimless Marine veteran Frank Castle finds a new meaning in life as a vigilante known as \"The Punisher\".",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt4154858",
+   "type": "series",
+   "name": "Inhumans",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4154858.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4154858/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4154858/img",
+   "releaseInfo": "2017",
+   "runtime": "42 min",
+   "imdbRating": "4.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#7 in Marvel — Defenders Saga & Marvel TV — Marvel TV / ABC\n\nAn isolated community of superhumans fight to protect themselves.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1236246",
+   "type": "series",
+   "name": "Runaways",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1236246.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1236246/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1236246/img",
+   "releaseInfo": "2017–2019",
+   "runtime": "48 min",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "description": "#8 in Marvel — Defenders Saga & Marvel TV — Marvel TV / Hulu\n\nAfter discovering a dark secret about their parents, a group of teenagers band together to run away from their homes in order to atone for their parents' actions and to discover the secrets of their origins.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt5614844",
+   "type": "series",
+   "name": "Cloak & Dagger",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5614844.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5614844/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5614844/img",
+   "releaseInfo": "2018–2019",
+   "runtime": "42 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "description": "#9 in Marvel — Defenders Saga & Marvel TV — Marvel TV / Freeform\n\nTwo teenagers from very different backgrounds find themselves burdened and awakened to newly acquired superpowers while growing closer together every day.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt10266874",
+   "type": "series",
+   "name": "Helstrom",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10266874.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10266874/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10266874/img",
+   "releaseInfo": "2020",
+   "runtime": "50 min",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "description": "#10 in Marvel — Defenders Saga & Marvel TV — Marvel TV / Hulu\n\nDaimon and Ana Helstrom are the son and daughter of a mysterious and powerful serial killer. The siblings have a complicated dynamic as they track down the terrorizing worst of humanity - each with their attitude and skills.",
+   "posterShape": "poster"
+  }
+ ]
+}

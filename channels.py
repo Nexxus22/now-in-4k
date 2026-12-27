@@ -9,6 +9,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 
 from build import CINEMETA, HERE, OUT, list_day, request
+from posters import URL
 
 LINEUP = HERE / "channels.json"
 LENGTH = 60  # episodes on a channel each day
@@ -53,6 +54,7 @@ def main():
                 "genres": first["genres"], "description": f"{what}. Press play on the first one and the rest follow. New order every day."}
         if len(on) == 1:
             tile["logo"] = first["logo"]
+            tile["poster"] = URL.format(c["shows"][0])  # one show, so its ratings fit
         videos = [{"id": v["id"], "title": (f"{s['name']} · " if len(on) > 1 else "") + f"S{v['season']}E{v['episode']} · {v.get('name') or v.get('title') or ''}".rstrip(" ·"),
                    "season": 1, "episode": n, "released": v.get("released"), "thumbnail": v.get("thumbnail"), "overview": v.get("overview") or v.get("description") or ""}
                   for n, (s, v) in enumerate(order, 1)]

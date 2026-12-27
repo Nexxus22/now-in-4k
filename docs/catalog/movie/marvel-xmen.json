@@ -1,0 +1,290 @@
+{
+ "metas": [
+  {
+   "id": "tt0458525",
+   "type": "movie",
+   "name": "X-Men Origins: Wolverine",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0458525.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0458525/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0458525/img",
+   "releaseInfo": "2009",
+   "runtime": "107 min",
+   "imdbRating": "6.5",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "description": "#1 in Marvel — X-Men (Chronological) — 1845–1979\n\nThe early years of James Logan, featuring his rivalry with his brother Victor Creed, his service in the special forces team Weapon X, and his experimentation into the metal-lined mutant Wolverine.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1270798",
+   "type": "movie",
+   "name": "X-Men: First Class",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1270798.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1270798/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1270798/img",
+   "releaseInfo": "2011",
+   "runtime": "132 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "description": "#2 in Marvel — X-Men (Chronological) — 1962\n\nIn the 1960s, superpowered humans Charles Xavier and Erik Lensherr work together to find others like them, but Erik's vengeful pursuit of an ambitious mutant who ruined his life causes a schism to divide them.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1877832",
+   "type": "movie",
+   "name": "X-Men: Days of Future Past",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1877832.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1877832/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1877832/img",
+   "releaseInfo": "2014",
+   "runtime": "132 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#3 in Marvel — X-Men (Chronological) — 1973 + 2023 — resets the timeline\n\nThe X-Men send Wolverine to the past in a desperate effort to change history and prevent an event that results in doom for both humans and mutants.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt3385516",
+   "type": "movie",
+   "name": "X-Men: Apocalypse",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3385516.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3385516/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3385516/img",
+   "releaseInfo": "2016",
+   "runtime": "144 min",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#4 in Marvel — X-Men (Chronological) — 1983\n\nIn the 1980s, the X-Men must defeat an ancient all-powerful mutant, En Sabah Nur, who intends to thrive by bringing destruction to the world.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt6565702",
+   "type": "movie",
+   "name": "X-Men: Dark Phoenix",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6565702.jpg",
+   "background": "https://images.metahub.space/background/medium/tt6565702/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6565702/img",
+   "releaseInfo": "2019",
+   "runtime": "114 min",
+   "imdbRating": "5.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#5 in Marvel — X-Men (Chronological) — 1992\n\nJean Grey begins to develop incredible powers that corrupt and turn her into a Dark Phoenix, causing the X-Men to have to decide if her life is worth more than all of humanity.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0120903",
+   "type": "movie",
+   "name": "X-Men",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120903.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0120903/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120903/img",
+   "releaseInfo": "2000",
+   "runtime": "104 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#6 in Marvel — X-Men (Chronological) — 2000s — original timeline\n\nIn a world where mutants (evolved super-powered humans) exist and are discriminated against, two groups form for an inevitable clash: the supremacist Brotherhood, and the pacifist X-Men.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0290334",
+   "type": "movie",
+   "name": "X2: X-Men United",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0290334.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0290334/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0290334/img",
+   "releaseInfo": "2003",
+   "runtime": "133 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "description": "#7 in Marvel — X-Men (Chronological) — Right after X-Men\n\nWhen anti-mutant Colonel William Stryker kidnaps Professor X and attacks his school, the X-Men must ally with their archenemy Magneto to stop him.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0376994",
+   "type": "movie",
+   "name": "X-Men: The Last Stand",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0376994.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0376994/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0376994/img",
+   "releaseInfo": "2006",
+   "runtime": "104 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#8 in Marvel — X-Men (Chronological) — After X2\n\nThe human government develops a cure for mutations, and Jean Grey becomes a darker uncontrollable persona called the Phoenix who allies with Magneto, causing escalation into an all-out battle for the X-Men.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1430132",
+   "type": "movie",
+   "name": "The Wolverine",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1430132.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1430132/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1430132/img",
+   "releaseInfo": "2013",
+   "runtime": "126 min",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "description": "#9 in Marvel — X-Men (Chronological) — After The Last Stand\n\nWolverine comes to Japan to meet an old friend whose life he saved years ago, and gets embroiled in a conspiracy involving yakuza and mutants.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1431045",
+   "type": "movie",
+   "name": "Deadpool",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1431045.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1431045/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1431045/img",
+   "releaseInfo": "2016",
+   "runtime": "108 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "description": "#10 in Marvel — X-Men (Chronological) — 2016\n\nA wisecracking mercenary gets experimented on and becomes immortal yet hideously scarred, and sets out to track down the man who ruined his looks.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt5463162",
+   "type": "movie",
+   "name": "Deadpool 2",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5463162.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5463162/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5463162/img",
+   "releaseInfo": "2018",
+   "runtime": "120 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#11 in Marvel — X-Men (Chronological) — After Deadpool\n\nFoul-mouthed mutant mercenary Wade Wilson (a.k.a. Deadpool) assembles a team of fellow mutant rogues to protect a young boy with abilities from the brutal, time-traveling cyborg Cable.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt4682266",
+   "type": "movie",
+   "name": "The New Mutants",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4682266.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4682266/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4682266/img",
+   "releaseInfo": "2020",
+   "runtime": "94 min",
+   "imdbRating": "5.3",
+   "genres": [
+    "Action",
+    "Horror",
+    "Mystery"
+   ],
+   "description": "#12 in Marvel — X-Men (Chronological) — Standalone\n\nFive young mutants, just discovering their abilities while held in a secret facility against their will, fight to escape their past sins and save themselves.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt3315342",
+   "type": "movie",
+   "name": "Logan",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3315342.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3315342/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3315342/img",
+   "releaseInfo": "2017",
+   "runtime": "137 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "description": "#13 in Marvel — X-Men (Chronological) — 2029 — the end of the line\n\nIn a future where mutants are nearly extinct, an elderly and weary Logan leads a quiet life. But when Laura, a mutant child pursued by scientists, comes to him for help, he must get her to safety.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt5114356",
+   "type": "series",
+   "name": "Legion",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5114356.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5114356/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5114356/img",
+   "releaseInfo": "2017–2019",
+   "runtime": "47 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "description": "#14 in Marvel — X-Men (Chronological) — Fox TV, loosely connected\n\nDavid Haller is a troubled young man diagnosed as schizophrenic, but after a strange encounter he discovers special powers that will change his life forever.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt4396630",
+   "type": "series",
+   "name": "The Gifted",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4396630.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4396630/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4396630/img",
+   "releaseInfo": "2017–2019",
+   "runtime": "44 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "description": "#15 in Marvel — X-Men (Chronological) — Fox TV, alternate timeline\n\nIn a world where mutated humans are treated with distrust and fear, an institute for mutants battles to achieve peaceful co-existence with humanity.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt16026746",
+   "type": "series",
+   "name": "X-Men '97",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16026746.jpg",
+   "background": "https://images.metahub.space/background/medium/tt16026746/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16026746/img",
+   "releaseInfo": "2024–",
+   "runtime": "31 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "description": "#16 in Marvel — X-Men (Chronological) — Animated — continues the 1992 series\n\nA band of mutants use their uncanny gifts to protect a world that hates and fears them; they're challenged like never before, forced to face a dangerous and unexpected new future.",
+   "posterShape": "poster"
+  }
+ ]
+}

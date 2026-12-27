@@ -1,0 +1,236 @@
+{
+ "metas": [
+  {
+   "id": "tt0145487",
+   "type": "movie",
+   "name": "Spider-Man",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0145487.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0145487/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0145487/img",
+   "releaseInfo": "2002",
+   "runtime": "121 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#1 in Marvel — Spider-Man (Sony) — Raimi trilogy\n\nA shy teenager is bitten by a genetically modified spider and uses his new spider-like abilities to fight injustice as a masked superhero.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0316654",
+   "type": "movie",
+   "name": "Spider-Man 2",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0316654.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0316654/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0316654/img",
+   "releaseInfo": "2004",
+   "runtime": "127 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#2 in Marvel — Spider-Man (Sony) — Raimi trilogy\n\nPeter Parker is beset with troubles in his failing personal life as he battles a former brilliant scientist named Otto Octavius.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0413300",
+   "type": "movie",
+   "name": "Spider-Man 3",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0413300.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0413300/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0413300/img",
+   "releaseInfo": "2007",
+   "runtime": "139 min",
+   "imdbRating": "6.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#3 in Marvel — Spider-Man (Sony) — Raimi trilogy\n\nA strange black entity from another world bonds with Peter Parker and causes inner turmoil as he contends with new villains, temptations, and revenge.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0948470",
+   "type": "movie",
+   "name": "The Amazing Spider-Man",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0948470.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0948470/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0948470/img",
+   "releaseInfo": "2012",
+   "runtime": "136 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "description": "#4 in Marvel — Spider-Man (Sony) — Webb duology\n\nAfter Peter Parker is bitten by a genetically altered spider, he gains newfound, spider-like powers and ventures out to save the city from the machinations of a mysterious reptilian foe.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1872181",
+   "type": "movie",
+   "name": "The Amazing Spider-Man 2",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1872181.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1872181/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1872181/img",
+   "releaseInfo": "2014",
+   "runtime": "141 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#5 in Marvel — Spider-Man (Sony) — Webb duology\n\nWhen New York is put under siege by Oscorp, it is up to Spider-Man to save the city he swore to protect as well as his loved ones.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt4633694",
+   "type": "movie",
+   "name": "Spider-Man: Into the Spider-Verse",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4633694.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4633694/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4633694/img",
+   "releaseInfo": "2018",
+   "runtime": "117 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "description": "#6 in Marvel — Spider-Man (Sony) — Animated multiverse\n\nTeen Miles Morales becomes the Spider-Man of his universe and must join with five spider-powered individuals from other dimensions to stop a threat for all realities.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt9362722",
+   "type": "movie",
+   "name": "Spider-Man: Across the Spider-Verse",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9362722.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9362722/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9362722/img",
+   "releaseInfo": "2023",
+   "runtime": "140 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "description": "#7 in Marvel — Spider-Man (Sony) — Animated multiverse\n\nTraveling across the multiverse, Miles Morales meets a new team of Spider-People, made up of heroes from different dimensions. But when the heroes clash over how to deal with a new threat, Miles finds himself at a crossroads.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt11057302",
+   "type": "movie",
+   "name": "Madame Web",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11057302.jpg",
+   "background": "https://images.metahub.space/background/medium/tt11057302/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11057302/img",
+   "releaseInfo": "2024",
+   "runtime": "117 min",
+   "imdbRating": "4.1",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "description": "#8 in Marvel — Spider-Man (Sony) — SSU — set in 2003, earliest\n\nForced to confront her past, Cassandra Webb, a Manhattan paramedic that may have clairvoyant abilities, forms a relationship with three young women destined for powerful futures, if they can survive their threatening present.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1270797",
+   "type": "movie",
+   "name": "Venom",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1270797.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1270797/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1270797/img",
+   "releaseInfo": "2018",
+   "runtime": "112 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#9 in Marvel — Spider-Man (Sony) — SSU\n\nA failed reporter is bonded to an alien entity, one of many symbiotes who have invaded Earth. But the being takes a liking to Earth and decides to protect it.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt7097896",
+   "type": "movie",
+   "name": "Venom: Let There Be Carnage",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7097896.jpg",
+   "background": "https://images.metahub.space/background/medium/tt7097896/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7097896/img",
+   "releaseInfo": "2021",
+   "runtime": "97 min",
+   "imdbRating": "5.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ],
+   "description": "#10 in Marvel — Spider-Man (Sony) — SSU\n\nEddie Brock attempts to reignite his career by interviewing serial killer Cletus Kasady, who becomes the host of the symbiote Carnage and escapes prison after a failed execution.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt5108870",
+   "type": "movie",
+   "name": "Morbius",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5108870.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5108870/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5108870/img",
+   "releaseInfo": "2022",
+   "runtime": "104 min",
+   "imdbRating": "5.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Horror"
+   ],
+   "description": "#11 in Marvel — Spider-Man (Sony) — SSU\n\nBiochemist Michael Morbius tries to cure himself of a rare blood disease, but he inadvertently infects himself with a form of vampirism instead.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt8790086",
+   "type": "movie",
+   "name": "Kraven the Hunter",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8790086.jpg",
+   "background": "https://images.metahub.space/background/medium/tt8790086/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8790086/img",
+   "releaseInfo": "2024",
+   "runtime": "127 min",
+   "imdbRating": "5.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "description": "#12 in Marvel — Spider-Man (Sony) — SSU\n\nKraven's complex relationship with his ruthless father, Nikolai Kravinoff, starts him down a path of vengeance with brutal consequences, motivating him to become not only the greatest hunter in the world, but also one of its most ...",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt16366836",
+   "type": "movie",
+   "name": "Venom: The Last Dance",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16366836.jpg",
+   "background": "https://images.metahub.space/background/medium/tt16366836/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16366836/img",
+   "releaseInfo": "2024",
+   "runtime": "109 min",
+   "imdbRating": "6.0",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Horror"
+   ],
+   "description": "#13 in Marvel — Spider-Man (Sony) — SSU finale\n\nEddie Brock and Venom must make a devastating decision as they're pursued by a mysterious military man and alien monsters from Venom's home world.",
+   "posterShape": "poster"
+  }
+ ]
+}

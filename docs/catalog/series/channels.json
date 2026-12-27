@@ -5,7 +5,7 @@
    "type": "series",
    "name": "Malcolm Shuffle",
    "posterShape": "poster",
-   "poster": "https://images.metahub.space/poster/medium/tt0212671/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0212671.jpg",
    "background": "https://images.metahub.space/background/medium/tt0212671/img",
    "genres": [
     "Comedy",
@@ -88,7 +88,7 @@
    "type": "series",
    "name": "Classic Simpsons",
    "posterShape": "poster",
-   "poster": "https://images.metahub.space/poster/medium/tt0096697/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0096697.jpg",
    "background": "https://images.metahub.space/background/medium/tt0096697/img",
    "genres": [
     "Animation",
@@ -102,7 +102,7 @@
    "type": "series",
    "name": "The Office Shuffle",
    "posterShape": "poster",
-   "poster": "https://images.metahub.space/poster/medium/tt0386676/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0386676.jpg",
    "background": "https://images.metahub.space/background/medium/tt0386676/img",
    "genres": [
     "Comedy"
@@ -115,7 +115,7 @@
    "type": "series",
    "name": "South Park Shuffle",
    "posterShape": "poster",
-   "poster": "https://images.metahub.space/poster/medium/tt0121955/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0121955.jpg",
    "background": "https://images.metahub.space/background/medium/tt0121955/img",
    "genres": [
     "Animation",

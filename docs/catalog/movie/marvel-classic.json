@@ -1,0 +1,309 @@
+{
+ "metas": [
+  {
+   "id": "tt0091225",
+   "type": "movie",
+   "name": "Howard the Duck",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0091225.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0091225/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0091225/img",
+   "releaseInfo": "1986",
+   "runtime": "110 min",
+   "imdbRating": "4.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#1 in Marvel — Classics (pre-MCU) — Lucasfilm\n\nA sarcastic humanoid duck is pulled from his homeworld to Earth where he must stop an alien invasion with the help of a nerdy scientist and a struggling female rock singer.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0098141",
+   "type": "movie",
+   "name": "The Punisher",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0098141.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0098141/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0098141/img",
+   "releaseInfo": "1990",
+   "runtime": "89 min",
+   "imdbRating": "5.7",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "description": "#2 in Marvel — Classics (pre-MCU) — Dolph Lundgren\n\nWhen Frank Castle's family is murdered by criminals, he wages war on crime as a vigilante assassin known only as The Punisher.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0103923",
+   "type": "movie",
+   "name": "Captain America",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0103923.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0103923/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0103923/img",
+   "releaseInfo": "1991",
+   "runtime": "97 min",
+   "imdbRating": "3.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#3 in Marvel — Classics (pre-MCU) — 21st Century Film Corp\n\nFrozen in the ice for decades, Captain America is freed to battle against archcriminal The Red Skull.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0120611",
+   "type": "movie",
+   "name": "Blade",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120611.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0120611/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120611/img",
+   "releaseInfo": "1998",
+   "runtime": "121 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "description": "#4 in Marvel — Classics (pre-MCU) — New Line\n\nA half-vampire, half-mortal man becomes a protector of the mortal race, while slaying evil vampires.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0187738",
+   "type": "movie",
+   "name": "Blade II",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0187738.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0187738/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0187738/img",
+   "releaseInfo": "2002",
+   "runtime": "117 min",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "description": "#5 in Marvel — Classics (pre-MCU) — New Line\n\nBlade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0287978",
+   "type": "movie",
+   "name": "Daredevil",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0287978.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0287978/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0287978/img",
+   "releaseInfo": "2003",
+   "runtime": "103 min",
+   "imdbRating": "5.3",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "#6 in Marvel — Classics (pre-MCU) — Fox\n\nA man blinded by toxic waste which also enhanced his remaining senses fights crime as an acrobatic martial arts superhero.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0286716",
+   "type": "movie",
+   "name": "Hulk",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0286716.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0286716/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0286716/img",
+   "releaseInfo": "2003",
+   "runtime": "138 min",
+   "imdbRating": "5.7",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "description": "#7 in Marvel — Classics (pre-MCU) — Universal / Ang Lee\n\nBruce Banner, a genetics researcher with a tragic past, suffers a lab accident that makes him transform into a raging, giant green monster when angered, making him a target of forces seeking to abuse his power.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0330793",
+   "type": "movie",
+   "name": "The Punisher",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0330793.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0330793/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0330793/img",
+   "releaseInfo": "2004",
+   "runtime": "124 min",
+   "imdbRating": "6.4",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "#8 in Marvel — Classics (pre-MCU) — Thomas Jane\n\nAn undercover FBI agent becomes a vigilante and sets out to unleash his wrath upon the corrupt businessman who slaughtered his entire family at a reunion.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0359013",
+   "type": "movie",
+   "name": "Blade: Trinity",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0359013.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0359013/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0359013/img",
+   "releaseInfo": "2004",
+   "runtime": "113 min",
+   "imdbRating": "5.8",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "description": "#9 in Marvel — Classics (pre-MCU) — New Line\n\nBlade, now a wanted man by the FBI, must join forces with the Nightstalkers to face his most challenging enemy yet: Dracula.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0357277",
+   "type": "movie",
+   "name": "Elektra",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0357277.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0357277/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0357277/img",
+   "releaseInfo": "2005",
+   "runtime": "97 min",
+   "imdbRating": "4.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ],
+   "description": "#10 in Marvel — Classics (pre-MCU) — Daredevil spin-off\n\nAn assassin's change of heart leads her into a war against an evil crime syndicate.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0290747",
+   "type": "movie",
+   "name": "Man-Thing",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0290747.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0290747/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0290747/img",
+   "releaseInfo": "2005",
+   "runtime": "97 min",
+   "imdbRating": "4.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Horror"
+   ],
+   "description": "#11 in Marvel — Classics (pre-MCU) — Lionsgate\n\nAgents of an oil tycoon vanish while exploring a swamp marked for drilling. The local sheriff investigates and faces a Seminole legend come to life: Man-Thing, a shambling swamp-monster whose touch burns those who feel fear.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0120667",
+   "type": "movie",
+   "name": "Fantastic Four",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120667.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0120667/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120667/img",
+   "releaseInfo": "2005",
+   "runtime": "125 min",
+   "imdbRating": "5.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "#12 in Marvel — Classics (pre-MCU) — Fox\n\nA group of astronauts gain superpowers after a cosmic radiation exposure and must use them to oppose the plans of their enemy, Doctor Victor Von Doom.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0259324",
+   "type": "movie",
+   "name": "Ghost Rider",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0259324.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0259324/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0259324/img",
+   "releaseInfo": "2007",
+   "runtime": "114 min",
+   "imdbRating": "5.3",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Thriller"
+   ],
+   "description": "#13 in Marvel — Classics (pre-MCU) — Sony\n\nA motorcycle stuntman who sold his soul becomes a supernatural agent of vengeance.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0486576",
+   "type": "movie",
+   "name": "Fantastic Four: Rise of the Silver Surfer",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0486576.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0486576/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0486576/img",
+   "releaseInfo": "2007",
+   "runtime": "92 min",
+   "imdbRating": "5.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "#14 in Marvel — Classics (pre-MCU) — Fox\n\nThe Fantastic Four learn that they aren't the only super-powered beings in the universe when they square off against the powerful Silver Surfer and the planet-eating Galactus.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0450314",
+   "type": "movie",
+   "name": "Punisher: War Zone",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0450314.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0450314/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0450314/img",
+   "releaseInfo": "2008",
+   "runtime": "102 min",
+   "imdbRating": "5.9",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "#15 in Marvel — Classics (pre-MCU) — Lionsgate\n\nFrank Castle, known as the Punisher, ruthlessly demolishes organized crime, but it starts an even bigger war.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1071875",
+   "type": "movie",
+   "name": "Ghost Rider: Spirit of Vengeance",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1071875.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1071875/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1071875/img",
+   "releaseInfo": "2012",
+   "runtime": "96 min",
+   "imdbRating": "4.4",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Thriller"
+   ],
+   "description": "#16 in Marvel — Classics (pre-MCU) — Sony\n\nJohnny Blaze, tortured by the Ghost Rider's curse, gets a chance of redemption through protecting the Devil's son, whose father is pursuing him.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1502712",
+   "type": "movie",
+   "name": "Fantastic Four",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1502712.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1502712/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1502712/img",
+   "releaseInfo": "2015",
+   "runtime": "100 min",
+   "imdbRating": "4.3",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "description": "#17 in Marvel — Classics (pre-MCU) — Fox reboot\n\nFour young outsiders teleport to an alternate and dangerous universe which alters their physical form in shocking ways. The four must learn to harness their new abilities and work together to save Earth from a former friend turned...",
+   "posterShape": "poster"
+  }
+ ]
+}

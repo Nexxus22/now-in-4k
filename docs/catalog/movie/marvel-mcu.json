@@ -1,0 +1,1039 @@
+{
+ "metas": [
+  {
+   "id": "tt13968252",
+   "type": "series",
+   "name": "Eyes of Wakanda",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13968252.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13968252/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13968252/img",
+   "releaseInfo": "2025",
+   "runtime": "29 min",
+   "imdbRating": "6.2",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "description": "#1 in Marvel — MCU (Chronological) — 1260 BC – 1896\n\nWakandan warriors who, throughout history, have traveled the world to retrieve dangerous vibranium artifacts.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0458339",
+   "type": "movie",
+   "name": "Captain America: The First Avenger",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0458339.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0458339/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0458339/img",
+   "releaseInfo": "2011",
+   "runtime": "124 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#2 in Marvel — MCU (Chronological) — 1942–1945\n\nSteve Rogers, a rejected military soldier, transforms into Captain America after taking a dose of a \"Super-Soldier serum\". But being Captain America comes at a price as he attempts to take down a warmonger and a terrorist organiza...",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt3475734",
+   "type": "series",
+   "name": "Agent Carter",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3475734.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3475734/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3475734/img",
+   "releaseInfo": "2015–2016",
+   "runtime": "42 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ],
+   "description": "#3 in Marvel — MCU (Chronological) — 1946–1947\n\nIn 1946, Peggy Carter is relegated to secretarial duties in the Strategic Scientific Reserve (SSR). When Howard Stark is accused of treason, he secretly recruits Peggy to clear his name with the help of his butler, Edwin Jarvis.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt4154664",
+   "type": "movie",
+   "name": "Captain Marvel",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4154664.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4154664/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4154664/img",
+   "releaseInfo": "2019",
+   "runtime": "124 min",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#4 in Marvel — MCU (Chronological) — 1995\n\nCarol Danvers becomes one of the universe's most powerful heroes when Earth is caught in the middle of a galactic war between two alien races.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0371746",
+   "type": "movie",
+   "name": "Iron Man",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0371746.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0371746/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0371746/img",
+   "releaseInfo": "2008",
+   "runtime": "126 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#5 in Marvel — MCU (Chronological) — 2010\n\nAfter being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1228705",
+   "type": "movie",
+   "name": "Iron Man 2",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1228705.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1228705/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1228705/img",
+   "releaseInfo": "2010",
+   "runtime": "124 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "description": "#6 in Marvel — MCU (Chronological) — 2011\n\nWith the world now aware of his identity as Iron Man, Tony Stark must contend with both his declining health and a vengeful madman with ties to his father's legacy.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0800080",
+   "type": "movie",
+   "name": "The Incredible Hulk",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0800080.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0800080/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0800080/img",
+   "releaseInfo": "2008",
+   "runtime": "114 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "description": "#7 in Marvel — MCU (Chronological) — 2011\n\nBruce Banner, a scientist on the run from the U.S. Government, must find a cure for the monster he turns into whenever he loses his temper.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0800369",
+   "type": "movie",
+   "name": "Thor",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0800369.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0800369/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0800369/img",
+   "releaseInfo": "2011",
+   "runtime": "115 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "description": "#8 in Marvel — MCU (Chronological) — 2011\n\nThe powerful but arrogant god Thor is cast out of Asgard to live amongst humans in Midgard (Earth), where he soon becomes one of their finest defenders.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0848228",
+   "type": "movie",
+   "name": "The Avengers",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0848228.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0848228/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0848228/img",
+   "releaseInfo": "2012",
+   "runtime": "143 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "description": "#9 in Marvel — MCU (Chronological) — 2012 — Battle of New York\n\nEarth's mightiest heroes must come together and learn to fight as a team if they are going to stop the mischievous Loki and his alien army from enslaving humanity.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2364582",
+   "type": "series",
+   "name": "Agents of S.H.I.E.L.D.",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2364582.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2364582/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2364582/img",
+   "releaseInfo": "2013–2020",
+   "runtime": "43 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#10 in Marvel — MCU (Chronological) — 2012–2019, runs alongside Phases 2–3\n\nThe missions of the Strategic Homeland Intervention, Enforcement and Logistics Division.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1300854",
+   "type": "movie",
+   "name": "Iron Man 3",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1300854.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1300854/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1300854/img",
+   "releaseInfo": "2013",
+   "runtime": "130 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "description": "#11 in Marvel — MCU (Chronological) — Christmas 2012\n\nWhen Tony Stark's world is torn apart by a formidable terrorist called the Mandarin, he starts an odyssey of rebuilding and retribution.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1981115",
+   "type": "movie",
+   "name": "Thor: The Dark World",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1981115.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1981115/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1981115/img",
+   "releaseInfo": "2013",
+   "runtime": "112 min",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "#12 in Marvel — MCU (Chronological) — 2013\n\nWhen the Dark Elves attempt to plunge the universe into darkness, Thor must embark on a perilous and personal journey that will reunite him with doctor Jane Foster.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1843866",
+   "type": "movie",
+   "name": "Captain America: The Winter Soldier",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1843866.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1843866/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1843866/img",
+   "releaseInfo": "2014",
+   "runtime": "136 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#13 in Marvel — MCU (Chronological) — 2014\n\nAs Steve Rogers struggles to embrace his role in the modern world, he teams up with a fellow Avenger and S.H.I.E.L.D agent, Black Widow, to battle a new threat from history: an assassin known as the Winter Soldier.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2015381",
+   "type": "movie",
+   "name": "Guardians of the Galaxy",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2015381.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2015381/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2015381/img",
+   "releaseInfo": "2014",
+   "runtime": "121 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#14 in Marvel — MCU (Chronological) — 2014\n\nA group of intergalactic criminals must pull together to stop a fanatical warrior with plans to purge the universe.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt3896198",
+   "type": "movie",
+   "name": "Guardians of the Galaxy: Vol. 2",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3896198.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3896198/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3896198/img",
+   "releaseInfo": "2017",
+   "runtime": "137 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#15 in Marvel — MCU (Chronological) — 2014, months later\n\nThe Guardians struggle to keep together as a team while dealing with their personal family issues, notably Star-Lord's encounter with his father, the ambitious celestial being Ego.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2395427",
+   "type": "movie",
+   "name": "Avengers: Age of Ultron",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2395427.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2395427/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2395427/img",
+   "releaseInfo": "2015",
+   "runtime": "141 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#16 in Marvel — MCU (Chronological) — 2015\n\nWhen Tony Stark and Bruce Banner try to jump-start a dormant peacekeeping program called Ultron, things go horribly wrong and it's up to Earth's mightiest heroes to stop the villainous Ultron from enacting his terrible plan.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt0478970",
+   "type": "movie",
+   "name": "Ant-Man",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0478970.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0478970/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0478970/img",
+   "releaseInfo": "2015",
+   "runtime": "117 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "description": "#17 in Marvel — MCU (Chronological) — 2015\n\nArmed with a super-suit with the astonishing ability to shrink in scale but increase in strength, cat burglar Scott Lang must embrace his inner hero and help his mentor, Dr. Hank Pym, pull off a plan that will save the world.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt3498820",
+   "type": "movie",
+   "name": "Captain America: Civil War",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3498820.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3498820/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3498820/img",
+   "releaseInfo": "2016",
+   "runtime": "147 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "description": "#18 in Marvel — MCU (Chronological) — 2016\n\nPolitical involvement in the Avengers' affairs causes a rift between Captain America and Iron Man.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt3480822",
+   "type": "movie",
+   "name": "Black Widow",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3480822.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3480822/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3480822/img",
+   "releaseInfo": "2021",
+   "runtime": "134 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#19 in Marvel — MCU (Chronological) — 2016, right after Civil War\n\nNatasha Romanoff confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1825683",
+   "type": "movie",
+   "name": "Black Panther",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1825683.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1825683/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1825683/img",
+   "releaseInfo": "2018",
+   "runtime": "135 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#20 in Marvel — MCU (Chronological) — 2016, one week after Civil War\n\nT'Challa, heir to the hidden but advanced kingdom of Wakanda, must step forward to lead his people into a new future and must confront a challenger from his country's past.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt2250912",
+   "type": "movie",
+   "name": "Spider-Man: Homecoming",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2250912.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2250912/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2250912/img",
+   "releaseInfo": "2017",
+   "runtime": "133 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#21 in Marvel — MCU (Chronological) — 2016\n\nPeter Parker tries to stop Adrian 'The Vulture' Toomes from selling weapons made with advanced Chitauri technology while trying to balance his life as an ordinary high school student.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt1211837",
+   "type": "movie",
+   "name": "Doctor Strange",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1211837.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1211837/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1211837/img",
+   "releaseInfo": "2016",
+   "runtime": "115 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "#22 in Marvel — MCU (Chronological) — 2016–2017\n\nWhile on a journey of physical and spiritual healing, a brilliant neurosurgeon is drawn into the world of the mystic arts.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt3501632",
+   "type": "movie",
+   "name": "Thor: Ragnarok",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3501632.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3501632/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3501632/img",
+   "releaseInfo": "2017",
+   "runtime": "131 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#23 in Marvel — MCU (Chronological) — 2017\n\nImprisoned on the planet Sakaar, Thor must race against time to return to Asgard and stop Ragnarök, the destruction of his world, at the hands of the powerful and ruthless villain Hela.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt5095030",
+   "type": "movie",
+   "name": "Ant-Man and the Wasp",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5095030.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5095030/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5095030/img",
+   "releaseInfo": "2018",
+   "runtime": "119 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#24 in Marvel — MCU (Chronological) — 2018, during Infinity War\n\nAs Scott Lang balances being both a superhero and a father, Hope van Dyne and Dr. Hank Pym present an urgent new mission that finds the Ant-Man fighting alongside The Wasp to uncover secrets from their past.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt4154756",
+   "type": "movie",
+   "name": "Avengers: Infinity War",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4154756.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4154756/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4154756/img",
+   "releaseInfo": "2018",
+   "runtime": "149 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#25 in Marvel — MCU (Chronological) — 2018 — the Blip\n\nThe Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt4154796",
+   "type": "movie",
+   "name": "Avengers: Endgame",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4154796.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4154796/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4154796/img",
+   "releaseInfo": "2019",
+   "runtime": "181 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#26 in Marvel — MCU (Chronological) — 2018 + 2023\n\nAfter the devastating events of Avengers: Infinity War (2018), the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt9140554",
+   "type": "series",
+   "name": "Loki",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9140554.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9140554/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9140554/img",
+   "releaseInfo": "2021–2023",
+   "runtime": "49 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "#27 in Marvel — MCU (Chronological) — After Endgame — TVA / multiverse\n\nThe mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt10168312",
+   "type": "series",
+   "name": "What If...?",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10168312.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10168312/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10168312/img",
+   "releaseInfo": "2021–2024",
+   "runtime": "30 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "description": "#28 in Marvel — MCU (Chronological) — Multiverse, animated\n\nExploring pivotal moments from the Marvel Cinematic Universe and turning them on their head, leading the audience into uncharted territory.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt9140560",
+   "type": "series",
+   "name": "WandaVision",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9140560.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9140560/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9140560/img",
+   "releaseInfo": "2021",
+   "runtime": "36 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama"
+   ],
+   "description": "#29 in Marvel — MCU (Chronological) — 2023, three weeks after Endgame\n\nBlends the style of classic sitcoms with the MCU, in which Wanda Maximoff and Vision - two super-powered beings living their ideal suburban lives - begin to suspect that everything is not as it seems.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt9208876",
+   "type": "series",
+   "name": "The Falcon and the Winter Soldier",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9208876.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9208876/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9208876/img",
+   "releaseInfo": "2021",
+   "runtime": "50 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "description": "#30 in Marvel — MCU (Chronological) — 2024\n\nFollowing the events of 'Avengers: Endgame,' Sam Wilson/Falcon and Bucky Barnes/Winter Soldier team up in a global adventure that tests their abilities -- and their patience.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt9376612",
+   "type": "movie",
+   "name": "Shang-Chi and the Legend of the Ten Rings",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9376612.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9376612/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9376612/img",
+   "releaseInfo": "2021",
+   "runtime": "132 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "#31 in Marvel — MCU (Chronological) — 2024\n\nShang-Chi, the master of weaponry-based Kung Fu, is forced to confront his past after being drawn into the Ten Rings organization.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt9032400",
+   "type": "movie",
+   "name": "Eternals",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9032400.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9032400/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9032400/img",
+   "releaseInfo": "2021",
+   "runtime": "156 min",
+   "imdbRating": "6.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "#32 in Marvel — MCU (Chronological) — 2024\n\nThe saga of the Eternals, a race of immortal beings who lived on Earth and shaped its history and civilizations.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt6320628",
+   "type": "movie",
+   "name": "Spider-Man: Far from Home",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6320628.jpg",
+   "background": "https://images.metahub.space/background/medium/tt6320628/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6320628/img",
+   "releaseInfo": "2019",
+   "runtime": "129 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#33 in Marvel — MCU (Chronological) — 2024, summer\n\nPeter Parker heads to Europe hoping for a normal summer, but elemental attacks and a mysterious new hero pull him back into a dangerous fight he isn't ready to embrace.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt10872600",
+   "type": "movie",
+   "name": "Spider-Man: No Way Home",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10872600.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10872600/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10872600/img",
+   "releaseInfo": "2021",
+   "runtime": "148 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "#34 in Marvel — MCU (Chronological) — 2024\n\nPeter Parker turns to Doctor Strange after his identity destroys the life he knows, but a magical mistake draws powerful outsiders into his world and forces him to confront what being Spider Man really means.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt10160804",
+   "type": "series",
+   "name": "Hawkeye",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10160804.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10160804/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10160804/img",
+   "releaseInfo": "2021",
+   "runtime": "47 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ],
+   "description": "#35 in Marvel — MCU (Chronological) — Christmas 2024\n\nClint Barton aka Hawkeye has the mission to get back to his family for Christmas. But when a threat from his past shows up, Hawkeye reluctantly teams up with Kate Bishop, a skilled archer and his biggest fan, to unravel a conspiracy.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt10234724",
+   "type": "series",
+   "name": "Moon Knight",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10234724.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10234724/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10234724/img",
+   "releaseInfo": "2022",
+   "runtime": "48 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "#36 in Marvel — MCU (Chronological) — 2025\n\nSteven Grant discovers he's been granted the powers of an Egyptian moon god. But he soon finds out that these newfound powers can be both a blessing and a curse to his troubled life.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt10857164",
+   "type": "series",
+   "name": "Ms. Marvel",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10857164.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10857164/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10857164/img",
+   "releaseInfo": "2022",
+   "runtime": "45 min",
+   "imdbRating": "6.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#37 in Marvel — MCU (Chronological) — 2025\n\nKamala, a superhero fan with an imagination--particularly when it comes to Captain Marvel--feels like she doesn't fit in at school and sometimes even at home, that is until she gets superpowers like the heroes she admires.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt10857160",
+   "type": "series",
+   "name": "She Hulk: Attorney at Law",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10857160.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10857160/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10857160/img",
+   "releaseInfo": "2022",
+   "runtime": "32 min",
+   "imdbRating": "5.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#38 in Marvel — MCU (Chronological) — 2025\n\nJennifer Walters navigates the complicated life of a single, 30-something attorney who also happens to be a green 6-foot-7-inch superpowered Hulk.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt9114286",
+   "type": "movie",
+   "name": "Black Panther: Wakanda Forever",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9114286.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9114286/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9114286/img",
+   "releaseInfo": "2022",
+   "runtime": "162 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "description": "#39 in Marvel — MCU (Chronological) — 2025\n\nThe people of Wakanda fight to protect their home from intervening world powers as they mourn the death of King T'Challa.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt15318872",
+   "type": "movie",
+   "name": "Werewolf by Night",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15318872.jpg",
+   "background": "https://images.metahub.space/background/medium/tt15318872/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15318872/img",
+   "releaseInfo": "2022",
+   "runtime": "55 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy"
+   ],
+   "description": "#40 in Marvel — MCU (Chronological) — Special presentation\n\nFollows a lycanthrope superhero who fights evil using the abilities given to him by a curse brought on by his bloodline.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt13623136",
+   "type": "movie",
+   "name": "The Guardians of the Galaxy Holiday Special",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13623136.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13623136/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13623136/img",
+   "releaseInfo": "2022",
+   "runtime": "45 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#41 in Marvel — MCU (Chronological) — Christmas 2025\n\nStar-Lord, Drax, Rocket, Mantis, and Groot engage in some spirited shenanigans in an all-new original special created for Disney+.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt10954600",
+   "type": "movie",
+   "name": "Ant-Man and the Wasp: Quantumania",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10954600.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10954600/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10954600/img",
+   "releaseInfo": "2023",
+   "runtime": "125 min",
+   "imdbRating": "6.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#42 in Marvel — MCU (Chronological) — 2026\n\nScott Lang and Hope Van Dyne are dragged into the Quantum Realm, along with Hope's parents and Scott's daughter Cassie. Together they must find a way to escape, but what secrets is Hope's mother hiding? And who is the mysterious K...",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt13157618",
+   "type": "series",
+   "name": "Secret Invasion",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13157618.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13157618/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13157618/img",
+   "releaseInfo": "2023",
+   "runtime": "43 min",
+   "imdbRating": "5.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mystery"
+   ],
+   "description": "#43 in Marvel — MCU (Chronological) — 2026\n\nFury and Talos try to stop the Skrulls who have infiltrated the highest spheres of the Marvel Universe.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt6791350",
+   "type": "movie",
+   "name": "Guardians of the Galaxy Vol. 3",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6791350.jpg",
+   "background": "https://images.metahub.space/background/medium/tt6791350/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6791350/img",
+   "releaseInfo": "2023",
+   "runtime": "150 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#44 in Marvel — MCU (Chronological) — 2026\n\nStill reeling from the loss of Gamora, Peter Quill rallies his team to defend the universe and one of their own - a mission that could mean the end of the Guardians if not successful.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt13966962",
+   "type": "series",
+   "name": "Echo",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13966962.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13966962/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13966962/img",
+   "releaseInfo": "2023–2024",
+   "runtime": "41 min",
+   "imdbRating": "5.9",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ],
+   "description": "#45 in Marvel — MCU (Chronological) — 2025, after Hawkeye\n\nMaya Lopez must face her past, reconnect with her Native American roots, and embrace the meaning of family and community if she ever hopes to move forward.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt10676048",
+   "type": "movie",
+   "name": "The Marvels",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10676048.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10676048/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10676048/img",
+   "releaseInfo": "2023",
+   "runtime": "105 min",
+   "imdbRating": "5.4",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#46 in Marvel — MCU (Chronological) — 2026\n\nCarol Danvers gets her powers entangled with those of Kamala Khan and Monica Rambeau, forcing them to work together to save the universe.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt15571732",
+   "type": "series",
+   "name": "Agatha All Along",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15571732.jpg",
+   "background": "https://images.metahub.space/background/medium/tt15571732/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15571732/img",
+   "releaseInfo": "2024",
+   "runtime": "40 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#47 in Marvel — MCU (Chronological) — 2026, after WandaVision\n\nA spell-bound Agatha Harkness regains freedom thanks to a teen's help. Intrigued by his plea, she embarks on the Witches' Road trials to reclaim her powers and discover the teen's motivations.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt6263850",
+   "type": "movie",
+   "name": "Deadpool & Wolverine",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6263850.jpg",
+   "background": "https://images.metahub.space/background/medium/tt6263850/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6263850/img",
+   "releaseInfo": "2024",
+   "runtime": "128 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#48 in Marvel — MCU (Chronological) — 2024 + TVA / Void\n\nDeadpool is offered a place in the Marvel Cinematic Universe by the Time Variance Authority, but instead recruits a variant of Wolverine to save his universe from extinction.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt14513804",
+   "type": "movie",
+   "name": "Captain America: Brave New World",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14513804.jpg",
+   "background": "https://images.metahub.space/background/medium/tt14513804/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14513804/img",
+   "releaseInfo": "2025",
+   "runtime": "119 min",
+   "imdbRating": "5.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#49 in Marvel — MCU (Chronological) — 2027\n\nSam Wilson, the new Captain America, finds himself in the middle of an international incident and must discover the motive behind a nefarious global plan.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt20969586",
+   "type": "movie",
+   "name": "Thunderbolts*",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt20969586.jpg",
+   "background": "https://images.metahub.space/background/medium/tt20969586/img",
+   "logo": "https://images.metahub.space/logo/medium/tt20969586/img",
+   "releaseInfo": "2025",
+   "runtime": "127 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+   ],
+   "description": "#50 in Marvel — MCU (Chronological) — 2027, after Brave New World\n\nAfter finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt18923754",
+   "type": "series",
+   "name": "Daredevil: Born Again",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18923754.jpg",
+   "background": "https://images.metahub.space/background/medium/tt18923754/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18923754/img",
+   "releaseInfo": "2025–",
+   "runtime": "48 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "#51 in Marvel — MCU (Chronological) — 2026–2027\n\nMatt Murdock finds himself on a collision course with Wilson Fisk when their past identities begin to emerge.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt13623126",
+   "type": "series",
+   "name": "Ironheart",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13623126.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13623126/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13623126/img",
+   "releaseInfo": "2025",
+   "runtime": "48 min",
+   "imdbRating": "4.5",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "description": "#52 in Marvel — MCU (Chronological) — 2026, after Wakanda Forever\n\nGenius teenage inventor Riri Williams creates the most advanced suit of armor since Iron Man.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt21066182",
+   "type": "series",
+   "name": "Wonder Man",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21066182.jpg",
+   "background": "https://images.metahub.space/background/medium/tt21066182/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21066182/img",
+   "releaseInfo": "2026",
+   "runtime": "31 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "description": "#53 in Marvel — MCU (Chronological) — Present day\n\nSmall-time actor Simon Williams struggles to reckon with his personal life while hiding his super-powers as he tries to land his dream role. Meanwhile, a shady government agent leverages a new friendship in order to save his own job.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt23112594",
+   "type": "series",
+   "name": "VisionQuest",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt23112594.jpg",
+   "background": "https://images.metahub.space/background/medium/tt23112594/img",
+   "logo": "https://images.metahub.space/logo/medium/tt23112594/img",
+   "releaseInfo": "2026",
+   "runtime": "50 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "description": "#54 in Marvel — MCU (Chronological) — After WandaVision / Agatha\n\nVision is faced with many challenges while trying to regain his memory and humanity.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt22084616",
+   "type": "movie",
+   "name": "Spider-Man: Brand New Day",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt22084616.jpg",
+   "background": "https://images.metahub.space/background/medium/tt22084616/img",
+   "logo": "https://images.metahub.space/logo/medium/tt22084616/img",
+   "releaseInfo": "2026",
+   "runtime": "145 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "description": "#55 in Marvel — MCU (Chronological) — After No Way Home\n\nA forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt10676052",
+   "type": "movie",
+   "name": "The Fantastic Four: First Steps",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10676052.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10676052/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10676052/img",
+   "releaseInfo": "2025",
+   "runtime": "115 min",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#56 in Marvel — MCU (Chronological) — Earth-828, retro-futuristic 1960s\n\nForced to balance their roles as heroes with the strength of their family bond, the Fantastic Four must defend Earth from a ravenous space god called Galactus and his enigmatic herald, the Silver Surfer.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt16027014",
+   "type": "series",
+   "name": "Marvel Zombies",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16027014.jpg",
+   "background": "https://images.metahub.space/background/medium/tt16027014/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16027014/img",
+   "releaseInfo": "2025–2026",
+   "runtime": "31 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "description": "#57 in Marvel — MCU (Chronological) — Alternate universe, animated\n\nAfter the Avengers are overtaken by a zombie plague, a group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking their lives to save their world.",
+   "posterShape": "poster"
+  },
+  {
+   "id": "tt21357150",
+   "type": "movie",
+   "name": "Avengers: Doomsday",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21357150.jpg",
+   "background": "https://images.metahub.space/background/medium/tt21357150/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21357150/img",
+   "releaseInfo": "2026",
+   "runtime": "165 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "#58 in Marvel — MCU (Chronological) — Upcoming — December 2026\n\nHeroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
+   "posterShape": "poster"
+  }
+ ]
+}

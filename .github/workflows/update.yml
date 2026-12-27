@@ -64,6 +64,10 @@ jobs:
         id: channels
         run: python channels.py
         continue-on-error: true
+      - name: Christmas and Marvel
+        id: mirrors
+        run: python mirrors.py
+        continue-on-error: true
       - name: Everything
         id: everything
         run: python everything.py
