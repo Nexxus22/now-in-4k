@@ -19,6 +19,24 @@
    "description": "Season 4 is complete · 10 episodes · finished Dec 18.\nAfter being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma."
   },
   {
+   "id": "tt0118401",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Midsomer Murders",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0118401.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0118401/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0118401/img",
+   "releaseInfo": "1997–",
+   "runtime": "91 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Season 26 is complete · 4 episodes · finished Nov 8.\nA veteran Detective Chief Inspector and his young Sergeant investigate murders around the regional community of Midsomer County."
+  },
+  {
    "id": "tt4406178",
    "type": "series",
    "posterShape": "poster",
@@ -50,24 +68,6 @@
     "Comedy"
    ],
    "description": "Season 29 is complete · 6 episodes · finished Nov 25.\nThe misadventures of four foul-mouthed, dirty-minded, irreverent grade-schoolers who live in the quiet, dysfunctional mountain town of South Park, Colorado."
-  },
-  {
-   "id": "tt0118401",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Midsomer Murders",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0118401.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0118401/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0118401/img",
-   "releaseInfo": "1997–",
-   "runtime": "91 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Season 26 is complete · 4 episodes · finished Nov 8.\nA veteran Detective Chief Inspector and his young Sergeant investigate murders around the regional community of Midsomer County."
   },
   {
    "id": "tt31510819",
@@ -104,24 +104,6 @@
    "description": "Season 1 is complete · 10 episodes · finished Dec 23.\nEx-soldier Jonah Lynn leaves Philadelphia for a quiet life. When serial killer Jurek Walter threatens his new home and family, Jonah must protect them, even as he sends his FBI agent daughter Saga to track the killer's last victim."
   },
   {
-   "id": "tt5622316",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "The Chosen",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5622316.jpg",
-   "background": "https://images.metahub.space/background/medium/tt5622316/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5622316/img",
-   "releaseInfo": "2017–",
-   "runtime": "58 min",
-   "imdbRating": "9.1",
-   "genres": [
-    "Biography",
-    "Drama",
-    "History"
-   ],
-   "description": "Season 6 is complete · 6 episodes · finished Dec 6.\nThe Chosen is a historical drama based on the life of Jesus and those who knew him. Set against the backdrop of Roman oppression in first-century Israel, the series shares an authentic look at Jesus' revolutionary life and teachings."
-  },
-  {
    "id": "tt1844624",
    "type": "series",
    "posterShape": "poster",
@@ -140,37 +122,39 @@
    "description": "Season 13 is complete · 13 episodes · finished Oct 29.\nAn anthology horror drama series centering on different characters and locations, showcasing different aspects of horror. Created and produced by Ryan Murphy and Brad Falchuk."
   },
   {
-   "id": "tt0472954",
+   "id": "tt5622316",
    "type": "series",
    "posterShape": "poster",
-   "name": "It's Always Sunny in Philadelphia",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0472954.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0472954/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0472954/img",
-   "releaseInfo": "2005–",
-   "runtime": "25 min",
-   "imdbRating": "8.8",
+   "name": "The Chosen",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5622316.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5622316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5622316/img",
+   "releaseInfo": "2017–",
+   "runtime": "58 min",
+   "imdbRating": "9.1",
    "genres": [
-    "Comedy"
+    "Biography",
+    "Drama",
+    "History"
    ],
-   "description": "Season 18 is complete · 10 episodes · finished Oct 12.\nFive friends with big egos and small brains are the proprietors of an Irish pub in Philadelphia."
+   "description": "Season 6 is complete · 6 episodes · finished Dec 6.\nThe Chosen is a historical drama based on the life of Jesus and those who knew him. Set against the backdrop of Roman oppression in first-century Israel, the series shares an authentic look at Jesus' revolutionary life and teachings."
   },
   {
-   "id": "tt1094229",
+   "id": "tt5875444",
    "type": "series",
    "posterShape": "poster",
-   "name": "Heartland",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1094229.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1094229/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1094229/img",
-   "releaseInfo": "2007–",
-   "runtime": "44 min",
+   "name": "Slow Horses",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5875444.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5875444/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
+   "releaseInfo": "2022–",
+   "runtime": "46 min",
    "imdbRating": "8.4",
    "genres": [
     "Drama",
-    "Family"
+    "Thriller"
    ],
-   "description": "Season 20 is complete · 10 episodes · finished Dec 6.\nA multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times."
+   "description": "Season 6 is complete · 6 episodes · finished Oct 21.\nA dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces."
   },
   {
    "id": "tt2396135",
@@ -191,21 +175,21 @@
    "description": "Season 11 is complete · 6 episodes · finished Dec 17.\nA local police team investigates crimes within the close-knit island community of Shetland."
   },
   {
-   "id": "tt5875444",
+   "id": "tt1094229",
    "type": "series",
    "posterShape": "poster",
-   "name": "Slow Horses",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5875444.jpg",
-   "background": "https://images.metahub.space/background/medium/tt5875444/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
-   "releaseInfo": "2022–",
-   "runtime": "46 min",
+   "name": "Heartland",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1094229.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1094229/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1094229/img",
+   "releaseInfo": "2007–",
+   "runtime": "44 min",
    "imdbRating": "8.4",
    "genres": [
     "Drama",
-    "Thriller"
+    "Family"
    ],
-   "description": "Season 6 is complete · 6 episodes · finished Oct 21.\nA dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces."
+   "description": "Season 20 is complete · 10 episodes · finished Dec 6.\nA multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times."
   },
   {
    "id": "tt23112594",
@@ -222,6 +206,22 @@
     "Action"
    ],
    "description": "Season 1 is complete · 8 episodes · finished Nov 10.\nVision is faced with many challenges while trying to regain his memory and humanity."
+  },
+  {
+   "id": "tt0472954",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "It's Always Sunny in Philadelphia",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0472954.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0472954/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0472954/img",
+   "releaseInfo": "2005–",
+   "runtime": "25 min",
+   "imdbRating": "8.8",
+   "genres": [
+    "Comedy"
+   ],
+   "description": "Season 18 is complete · 10 episodes · finished Oct 12.\nFive friends with big egos and small brains are the proprietors of an Irish pub in Philadelphia."
   },
   {
    "id": "tt4276618",
@@ -311,6 +311,23 @@
    "description": "Season 1 is complete · 8 episodes · finished Nov 24.\nTakes place fifty years after the events of \"Blade Runner 2049\"."
   },
   {
+   "id": "tt40197357",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Scrubs",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40197357.jpg",
+   "background": "https://images.metahub.space/background/medium/tt40197357/img",
+   "logo": "https://images.metahub.space/logo/medium/tt40197357/img",
+   "releaseInfo": "2026–",
+   "runtime": "21 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "description": "Season 2 is complete · 10 episodes · finished Dec 9.\nJD and Turk scrub in together after a long break. Medicine and interns have evolved, but their friendship remains strong. New and familiar faces at Sacred Heart bring laughs, emotion, and unexpected moments."
+  },
+  {
    "id": "tt21906238",
    "type": "series",
    "posterShape": "poster",
@@ -326,24 +343,6 @@
     "Drama"
    ],
    "description": "Season 2 is complete · 12 episodes · finished Dec 2.\nFollows Rupert Campbell-Black and Tony Baddingham as they have a longstanding rivalry that comes to a head."
-  },
-  {
-   "id": "tt11743610",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "The Terminal List",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11743610.jpg",
-   "background": "https://images.metahub.space/background/medium/tt11743610/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11743610/img",
-   "releaseInfo": "2022–",
-   "runtime": "58 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Season 2 is complete · 8 episodes · finished Oct 21.\nA former Navy SEAL officer investigates why his entire platoon was ambushed during a high-stakes covert mission."
   },
   {
    "id": "tt20859904",
@@ -364,55 +363,22 @@
    "description": "Season 4 is complete · 28 episodes · finished Dec 16.\nThe iconic animated duo are back and dumber than ever. The '90s pop-culture phenomenons return, voiced by creator Mike Judge, to confound common sense, torment each other, and showcase some of the dumbest comedy imaginable."
   },
   {
-   "id": "tt40197357",
+   "id": "tt11743610",
    "type": "series",
    "posterShape": "poster",
-   "name": "Scrubs",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40197357.jpg",
-   "background": "https://images.metahub.space/background/medium/tt40197357/img",
-   "logo": "https://images.metahub.space/logo/medium/tt40197357/img",
-   "releaseInfo": "2026–",
-   "runtime": "21 min",
-   "imdbRating": "8.2",
+   "name": "The Terminal List",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11743610.jpg",
+   "background": "https://images.metahub.space/background/medium/tt11743610/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11743610/img",
+   "releaseInfo": "2022–",
+   "runtime": "58 min",
+   "imdbRating": "7.9",
    "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "description": "Season 2 is complete · 10 episodes · finished Dec 9.\nJD and Turk scrub in together after a long break. Medicine and interns have evolved, but their friendship remains strong. New and familiar faces at Sacred Heart bring laughs, emotion, and unexpected moments."
-  },
-  {
-   "id": "tt7414406",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "All American",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7414406.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7414406/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7414406/img",
-   "releaseInfo": "2018–2026",
-   "runtime": "43 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Sport"
-   ],
-   "description": "Season 8 is complete · 13 episodes · finished Sep 28.\nWhen a star high school football player from South Central is recruited to play for Beverly Hills High School, two separate worlds collide."
-  },
-  {
-   "id": "tt17491088",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "The Diplomat",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt17491088.jpg",
-   "background": "https://images.metahub.space/background/medium/tt17491088/img",
-   "logo": "https://images.metahub.space/logo/medium/tt17491088/img",
-   "releaseInfo": "2023–",
-   "runtime": "50 min",
-   "imdbRating": "8.0",
-   "genres": [
+    "Action",
     "Drama",
     "Thriller"
    ],
-   "description": "Season 4 is complete · 8 episodes · finished Oct 15.\nIn the midst of an international crisis, Kate Wyler, a career diplomat, lands in a high-profile job for which she is not suited, with tectonic implications for her marriage and her political future."
+   "description": "Season 2 is complete · 8 episodes · finished Oct 21.\nA former Navy SEAL officer investigates why his entire platoon was ambushed during a high-stakes covert mission."
   },
   {
    "id": "tt10590066",
@@ -432,111 +398,21 @@
    "description": "Season 7 is complete · 6 episodes · finished Oct 22.\nThe heartwarming life and work of country vets in the 1930s and 1940s Yorkshire Dales, based on the beloved books by James Herriot."
   },
   {
-   "id": "tt14379784",
+   "id": "tt17491088",
    "type": "series",
    "posterShape": "poster",
-   "name": "The Devil's Hour",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14379784.jpg",
-   "background": "https://images.metahub.space/background/medium/tt14379784/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14379784/img",
-   "releaseInfo": "2022–",
-   "runtime": "60 min",
-   "imdbRating": "7.6",
+   "name": "The Diplomat",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt17491088.jpg",
+   "background": "https://images.metahub.space/background/medium/tt17491088/img",
+   "logo": "https://images.metahub.space/logo/medium/tt17491088/img",
+   "releaseInfo": "2023–",
+   "runtime": "50 min",
+   "imdbRating": "8.0",
    "genres": [
-    "Drama",
-    "Mystery",
-    "Sci-Fi"
-   ],
-   "description": "Season 3 is complete · 5 episodes · finished Dec 4.\nA woman wakes up every night at exactly 3.33AM, in the middle of the so-called devil's hour between 3AM and 4AM."
-  },
-  {
-   "id": "tt32378211",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Mistletoe Murders",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32378211.jpg",
-   "background": "https://images.metahub.space/background/medium/tt32378211/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32378211/img",
-   "releaseInfo": "2024–",
-   "runtime": "42 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Season 3 is complete · 6 episodes · finished Dec 10.\nChristmas store owner Emily Lane's sleuthing skills are put to the test as she investigates local murders. Despite Detective Sam Wilner's growing affection for her, Emily's enigmatic past raises suspicions about her true motives."
-  },
-  {
-   "id": "tt12327578",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Star Trek: Strange New Worlds",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12327578.jpg",
-   "background": "https://images.metahub.space/background/medium/tt12327578/img",
-   "logo": "https://images.metahub.space/logo/medium/tt12327578/img",
-   "releaseInfo": "2022–2027",
-   "runtime": "53 min",
-   "imdbRating": "8.2",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "description": "Season 4 is complete · 10 episodes · finished Sep 24.\nA prequel to Star Trek (1966), this series follows the crew of the USS Enterprise under the command of Captain Christopher Pike."
-  },
-  {
-   "id": "tt31289994",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "The Lowdown",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31289994.jpg",
-   "background": "https://images.metahub.space/background/medium/tt31289994/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31289994/img",
-   "releaseInfo": "2025–",
-   "runtime": "51 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Biography",
-    "Comedy",
-    "Crime"
-   ],
-   "description": "Season 2 is complete · 8 episodes · finished Nov 25.\nA determined bookstore owner in Tulsa moonlights as an investigative journalist, digging into local corruption. When his reporting uncovers sinister connections, he must protect both his family and the truth."
-  },
-  {
-   "id": "tt8270592",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Miss Scarlet",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8270592.jpg",
-   "background": "https://images.metahub.space/background/medium/tt8270592/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8270592/img",
-   "releaseInfo": "2020–2027",
-   "runtime": "45 min",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
     "Drama",
     "Thriller"
    ],
-   "description": "Season 7 is complete · 6 episodes · finished Nov 29.\nWhen Eliza Scarlet's father dies, he leaves her penniless, but she resolves to continue his detective agency. To operate in a male-dominated world, though, she needs a partner - step forward a detective known as the Duke."
-  },
-  {
-   "id": "tt7526498",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Shakespeare & Hathaway: Private Investigators",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7526498.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7526498/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7526498/img",
-   "releaseInfo": "2018–",
-   "runtime": "44 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Season 6 is complete · 10 episodes · finished Nov 25.\nAn oddball couple of private detectives named Luella Shakespeare and Frank Hathaway investigate crime in Stratford-upon-Avon."
+   "description": "Season 4 is complete · 8 episodes · finished Oct 15.\nIn the midst of an international crisis, Kate Wyler, a career diplomat, lands in a high-profile job for which she is not suited, with tectonic implications for her marriage and her political future."
   },
   {
    "id": "tt19231492",
@@ -557,6 +433,112 @@
    "description": "Season 2 is complete · 10 episodes · finished Oct 30.\nA man is abducted into an alternate version of his life. Amid the mind-bending landscape of lives he could've lived, he embarks on a harrowing journey to get back to his true family and save them from a most terrifying foe: himself.."
   },
   {
+   "id": "tt31289994",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "The Lowdown",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31289994.jpg",
+   "background": "https://images.metahub.space/background/medium/tt31289994/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31289994/img",
+   "releaseInfo": "2025–",
+   "runtime": "51 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Biography",
+    "Comedy",
+    "Crime"
+   ],
+   "description": "Season 2 is complete · 8 episodes · finished Nov 25.\nA determined bookstore owner in Tulsa moonlights as an investigative journalist, digging into local corruption. When his reporting uncovers sinister connections, he must protect both his family and the truth."
+  },
+  {
+   "id": "tt12327578",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Star Trek: Strange New Worlds",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12327578.jpg",
+   "background": "https://images.metahub.space/background/medium/tt12327578/img",
+   "logo": "https://images.metahub.space/logo/medium/tt12327578/img",
+   "releaseInfo": "2022–2027",
+   "runtime": "53 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "description": "Season 4 is complete · 10 episodes · finished Sep 24.\nA prequel to Star Trek (1966), this series follows the crew of the USS Enterprise under the command of Captain Christopher Pike."
+  },
+  {
+   "id": "tt32378211",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Mistletoe Murders",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32378211.jpg",
+   "background": "https://images.metahub.space/background/medium/tt32378211/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32378211/img",
+   "releaseInfo": "2024–",
+   "runtime": "42 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Season 3 is complete · 6 episodes · finished Dec 10.\nChristmas store owner Emily Lane's sleuthing skills are put to the test as she investigates local murders. Despite Detective Sam Wilner's growing affection for her, Emily's enigmatic past raises suspicions about her true motives."
+  },
+  {
+   "id": "tt7526498",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Shakespeare & Hathaway: Private Investigators",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7526498.jpg",
+   "background": "https://images.metahub.space/background/medium/tt7526498/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7526498/img",
+   "releaseInfo": "2018–",
+   "runtime": "44 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Season 6 is complete · 10 episodes · finished Nov 25.\nAn oddball couple of private detectives named Luella Shakespeare and Frank Hathaway investigate crime in Stratford-upon-Avon."
+  },
+  {
+   "id": "tt7414406",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "All American",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7414406.jpg",
+   "background": "https://images.metahub.space/background/medium/tt7414406/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7414406/img",
+   "releaseInfo": "2018–2026",
+   "runtime": "43 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Sport"
+   ],
+   "description": "Season 8 is complete · 13 episodes · finished Sep 28.\nWhen a star high school football player from South Central is recruited to play for Beverly Hills High School, two separate worlds collide."
+  },
+  {
+   "id": "tt8270592",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Miss Scarlet",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8270592.jpg",
+   "background": "https://images.metahub.space/background/medium/tt8270592/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8270592/img",
+   "releaseInfo": "2020–2027",
+   "runtime": "45 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Season 7 is complete · 6 episodes · finished Nov 29.\nWhen Eliza Scarlet's father dies, he leaves her penniless, but she resolves to continue his detective agency. To operate in a male-dominated world, though, she needs a partner - step forward a detective known as the Duke."
+  },
+  {
    "id": "tt26545992",
    "type": "series",
    "posterShape": "poster",
@@ -573,24 +555,6 @@
     "Drama"
    ],
    "description": "Season 1 is complete · 8 episodes · finished Oct 4.\nLanterns follows new recruit John Stewart and Lantern legend Hal Jordan, two intergalactic cops drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland."
-  },
-  {
-   "id": "tt18332852",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Outlander: Blood of My Blood",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18332852.jpg",
-   "background": "https://images.metahub.space/background/medium/tt18332852/img",
-   "logo": "https://images.metahub.space/logo/medium/tt18332852/img",
-   "releaseInfo": "2025–",
-   "runtime": "62 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "description": "Season 2 is complete · 10 episodes · finished Nov 27.\nThis prequel to the Outlander series focuses on the lives and courtship of the parents of Jamie Fraser: Brian Fraser and Ellen Mackenzie as well as Claire Beauchamp's parents, Henry Beauchamp and Julia Moriston."
   },
   {
    "id": "tt11540908",
@@ -628,6 +592,39 @@
    "description": "Season 3 is complete · 10 episodes · finished Oct 22.\nAn agnostic sex podcaster and a newly single rabbi fall in love; discovering if their relationship can survive their wildly different lives and meddling families."
   },
   {
+   "id": "tt13138834",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Time",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13138834.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13138834/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13138834/img",
+   "releaseInfo": "2021–",
+   "runtime": "60 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "description": "Season 3 is complete · 3 episodes · finished Oct 11.\nAn anthology series exploring life in the British prison system."
+  },
+  {
+   "id": "tt21097264",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "East of Eden",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21097264.jpg",
+   "background": "https://images.metahub.space/background/medium/tt21097264/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21097264/img",
+   "releaseInfo": "2026",
+   "runtime": "59 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Limited series is complete · 7 episodes · finished Oct 1.\nIn the farmlands of the Salinas Valley in California, successive generations of two families, the Trasks and the Hamiltons, are destined to reenact the fateful story of Cain and Abel."
+  },
+  {
    "id": "tt14466018",
    "type": "series",
    "posterShape": "poster",
@@ -646,20 +643,20 @@
    "description": "Season 4 is complete · 6 episodes · finished Sep 29.\nFollows rookie police officers working in Belfast, a city in which being a frontline response cop comes with unique pressures and dangers."
   },
   {
-   "id": "tt21097264",
+   "id": "tt0862614",
    "type": "series",
    "posterShape": "poster",
-   "name": "East of Eden",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21097264.jpg",
-   "background": "https://images.metahub.space/background/medium/tt21097264/img",
-   "logo": "https://images.metahub.space/logo/medium/tt21097264/img",
-   "releaseInfo": "2026",
-   "runtime": "59 min",
-   "imdbRating": "8.1",
+   "name": "Not Going Out",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0862614.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0862614/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0862614/img",
+   "releaseInfo": "2006–",
+   "runtime": "28 min",
+   "imdbRating": "7.6",
    "genres": [
-    "Drama"
+    "Comedy"
    ],
-   "description": "Limited series is complete · 7 episodes · finished Oct 1.\nIn the farmlands of the Salinas Valley in California, successive generations of two families, the Trasks and the Hamiltons, are destined to reenact the fateful story of Cain and Abel."
+   "description": "Season 15 is complete · 6 episodes · finished Sep 23.\nA slacker named Lee navigates life alongside his best friend Tim, his struggling landlady, his love interest Lucy, and Tim's well-meaning but clueless girlfriend Daisy."
   }
  ]
 }
