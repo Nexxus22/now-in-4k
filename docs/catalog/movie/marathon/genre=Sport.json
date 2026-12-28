@@ -1,6 +1,22 @@
 {
  "metas": [
   {
+   "id": "n4k-rocky-and-creed",
+   "name": "Rocky and Creed",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-rocky-and-creed.jpg?v=3d873070",
+   "background": "https://images.metahub.space/background/medium/tt0075148/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0075148/img",
+   "releaseInfo": "1976-2023",
+   "genres": [
+    "Drama",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "9 movies · 16h 53m in total. When one ends, the next one starts.\nRocky, Rocky II, Rocky III, Rocky IV, Rocky V, Rocky Balboa, Creed, Creed II, Creed III.",
+   "imdbRating": "7.0"
+  },
+  {
    "id": "n4k-creed",
    "name": "Creed",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-creed.jpg?v=4621c7a7",
@@ -16,22 +32,6 @@
    "posterShape": "poster",
    "description": "3 movies · 6h 19m in total. When one ends, the next one starts.\nCreed, Creed II, Creed III.",
    "imdbRating": "7.1"
-  },
-  {
-   "id": "n4k-rocky-and-creed",
-   "name": "Rocky and Creed",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-rocky-and-creed.jpg?v=3d873070",
-   "background": "https://images.metahub.space/background/medium/tt0075148/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0075148/img",
-   "releaseInfo": "1976-2023",
-   "genres": [
-    "Drama",
-    "Sport"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "9 movies · 16h 53m in total. When one ends, the next one starts.\nRocky, Rocky II, Rocky III, Rocky IV, Rocky V, Rocky Balboa, Creed, Creed II, Creed III.",
-   "imdbRating": "7.0"
   },
   {
    "id": "n4k-bloodsport",

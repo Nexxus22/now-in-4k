@@ -1,76 +1,21 @@
 {
  "metas": [
   {
-   "id": "tt0119167",
-   "name": "Funny Games",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0119167.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0119167/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0119167/img",
-   "releaseInfo": "1998",
-   "runtime": "109 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 11 times by Reddit's thriller fans.\nTwo violent young men take a mother, father, and son hostage in their vacation cabin and force them to play sadistic \"games\" with one another for their own amusement."
-  },
-  {
-   "id": "tt2400463",
-   "name": "The Invitation",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2400463.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2400463/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2400463/img",
-   "releaseInfo": "2016",
-   "runtime": "100 min",
-   "imdbRating": "6.6",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 6 times by Reddit's thriller fans.\nWhen a man accepts an invitation to a dinner party hosted by his ex-wife, the unsettling past reopens old wounds and creates new tensions."
-  },
-  {
-   "id": "tt0840361",
-   "name": "The Town",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0840361.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0840361/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0840361/img",
+   "id": "tt0947798",
+   "name": "Black Swan",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0947798.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0947798/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0947798/img",
    "releaseInfo": "2010",
-   "runtime": "125 min",
-   "imdbRating": "7.5",
+   "runtime": "108 min",
+   "imdbRating": "8.0",
    "genres": [
-    "Crime",
     "Drama",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Recommended 8 times by Reddit's thriller fans.\nA proficient group of thieves rob a bank and hold the manager hostage. Things begin to get complicated when one of the crew members falls in love with her."
-  },
-  {
-   "id": "tt0454848",
-   "name": "Inside Man",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0454848.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0454848/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0454848/img",
-   "releaseInfo": "2006",
-   "runtime": "129 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 28 times by Reddit's thriller fans.\nA police detective, a bank robber and a high-power broker enter high-stakes negotiations after the criminal's brilliant heist spirals into a hostage situation."
+   "description": "Recommended 7 times by Reddit's thriller fans.\nAn insecure ballerina finally gets the role she has always dreamed of, but as the pressures mount her line between reality and illusion starts to blur."
   },
   {
    "id": "tt4062536",
@@ -88,93 +33,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "Recommended 19 times by Reddit's thriller fans.\nA punk rock band is forced to fight for survival after witnessing something they shouldn't have at a neo-Nazi skinhead bar."
-  },
-  {
-   "id": "tt1588170",
-   "name": "I Saw the Devil",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1588170.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1588170/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1588170/img",
-   "releaseInfo": "2010",
-   "runtime": "144 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 19 times by Reddit's thriller fans.\nA secret agent exacts revenge on a serial killer through a series of captures and releases.."
-  },
-  {
-   "id": "tt0047396",
-   "name": "Rear Window",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0047396.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0047396/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0047396/img",
-   "releaseInfo": "1954",
-   "runtime": "113 min",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 8 times by Reddit's thriller fans.\nA bored photographer recovering from a broken leg passes the time by watching his neighbors and begins to suspect one of them of murder."
-  },
-  {
-   "id": "tt4550098",
-   "name": "Nocturnal Animals",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4550098.jpg",
-   "background": "https://images.metahub.space/background/medium/tt4550098/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4550098/img",
-   "releaseInfo": "2016",
-   "runtime": "116 min",
-   "imdbRating": "7.4",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 19 times by Reddit's thriller fans.\nA wealthy art gallery owner is haunted by her ex-husband's novel, her memories of their relationship, and her regrets about her life."
-  },
-  {
-   "id": "tt0084787",
-   "name": "The Thing",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0084787.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0084787/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0084787/img",
-   "releaseInfo": "1982",
-   "runtime": "109 min",
-   "imdbRating": "8.2",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 6 times by Reddit's thriller fans.\nA research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
-  },
-  {
-   "id": "tt0947798",
-   "name": "Black Swan",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0947798.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0947798/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0947798/img",
-   "releaseInfo": "2010",
-   "runtime": "108 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 7 times by Reddit's thriller fans.\nAn insecure ballerina finally gets the role she has always dreamed of, but as the pressures mount her line between reality and illusion starts to blur."
   },
   {
    "id": "tt5727208",
@@ -195,96 +53,6 @@
    "description": "Recommended 18 times by Reddit's thriller fans.\nWith his debts mounting and angry collectors closing in, a fast-talking New York City jeweler risks everything in hope of staying afloat and alive."
   },
   {
-   "id": "tt0119174",
-   "name": "The Game",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0119174.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0119174/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0119174/img",
-   "releaseInfo": "1997",
-   "runtime": "129 min",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 14 times by Reddit's thriller fans.\nAn arrogant, isolated investment banker is targeted by an enigmatic entertainment company, plunging into an escalating, reality-bending conspiracy orchestrated by his estranged brother to shatter his emotional detachment."
-  },
-  {
-   "id": "tt0114746",
-   "name": "12 Monkeys",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0114746.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0114746/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0114746/img",
-   "releaseInfo": "1996",
-   "runtime": "129 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Mystery",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 6 times by Reddit's thriller fans.\nIn a future world devastated by disease, a convict is sent back in time to gather information about the man-made virus that wiped out most of the human population on the planet."
-  },
-  {
-   "id": "tt0099871",
-   "name": "Jacob's Ladder",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0099871.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0099871/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0099871/img",
-   "releaseInfo": "1990",
-   "runtime": "113 min",
-   "imdbRating": "7.4",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 10 times by Reddit's thriller fans.\nReminiscing about his dead son, a Vietnam War veteran attempts to uncover his past while suffering from a severe case of dissociation. To do so, he must decipher reality and life from his own dreams, delusions, and perceptions of ..."
-  },
-  {
-   "id": "tt27534307",
-   "name": "Speak No Evil",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27534307.jpg",
-   "background": "https://images.metahub.space/background/medium/tt27534307/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27534307/img",
-   "releaseInfo": "2024",
-   "runtime": "110 min",
-   "imdbRating": "6.8",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 8 times by Reddit's thriller fans.\nA family is invited to spend a whole weekend in a lonely home in the countryside, but as the weekend progresses, they realize that a dark side lies within the family who invited them."
-  },
-  {
-   "id": "tt1216496",
-   "name": "Mother",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1216496.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1216496/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1216496/img",
-   "releaseInfo": "2009",
-   "runtime": "129 min",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 13 times by Reddit's thriller fans.\nA mother desperately searches for the killer who framed her son for a girl's horrific murder."
-  },
-  {
    "id": "tt0114814",
    "name": "The Usual Suspects",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0114814.jpg",
@@ -303,91 +71,75 @@
    "description": "Recommended 10 times by Reddit's thriller fans.\nThe sole survivor of a pier shoot-out tells the story of how a notorious criminal influenced the events that began with five criminals meeting in a seemingly random police lineup."
   },
   {
-   "id": "tt2582782",
-   "name": "Hell or High Water",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2582782.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2582782/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2582782/img",
-   "releaseInfo": "2016",
-   "runtime": "102 min",
-   "imdbRating": "7.6",
+   "id": "tt2866360",
+   "name": "Coherence",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2866360.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2866360/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2866360/img",
+   "releaseInfo": "2014",
+   "runtime": "89 min",
+   "imdbRating": "7.1",
    "genres": [
-    "Crime",
-    "Drama",
+    "Mystery",
+    "Sci-Fi",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Recommended 6 times by Reddit's thriller fans.\nA divorced father and his ex-con brother plan a series of heists against the bank that's about to foreclose on their family ranch."
+   "description": "Recommended 7 times by Reddit's thriller fans.\nStrange things begin to happen when a group of friends gather for a dinner party on an evening when a comet is passing overhead."
   },
   {
-   "id": "tt0092563",
-   "name": "Angel Heart",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0092563.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0092563/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0092563/img",
-   "releaseInfo": "1987",
-   "runtime": "113 min",
+   "id": "tt0435625",
+   "name": "The Descent",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0435625.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0435625/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0435625/img",
+   "releaseInfo": "2006",
+   "runtime": "100 min",
    "imdbRating": "7.2",
    "genres": [
+    "Adventure",
     "Horror",
-    "Mystery",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Recommended 9 times by Reddit's thriller fans.\nIn 1955 New Orleans, small-time private investigator Harry Angel is hired by a man who calls himself Louis Cypher to track down a singer named Johnny Favorite, but the investigation takes an unexpected and somber turn."
+   "description": "Recommended 6 times by Reddit's thriller fans.\nA caving expedition goes horribly wrong when six explorers become trapped and ultimately pursued by a strange breed of predators."
   },
   {
-   "id": "tt5362988",
-   "name": "Wind River",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5362988.jpg",
-   "background": "https://images.metahub.space/background/medium/tt5362988/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5362988/img",
-   "releaseInfo": "2017",
-   "runtime": "107 min",
-   "imdbRating": "7.7",
+   "id": "tt1190539",
+   "name": "The Chaser",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1190539.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1190539/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1190539/img",
+   "releaseInfo": "2008",
+   "runtime": "125 min",
+   "imdbRating": "7.8",
    "genres": [
+    "Action",
     "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 12 times by Reddit's thriller fans.\nA wildlife officer helps a rookie FBI agent investigate the murder of a young woman on an American Indian reservation in Wyoming."
-  },
-  {
-   "id": "tt0309698",
-   "name": "Identity",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0309698.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0309698/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0309698/img",
-   "releaseInfo": "2003",
-   "runtime": "90 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Recommended 7 times by Reddit's thriller fans.\nStranded at a desolate Nevada motel during a nasty rain storm, ten strangers become acquainted with each other when they realize that they're being killed off one by one."
-  },
-  {
-   "id": "tt0180093",
-   "name": "Requiem for a Dream",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0180093.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0180093/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0180093/img",
-   "releaseInfo": "2000",
-   "runtime": "102 min",
-   "imdbRating": "8.3",
-   "genres": [
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Recommended 16 times by Reddit's thriller fans.\nFour Coney Island dreamers chase love, fame, and escape, but addiction and obsession begin to distort their hopes for a better life."
+   "description": "Recommended 7 times by Reddit's thriller fans.\nA disgraced ex-policeman who runs a small ring of prostitutes finds himself in a race against time when one of his women goes missing."
+  },
+  {
+   "id": "tt0096163",
+   "name": "The Vanishing",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0096163.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0096163/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096163/img",
+   "releaseInfo": "1988",
+   "runtime": "106 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 9 times by Reddit's thriller fans.\nRex and Saskia, a young couple in love, are on vacation. They stop at a busy service station and Saskia is abducted. After three years and no sign of Saskia, Rex begins receiving letters from the abductor."
   },
   {
    "id": "tt0264616",
@@ -408,6 +160,200 @@
    "description": "Recommended 8 times by Reddit's thriller fans.\nA mysterious man arrives at the offices of an FBI agent and recounts his childhood: how his religious fanatic father received visions telling him to destroy people who were in fact \"demons.\""
   },
   {
+   "id": "tt0117381",
+   "name": "Primal Fear",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0117381.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0117381/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0117381/img",
+   "releaseInfo": "1996",
+   "runtime": "130 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 6 times by Reddit's thriller fans.\nA high-profile murder intrigues a publicity hungry lawyer."
+  },
+  {
+   "id": "tt4550098",
+   "name": "Nocturnal Animals",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4550098.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4550098/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4550098/img",
+   "releaseInfo": "2016",
+   "runtime": "116 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 19 times by Reddit's thriller fans.\nA wealthy art gallery owner is haunted by her ex-husband's novel, her memories of their relationship, and her regrets about her life."
+  },
+  {
+   "id": "tt1020530",
+   "name": "Eden Lake",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1020530.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1020530/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1020530/img",
+   "releaseInfo": "2008",
+   "runtime": "91 min",
+   "imdbRating": "6.7",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 7 times by Reddit's thriller fans.\nWhen a couple goes to a remote lake for a romantic getaway, their quiet weekend is shattered by an aggressive group of kids. Rowdiness quickly turns to rage as the teens terrorize them, and a weekend outing becomes a battle for su..."
+  },
+  {
+   "id": "tt0138704",
+   "name": "Pi",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0138704.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0138704/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0138704/img",
+   "releaseInfo": "1998",
+   "runtime": "84 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 6 times by Reddit's thriller fans.\nA paranoid mathematician searches for a key number that will unlock the universal patterns found in nature."
+  },
+  {
+   "id": "tt3397884",
+   "name": "Sicario",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3397884.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3397884/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3397884/img",
+   "releaseInfo": "2015",
+   "runtime": "122 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 13 times by Reddit's thriller fans.\nAn FBI agent joins a covert DoD task force targeting a Mexican cartel. Operating outside legal boundaries with a CIA handler and a mysterious fixer, she discovers the mission's true purpose goes far beyond what she was told."
+  },
+  {
+   "id": "tt0180093",
+   "name": "Requiem for a Dream",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0180093.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0180093/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0180093/img",
+   "releaseInfo": "2000",
+   "runtime": "102 min",
+   "imdbRating": "8.3",
+   "genres": [
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 16 times by Reddit's thriller fans.\nFour Coney Island dreamers chase love, fame, and escape, but addiction and obsession begin to distort their hopes for a better life."
+  },
+  {
+   "id": "tt0120324",
+   "name": "A Simple Plan",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120324.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0120324/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0120324/img",
+   "releaseInfo": "1999",
+   "runtime": "121 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 7 times by Reddit's thriller fans.\nHank Mitchell, a cautious accountant torn between morality and fear, struggles to keep stolen money hidden while mounting suspicion and escalating violence threaten to destroy his fragile control over a deal that was never truly s..."
+  },
+  {
+   "id": "tt0119174",
+   "name": "The Game",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0119174.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0119174/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0119174/img",
+   "releaseInfo": "1997",
+   "runtime": "129 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 14 times by Reddit's thriller fans.\nAn arrogant, isolated investment banker is targeted by an enigmatic entertainment company, plunging into an escalating, reality-bending conspiracy orchestrated by his estranged brother to shatter his emotional detachment."
+  },
+  {
+   "id": "tt0071315",
+   "name": "Chinatown",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0071315.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0071315/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0071315/img",
+   "releaseInfo": "1974",
+   "runtime": "130 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 5 times by Reddit's thriller fans.\nA private detective hired to expose an adulterer in 1930s Los Angeles finds himself caught up in a web of deceit, corruption, and murder."
+  },
+  {
+   "id": "tt4263482",
+   "name": "The Witch",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4263482.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4263482/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4263482/img",
+   "releaseInfo": "2016",
+   "runtime": "92 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 7 times by Reddit's thriller fans.\nAn isolated Puritan family in 1630s New England comes unraveled by the forces of witchcraft and possession."
+  },
+  {
+   "id": "tt0099871",
+   "name": "Jacob's Ladder",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0099871.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0099871/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099871/img",
+   "releaseInfo": "1990",
+   "runtime": "113 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 10 times by Reddit's thriller fans.\nReminiscing about his dead son, a Vietnam War veteran attempts to uncover his past while suffering from a severe case of dissociation. To do so, he must decipher reality and life from his own dreams, delusions, and perceptions of ..."
+  },
+  {
    "id": "tt5715874",
    "name": "The Killing of a Sacred Deer",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5715874.jpg",
@@ -426,22 +372,73 @@
    "description": "Recommended 13 times by Reddit's thriller fans.\nA devious teen starts to insinuate himself into the life of a renowned surgeon and his family."
   },
   {
-   "id": "tt4178092",
-   "name": "The Gift",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4178092.jpg",
-   "background": "https://images.metahub.space/background/medium/tt4178092/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4178092/img",
-   "releaseInfo": "2015",
-   "runtime": "108 min",
-   "imdbRating": "7.0",
+   "id": "tt5362988",
+   "name": "Wind River",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5362988.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5362988/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5362988/img",
+   "releaseInfo": "2017",
+   "runtime": "107 min",
+   "imdbRating": "7.7",
    "genres": [
+    "Crime",
     "Drama",
-    "Mystery",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 12 times by Reddit's thriller fans.\nA wildlife officer helps a rookie FBI agent investigate the murder of a young woman on an American Indian reservation in Wyoming."
+  },
+  {
+   "id": "tt1588170",
+   "name": "I Saw the Devil",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1588170.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1588170/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1588170/img",
+   "releaseInfo": "2010",
+   "runtime": "144 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Recommended 7 times by Reddit's thriller fans.\nA married couple, Simon and Robyn, run into Gordo, an old classmate. Things take a turn when Gordo begins to drop in unannounced at their house and inundates them with mysterious gifts."
+   "description": "Recommended 19 times by Reddit's thriller fans.\nA secret agent exacts revenge on a serial killer through a series of captures and releases.."
+  },
+  {
+   "id": "tt0100157",
+   "name": "Misery",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0100157.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0100157/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0100157/img",
+   "releaseInfo": "1990",
+   "runtime": "107 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 6 times by Reddit's thriller fans.\nAfter a famous author is rescued from a car crash by a fan of his novels, he comes to realize that the care he is receiving is only the beginning of a nightmare of captivity and abuse."
+  },
+  {
+   "id": "tt0105236",
+   "name": "Reservoir Dogs",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0105236.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0105236/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0105236/img",
+   "releaseInfo": "1992",
+   "runtime": "99 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Recommended 5 times by Reddit's thriller fans.\nWhen a simple jewelry heist goes horribly wrong, the surviving criminals begin to suspect that one of them is a police informant."
   }
  ]
 }

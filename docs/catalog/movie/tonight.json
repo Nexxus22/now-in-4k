@@ -1,179 +1,181 @@
 {
  "metas": [
   {
-   "id": "tt0097165",
-   "name": "Dead Poets Society",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0097165.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0097165/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0097165/img",
-   "releaseInfo": "1989",
-   "runtime": "129 min",
-   "imdbRating": "8.1",
+   "id": "tt1250777",
+   "name": "Kick-Ass",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1250777.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1250777/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1250777/img",
+   "releaseInfo": "2010",
+   "runtime": "118 min",
+   "imdbRating": "7.6",
    "genres": [
+    "Action",
     "Comedy",
-    "Drama"
+    "Crime"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Oscar winner · 2h 09m · in 4K.\nA maverick teacher at a prestigious New England boys' boarding school uses poetry to embolden his pupils to new heights of self-expression."
+   "description": "Something funny · 1h 58m · in 4K.\nDave Lizewski is an unnoticed high school student and comic book fan who one day decides to become a superhero, even though he has no powers, training or meaningful reason to do so."
   },
   {
-   "id": "tt0110357",
-   "name": "The Lion King",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0110357.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0110357/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0110357/img",
-   "releaseInfo": "1994",
-   "runtime": "89 min",
-   "imdbRating": "8.5",
+   "id": "tt3915174",
+   "name": "Puss in Boots: The Last Wish",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3915174.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3915174/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3915174/img",
+   "releaseInfo": "2022",
+   "runtime": "103 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Animated · 1h 43m · in 4K.\nWhen Puss in Boots discovers that his passion for adventure has taken its toll and he has burned through eight of his nine lives, he launches an epic journey to restore them by finding the mythical Last Wish."
+  },
+  {
+   "id": "tt0379786",
+   "name": "Serenity",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0379786.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0379786/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0379786/img",
+   "releaseInfo": "2005",
+   "runtime": "119 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Big and loud · 1h 59m · in 4K.\nThe crew of the ship Serenity try to evade an assassin sent to recapture telepath River."
+  },
+  {
+   "id": "tt0435761",
+   "name": "Toy Story 3",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0435761.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0435761/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0435761/img",
+   "releaseInfo": "2010",
+   "runtime": "103 min",
+   "imdbRating": "8.3",
    "genres": [
     "Animation",
     "Adventure",
-    "Drama"
+    "Comedy"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Animated · 1h 29m · in 4K.\nLion prince Simba and his father are targeted by his bitter uncle, who wants to ascend the throne himself."
+   "description": "Oscar winner · 1h 43m · in 4K.\nAs Andy prepares to leave for college, Woody, Buzz and the gang face an uncertain future when a mix-up sends them to a daycare center full of new toys."
   },
   {
-   "id": "tt0120611",
-   "name": "Blade",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120611.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0120611/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0120611/img",
-   "releaseInfo": "1998",
-   "runtime": "121 min",
-   "imdbRating": "7.1",
-   "genres": [
-    "Action",
-    "Horror",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Big and loud · 2h 01m · in 4K.\nA half-vampire, half-mortal man becomes a protector of the mortal race, while slaying evil vampires."
-  },
-  {
-   "id": "tt0085334",
-   "name": "A Christmas Story",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0085334.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0085334/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0085334/img",
-   "releaseInfo": "1983",
-   "runtime": "93 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Something funny · 1h 33m.\nIn the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift."
-  },
-  {
-   "id": "tt0120663",
-   "name": "Eyes Wide Shut",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120663.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0120663/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0120663/img",
-   "releaseInfo": "1999",
-   "runtime": "160 min",
-   "imdbRating": "7.5",
+   "id": "tt5606664",
+   "name": "Doctor Sleep",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5606664.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5606664/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5606664/img",
+   "releaseInfo": "2019",
+   "runtime": "152 min",
+   "imdbRating": "7.3",
    "genres": [
     "Drama",
-    "Mystery",
-    "Thriller"
+    "Fantasy",
+    "Horror"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "On the edge of your seat · 2h 40m · in 4K.\nA Manhattan doctor embarks on a bizarre, night-long odyssey after his wife's admission of unfulfilled longing."
+   "description": "Lights off · 2h 32m · in 4K.\nYears following the events of The Shining (1980), a now-adult Dan Torrance must protect a young girl with similar powers from a cult known as The True Knot, who prey on children with powers to remain immortal."
   },
   {
-   "id": "tt0096256",
-   "name": "They Live",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0096256.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0096256/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0096256/img",
+   "id": "tt0095016",
+   "name": "Die Hard",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0095016.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0095016/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095016/img",
    "releaseInfo": "1988",
-   "runtime": "93 min",
-   "imdbRating": "7.2",
+   "runtime": "132 min",
+   "imdbRating": "8.2",
    "genres": [
     "Action",
-    "Horror",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Lights off · 1h 33m · in 4K.\nThey influence our decisions without us knowing it. They numb our senses without us feeling it. They control our lives without us realizing it. They live."
-  },
-  {
-   "id": "tt0077651",
-   "name": "Halloween",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0077651.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0077651/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0077651/img",
-   "releaseInfo": "1978",
-   "runtime": "91 min",
-   "imdbRating": "7.7",
-   "genres": [
-    "Horror",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Short one, under 100 minutes · 1h 31m · in 4K.\nFifteen years after murdering his sister on Halloween night 1963, Michael Myers escapes from a mental hospital and returns to the small town of Haddonfield, Illinois, to kill again."
+   "description": "On the edge of your seat · 2h 12m · in 4K.\nA New York City cop tries to save his wife and several others taken hostage by terrorists during a Christmas party in a Los Angeles skyscraper."
   },
   {
-   "id": "tt0092563",
-   "name": "Angel Heart",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0092563.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0092563/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0092563/img",
-   "releaseInfo": "1987",
-   "runtime": "113 min",
-   "imdbRating": "7.2",
+   "id": "tt0073312",
+   "name": "Love and Death",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0073312.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0073312/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0073312/img",
+   "releaseInfo": "1975",
+   "runtime": "85 min",
+   "imdbRating": "7.6",
    "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
+    "Comedy",
+    "War"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Bends your brain · 1h 53m · in 4K.\nIn 1955 New Orleans, small-time private investigator Harry Angel is hired by a man who calls himself Louis Cypher to track down a singer named Johnny Favorite, but the investigation takes an unexpected and somber turn."
+   "description": "Short one, under 100 minutes · 1h 25m.\nIn czarist Russia, a neurotic soldier and his distant cousin formulate a plot to assassinate Napoleon."
   },
   {
-   "id": "tt0110912",
-   "name": "Pulp Fiction",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0110912.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0110912/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0110912/img",
-   "releaseInfo": "1994",
-   "runtime": "154 min",
-   "imdbRating": "8.8",
+   "id": "tt2119532",
+   "name": "Hacksaw Ridge",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2119532.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2119532/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2119532/img",
+   "releaseInfo": "2016",
+   "runtime": "139 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "True story · 2h 19m · in 4K.\nWorld War II American Army Medic Desmond T. Doss, serving during the Battle of Okinawa, refuses to kill people and becomes the first man in American history to receive the Medal of Honor without firing a shot."
+  },
+  {
+   "id": "tt0068646",
+   "name": "The Godfather",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0068646.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0068646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0068646/img",
+   "releaseInfo": "1972",
+   "runtime": "175 min",
+   "imdbRating": "9.2",
    "genres": [
     "Crime",
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Older classic · 2h 34m · in 4K.\nThe lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption."
+   "description": "Older classic · 2h 55m · in 4K.\nThe aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son."
   },
   {
-   "id": "tt0080678",
-   "name": "The Elephant Man",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0080678.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0080678/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0080678/img",
-   "releaseInfo": "1980",
-   "runtime": "124 min",
-   "imdbRating": "8.2",
+   "id": "tt0138704",
+   "name": "Pi",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0138704.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0138704/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0138704/img",
+   "releaseInfo": "1998",
+   "runtime": "84 min",
+   "imdbRating": "7.3",
    "genres": [
-    "Biography",
-    "Drama"
+    "Drama",
+    "Horror",
+    "Mystery"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "True story · 2h 04m · in 4K.\nA Victorian surgeon rescues a heavily-disfigured and mistreated young man working as a sideshow freak, who gradually reveals his capacity for kindness, intelligence and sophistication."
+   "description": "Bends your brain · 1h 24m · in 4K.\nA paranoid mathematician searches for a key number that will unlock the universal patterns found in nature."
   }
  ]
 }

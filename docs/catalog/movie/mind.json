@@ -1,50 +1,32 @@
 {
  "metas": [
   {
-   "id": "tt0118884",
-   "name": "Contact",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0118884.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0118884/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0118884/img",
-   "releaseInfo": "1997",
-   "runtime": "150 min",
-   "imdbRating": "7.5",
+   "id": "tt0414993",
+   "name": "The Fountain",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0414993.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0414993/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0414993/img",
+   "releaseInfo": "2006",
+   "runtime": "96 min",
+   "imdbRating": "7.1",
    "genres": [
     "Drama",
     "Mystery",
-    "Sci-Fi"
+    "Romance"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Gattaca.\nDr. Ellie Arroway, after years of searching, finds conclusive radio proof of extraterrestrial intelligence, sending plans for a mysterious machine."
+   "description": "Similar to The Prestige.\nAs a modern-day scientist, Tommy is struggling with mortality, desperately searching for the medical breakthrough that will save the life of his cancer-stricken wife, Izzi."
   },
   {
-   "id": "tt0289879",
-   "name": "The Butterfly Effect",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0289879.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0289879/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0289879/img",
-   "releaseInfo": "2004",
-   "runtime": "113 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Limitless.\nA boy suffers blackouts during traumatic events, but in college he finds a way to travel back in time to those moments and alter the course of his life."
-  },
-  {
-   "id": "tt0120201",
-   "name": "Starship Troopers",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120201.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0120201/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0120201/img",
-   "releaseInfo": "1997",
-   "runtime": "129 min",
-   "imdbRating": "7.3",
+   "id": "tt1483013",
+   "name": "Oblivion",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1483013.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1483013/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1483013/img",
+   "releaseInfo": "2013",
+   "runtime": "124 min",
+   "imdbRating": "7.0",
    "genres": [
     "Action",
     "Adventure",
@@ -52,79 +34,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Gattaca.\nHumans, in a fascist militaristic future, wage war with giant alien bugs."
-  },
-  {
-   "id": "tt6723592",
-   "name": "Tenet",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6723592.jpg",
-   "background": "https://images.metahub.space/background/medium/tt6723592/img",
-   "logo": "https://images.metahub.space/logo/medium/tt6723592/img",
-   "releaseInfo": "2020",
-   "runtime": "150 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Action",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Dune.\nArmed with only the word \"Tenet,\" and fighting for the survival of the entire world, CIA operative, The Protagonist, journeys through a twilight world of international espionage on a global mission that unfolds beyond real time."
-  },
-  {
-   "id": "tt0088247",
-   "name": "The Terminator",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0088247.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0088247/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0088247/img",
-   "releaseInfo": "1984",
-   "runtime": "108 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Gattaca.\nA cyborg assassin from the future attempts to find and kill a young woman who is destined to give birth to a warrior that will lead a resistance to save humankind from extinction."
-  },
-  {
-   "id": "tt1189340",
-   "name": "The Lincoln Lawyer",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1189340.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1189340/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1189340/img",
-   "releaseInfo": "2011",
-   "runtime": "119 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Limitless.\nA defense lawyer lands a case defending a wealthy realtor's son who is accused of raping a prostitute, but he genuinely believes his client to be innocent and intends to prove it."
-  },
-  {
-   "id": "tt0118929",
-   "name": "Dark City",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0118929.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0118929/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0118929/img",
-   "releaseInfo": "1998",
-   "runtime": "101 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Fantasy",
-    "Mystery",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Gattaca.\nA man struggles with memories of his past, which include a wife he cannot remember and a nightmarish world no one else ever seems to wake up from."
+   "description": "Similar to Limitless.\nA stranger's arrival triggers one man's battle to save mankind."
   },
   {
    "id": "tt0123755",
@@ -145,184 +55,40 @@
    "description": "Similar to Gattaca.\nA group of strangers awaken to find themselves placed in a giant cube. Each one of them is gifted with a special skill and they must work together to escape an endless maze of deadly traps."
   },
   {
-   "id": "tt0259711",
-   "name": "Vanilla Sky",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0259711.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0259711/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0259711/img",
-   "releaseInfo": "2001",
-   "runtime": "136 min",
-   "imdbRating": "6.9",
-   "genres": [
-    "Fantasy",
-    "Mystery",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Gattaca.\nA self-indulgent and vain publishing magnate finds his privileged life upended after a vehicular accident with a resentful lover."
-  },
-  {
-   "id": "tt0167404",
-   "name": "The Sixth Sense",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0167404.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0167404/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0167404/img",
-   "releaseInfo": "1999",
-   "runtime": "107 min",
-   "imdbRating": "8.2",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to The Truman Show.\nAfter being shot by a resentful former patient whom he failed to help, a Philadelphia child psychologist seeks redemption by treating a young boy with a disturbing secret."
-  },
-  {
-   "id": "tt0414993",
-   "name": "The Fountain",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0414993.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0414993/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0414993/img",
-   "releaseInfo": "2006",
-   "runtime": "96 min",
-   "imdbRating": "7.1",
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to The Prestige.\nAs a modern-day scientist, Tommy is struggling with mortality, desperately searching for the medical breakthrough that will save the life of his cancer-stricken wife, Izzi."
-  },
-  {
-   "id": "tt0118971",
-   "name": "The Devil's Advocate",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0118971.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0118971/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0118971/img",
-   "releaseInfo": "1997",
-   "runtime": "144 min",
+   "id": "tt0118929",
+   "name": "Dark City",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0118929.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0118929/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0118929/img",
+   "releaseInfo": "1998",
+   "runtime": "101 min",
    "imdbRating": "7.5",
    "genres": [
-    "Drama",
     "Fantasy",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Gattaca.\nAn exceptionally adept Florida lawyer is offered a job at a high-end New York City law firm with a high-end boss - the biggest opportunity of his career to date."
-  },
-  {
-   "id": "tt0212720",
-   "name": "A.I. Artificial Intelligence",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0212720.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0212720/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0212720/img",
-   "releaseInfo": "2001",
-   "runtime": "146 min",
-   "imdbRating": "7.2",
-   "genres": [
-    "Adventure",
-    "Drama",
+    "Mystery",
     "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Gattaca.\nA highly advanced robotic boy longs to become \"real\" so that he can regain the love of his human mother."
+   "description": "Similar to Gattaca.\nA man struggles with memories of his past, which include a wife he cannot remember and a nightmarish world no one else ever seems to wake up from."
   },
   {
-   "id": "tt0268978",
-   "name": "A Beautiful Mind",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0268978.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0268978/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0268978/img",
-   "releaseInfo": "2002",
-   "runtime": "136 min",
-   "imdbRating": "8.2",
+   "id": "tt6723592",
+   "name": "Tenet",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6723592.jpg",
+   "background": "https://images.metahub.space/background/medium/tt6723592/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6723592/img",
+   "releaseInfo": "2020",
+   "runtime": "150 min",
+   "imdbRating": "7.3",
    "genres": [
-    "Biography",
-    "Drama",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to The Prestige.\nA mathematical genius, John Nash made an astonishing discovery early in his career and stood on the brink of international acclaim. But Nash soon found himself on a harrowing journey of self-discovery."
-  },
-  {
-   "id": "tt0390384",
-   "name": "Primer",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0390384.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0390384/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0390384/img",
-   "releaseInfo": "2005",
-   "runtime": "77 min",
-   "imdbRating": "6.7",
-   "genres": [
-    "Drama",
+    "Action",
     "Sci-Fi",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Gattaca.\nFour friends/fledgling entrepreneurs, knowing that there's something bigger and more innovative than the different error-checking devices they've built, wrestle over their new invention."
-  },
-  {
-   "id": "tt1535108",
-   "name": "Elysium",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1535108.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1535108/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1535108/img",
-   "releaseInfo": "2013",
-   "runtime": "109 min",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action",
-    "Drama",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Limitless.\nIn the year 2154, the very wealthy live on a man-made space station while the rest of the population resides on a ruined Earth. A man takes on a mission that could bring equality to the polarized worlds."
-  },
-  {
-   "id": "tt0181689",
-   "name": "Minority Report",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0181689.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0181689/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0181689/img",
-   "releaseInfo": "2002",
-   "runtime": "145 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Action",
-    "Crime",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Gattaca.\nThe chief of a police unit that can accurately predict and prevent crimes goes on the run after he's accused of a future murder himself."
-  },
-  {
-   "id": "tt0238380",
-   "name": "Equilibrium",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0238380.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0238380/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0238380/img",
-   "releaseInfo": "2002",
-   "runtime": "107 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Action",
-    "Drama",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Gattaca.\nIn a totalitarian future where emotions and art are strictly forbidden, an elite regime enforcer misses his daily dose of a mind-altering drug and turns his deadly combat skills against the state."
+   "description": "Similar to Dune.\nArmed with only the word \"Tenet,\" and fighting for the survival of the entire world, CIA operative, The Protagonist, journeys through a twilight world of international espionage on a global mission that unfolds beyond real time."
   },
   {
    "id": "tt2397535",
@@ -343,22 +109,255 @@
    "description": "Similar to Limitless.\nAs his last assignment, a temporal agent is tasked to travel back in time and prevent a bomb attack in New York in 1975. The hunt, however, turns out to be beyond the bounds of possibility."
   },
   {
-   "id": "tt1670345",
-   "name": "Now You See Me",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1670345.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1670345/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1670345/img",
-   "releaseInfo": "2013",
-   "runtime": "116 min",
-   "imdbRating": "7.2",
+   "id": "tt0343818",
+   "name": "I, Robot",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0343818.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0343818/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0343818/img",
+   "releaseInfo": "2004",
+   "runtime": "115 min",
+   "imdbRating": "7.1",
    "genres": [
-    "Crime",
+    "Action",
     "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Limitless.\nIn 2035, a technophobic cop investigates a crime that may have been perpetrated by a robot, which leads to a larger threat to humanity."
+  },
+  {
+   "id": "tt0181689",
+   "name": "Minority Report",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0181689.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0181689/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0181689/img",
+   "releaseInfo": "2002",
+   "runtime": "145 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Action",
+    "Crime",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Gattaca.\nThe chief of a police unit that can accurately predict and prevent crimes goes on the run after he's accused of a future murder himself."
+  },
+  {
+   "id": "tt1276104",
+   "name": "Looper",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1276104.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1276104/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1276104/img",
+   "releaseInfo": "2012",
+   "runtime": "118 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Limitless.\nCriminal syndicates use illegal time travel to send targets into the past to be assassinated by hitmen known as Loopers."
+  },
+  {
+   "id": "tt0437086",
+   "name": "Alita: Battle Angel",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0437086.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0437086/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0437086/img",
+   "releaseInfo": "2019",
+   "runtime": "122 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Dune.\nA deactivated cyborg's revived, but can't remember anything of her past and goes on a quest to find out who she is."
+  },
+  {
+   "id": "tt0206634",
+   "name": "Children of Men",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0206634.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0206634/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0206634/img",
+   "releaseInfo": "2007",
+   "runtime": "109 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Drama",
+    "Sci-Fi",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Limitless.\nAn FBI agent and an Interpol detective track a team of illusionists who pull off bank heists during their performances, and reward their audiences with the money."
+   "description": "Similar to Blade Runner 2049.\nIn 2027, in a chaotic world in which women have somehow become infertile, a former activist agrees to help transport a miraculously pregnant woman to a sanctuary at sea."
+  },
+  {
+   "id": "tt1355644",
+   "name": "Passengers",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1355644.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1355644/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1355644/img",
+   "releaseInfo": "2016",
+   "runtime": "116 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Limitless.\nA malfunction in a sleeping pod on a spacecraft traveling to a distant colony planet wakes one passenger 90 years early."
+  },
+  {
+   "id": "tt0454848",
+   "name": "Inside Man",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0454848.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0454848/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0454848/img",
+   "releaseInfo": "2006",
+   "runtime": "129 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to The Prestige.\nA police detective, a bank robber and a high-power broker enter high-stakes negotiations after the criminal's brilliant heist spirals into a hostage situation."
+  },
+  {
+   "id": "tt0268978",
+   "name": "A Beautiful Mind",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0268978.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0268978/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0268978/img",
+   "releaseInfo": "2002",
+   "runtime": "136 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Biography",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to The Prestige.\nA mathematical genius, John Nash made an astonishing discovery early in his career and stood on the brink of international acclaim. But Nash soon found himself on a harrowing journey of self-discovery."
+  },
+  {
+   "id": "tt1454468",
+   "name": "Gravity",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1454468.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1454468/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1454468/img",
+   "releaseInfo": "2013",
+   "runtime": "91 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Interstellar.\nTwo astronauts must survive in space after their shuttle is hit by debris during a spacewalk."
+  },
+  {
+   "id": "tt0212720",
+   "name": "A.I. Artificial Intelligence",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0212720.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0212720/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0212720/img",
+   "releaseInfo": "2001",
+   "runtime": "146 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Gattaca.\nA highly advanced robotic boy longs to become \"real\" so that he can regain the love of his human mother."
+  },
+  {
+   "id": "tt0448134",
+   "name": "Sunshine",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0448134.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0448134/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0448134/img",
+   "releaseInfo": "2007",
+   "runtime": "108 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Gattaca.\nA team of international astronauts is sent on a dangerous mission to reignite the dying Sun with a nuclear fission bomb in 2057."
+  },
+  {
+   "id": "tt0259711",
+   "name": "Vanilla Sky",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0259711.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0259711/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0259711/img",
+   "releaseInfo": "2001",
+   "runtime": "136 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Fantasy",
+    "Mystery",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Gattaca.\nA self-indulgent and vain publishing magnate finds his privileged life upended after a vehicular accident with a resentful lover."
+  },
+  {
+   "id": "tt0238380",
+   "name": "Equilibrium",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0238380.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0238380/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0238380/img",
+   "releaseInfo": "2002",
+   "runtime": "107 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Gattaca.\nIn a totalitarian future where emotions and art are strictly forbidden, an elite regime enforcer misses his daily dose of a mind-altering drug and turns his deadly combat skills against the state."
+  },
+  {
+   "id": "tt1385826",
+   "name": "The Adjustment Bureau",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1385826.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1385826/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1385826/img",
+   "releaseInfo": "2011",
+   "runtime": "106 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Limitless.\nThe relationship between a politician and a contemporary dancer is affected by mysterious forces keeping them apart."
   }
  ]
 }
