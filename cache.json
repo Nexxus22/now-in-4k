@@ -32,6 +32,9 @@
  "clayface|2026": {
   "first": "2026-12-05"
  },
+ "the man with the bag|2026": {
+  "first": "2026-12-02"
+ },
  "la bola negra|2026": {
   "first": "2026-12-02"
  },
@@ -53,9 +56,6 @@
  "the odyssey|2026": {
   "first": "2026-11-07"
  },
- "possible love|2026": {
-  "first": "2026-11-07"
- },
  "heart of the beast|2026": {
   "first": "2026-11-05"
  },
@@ -68,21 +68,10 @@
  "the cat in the hat|2026": {
   "first": "2026-12-21"
  },
- "wildwood|2026": {
-  "first": "2026-12-08"
- },
  "imax": [
   [
    "mission impossible the final reckoning",
    2025
-  ],
-  [
-   "the odyssey",
-   2026
-  ],
-  [
-   "interstellar",
-   2014
   ],
   [
    "spider man brand new day",
@@ -93,16 +82,20 @@
    2023
   ],
   [
+   "project hail mary",
+   2026
+  ],
+  [
    "sinners",
    2025
   ],
   [
-   "avengers infinity war",
-   2018
+   "the odyssey",
+   2026
   ],
   [
-   "project hail mary",
-   2026
+   "avengers infinity war",
+   2018
   ],
   [
    "star wars the mandalorian and grogu",
@@ -117,7 +110,7 @@
    2021
   ],
   [
-   "batman v superman dawn of justice",
+   "captain america civil war",
    2016
   ],
   [
@@ -125,20 +118,16 @@
    2018
   ],
   [
-   "captain america civil war",
-   2016
-  ],
-  [
    "guardians of the galaxy",
-   2014
-  ],
-  [
-   "transformers age of extinction",
    2014
   ],
   [
    "dunkirk",
    2017
+  ],
+  [
+   "interstellar",
+   2014
   ],
   [
    "iron man",
@@ -173,10 +162,6 @@
    2026
   ],
   [
-   "the dark knight rises",
-   2012
-  ],
-  [
    "how to train your dragon",
    2025
   ],
@@ -189,8 +174,16 @@
    2008
   ],
   [
+   "the dark knight rises",
+   2012
+  ],
+  [
    "guardians of the galaxy vol 3",
    2023
+  ],
+  [
+   "wonder woman 1984",
+   2020
   ],
   [
    "captain america brave new world",
@@ -203,10 +196,6 @@
   [
    "the fantastic four first steps",
    2025
-  ],
-  [
-   "wonder woman 1984",
-   2020
   ],
   [
    "eternals",
@@ -229,16 +218,24 @@
    2022
   ],
   [
-   "spider man far from home",
-   2019
-  ],
-  [
    "spider man no way home",
    2021
   ],
   [
    "black panther wakanda forever",
    2022
+  ],
+  [
+   "spider man far from home",
+   2019
+  ],
+  [
+   "batman v superman dawn of justice",
+   2016
+  ],
+  [
+   "transformers age of extinction",
+   2014
   ],
   [
    "first man",

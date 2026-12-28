@@ -101,7 +101,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 22 · Dolby Vision.\nA hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+   "description": "In 4K since Dec 22 · HDR.\nA hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
   },
   {
    "id": "tt38884617",
@@ -185,6 +185,24 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Dec 5 · Dolby Vision · Atmos.\nRising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity."
+  },
+  {
+   "id": "tt16995302",
+   "name": "The Man with the Bag",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16995302.jpg",
+   "background": "https://images.metahub.space/background/medium/tt16995302/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
+   "releaseInfo": "2026",
+   "runtime": "114 min",
+   "imdbRating": "5.6",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 2 · Atmos.\nWhen Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back."
   },
   {
    "id": "tt35511966",
@@ -305,23 +323,6 @@
    "description": "In 4K since Nov 7 · Dolby Vision · 4K Blu-ray out.\nAfter the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way."
   },
   {
-   "id": "tt37803364",
-   "name": "Possible Love",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37803364.jpg",
-   "background": "https://images.metahub.space/background/medium/tt37803364/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37803364/img",
-   "releaseInfo": "2026",
-   "runtime": "167 min",
-   "imdbRating": "7.7",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Nov 7 · HDR · Atmos.\nFour strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment."
-  },
-  {
    "id": "tt7526136",
    "name": "Heart of the Beast",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7526136.jpg",
@@ -390,24 +391,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Dec 21 · Dolby Vision.\nMeet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme."
-  },
-  {
-   "id": "tt2056785",
-   "name": "Wildwood",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2056785.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2056785/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
-   "releaseInfo": "2026",
-   "runtime": "132 min",
-   "imdbRating": "8.7",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Dec 8 · Dolby Vision · Atmos.\nThe adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother."
   }
  ]
 }
