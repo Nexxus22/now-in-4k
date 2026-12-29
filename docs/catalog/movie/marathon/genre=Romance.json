@@ -1,6 +1,22 @@
 {
  "metas": [
   {
+   "id": "n4k-legally-blonde",
+   "name": "Legally Blonde",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-legally-blonde.jpg?v=66ab2cd7",
+   "background": "https://images.metahub.space/background/medium/tt0250494/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0250494/img",
+   "releaseInfo": "2001-2003",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 11m in total. When one ends, the next one starts.\nLegally Blonde, Legally Blonde 2: Red, White & Blonde.",
+   "imdbRating": "5.7"
+  },
+  {
    "id": "n4k-before-sunrise",
    "name": "Before Sunrise",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-before-sunrise.jpg?v=a2759249",
@@ -16,22 +32,6 @@
    "posterShape": "poster",
    "description": "3 movies · 4h 50m in total. When one ends, the next one starts.\nBefore Sunrise, Before Sunset, Before Midnight.",
    "imdbRating": "8.0"
-  },
-  {
-   "id": "n4k-legally-blonde",
-   "name": "Legally Blonde",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-legally-blonde.jpg?v=66ab2cd7",
-   "background": "https://images.metahub.space/background/medium/tt0250494/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0250494/img",
-   "releaseInfo": "2001-2003",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 3h 11m in total. When one ends, the next one starts.\nLegally Blonde, Legally Blonde 2: Red, White & Blonde.",
-   "imdbRating": "5.7"
   },
   {
    "id": "n4k-the-twilight-saga",
@@ -90,14 +90,14 @@
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-meet-the-parents.jpg?v=984bef76",
    "background": "https://images.metahub.space/background/medium/tt0212338/img",
    "logo": "https://images.metahub.space/logo/medium/tt0212338/img",
-   "releaseInfo": "2000-2010",
+   "releaseInfo": "2000-2026",
    "genres": [
     "Comedy",
     "Romance"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 21m in total. When one ends, the next one starts.\nMeet the Parents, Meet the Fockers, Little Fockers.",
+   "description": "4 movies · 7h 06m in total. When one ends, the next one starts.\nMeet the Parents, Meet the Fockers, Little Fockers, Focker-In-Law.",
    "imdbRating": "6.3"
   },
   {

@@ -1,127 +1,56 @@
 {
  "metas": [
   {
-   "id": "tt0480249",
-   "name": "I Am Legend",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0480249.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0480249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0480249/img",
-   "releaseInfo": "2007",
-   "runtime": "101 min",
-   "imdbRating": "7.2",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Avatar.\nYears after a plague kills most of humanity and transforms the rest into monsters, the sole survivor in New York City struggles valiantly to find a cure."
-  },
-  {
-   "id": "tt1022603",
-   "name": "500 Days of Summer",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1022603.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1022603/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1022603/img",
-   "releaseInfo": "2009",
-   "runtime": "95 min",
-   "imdbRating": "7.6",
+   "id": "tt0365748",
+   "name": "Shaun of the Dead",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0365748.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0365748/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0365748/img",
+   "releaseInfo": "2004",
+   "runtime": "99 min",
+   "imdbRating": "7.8",
    "genres": [
     "Comedy",
-    "Drama",
-    "Romance"
+    "Horror"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Drive.\nAfter being dumped by the girl he believes to be his soulmate, hopeless romantic Tom Hansen reflects on their relationship to try and figure out where things went wrong and how he can win her back."
+   "description": "Similar to Zombieland.\nThe uneventful, aimless lives of a London electronics salesman and his layabout roommate are disrupted by the zombie apocalypse."
   },
   {
-   "id": "tt1853728",
-   "name": "Django Unchained",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1853728.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1853728/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1853728/img",
-   "releaseInfo": "2012",
-   "runtime": "165 min",
-   "imdbRating": "8.5",
+   "id": "tt0108052",
+   "name": "Schindler's List",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0108052.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0108052/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0108052/img",
+   "releaseInfo": "1994",
+   "runtime": "195 min",
+   "imdbRating": "9.0",
    "genres": [
+    "Biography",
     "Drama",
-    "Western"
+    "History"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Whiplash.\nWith the help of a German bounty-hunter, a freed slave sets out to rescue his wife from a brutal plantation owner in Mississippi."
+   "description": "Similar to The Shawshank Redemption.\nIn German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution by the Nazis."
   },
   {
-   "id": "tt0407887",
-   "name": "The Departed",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0407887.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0407887/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0407887/img",
-   "releaseInfo": "2006",
-   "runtime": "151 min",
-   "imdbRating": "8.5",
+   "id": "tt1130884",
+   "name": "Shutter Island",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1130884.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1130884/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1130884/img",
+   "releaseInfo": "2010",
+   "runtime": "138 min",
+   "imdbRating": "8.2",
    "genres": [
-    "Crime",
-    "Drama",
+    "Mystery",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to No Country for Old Men.\nAn undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston."
-  },
-  {
-   "id": "tt7526136",
-   "name": "Heart of the Beast",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7526136.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7526136/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7526136/img",
-   "releaseInfo": "2026",
-   "runtime": "102 min",
-   "imdbRating": "7.1",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "New, and your kind of movie.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
-  },
-  {
-   "id": "tt30144839",
-   "name": "One Battle After Another",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30144839.jpg",
-   "background": "https://images.metahub.space/background/medium/tt30144839/img",
-   "logo": "https://images.metahub.space/logo/medium/tt30144839/img",
-   "releaseInfo": "2025",
-   "runtime": "162 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Crime",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "New, and your kind of movie.\nWhen their enemy resurfaces after 16 years, a group of ex-revolutionaries reunite to rescue the daughter of one of their own."
-  },
-  {
-   "id": "tt0119217",
-   "name": "Good Will Hunting",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0119217.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0119217/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0119217/img",
-   "releaseInfo": "1998",
-   "runtime": "127 min",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Whiplash.\nA therapist counsels Will Hunting, a janitor with a genius IQ."
+   "description": "Similar to Inception.\nTwo US marshals are sent to a mental institution on an inhospitable island in order to investigate the disappearance of a patient."
   },
   {
    "id": "tt0361748",
@@ -141,92 +70,20 @@
    "description": "Similar to No Country for Old Men.\nIn Nazi-occupied France during World War II, a plan to assassinate Nazi leaders by a group of Jewish U.S. soldiers coincides with a theatre owner's vengeful plans for the same."
   },
   {
-   "id": "tt0133093",
-   "name": "The Matrix",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0133093.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0133093/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0133093/img",
-   "releaseInfo": "1999",
-   "runtime": "136 min",
-   "imdbRating": "8.7",
-   "genres": [
-    "Action",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Inception.\nA computer hacker discovers that his life is nothing more than an elaborate simulation run by an evil AI."
-  },
-  {
-   "id": "tt0443706",
-   "name": "Zodiac",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0443706.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0443706/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0443706/img",
-   "releaseInfo": "2007",
-   "runtime": "157 min",
-   "imdbRating": "7.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Nightcrawler.\nBetween 1968 and 1983, a San Francisco cartoonist becomes an amateur detective obsessed with tracking down the Zodiac Killer, an unidentified individual who terrorizes Northern California with a killing spree."
-  },
-  {
-   "id": "tt3890160",
-   "name": "Baby Driver",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3890160.jpg",
-   "background": "https://images.metahub.space/background/medium/tt3890160/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3890160/img",
-   "releaseInfo": "2017",
-   "runtime": "113 min",
+   "id": "tt31193180",
+   "name": "Sinners",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31193180.jpg",
+   "background": "https://images.metahub.space/background/medium/tt31193180/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31193180/img",
+   "releaseInfo": "2025",
+   "runtime": "138 min",
    "imdbRating": "7.5",
    "genres": [
-    "Action",
-    "Crime",
-    "Drama"
+    "Horror"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to John Wick.\nCoerced into working for a crime boss, a young getaway driver must face the music when a doomed heist threatens his life, love, and freedom."
-  },
-  {
-   "id": "tt0446029",
-   "name": "Scott Pilgrim vs. the World",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0446029.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0446029/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0446029/img",
-   "releaseInfo": "2010",
-   "runtime": "113 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Zombieland.\nA young man must defeat his new girlfriend's seven evil exes, who are willing to do anything to prevent her happiness with someone else."
-  },
-  {
-   "id": "tt1345836",
-   "name": "The Dark Knight Rises",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1345836.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1345836/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1345836/img",
-   "releaseInfo": "2012",
-   "runtime": "165 min",
-   "imdbRating": "8.4",
-   "genres": [
-    "Crime",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to The Dark Knight.\nBane, an imposing terrorist, attacks Gotham City and disrupts its eight-year-long period of peace. This forces Bruce Wayne to come out of hiding and don the cape and cowl of Batman again."
+   "description": "New, and your kind of movie.\nTrying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back."
   },
   {
    "id": "tt3659388",
@@ -247,22 +104,75 @@
    "description": "Similar to Inception.\nAn astronaut stranded on Mars must rely on his ingenuity to survive and arrange a potential rescue."
   },
   {
-   "id": "tt9214772",
-   "name": "Monkey Man",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9214772.jpg",
-   "background": "https://images.metahub.space/background/medium/tt9214772/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9214772/img",
-   "releaseInfo": "2024",
-   "runtime": "122 min",
-   "imdbRating": "6.8",
+   "id": "tt0947798",
+   "name": "Black Swan",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0947798.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0947798/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0947798/img",
+   "releaseInfo": "2010",
+   "runtime": "108 min",
+   "imdbRating": "8.0",
    "genres": [
-    "Action",
-    "Crime",
+    "Drama",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "New, and your kind of movie.\nAn anonymous young man unleashes a campaign of vengeance against the corrupt leaders who murdered his mother and continue to systematically victimize the poor and powerless."
+   "description": "Similar to Drive.\nAn insecure ballerina finally gets the role she has always dreamed of, but as the pressures mount her line between reality and illusion starts to blur."
+  },
+  {
+   "id": "tt2267998",
+   "name": "Gone Girl",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2267998.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2267998/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2267998/img",
+   "releaseInfo": "2014",
+   "runtime": "149 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Nightcrawler.\nThe husband of a missing woman becomes the main suspect in her disappearance."
+  },
+  {
+   "id": "tt0446029",
+   "name": "Scott Pilgrim vs. the World",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0446029.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0446029/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0446029/img",
+   "releaseInfo": "2010",
+   "runtime": "113 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Zombieland.\nA young man must defeat his new girlfriend's seven evil exes, who are willing to do anything to prevent her happiness with someone else."
+  },
+  {
+   "id": "tt32141377",
+   "name": "28 Years Later: The Bone Temple",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32141377.jpg",
+   "background": "https://images.metahub.space/background/medium/tt32141377/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32141377/img",
+   "releaseInfo": "2026",
+   "runtime": "109 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "New, and your kind of movie.\nAs Spike is inducted into Jimmy Crystal's gang on the mainland, Dr. Kelson makes a discovery that could alter the world."
   },
   {
    "id": "tt7131622",
@@ -282,22 +192,143 @@
    "description": "Similar to Dune.\nAs Hollywood's Golden Age is winding down, a television actor and his stunt double endeavor to achieve lasting success."
   },
   {
-   "id": "tt8946378",
-   "name": "Knives Out",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8946378.jpg",
-   "background": "https://images.metahub.space/background/medium/tt8946378/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8946378/img",
-   "releaseInfo": "2019",
-   "runtime": "131 min",
-   "imdbRating": "7.9",
+   "id": "tt16419074",
+   "name": "Air",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16419074.jpg",
+   "background": "https://images.metahub.space/background/medium/tt16419074/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16419074/img",
+   "releaseInfo": "2023",
+   "runtime": "112 min",
+   "imdbRating": "7.4",
    "genres": [
-    "Comedy",
+    "Drama",
+    "Sport"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "New, and your kind of movie.\nThe history of the game-changing partnership between a then undiscovered Michael Jordan and Nike's fledgling basketball division which revolutionized the world of sports and culture with the Air Jordan brand."
+  },
+  {
+   "id": "tt7526136",
+   "name": "Heart of the Beast",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7526136.jpg",
+   "background": "https://images.metahub.space/background/medium/tt7526136/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7526136/img",
+   "releaseInfo": "2026",
+   "runtime": "102 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "New, and your kind of movie.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
+  },
+  {
+   "id": "tt0110912",
+   "name": "Pulp Fiction",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0110912.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0110912/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0110912/img",
+   "releaseInfo": "1994",
+   "runtime": "154 min",
+   "imdbRating": "8.8",
+   "genres": [
     "Crime",
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Dune.\nWhen renowned crime novelist Harlan Thrombey is found dead at his estate just after his 85th birthday, the inquisitive and debonair Detective Benoit Blanc is mysteriously enlisted to investigate."
+   "description": "Similar to Se7en.\nThe lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption."
+  },
+  {
+   "id": "tt0107290",
+   "name": "Jurassic Park",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0107290.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0107290/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0107290/img",
+   "releaseInfo": "1993",
+   "runtime": "127 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Forrest Gump.\nAn industrialist invites some experts to visit his theme park of cloned dinosaurs. After a power failure, the creatures run loose, putting everyone's lives, including his grandchildren's, in danger."
+  },
+  {
+   "id": "tt1345836",
+   "name": "The Dark Knight Rises",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1345836.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1345836/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1345836/img",
+   "releaseInfo": "2012",
+   "runtime": "165 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to The Dark Knight.\nBane, an imposing terrorist, attacks Gotham City and disrupts its eight-year-long period of peace. This forces Bruce Wayne to come out of hiding and don the cape and cowl of Batman again."
+  },
+  {
+   "id": "tt1276104",
+   "name": "Looper",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1276104.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1276104/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1276104/img",
+   "releaseInfo": "2012",
+   "runtime": "118 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Action",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Drive.\nCriminal syndicates use illegal time travel to send targets into the past to be assassinated by hitmen known as Loopers."
+  },
+  {
+   "id": "tt0480249",
+   "name": "I Am Legend",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0480249.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0480249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0480249/img",
+   "releaseInfo": "2007",
+   "runtime": "101 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Avatar.\nYears after a plague kills most of humanity and transforms the rest into monsters, the sole survivor in New York City struggles valiantly to find a cure."
+  },
+  {
+   "id": "tt13238346",
+   "name": "Past Lives",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13238346.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13238346/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13238346/img",
+   "releaseInfo": "2023",
+   "runtime": "106 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "New, and your kind of movie.\nNora and Hae Sung, two deeply connected childhood friends, are wrested apart after Nora's family emigrates from South Korea. Twenty years later, they are reunited for one fateful week as they confront notions of love and destiny."
   },
   {
    "id": "tt0409459",
@@ -318,124 +349,90 @@
    "description": "Similar to Zombieland.\nIn a version of 1985 where superheroes exist, the murder of a colleague sends active vigilante Rorschach on the trail of a conspiracy that will change the course of history."
   },
   {
-   "id": "tt12300742",
-   "name": "Bugonia",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12300742.jpg",
-   "background": "https://images.metahub.space/background/medium/tt12300742/img",
-   "logo": "https://images.metahub.space/logo/medium/tt12300742/img",
-   "releaseInfo": "2025",
-   "runtime": "119 min",
-   "imdbRating": "7.4",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "New, and your kind of movie.\nTwo conspiracy-obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth."
-  },
-  {
-   "id": "tt0120586",
-   "name": "American History X",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120586.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0120586/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0120586/img",
+   "id": "tt0119217",
+   "name": "Good Will Hunting",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0119217.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0119217/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0119217/img",
    "releaseInfo": "1998",
-   "runtime": "119 min",
-   "imdbRating": "8.5",
-   "genres": [
-    "Crime",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Se7en.\nA neo-Nazi is released from prison a changed man and hopes to prevent his younger brother from following in his footsteps."
-  },
-  {
-   "id": "tt13238346",
-   "name": "Past Lives",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13238346.jpg",
-   "background": "https://images.metahub.space/background/medium/tt13238346/img",
-   "logo": "https://images.metahub.space/logo/medium/tt13238346/img",
-   "releaseInfo": "2023",
-   "runtime": "106 min",
-   "imdbRating": "7.8",
+   "runtime": "127 min",
+   "imdbRating": "8.4",
    "genres": [
     "Drama",
     "Romance"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "New, and your kind of movie.\nNora and Hae Sung, two deeply connected childhood friends, are wrested apart after Nora's family emigrates from South Korea. Twenty years later, they are reunited for one fateful week as they confront notions of love and destiny."
+   "description": "Similar to Whiplash.\nA therapist counsels Will Hunting, a janitor with a genius IQ."
   },
   {
-   "id": "tt1130884",
-   "name": "Shutter Island",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1130884.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1130884/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1130884/img",
-   "releaseInfo": "2010",
-   "runtime": "138 min",
-   "imdbRating": "8.2",
+   "id": "tt0407887",
+   "name": "The Departed",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0407887.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0407887/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0407887/img",
+   "releaseInfo": "2006",
+   "runtime": "151 min",
+   "imdbRating": "8.5",
    "genres": [
-    "Mystery",
+    "Crime",
+    "Drama",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Inception.\nTwo US marshals are sent to a mental institution on an inhospitable island in order to investigate the disappearance of a patient."
+   "description": "Similar to No Country for Old Men.\nAn undercover cop and a mole in the police attempt to identify each other while infiltrating an Irish gang in South Boston."
   },
   {
-   "id": "tt1631867",
-   "name": "Edge of Tomorrow",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1631867.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1631867/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1631867/img",
-   "releaseInfo": "2014",
-   "runtime": "114 min",
-   "imdbRating": "7.9",
+   "id": "tt0454921",
+   "name": "The Pursuit of Happyness",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0454921.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0454921/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0454921/img",
+   "releaseInfo": "2006",
+   "runtime": "117 min",
+   "imdbRating": "8.0",
    "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to John Wick.\nA man fighting in a war against aliens must relive the same day every time he dies until he can find a way to stop their power source with the help of an elite soldier."
-  },
-  {
-   "id": "tt0209144",
-   "name": "Memento",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0209144.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0209144/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0209144/img",
-   "releaseInfo": "2001",
-   "runtime": "113 min",
-   "imdbRating": "8.4",
-   "genres": [
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to The Prestige.\nA former insurance investigator who now suffers from anterograde amnesia uses notes and tattoos to hunt down his wife's murderer."
-  },
-  {
-   "id": "tt1205489",
-   "name": "Gran Torino",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1205489.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1205489/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1205489/img",
-   "releaseInfo": "2009",
-   "runtime": "116 min",
-   "imdbRating": "8.1",
-   "genres": [
+    "Biography",
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to No Country for Old Men.\nAfter a Hmong teenager tries to steal his prized 1972 Gran Torino, a disgruntled, prejudiced Korean War veteran seeks to redeem both the boy and himself."
+   "description": "Similar to Whiplash.\nA struggling salesman takes custody of his son as he's poised to begin a life-changing professional career."
+  },
+  {
+   "id": "tt0133093",
+   "name": "The Matrix",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0133093.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0133093/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0133093/img",
+   "releaseInfo": "1999",
+   "runtime": "136 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Inception.\nA computer hacker discovers that his life is nothing more than an elaborate simulation run by an evil AI."
+  },
+  {
+   "id": "tt1853728",
+   "name": "Django Unchained",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1853728.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1853728/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1853728/img",
+   "releaseInfo": "2012",
+   "runtime": "165 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Drama",
+    "Western"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Whiplash.\nWith the help of a German bounty-hunter, a freed slave sets out to rescue his wife from a brutal plantation owner in Mississippi."
   }
  ]
 }

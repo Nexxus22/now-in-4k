@@ -1,139 +1,6 @@
 {
  "metas": [
   {
-   "id": "n4k-zombieland",
-   "name": "Zombieland",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-zombieland.jpg?v=e0cb9382",
-   "background": "https://images.metahub.space/background/medium/tt1156398/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1156398/img",
-   "releaseInfo": "2009-2019",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 3h 07m in total. When one ends, the next one starts.\nZombieland, Zombieland: Double Tap.",
-   "imdbRating": "7.0"
-  },
-  {
-   "id": "n4k-the-shining",
-   "name": "The Shining",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-shining.jpg?v=4903cdf9",
-   "background": "https://images.metahub.space/background/medium/tt0081505/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0081505/img",
-   "releaseInfo": "1980-2019",
-   "genres": [
-    "Drama",
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 4h 56m in total. When one ends, the next one starts.\nThe Shining, Doctor Sleep.",
-   "imdbRating": "7.8"
-  },
-  {
-   "id": "n4k-shaun-of-the-dead-and-hot-fuzz",
-   "name": "Shaun of the Dead and Hot Fuzz",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-shaun-of-the-dead-and-hot-fuzz.jpg?v=66707a31",
-   "background": "https://images.metahub.space/background/medium/tt0365748/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0365748/img",
-   "releaseInfo": "2004-2013",
-   "genres": [
-    "Comedy",
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "3 movies · 5h 29m in total. When one ends, the next one starts.\nShaun of the Dead, Hot Fuzz, The World's End.",
-   "imdbRating": "7.5"
-  },
-  {
-   "id": "n4k-predator",
-   "name": "Predator",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-predator.jpg?v=25d16c43",
-   "background": "https://images.metahub.space/background/medium/tt0093773/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0093773/img",
-   "releaseInfo": "1987-2025",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "6 movies · 10h 36m in total. When one ends, the next one starts.\nPredator, Predator 2, Predators, The Predator, Prey, Predator: Badlands.",
-   "imdbRating": "6.7"
-  },
-  {
-   "id": "n4k-smile",
-   "name": "Smile",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-smile.jpg?v=be462828",
-   "background": "https://images.metahub.space/background/medium/tt15474916/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15474916/img",
-   "releaseInfo": "2022-2024",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nSmile, Smile 2.",
-   "imdbRating": "6.6"
-  },
-  {
-   "id": "n4k-28-days-later",
-   "name": "28 Days Later",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-28-days-later.jpg?v=a78d9816",
-   "background": "https://images.metahub.space/background/medium/tt0289043/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0289043/img",
-   "releaseInfo": "2003-2026",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "4 movies · 7h 16m in total. When one ends, the next one starts.\n28 Days Later, 28 Weeks Later, 28 Years Later, 28 Years Later: The Bone Temple.",
-   "imdbRating": "7.0"
-  },
-  {
-   "id": "n4k-final-destination",
-   "name": "Final Destination",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-final-destination.jpg?v=de3921f3",
-   "background": "https://images.metahub.space/background/medium/tt0195714/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0195714/img",
-   "releaseInfo": "2000-2025",
-   "genres": [
-    "Horror",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "6 movies · 9h 23m in total. When one ends, the next one starts.\nFinal Destination, Final Destination 2, Final Destination 3, The Final Destination, Final Destination 5, Final Destination: Bloodlines.",
-   "imdbRating": "6.1"
-  },
-  {
-   "id": "n4k-saw",
-   "name": "Saw",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-saw.jpg?v=c5b628b",
-   "background": "https://images.metahub.space/background/medium/tt0387564/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0387564/img",
-   "releaseInfo": "2004-2023",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "10 movies · 16h 14m in total. When one ends, the next one starts.\nSaw, Saw II, Saw III, Saw IV, Saw V, Saw VI, Saw 3D, Jigsaw, Spiral, Saw X.",
-   "imdbRating": "6.1"
-  },
-  {
    "id": "n4k-scream",
    "name": "Scream",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-scream.jpg?v=7766172b",
@@ -148,38 +15,6 @@
    "posterShape": "poster",
    "description": "7 movies · 13h 30m in total. When one ends, the next one starts.\nScream, Scream 2, Scream 3, Scream 4, Scream, Scream VI, Scream 7.",
    "imdbRating": "6.3"
-  },
-  {
-   "id": "n4k-x-pearl-and-maxxxine",
-   "name": "X, Pearl and MaXXXine",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-x-pearl-and-maxxxine.jpg?v=eacd4a90",
-   "background": "https://images.metahub.space/background/medium/tt13560574/img",
-   "logo": "https://images.metahub.space/logo/medium/tt13560574/img",
-   "releaseInfo": "2022-2024",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "3 movies · 5h 11m in total. When one ends, the next one starts.\nX, Pearl, MaXXXine.",
-   "imdbRating": "6.6"
-  },
-  {
-   "id": "n4k-evil-dead",
-   "name": "Evil Dead",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-evil-dead.jpg?v=32396912",
-   "background": "https://images.metahub.space/background/medium/tt0083907/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0083907/img",
-   "releaseInfo": "1983-2023",
-   "genres": [
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "5 movies · 7h 25m in total. When one ends, the next one starts.\nThe Evil Dead, Evil Dead II, Army of Darkness, Evil Dead, Evil Dead Rise.",
-   "imdbRating": "7.1"
   },
   {
    "id": "n4k-a-quiet-place",
@@ -199,21 +34,103 @@
    "imdbRating": "7.0"
   },
   {
-   "id": "n4k-the-purge",
-   "name": "The Purge",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-purge.jpg?v=b9acf615",
-   "background": "https://images.metahub.space/background/medium/tt2184339/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2184339/img",
-   "releaseInfo": "2013-2021",
+   "id": "n4k-x-pearl-and-maxxxine",
+   "name": "X, Pearl and MaXXXine",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-x-pearl-and-maxxxine.jpg?v=eacd4a90",
+   "background": "https://images.metahub.space/background/medium/tt13560574/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13560574/img",
+   "releaseInfo": "2022-2024",
    "genres": [
     "Horror",
-    "Sci-Fi",
+    "Mystery",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 8h 17m in total. When one ends, the next one starts.\nThe Purge, The Purge: Anarchy, The Purge: Election Year, The First Purge, The Forever Purge.",
-   "imdbRating": "5.8"
+   "description": "3 movies · 5h 11m in total. When one ends, the next one starts.\nX, Pearl, MaXXXine.",
+   "imdbRating": "6.6"
+  },
+  {
+   "id": "n4k-zombieland",
+   "name": "Zombieland",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-zombieland.jpg?v=e0cb9382",
+   "background": "https://images.metahub.space/background/medium/tt1156398/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1156398/img",
+   "releaseInfo": "2009-2019",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 07m in total. When one ends, the next one starts.\nZombieland, Zombieland: Double Tap.",
+   "imdbRating": "7.0"
+  },
+  {
+   "id": "n4k-predator",
+   "name": "Predator",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-predator.jpg?v=25d16c43",
+   "background": "https://images.metahub.space/background/medium/tt0093773/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0093773/img",
+   "releaseInfo": "1987-2025",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 10h 36m in total. When one ends, the next one starts.\nPredator, Predator 2, Predators, The Predator, Prey, Predator: Badlands.",
+   "imdbRating": "6.7"
+  },
+  {
+   "id": "n4k-evil-dead",
+   "name": "Evil Dead",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-evil-dead.jpg?v=32396912",
+   "background": "https://images.metahub.space/background/medium/tt0083907/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0083907/img",
+   "releaseInfo": "1983-2023",
+   "genres": [
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 7h 25m in total. When one ends, the next one starts.\nThe Evil Dead, Evil Dead II, Army of Darkness, Evil Dead, Evil Dead Rise.",
+   "imdbRating": "7.1"
+  },
+  {
+   "id": "n4k-shaun-of-the-dead-and-hot-fuzz",
+   "name": "Shaun of the Dead and Hot Fuzz",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-shaun-of-the-dead-and-hot-fuzz.jpg?v=66707a31",
+   "background": "https://images.metahub.space/background/medium/tt0365748/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0365748/img",
+   "releaseInfo": "2004-2013",
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 29m in total. When one ends, the next one starts.\nShaun of the Dead, Hot Fuzz, The World's End.",
+   "imdbRating": "7.5"
+  },
+  {
+   "id": "n4k-saw",
+   "name": "Saw",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-saw.jpg?v=c5b628b",
+   "background": "https://images.metahub.space/background/medium/tt0387564/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0387564/img",
+   "releaseInfo": "2004-2023",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "10 movies · 16h 14m in total. When one ends, the next one starts.\nSaw, Saw II, Saw III, Saw IV, Saw V, Saw VI, Saw 3D, Jigsaw, Spiral, Saw X.",
+   "imdbRating": "6.1"
   },
   {
    "id": "n4k-the-conjuring",
@@ -231,6 +148,89 @@
    "posterShape": "poster",
    "description": "4 movies · 8h 13m in total. When one ends, the next one starts.\nThe Conjuring, The Conjuring 2, The Conjuring: The Devil Made Me Do It, The Conjuring: Last Rites.",
    "imdbRating": "6.8"
+  },
+  {
+   "id": "n4k-final-destination",
+   "name": "Final Destination",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-final-destination.jpg?v=de3921f3",
+   "background": "https://images.metahub.space/background/medium/tt0195714/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0195714/img",
+   "releaseInfo": "2000-2025",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 9h 23m in total. When one ends, the next one starts.\nFinal Destination, Final Destination 2, Final Destination 3, The Final Destination, Final Destination 5, Final Destination: Bloodlines.",
+   "imdbRating": "6.1"
+  },
+  {
+   "id": "n4k-28-days-later",
+   "name": "28 Days Later",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-28-days-later.jpg?v=a78d9816",
+   "background": "https://images.metahub.space/background/medium/tt0289043/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0289043/img",
+   "releaseInfo": "2003-2026",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 7h 16m in total. When one ends, the next one starts.\n28 Days Later, 28 Weeks Later, 28 Years Later, 28 Years Later: The Bone Temple.",
+   "imdbRating": "7.0"
+  },
+  {
+   "id": "n4k-smile",
+   "name": "Smile",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-smile.jpg?v=be462828",
+   "background": "https://images.metahub.space/background/medium/tt15474916/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15474916/img",
+   "releaseInfo": "2022-2024",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nSmile, Smile 2.",
+   "imdbRating": "6.6"
+  },
+  {
+   "id": "n4k-the-shining",
+   "name": "The Shining",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-shining.jpg?v=4903cdf9",
+   "background": "https://images.metahub.space/background/medium/tt0081505/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0081505/img",
+   "releaseInfo": "1980-2019",
+   "genres": [
+    "Drama",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 56m in total. When one ends, the next one starts.\nThe Shining, Doctor Sleep.",
+   "imdbRating": "7.8"
+  },
+  {
+   "id": "n4k-the-purge",
+   "name": "The Purge",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-purge.jpg?v=b9acf615",
+   "background": "https://images.metahub.space/background/medium/tt2184339/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2184339/img",
+   "releaseInfo": "2013-2021",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 17m in total. When one ends, the next one starts.\nThe Purge, The Purge: Anarchy, The Purge: Election Year, The First Purge, The Forever Purge.",
+   "imdbRating": "5.8"
   },
   {
    "id": "n4k-it",
