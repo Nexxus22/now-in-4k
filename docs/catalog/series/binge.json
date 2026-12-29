@@ -140,23 +140,6 @@
    "description": "Season 6 is complete · 6 episodes · finished Dec 6.\nThe Chosen is a historical drama based on the life of Jesus and those who knew him. Set against the backdrop of Roman oppression in first-century Israel, the series shares an authentic look at Jesus' revolutionary life and teachings."
   },
   {
-   "id": "tt5875444",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Slow Horses",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5875444.jpg",
-   "background": "https://images.metahub.space/background/medium/tt5875444/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
-   "releaseInfo": "2022–",
-   "runtime": "46 min",
-   "imdbRating": "8.4",
-   "genres": [
-    "Drama",
-    "Thriller"
-   ],
-   "description": "Season 6 is complete · 6 episodes · finished Oct 21.\nA dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces."
-  },
-  {
    "id": "tt2396135",
    "type": "series",
    "posterShape": "poster",
@@ -173,6 +156,23 @@
     "Mystery"
    ],
    "description": "Season 11 is complete · 6 episodes · finished Dec 17.\nA local police team investigates crimes within the close-knit island community of Shetland."
+  },
+  {
+   "id": "tt5875444",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Slow Horses",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5875444.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5875444/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
+   "releaseInfo": "2022–",
+   "runtime": "46 min",
+   "imdbRating": "8.4",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "description": "Season 6 is complete · 6 episodes · finished Oct 21.\nA dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces."
   },
   {
    "id": "tt1094229",
@@ -398,6 +398,24 @@
    "description": "Season 7 is complete · 6 episodes · finished Oct 22.\nThe heartwarming life and work of country vets in the 1930s and 1940s Yorkshire Dales, based on the beloved books by James Herriot."
   },
   {
+   "id": "tt26545992",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Lanterns",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26545992.jpg",
+   "background": "https://images.metahub.space/background/medium/tt26545992/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26545992/img",
+   "releaseInfo": "2026–",
+   "runtime": "53 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Season 1 is complete · 8 episodes · finished Oct 4.\nLanterns follows new recruit John Stewart and Lantern legend Hal Jordan, two intergalactic cops drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland."
+  },
+  {
    "id": "tt17491088",
    "type": "series",
    "posterShape": "poster",
@@ -486,24 +504,6 @@
    "description": "Season 3 is complete · 6 episodes · finished Dec 10.\nChristmas store owner Emily Lane's sleuthing skills are put to the test as she investigates local murders. Despite Detective Sam Wilner's growing affection for her, Emily's enigmatic past raises suspicions about her true motives."
   },
   {
-   "id": "tt7526498",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Shakespeare & Hathaway: Private Investigators",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7526498.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7526498/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7526498/img",
-   "releaseInfo": "2018–",
-   "runtime": "44 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Season 6 is complete · 10 episodes · finished Nov 25.\nAn oddball couple of private detectives named Luella Shakespeare and Frank Hathaway investigate crime in Stratford-upon-Avon."
-  },
-  {
    "id": "tt7414406",
    "type": "series",
    "posterShape": "poster",
@@ -537,24 +537,6 @@
     "Thriller"
    ],
    "description": "Season 7 is complete · 6 episodes · finished Nov 29.\nWhen Eliza Scarlet's father dies, he leaves her penniless, but she resolves to continue his detective agency. To operate in a male-dominated world, though, she needs a partner - step forward a detective known as the Duke."
-  },
-  {
-   "id": "tt26545992",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Lanterns",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26545992.jpg",
-   "background": "https://images.metahub.space/background/medium/tt26545992/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26545992/img",
-   "releaseInfo": "2026–",
-   "runtime": "53 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Season 1 is complete · 8 episodes · finished Oct 4.\nLanterns follows new recruit John Stewart and Lantern legend Hal Jordan, two intergalactic cops drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland."
   },
   {
    "id": "tt11540908",
@@ -641,22 +623,6 @@
     "Thriller"
    ],
    "description": "Season 4 is complete · 6 episodes · finished Sep 29.\nFollows rookie police officers working in Belfast, a city in which being a frontline response cop comes with unique pressures and dangers."
-  },
-  {
-   "id": "tt0862614",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Not Going Out",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0862614.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0862614/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0862614/img",
-   "releaseInfo": "2006–",
-   "runtime": "28 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy"
-   ],
-   "description": "Season 15 is complete · 6 episodes · finished Sep 23.\nA slacker named Lee navigates life alongside his best friend Tim, his struggling landlady, his love interest Lucy, and Tim's well-meaning but clueless girlfriend Daisy."
   }
  ]
 }
