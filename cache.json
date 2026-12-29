@@ -23,14 +23,8 @@
  "how to rob a bank|2026": {
   "first": "2026-12-08"
  },
- "the man with the bag|2026": {
-  "first": "2026-12-02"
- },
  "la bola negra|2026": {
   "first": "2026-12-02"
- },
- "whalefall|2026": {
-  "first": "2026-11-30"
  },
  "street fighter|2026": {
   "first": "2026-11-26"
@@ -44,14 +38,8 @@
  "the odyssey|2026": {
   "first": "2026-11-07"
  },
- "possible love|2026": {
-  "first": "2026-11-07"
- },
  "heart of the beast|2026": {
   "first": "2026-11-05"
- },
- "avatar aang the last airbender|2026": {
-  "first": "2026-11-04"
  },
  "primetime|2026": {
   "first": "2026-11-04"
@@ -59,10 +47,10 @@
  "resident evil|2026": {
   "first": "2026-11-02"
  },
- "forgotten island|2026": {
-  "first": "2026-10-28"
- },
  "verity|2026": {
+  "first": "2026-10-27"
+ },
+ "forgotten island|2026": {
   "first": "2026-10-27"
  },
  "the cat in the hat|2026": {
@@ -70,28 +58,36 @@
  },
  "imax": [
   [
-   "oppenheimer",
-   2023
+   "the odyssey",
+   2026
   ],
   [
    "interstellar",
    2014
   ],
   [
-   "captain america civil war",
-   2016
-  ],
-  [
-   "the odyssey",
+   "street fighter",
    2026
   ],
   [
-   "tenet",
-   2020
+   "oppenheimer",
+   2023
   ],
   [
    "project hail mary",
    2026
+  ],
+  [
+   "sinners",
+   2025
+  ],
+  [
+   "guardians of the galaxy",
+   2014
+  ],
+  [
+   "tenet",
+   2020
   ],
   [
    "the dark knight",
@@ -100,18 +96,6 @@
   [
    "mission impossible fallout",
    2018
-  ],
-  [
-   "first man",
-   2018
-  ],
-  [
-   "star trek into darkness",
-   2013
-  ],
-  [
-   "mission impossible the final reckoning",
-   2025
   ],
   [
    "tron legacy",
@@ -126,16 +110,12 @@
    2021
   ],
   [
-   "dunkirk",
-   2017
-  ],
-  [
-   "batman v superman dawn of justice",
-   2016
-  ],
-  [
    "black panther wakanda forever",
    2022
+  ],
+  [
+   "dunkirk",
+   2017
   ],
   [
    "ant man and the wasp quantumania",
@@ -146,24 +126,8 @@
    2018
   ],
   [
-   "guardians of the galaxy",
-   2014
-  ],
-  [
-   "transformers age of extinction",
-   2014
-  ],
-  [
    "the dark knight rises",
    2012
-  ],
-  [
-   "top gun maverick",
-   2022
-  ],
-  [
-   "avengers endgame",
-   2019
   ],
   [
    "iron man",
@@ -174,6 +138,10 @@
    2021
   ],
   [
+   "avengers endgame",
+   2019
+  ],
+  [
    "avengers infinity war",
    2018
   ],
@@ -182,24 +150,28 @@
    2022
   ],
   [
-   "guardians of the galaxy vol 2",
-   2017
+   "top gun maverick",
+   2022
   ],
   [
-   "the hunger games catching fire",
-   2013
+   "guardians of the galaxy vol 2",
+   2017
   ],
   [
    "black panther",
    2018
   ],
   [
-   "street fighter",
-   2026
+   "captain america civil war",
+   2016
   ],
   [
    "wonder woman 1984",
    2020
+  ],
+  [
+   "mission impossible the final reckoning",
+   2025
   ],
   [
    "guardians of the galaxy vol 3",
@@ -226,16 +198,36 @@
    2022
   ],
   [
-   "spider man brand new day",
-   2026
+   "the hunger games catching fire",
+   2013
   ],
   [
    "spider man far from home",
    2019
   ],
   [
+   "spider man brand new day",
+   2026
+  ],
+  [
    "spider man no way home",
    2021
+  ],
+  [
+   "first man",
+   2018
+  ],
+  [
+   "star trek into darkness",
+   2013
+  ],
+  [
+   "batman v superman dawn of justice",
+   2016
+  ],
+  [
+   "transformers age of extinction",
+   2014
   ],
   [
    "how to train your dragon",
@@ -255,10 +247,6 @@
   ],
   [
    "the fantastic four first steps",
-   2025
-  ],
-  [
-   "sinners",
    2025
   ],
   [
