@@ -34,6 +34,24 @@
    "description": "In 4K since Dec 28 · Dolby Vision · Atmos.\nRevisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell."
   },
   {
+   "id": "tt38773219",
+   "name": "Ebenezer",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38773219.jpg",
+   "background": "https://images.metahub.space/background/medium/tt38773219/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38773219/img",
+   "releaseInfo": "2026",
+   "runtime": "115 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 28 · Atmos.\nA thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption."
+  },
+  {
    "id": "tt31450459",
    "name": "Digger",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31450459.jpg",
@@ -41,6 +59,7 @@
    "logo": "https://images.metahub.space/logo/medium/tt31450459/img",
    "releaseInfo": "2026",
    "runtime": "129 min",
+   "imdbRating": "7.4",
    "genres": [
     "Comedy",
     "Drama"
@@ -84,6 +103,24 @@
    "description": "In 4K since Dec 23 · Dolby Vision · Atmos.\nShowcases more of Cliff Booth's backstory in his new role as a Hollywood fixer."
   },
   {
+   "id": "tt18270542",
+   "name": "Ray Gunn",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18270542.jpg",
+   "background": "https://images.metahub.space/background/medium/tt18270542/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
+   "releaseInfo": "2026",
+   "runtime": "120 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 19 · Dolby Vision · Atmos.\nIn Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
+  },
+  {
    "id": "tt11995650",
    "name": "I Play Rocky",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11995650.jpg",
@@ -97,7 +134,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 15 · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
+   "description": "In 4K since Dec 15 · Dolby Vision · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
   },
   {
    "id": "tt38807532",
@@ -233,7 +270,24 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Nov 5 · Dolby Vision.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
+   "description": "In 4K since Nov 5 · Dolby Vision · Atmos.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
+  },
+  {
+   "id": "tt18259538",
+   "name": "Avatar Aang: The Last Airbender",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18259538.jpg",
+   "background": "https://images.metahub.space/background/medium/tt18259538/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18259538/img",
+   "releaseInfo": "2026",
+   "runtime": "99 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Nov 4 · Dolby Vision · Atmos · 4K Blu-ray out.\nAvatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands."
   },
   {
    "id": "tt34206385",

@@ -259,23 +259,6 @@
    "description": "Season 4 is complete · 10 episodes · finished Oct 7.\nAmerican college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans."
   },
   {
-   "id": "tt13111078",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Lioness",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13111078.jpg",
-   "background": "https://images.metahub.space/background/medium/tt13111078/img",
-   "logo": "https://images.metahub.space/logo/medium/tt13111078/img",
-   "releaseInfo": "2023–",
-   "runtime": "49 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "description": "Season 3 is complete · 8 episodes · finished Sep 20.\nCIA operative Joe McNamara and her team attempt to balance their personal and professional lives as the tip of the spear in the agency's war on terror."
-  },
-  {
    "id": "tt12590266",
    "type": "series",
    "posterShape": "poster",
@@ -381,6 +364,24 @@
    "description": "Season 2 is complete · 8 episodes · finished Oct 21.\nA former Navy SEAL officer investigates why his entire platoon was ambushed during a high-stakes covert mission."
   },
   {
+   "id": "tt26545992",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Lanterns",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26545992.jpg",
+   "background": "https://images.metahub.space/background/medium/tt26545992/img",
+   "logo": "https://images.metahub.space/logo/medium/tt26545992/img",
+   "releaseInfo": "2026–",
+   "runtime": "53 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "description": "Season 1 is complete · 8 episodes · finished Oct 4.\nLanterns follows new recruit John Stewart and Lantern legend Hal Jordan, two intergalactic cops drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland."
+  },
+  {
    "id": "tt10590066",
    "type": "series",
    "posterShape": "poster",
@@ -396,24 +397,6 @@
     "Drama"
    ],
    "description": "Season 7 is complete · 6 episodes · finished Oct 22.\nThe heartwarming life and work of country vets in the 1930s and 1940s Yorkshire Dales, based on the beloved books by James Herriot."
-  },
-  {
-   "id": "tt26545992",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Lanterns",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26545992.jpg",
-   "background": "https://images.metahub.space/background/medium/tt26545992/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26545992/img",
-   "releaseInfo": "2026–",
-   "runtime": "53 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Crime",
-    "Drama"
-   ],
-   "description": "Season 1 is complete · 8 episodes · finished Oct 4.\nLanterns follows new recruit John Stewart and Lantern legend Hal Jordan, two intergalactic cops drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland."
   },
   {
    "id": "tt17491088",
@@ -504,23 +487,6 @@
    "description": "Season 3 is complete · 6 episodes · finished Dec 10.\nChristmas store owner Emily Lane's sleuthing skills are put to the test as she investigates local murders. Despite Detective Sam Wilner's growing affection for her, Emily's enigmatic past raises suspicions about her true motives."
   },
   {
-   "id": "tt7414406",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "All American",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7414406.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7414406/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7414406/img",
-   "releaseInfo": "2018–2026",
-   "runtime": "43 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Drama",
-    "Sport"
-   ],
-   "description": "Season 8 is complete · 13 episodes · finished Sep 28.\nWhen a star high school football player from South Central is recruited to play for Beverly Hills High School, two separate worlds collide."
-  },
-  {
    "id": "tt8270592",
    "type": "series",
    "posterShape": "poster",
@@ -537,6 +503,23 @@
     "Thriller"
    ],
    "description": "Season 7 is complete · 6 episodes · finished Nov 29.\nWhen Eliza Scarlet's father dies, he leaves her penniless, but she resolves to continue his detective agency. To operate in a male-dominated world, though, she needs a partner - step forward a detective known as the Duke."
+  },
+  {
+   "id": "tt7414406",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "All American",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7414406.jpg",
+   "background": "https://images.metahub.space/background/medium/tt7414406/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7414406/img",
+   "releaseInfo": "2018–2026",
+   "runtime": "43 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Drama",
+    "Sport"
+   ],
+   "description": "Season 8 is complete · 13 episodes · finished Sep 28.\nWhen a star high school football player from South Central is recruited to play for Beverly Hills High School, two separate worlds collide."
   },
   {
    "id": "tt11540908",
