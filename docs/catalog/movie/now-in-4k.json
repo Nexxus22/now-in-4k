@@ -49,7 +49,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 28 · Atmos.\nA thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption."
+   "description": "In 4K since Dec 28 · Dolby Vision · Atmos.\nA thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption."
   },
   {
    "id": "tt31450459",
@@ -103,24 +103,6 @@
    "description": "In 4K since Dec 23 · Dolby Vision · Atmos.\nShowcases more of Cliff Booth's backstory in his new role as a Hollywood fixer."
   },
   {
-   "id": "tt18270542",
-   "name": "Ray Gunn",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18270542.jpg",
-   "background": "https://images.metahub.space/background/medium/tt18270542/img",
-   "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
-   "releaseInfo": "2026",
-   "runtime": "120 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Animation",
-    "Action",
-    "Adventure"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Dec 19 · Dolby Vision · Atmos.\nIn Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
-  },
-  {
    "id": "tt11995650",
    "name": "I Play Rocky",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11995650.jpg",
@@ -171,6 +153,42 @@
    "description": "In 4K since Dec 8 · Dolby Vision.\nBank robbers are posting their heists on social media, causing police to chase them."
   },
   {
+   "id": "tt34890576",
+   "name": "Clayface",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34890576.jpg",
+   "background": "https://images.metahub.space/background/medium/tt34890576/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34890576/img",
+   "releaseInfo": "2026",
+   "runtime": "109 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 5 · Dolby Vision.\nRising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity."
+  },
+  {
+   "id": "tt16995302",
+   "name": "The Man with the Bag",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16995302.jpg",
+   "background": "https://images.metahub.space/background/medium/tt16995302/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
+   "releaseInfo": "2026",
+   "runtime": "114 min",
+   "imdbRating": "5.6",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 2 · Atmos.\nWhen Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back."
+  },
+  {
    "id": "tt35511966",
    "name": "La bola negra",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35511966.jpg",
@@ -203,6 +221,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Nov 26 · Dolby Vision.\nStreet Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction."
+  },
+  {
+   "id": "tt45368240",
+   "name": "You Can See Everything",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45368240.jpg",
+   "background": "https://images.metahub.space/background/medium/tt45368240/img",
+   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
+   "releaseInfo": "2026",
+   "runtime": "175 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Nov 24 · Dolby Vision · Atmos.\nThirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey."
   },
   {
    "id": "tt35410859",
@@ -270,24 +305,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Nov 5 · Dolby Vision · Atmos.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
-  },
-  {
-   "id": "tt18259538",
-   "name": "Avatar Aang: The Last Airbender",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18259538.jpg",
-   "background": "https://images.metahub.space/background/medium/tt18259538/img",
-   "logo": "https://images.metahub.space/logo/medium/tt18259538/img",
-   "releaseInfo": "2026",
-   "runtime": "99 min",
-   "genres": [
-    "Animation",
-    "Action",
-    "Adventure"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Nov 4 · Dolby Vision · Atmos · 4K Blu-ray out.\nAvatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands."
+   "description": "In 4K since Nov 5 · Dolby Vision.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
   },
   {
    "id": "tt34206385",
@@ -305,7 +323,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Nov 4 · Dolby Vision · Atmos.\nIn 2006, To Catch a Predator host Chris Hansen sets out to make television history."
+   "description": "In 4K since Nov 3 · Dolby Vision · Atmos.\nIn 2006, To Catch a Predator host Chris Hansen sets out to make television history."
   },
   {
    "id": "tt35538033",
@@ -358,6 +376,24 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Oct 27 · Dolby Vision · Atmos · 4K Blu-ray out.\nTwo best friends become stranded on the mystical world of Nakali, where their only escape might cost them their shared lifetime of memories."
+  },
+  {
+   "id": "tt21285562",
+   "name": "The Dog Stars",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21285562.jpg",
+   "background": "https://images.metahub.space/background/medium/tt21285562/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21285562/img",
+   "releaseInfo": "2026",
+   "runtime": "119 min",
+   "imdbRating": "6.2",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Oct 26 · Dolby Vision · Atmos · 4K Blu-ray out.\nIn a post-apocalyptic world, a virus wipes out humanity. Survivors face roaming scavengers called Reapers. Protagonist Hig, a pilot, survived the flu but lost his wife."
   },
   {
    "id": "tt2321555",

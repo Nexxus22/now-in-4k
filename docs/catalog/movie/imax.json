@@ -389,6 +389,24 @@
    "description": "IMAX version: taller picture, smaller black bars.\nParanormal investigators Ed and Lorraine Warren take on one last terrifying case involving mysterious entities they must confront."
   },
   {
+   "id": "tt9685342",
+   "name": "A Writer's Odyssey",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9685342.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9685342/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9685342/img",
+   "releaseInfo": "2021",
+   "runtime": "130 min",
+   "imdbRating": "6.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "IMAX version: taller picture, smaller black bars.\nSix years after the abduction of his daughter, a man is hired to kill the author of a fantasy novel, but the world of the novel seems to intersect with reality."
+  },
+  {
    "id": "tt6604188",
    "name": "Tron: Ares",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6604188.jpg",

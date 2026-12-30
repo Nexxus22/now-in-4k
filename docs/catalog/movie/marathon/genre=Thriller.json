@@ -1,12 +1,78 @@
 {
  "metas": [
   {
-   "id": "n4k-the-equalizer",
-   "name": "The Equalizer",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-equalizer.jpg?v=8d5f18cc",
-   "background": "https://images.metahub.space/background/medium/tt0455944/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0455944/img",
-   "releaseInfo": "2014-2023",
+   "id": "n4k-final-destination",
+   "name": "Final Destination",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-final-destination.jpg?v=de3921f3",
+   "background": "https://images.metahub.space/background/medium/tt0195714/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0195714/img",
+   "releaseInfo": "2000-2025",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "6 movies · 9h 23m in total. When one ends, the next one starts.\nFinal Destination, Final Destination 2, Final Destination 3, The Final Destination, Final Destination 5, Final Destination: Bloodlines.",
+   "imdbRating": "6.1"
+  },
+  {
+   "id": "n4k-saw",
+   "name": "Saw",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-saw.jpg?v=c5b628b",
+   "background": "https://images.metahub.space/background/medium/tt0387564/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0387564/img",
+   "releaseInfo": "2004-2023",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "10 movies · 16h 14m in total. When one ends, the next one starts.\nSaw, Saw II, Saw III, Saw IV, Saw V, Saw VI, Saw 3D, Jigsaw, Spiral, Saw X.",
+   "imdbRating": "6.1"
+  },
+  {
+   "id": "n4k-sin-city",
+   "name": "Sin City",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-sin-city.jpg?v=588c6f51",
+   "background": "https://images.metahub.space/background/medium/tt0401792/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0401792/img",
+   "releaseInfo": "2005-2014",
+   "genres": [
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 46m in total. When one ends, the next one starts.\nSin City, Sin City: A Dame to Kill For.",
+   "imdbRating": "7.2"
+  },
+  {
+   "id": "n4k-the-purge",
+   "name": "The Purge",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-purge.jpg?v=b9acf615",
+   "background": "https://images.metahub.space/background/medium/tt2184339/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2184339/img",
+   "releaseInfo": "2013-2021",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 17m in total. When one ends, the next one starts.\nThe Purge, The Purge: Anarchy, The Purge: Election Year, The First Purge, The Forever Purge.",
+   "imdbRating": "5.8"
+  },
+  {
+   "id": "n4k-kill-bill",
+   "name": "Kill Bill",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-kill-bill.jpg?v=c3bd9484",
+   "background": "https://images.metahub.space/background/medium/tt0266697/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0266697/img",
+   "releaseInfo": "2003-2004",
    "genres": [
     "Action",
     "Crime",
@@ -14,8 +80,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 6h 02m in total. When one ends, the next one starts.\nThe Equalizer, The Equalizer 2, The Equalizer 3.",
-   "imdbRating": "6.9"
+   "description": "2 movies · 4h 07m in total. When one ends, the next one starts.\nKill Bill: Vol. 1, Kill Bill: Vol. 2.",
+   "imdbRating": "8.1"
   },
   {
    "id": "n4k-john-wick",
@@ -33,6 +99,57 @@
    "posterShape": "poster",
    "description": "5 movies · 10h 49m in total. When one ends, the next one starts.\nJohn Wick, John Wick: Chapter 2, John Wick: Chapter 3 - Parabellum, John Wick: Chapter 4, Ballerina.",
    "imdbRating": "7.3"
+  },
+  {
+   "id": "n4k-the-equalizer",
+   "name": "The Equalizer",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-equalizer.jpg?v=8d5f18cc",
+   "background": "https://images.metahub.space/background/medium/tt0455944/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0455944/img",
+   "releaseInfo": "2014-2023",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 6h 02m in total. When one ends, the next one starts.\nThe Equalizer, The Equalizer 2, The Equalizer 3.",
+   "imdbRating": "6.9"
+  },
+  {
+   "id": "n4k-smile",
+   "name": "Smile",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-smile.jpg?v=be462828",
+   "background": "https://images.metahub.space/background/medium/tt15474916/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15474916/img",
+   "releaseInfo": "2022-2024",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nSmile, Smile 2.",
+   "imdbRating": "6.6"
+  },
+  {
+   "id": "n4k-the-conjuring",
+   "name": "The Conjuring",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-conjuring.jpg?v=bc98e340",
+   "background": "https://images.metahub.space/background/medium/tt1457767/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1457767/img",
+   "releaseInfo": "2013-2025",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 8h 13m in total. When one ends, the next one starts.\nThe Conjuring, The Conjuring 2, The Conjuring: The Devil Made Me Do It, The Conjuring: Last Rites.",
+   "imdbRating": "6.8"
   },
   {
    "id": "n4k-die-hard",
@@ -67,23 +184,6 @@
    "imdbRating": "6.8"
   },
   {
-   "id": "n4k-hannibal-lecter",
-   "name": "Hannibal Lecter",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-hannibal-lecter.jpg?v=7bbd3799",
-   "background": "https://images.metahub.space/background/medium/tt0091474/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0091474/img",
-   "releaseInfo": "1986-2007",
-   "genres": [
-    "Crime",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "5 movies · 10h 15m in total. When one ends, the next one starts.\nManhunter, The Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising.",
-   "imdbRating": "7.2"
-  },
-  {
    "id": "n4k-x-pearl-and-maxxxine",
    "name": "X, Pearl and MaXXXine",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-x-pearl-and-maxxxine.jpg?v=eacd4a90",
@@ -101,12 +201,12 @@
    "imdbRating": "6.6"
   },
   {
-   "id": "n4k-mission-impossible",
-   "name": "Mission: Impossible",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-mission-impossible.jpg?v=a85db9cd",
-   "background": "https://images.metahub.space/background/medium/tt0117060/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0117060/img",
-   "releaseInfo": "1996-2025",
+   "id": "n4k-daniel-craigs-james-bond",
+   "name": "Daniel Craig's James Bond",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-daniel-craigs-james-bond.jpg?v=3cf2d44",
+   "background": "https://images.metahub.space/background/medium/tt0381061/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0381061/img",
+   "releaseInfo": "2006-2021",
    "genres": [
     "Action",
     "Adventure",
@@ -114,24 +214,42 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "8 movies · 18h 25m in total. When one ends, the next one starts.\nMission: Impossible, Mission: Impossible II, Mission: Impossible III, Mission: Impossible - Ghost Protocol, Mission: Impossible - Rogue Nation, Mission: Impossible - Fallout, Mission: Impossible - Dead Reckoning Part One, Mission: Impossible - The Final Reckoning.",
-   "imdbRating": "7.2"
+   "description": "5 movies · 11h 44m in total. When one ends, the next one starts.\nCasino Royale, Quantum of Solace, Skyfall, Spectre, No Time to Die.",
+   "imdbRating": "7.3"
   },
   {
-   "id": "n4k-sin-city",
-   "name": "Sin City",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-sin-city.jpg?v=588c6f51",
-   "background": "https://images.metahub.space/background/medium/tt0401792/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0401792/img",
-   "releaseInfo": "2005-2014",
+   "id": "n4k-lethal-weapon",
+   "name": "Lethal Weapon",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-lethal-weapon.jpg?v=8c1098d2",
+   "background": "https://images.metahub.space/background/medium/tt0093409/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0093409/img",
+   "releaseInfo": "1987-1998",
    "genres": [
+    "Action",
     "Crime",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "2 movies · 3h 46m in total. When one ends, the next one starts.\nSin City, Sin City: A Dame to Kill For.",
-   "imdbRating": "7.2"
+   "description": "4 movies · 7h 49m in total. When one ends, the next one starts.\nLethal Weapon, Lethal Weapon 2, Lethal Weapon 3, Lethal Weapon 4.",
+   "imdbRating": "7.0"
+  },
+  {
+   "id": "n4k-now-you-see-me",
+   "name": "Now You See Me",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-now-you-see-me.jpg?v=4eb3bf5e",
+   "background": "https://images.metahub.space/background/medium/tt1670345/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1670345/img",
+   "releaseInfo": "2013-2025",
+   "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 57m in total. When one ends, the next one starts.\nNow You See Me, Now You See Me 2, Now You See Me: Now You Don't.",
+   "imdbRating": "6.5"
   },
   {
    "id": "n4k-jason-bourne",
@@ -148,23 +266,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "5 movies · 10h 00m in total. When one ends, the next one starts.\nThe Bourne Identity, The Bourne Supremacy, The Bourne Ultimatum, The Bourne Legacy, Jason Bourne.",
-   "imdbRating": "7.3"
-  },
-  {
-   "id": "n4k-daniel-craigs-james-bond",
-   "name": "Daniel Craig's James Bond",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-daniel-craigs-james-bond.jpg?v=3cf2d44",
-   "background": "https://images.metahub.space/background/medium/tt0381061/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0381061/img",
-   "releaseInfo": "2006-2021",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "5 movies · 11h 44m in total. When one ends, the next one starts.\nCasino Royale, Quantum of Solace, Skyfall, Spectre, No Time to Die.",
    "imdbRating": "7.3"
   },
   {
@@ -185,79 +286,12 @@
    "imdbRating": "6.4"
   },
   {
-   "id": "n4k-saw",
-   "name": "Saw",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-saw.jpg?v=c5b628b",
-   "background": "https://images.metahub.space/background/medium/tt0387564/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0387564/img",
-   "releaseInfo": "2004-2023",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "10 movies · 16h 14m in total. When one ends, the next one starts.\nSaw, Saw II, Saw III, Saw IV, Saw V, Saw VI, Saw 3D, Jigsaw, Spiral, Saw X.",
-   "imdbRating": "6.1"
-  },
-  {
-   "id": "n4k-the-conjuring",
-   "name": "The Conjuring",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-conjuring.jpg?v=bc98e340",
-   "background": "https://images.metahub.space/background/medium/tt1457767/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1457767/img",
-   "releaseInfo": "2013-2025",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "4 movies · 8h 13m in total. When one ends, the next one starts.\nThe Conjuring, The Conjuring 2, The Conjuring: The Devil Made Me Do It, The Conjuring: Last Rites.",
-   "imdbRating": "6.8"
-  },
-  {
-   "id": "n4k-lethal-weapon",
-   "name": "Lethal Weapon",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-lethal-weapon.jpg?v=8c1098d2",
-   "background": "https://images.metahub.space/background/medium/tt0093409/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0093409/img",
-   "releaseInfo": "1987-1998",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "4 movies · 7h 49m in total. When one ends, the next one starts.\nLethal Weapon, Lethal Weapon 2, Lethal Weapon 3, Lethal Weapon 4.",
-   "imdbRating": "7.0"
-  },
-  {
-   "id": "n4k-final-destination",
-   "name": "Final Destination",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-final-destination.jpg?v=de3921f3",
-   "background": "https://images.metahub.space/background/medium/tt0195714/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0195714/img",
-   "releaseInfo": "2000-2025",
-   "genres": [
-    "Horror",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "6 movies · 9h 23m in total. When one ends, the next one starts.\nFinal Destination, Final Destination 2, Final Destination 3, The Final Destination, Final Destination 5, Final Destination: Bloodlines.",
-   "imdbRating": "6.1"
-  },
-  {
-   "id": "n4k-now-you-see-me",
-   "name": "Now You See Me",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-now-you-see-me.jpg?v=4eb3bf5e",
-   "background": "https://images.metahub.space/background/medium/tt1670345/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1670345/img",
-   "releaseInfo": "2013-2025",
+   "id": "n4k-hannibal-lecter",
+   "name": "Hannibal Lecter",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-hannibal-lecter.jpg?v=7bbd3799",
+   "background": "https://images.metahub.space/background/medium/tt0091474/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0091474/img",
+   "releaseInfo": "1986-2007",
    "genres": [
     "Crime",
     "Mystery",
@@ -265,42 +299,8 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 5h 57m in total. When one ends, the next one starts.\nNow You See Me, Now You See Me 2, Now You See Me: Now You Don't.",
-   "imdbRating": "6.5"
-  },
-  {
-   "id": "n4k-kill-bill",
-   "name": "Kill Bill",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-kill-bill.jpg?v=c3bd9484",
-   "background": "https://images.metahub.space/background/medium/tt0266697/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0266697/img",
-   "releaseInfo": "2003-2004",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 4h 07m in total. When one ends, the next one starts.\nKill Bill: Vol. 1, Kill Bill: Vol. 2.",
-   "imdbRating": "8.1"
-  },
-  {
-   "id": "n4k-smile",
-   "name": "Smile",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-smile.jpg?v=be462828",
-   "background": "https://images.metahub.space/background/medium/tt15474916/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15474916/img",
-   "releaseInfo": "2022-2024",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 4h 02m in total. When one ends, the next one starts.\nSmile, Smile 2.",
-   "imdbRating": "6.6"
+   "description": "5 movies · 10h 15m in total. When one ends, the next one starts.\nManhunter, The Silence of the Lambs, Hannibal, Red Dragon, Hannibal Rising.",
+   "imdbRating": "7.2"
   },
   {
    "id": "n4k-extraction",
@@ -320,21 +320,21 @@
    "imdbRating": "6.9"
   },
   {
-   "id": "n4k-the-purge",
-   "name": "The Purge",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-purge.jpg?v=b9acf615",
-   "background": "https://images.metahub.space/background/medium/tt2184339/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2184339/img",
-   "releaseInfo": "2013-2021",
+   "id": "n4k-mission-impossible",
+   "name": "Mission: Impossible",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-mission-impossible.jpg?v=a85db9cd",
+   "background": "https://images.metahub.space/background/medium/tt0117060/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0117060/img",
+   "releaseInfo": "1996-2025",
    "genres": [
-    "Horror",
-    "Sci-Fi",
+    "Action",
+    "Adventure",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "5 movies · 8h 17m in total. When one ends, the next one starts.\nThe Purge, The Purge: Anarchy, The Purge: Election Year, The First Purge, The Forever Purge.",
-   "imdbRating": "5.8"
+   "description": "8 movies · 18h 25m in total. When one ends, the next one starts.\nMission: Impossible, Mission: Impossible II, Mission: Impossible III, Mission: Impossible - Ghost Protocol, Mission: Impossible - Rogue Nation, Mission: Impossible - Fallout, Mission: Impossible - Dead Reckoning Part One, Mission: Impossible - The Final Reckoning.",
+   "imdbRating": "7.2"
   },
   {
    "id": "n4k-james-bond",
