@@ -259,6 +259,23 @@
    "description": "Season 4 is complete · 10 episodes · finished Oct 7.\nAmerican college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans."
   },
   {
+   "id": "tt18224594",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Blade Runner 2099",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18224594.jpg",
+   "background": "https://images.metahub.space/background/medium/tt18224594/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18224594/img",
+   "releaseInfo": "2026",
+   "runtime": "57 min",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mystery"
+   ],
+   "description": "Season 1 is complete · 8 episodes · finished Nov 24.\nTakes place fifty years after the events of \"Blade Runner 2049\"."
+  },
+  {
    "id": "tt12590266",
    "type": "series",
    "posterShape": "poster",
@@ -275,23 +292,6 @@
     "Adventure"
    ],
    "description": "Season 2 is complete · 10 episodes · finished Oct 20.\nA Street Kid trying to survive in a technology and body modification-obsessed city of the future. Having everything to lose, he chooses to stay alive by becoming an Edgerunner, a Mercenary outlaw also known as a Cyberpunk."
-  },
-  {
-   "id": "tt18224594",
-   "type": "series",
-   "posterShape": "poster",
-   "name": "Blade Runner 2099",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18224594.jpg",
-   "background": "https://images.metahub.space/background/medium/tt18224594/img",
-   "logo": "https://images.metahub.space/logo/medium/tt18224594/img",
-   "releaseInfo": "2026",
-   "runtime": "57 min",
-   "genres": [
-    "Action",
-    "Drama",
-    "Mystery"
-   ],
-   "description": "Season 1 is complete · 8 episodes · finished Nov 24.\nTakes place fifty years after the events of \"Blade Runner 2049\"."
   },
   {
    "id": "tt40197357",
@@ -555,6 +555,24 @@
     "Romance"
    ],
    "description": "Season 3 is complete · 10 episodes · finished Oct 22.\nAn agnostic sex podcaster and a newly single rabbi fall in love; discovering if their relationship can survive their wildly different lives and meddling families."
+  },
+  {
+   "id": "tt23148340",
+   "type": "series",
+   "posterShape": "poster",
+   "name": "Crystal Lake",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt23148340.jpg",
+   "background": "https://images.metahub.space/background/medium/tt23148340/img",
+   "logo": "https://images.metahub.space/logo/medium/tt23148340/img",
+   "releaseInfo": "2026–",
+   "runtime": "50 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Thriller"
+   ],
+   "description": "Season 1 is complete · 8 episodes · finished Oct 15.\nPrequel series to Friday the 13th, follows a doomed small town where camp counselors come to die."
   },
   {
    "id": "tt13138834",
