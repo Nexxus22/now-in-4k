@@ -1,180 +1,182 @@
 {
  "metas": [
   {
-   "id": "tt0120363",
-   "name": "Toy Story 2",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120363.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0120363/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0120363/img",
-   "releaseInfo": "1999",
-   "runtime": "92 min",
-   "imdbRating": "7.9",
+   "id": "tt28015403",
+   "name": "Heretic",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28015403.jpg",
+   "background": "https://images.metahub.space/background/medium/tt28015403/img",
+   "logo": "https://images.metahub.space/logo/medium/tt28015403/img",
+   "releaseInfo": "2024",
+   "runtime": "111 min",
+   "imdbRating": "7.0",
    "genres": [
-    "Animation",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Animated · 1h 32m · in 4K.\nWhen Woody is stolen by a toy collector, Buzz and his friends set out on a rescue mission to save Woody before he becomes a museum toy property with his roundup gang Jessie, Prospector, and Bullseye."
-  },
-  {
-   "id": "tt1160419",
-   "name": "Dune",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1160419.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1160419/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1160419/img",
-   "releaseInfo": "2021",
-   "runtime": "155 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Oscar winner · 2h 35m · in 4K.\nPaul Atreides arrives on Arrakis after his father accepts the stewardship of the dangerous planet. However, chaos ensues after a betrayal as forces clash to control melange, a precious resource."
-  },
-  {
-   "id": "tt0116282",
-   "name": "Fargo",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0116282.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0116282/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0116282/img",
-   "releaseInfo": "1996",
-   "runtime": "98 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Crime",
-    "Drama",
+    "Horror",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "On the edge of your seat · 1h 38m · in 4K.\nA car salesman's inept crime falls apart due to his and his henchmen's bungling and the persistent police work of a dogged detective."
+   "description": "Lights off · 1h 51m · in 4K.\nTwo young Mormon women are drawn into a game of cat-and-mouse in the house of a strange man."
   },
   {
-   "id": "tt0099871",
-   "name": "Jacob's Ladder",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0099871.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0099871/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0099871/img",
-   "releaseInfo": "1990",
-   "runtime": "113 min",
-   "imdbRating": "7.4",
+   "id": "tt0084787",
+   "name": "The Thing",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0084787.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0084787/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0084787/img",
+   "releaseInfo": "1982",
+   "runtime": "109 min",
+   "imdbRating": "8.2",
    "genres": [
-    "Drama",
     "Horror",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Lights off · 1h 53m.\nReminiscing about his dead son, a Vietnam War veteran attempts to uncover his past while suffering from a severe case of dissociation. To do so, he must decipher reality and life from his own dreams, delusions, and perceptions of ..."
-  },
-  {
-   "id": "tt0118715",
-   "name": "The Big Lebowski",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0118715.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0118715/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0118715/img",
-   "releaseInfo": "1998",
-   "runtime": "117 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Something funny · 1h 57m · in 4K.\nJeff \"The Dude\" Lebowski, mistaken for a millionaire of the same name, seeks restitution for his ruined rug and enlists his bowling buddies to help get it."
-  },
-  {
-   "id": "tt0078748",
-   "name": "Alien",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0078748.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0078748/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0078748/img",
-   "releaseInfo": "1979",
-   "runtime": "117 min",
-   "imdbRating": "8.4",
-   "genres": [
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Older classic · 1h 57m · in 4K.\nAfter investigating a mysterious transmission of unknown origin, the crew of a commercial spacecraft encounters a deadly lifeform."
-  },
-  {
-   "id": "tt1028532",
-   "name": "Hachi: A Dog's Tale",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1028532.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1028532/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1028532/img",
-   "releaseInfo": "2010",
-   "runtime": "93 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Biography",
-    "Drama",
-    "Family"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "True story · 1h 33m.\nProfessor Wilson discovers a lost Akita puppy on his way home. Despite objections from his wife, Hachi endears himself to the family and grows to be Parker's loyal companion. As their bond grows deeper, a beautiful relationship un..."
-  },
-  {
-   "id": "tt1465522",
-   "name": "Tucker and Dale vs Evil",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1465522.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1465522/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1465522/img",
-   "releaseInfo": "2010",
-   "runtime": "89 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Comedy",
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Short one, under 100 minutes · 1h 29m · in 4K.\nAffable hillbillies Tucker and Dale are on vacation at their dilapidated mountain cabin when they are mistaken for murderers by a group of preppy college students."
-  },
-  {
-   "id": "tt2543164",
-   "name": "Arrival",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2543164.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2543164/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2543164/img",
-   "releaseInfo": "2016",
-   "runtime": "116 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Drama",
     "Mystery",
     "Sci-Fi"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Bends your brain · 1h 56m · in 4K.\nLinguist Louise Banks leads a team of investigators when gigantic spaceships touch down around the world. As nations teeter on the verge of global war, Banks and her crew must find a way to communicate with the extraterrestrial vi..."
+   "description": "Older classic · 1h 49m · in 4K.\nA research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
   },
   {
-   "id": "tt0215750",
-   "name": "Enemy at the Gates",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0215750.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0215750/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0215750/img",
-   "releaseInfo": "2001",
-   "runtime": "131 min",
+   "id": "tt5083738",
+   "name": "The Favourite",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5083738.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5083738/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5083738/img",
+   "releaseInfo": "2018",
+   "runtime": "120 min",
    "imdbRating": "7.5",
    "genres": [
-    "Action",
-    "Drama",
-    "War"
+    "Biography",
+    "Comedy",
+    "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Big and loud · 2h 11m · in 4K.\nA Russian and a German sniper play a game of cat-and-mouse during the Battle of Stalingrad."
+   "description": "Oscar winner · 2h 00m.\nIn early 18th-century England, the status quo at the court is upset when a new servant arrives and endears herself to a frail Queen Anne."
+  },
+  {
+   "id": "tt0372183",
+   "name": "The Bourne Supremacy",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0372183.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0372183/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0372183/img",
+   "releaseInfo": "2004",
+   "runtime": "108 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Big and loud · 1h 48m · in 4K.\nWhen Jason Bourne is framed for a CIA operation gone awry, he is forced to resume his former life as a trained assassin to survive."
+  },
+  {
+   "id": "tt1865505",
+   "name": "Song of the Sea",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1865505.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1865505/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1865505/img",
+   "releaseInfo": "2015",
+   "runtime": "94 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Animated · 1h 34m.\nBen, a young Irish boy and his little sister, Saoirse, a girl who can turn into a seal, go on an adventure to free the fairies and save the spirit world."
+  },
+  {
+   "id": "tt0250934",
+   "name": "61*",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0250934.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0250934/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0250934/img",
+   "releaseInfo": "2001",
+   "runtime": "129 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "True story · 2h 09m.\nRoger Maris and Mickey Mantle race to break Babe Ruth's single-season home run record."
+  },
+  {
+   "id": "tt0095631",
+   "name": "Midnight Run",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0095631.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0095631/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095631/img",
+   "releaseInfo": "1988",
+   "runtime": "126 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Something funny · 2h 06m · in 4K.\nA bounty hunter pursues a former Mafia accountant who is also being chased by a rival bounty hunter, the F.B.I., and his old mob boss after jumping bail."
+  },
+  {
+   "id": "tt1542344",
+   "name": "127 Hours",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1542344.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1542344/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1542344/img",
+   "releaseInfo": "2011",
+   "runtime": "94 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Short one, under 100 minutes · 1h 34m.\nA mountain climber becomes trapped under a boulder while canyoneering alone near Moab, Utah and resorts to desperate measures in order to survive."
+  },
+  {
+   "id": "tt2911666",
+   "name": "John Wick",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2911666.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2911666/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2911666/img",
+   "releaseInfo": "2014",
+   "runtime": "101 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "On the edge of your seat · 1h 41m · in 4K.\nJohn Wick is a former hitman grieving the loss of his true love. When his home is broken into, robbed, and his dog killed, he is forced to return to action to exact revenge."
+  },
+  {
+   "id": "tt0480249",
+   "name": "I Am Legend",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0480249.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0480249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0480249/img",
+   "releaseInfo": "2007",
+   "runtime": "101 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Bends your brain · 1h 41m · in 4K.\nYears after a plague kills most of humanity and transforms the rest into monsters, the sole survivor in New York City struggles valiantly to find a cure."
   }
  ]
 }

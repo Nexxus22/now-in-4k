@@ -1,220 +1,31 @@
 {
  "metas": [
   {
-   "id": "tt3416742",
-   "name": "What We Do in the Shadows",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3416742.jpg",
-   "background": "https://images.metahub.space/background/medium/tt3416742/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3416742/img",
-   "releaseInfo": "2015",
-   "runtime": "86 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy",
-    "Horror",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Zombieland: Double Tap.\nViago, Deacon, and Vladislav are vampires who are struggling with the mundane aspects of modern life, like paying rent, keeping up with the chore wheel, trying to get into nightclubs, and overcoming flatmate conflicts."
-  },
-  {
-   "id": "tt0247745",
-   "name": "Super Troopers",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0247745.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0247745/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0247745/img",
-   "releaseInfo": "2002",
-   "runtime": "100 min",
-   "imdbRating": "7.0",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Superbad.\nFive Vermont state troopers, avid pranksters with a knack for screwing up, try to save their jobs and out-do the local police department by solving a crime."
-  },
-  {
-   "id": "tt0151804",
-   "name": "Office Space",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0151804.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0151804/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0151804/img",
-   "releaseInfo": "1999",
-   "runtime": "90 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Superbad.\nThree company workers who hate their jobs decide to rebel against their greedy boss."
-  },
-  {
-   "id": "tt7798634",
-   "name": "Ready or Not",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7798634.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7798634/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7798634/img",
-   "releaseInfo": "2019",
+   "id": "tt0467406",
+   "name": "Juno",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0467406.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0467406/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0467406/img",
+   "releaseInfo": "2007",
    "runtime": "96 min",
-   "imdbRating": "6.9",
-   "genres": [
-    "Comedy",
-    "Horror",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Zombieland: Double Tap.\nA bride's wedding night takes a sinister turn when her eccentric new in-laws force her to take part in a terrifying game."
-  },
-  {
-   "id": "tt0356150",
-   "name": "EuroTrip",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0356150.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0356150/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0356150/img",
-   "releaseInfo": "2004",
-   "runtime": "92 min",
-   "imdbRating": "6.6",
-   "genres": [
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Project X.\nDumped by his girlfriend, a high school grad decides to embark on an overseas adventure in Europe with his friends."
-  },
-  {
-   "id": "tt0910936",
-   "name": "Pineapple Express",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0910936.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0910936/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0910936/img",
-   "releaseInfo": "2008",
-   "runtime": "112 min",
-   "imdbRating": "6.9",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Superbad.\nA process server and his marijuana dealer wind up on the run from hitmen and a corrupt police officer after he witnesses his dealer's boss murder a competitor while trying to serve papers on him."
-  },
-  {
-   "id": "tt8367814",
-   "name": "The Gentlemen",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8367814.jpg",
-   "background": "https://images.metahub.space/background/medium/tt8367814/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8367814/img",
-   "releaseInfo": "2020",
-   "runtime": "113 min",
-   "imdbRating": "7.8",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to War Dogs.\nAn American expat tries to sell off his highly profitable marijuana empire in London, triggering plots, schemes, bribery and blackmail in an attempt to steal his domain out from under him."
-  },
-  {
-   "id": "tt1723121",
-   "name": "We're the Millers",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1723121.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1723121/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1723121/img",
-   "releaseInfo": "2013",
-   "runtime": "110 min",
-   "imdbRating": "7.0",
-   "genres": [
-    "Comedy",
-    "Crime"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to 22 Jump Street.\nA veteran pot dealer creates a fake family as part of his plan to move a huge shipment of weed into the U.S. from Mexico."
-  },
-  {
-   "id": "tt0838283",
-   "name": "Step Brothers",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0838283.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0838283/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0838283/img",
-   "releaseInfo": "2008",
-   "runtime": "98 min",
-   "imdbRating": "6.9",
-   "genres": [
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to 22 Jump Street.\nTwo aimless middle-aged losers still living at home are forced against their will to become roommates when their parents marry."
-  },
-  {
-   "id": "tt7131622",
-   "name": "Once Upon a Time in... Hollywood",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7131622.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7131622/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7131622/img",
-   "releaseInfo": "2019",
-   "runtime": "162 min",
-   "imdbRating": "7.6",
+   "imdbRating": "7.4",
    "genres": [
     "Comedy",
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to War Dogs.\nAs Hollywood's Golden Age is winding down, a television actor and his stunt double endeavor to achieve lasting success."
+   "description": "Similar to Adventureland.\nFaced with an unplanned pregnancy, an offbeat young woman makes a selfless decision regarding the unborn child."
   },
   {
-   "id": "tt1386588",
-   "name": "The Other Guys",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1386588.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1386588/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1386588/img",
-   "releaseInfo": "2010",
-   "runtime": "107 min",
-   "imdbRating": "6.7",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to 22 Jump Street.\nTwo mismatched New York City detectives seize an opportunity to step up like the city's top cops, whom they idolize, only things don't quite go as planned."
-  },
-  {
-   "id": "tt1637725",
-   "name": "Ted",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1637725.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1637725/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1637725/img",
-   "releaseInfo": "2012",
-   "runtime": "107 min",
-   "imdbRating": "6.9",
-   "genres": [
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to Kick-Ass 2.\nA man whose childhood wish of bringing his teddy bear to life came true must now decide whether that friendship is more important to him than his girlfriend."
-  },
-  {
-   "id": "tt2283362",
-   "name": "Jumanji: Welcome to the Jungle",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2283362.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2283362/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2283362/img",
-   "releaseInfo": "2017",
-   "runtime": "119 min",
-   "imdbRating": "6.9",
+   "id": "tt6264654",
+   "name": "Free Guy",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6264654.jpg",
+   "background": "https://images.metahub.space/background/medium/tt6264654/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6264654/img",
+   "releaseInfo": "2021",
+   "runtime": "115 min",
+   "imdbRating": "7.1",
    "genres": [
     "Action",
     "Adventure",
@@ -222,23 +33,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Zombieland: Double Tap.\nFour teenagers are sucked into a magical video game, and the only way they can escape is to work together to finish the game."
-  },
-  {
-   "id": "tt0377092",
-   "name": "Mean Girls",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0377092.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0377092/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0377092/img",
-   "releaseInfo": "2004",
-   "runtime": "97 min",
-   "imdbRating": "7.1",
-   "genres": [
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Similar to 21 Jump Street.\nCady Heron is a hit with The Plastics, the A-list girl clique at her new school, until she makes the mistake of falling for Aaron Samuels, the ex-boyfriend of alpha Plastic Regina George."
+   "description": "Similar to Zombieland: Double Tap.\nWhen Guy, a bank teller, learns that he is a non-player character in a bloodthirsty, open-world video game, he goes on to become the hero of the story and takes the responsibility of saving the world."
   },
   {
    "id": "tt3799694",
@@ -259,21 +54,22 @@
    "description": "Similar to War Dogs.\nIn 1970s Los Angeles, a mismatched pair of private eyes investigate a missing girl and the mysterious death of a porn star."
   },
   {
-   "id": "tt0088847",
-   "name": "The Breakfast Club",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0088847.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0088847/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0088847/img",
-   "releaseInfo": "1985",
-   "runtime": "98 min",
-   "imdbRating": "7.8",
+   "id": "tt1931533",
+   "name": "Seven Psychopaths",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1931533.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1931533/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1931533/img",
+   "releaseInfo": "2012",
+   "runtime": "110 min",
+   "imdbRating": "7.1",
    "genres": [
     "Comedy",
+    "Crime",
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Adventureland.\nFive high school students meet in Saturday detention and discover how they have a great deal more in common than they thought."
+   "description": "Similar to Kick-Ass 2.\nA struggling screenwriter inadvertently becomes entangled in the Los Angeles criminal underworld after his oddball friends kidnap a gangster's beloved Shih Tzu."
   },
   {
    "id": "tt1478338",
@@ -310,31 +106,119 @@
    "description": "Similar to Zombieland: Double Tap.\nA group of friends who meet regularly for game nights find themselves entangled in a real-life mystery when the shady brother of one of them is seemingly kidnapped by dangerous gangsters."
   },
   {
-   "id": "tt0467406",
-   "name": "Juno",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0467406.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0467406/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0467406/img",
-   "releaseInfo": "2007",
-   "runtime": "96 min",
-   "imdbRating": "7.4",
+   "id": "tt0910936",
+   "name": "Pineapple Express",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0910936.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0910936/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0910936/img",
+   "releaseInfo": "2008",
+   "runtime": "112 min",
+   "imdbRating": "6.9",
    "genres": [
+    "Action",
     "Comedy",
-    "Drama"
+    "Crime"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Adventureland.\nFaced with an unplanned pregnancy, an offbeat young woman makes a selfless decision regarding the unborn child."
+   "description": "Similar to Superbad.\nA process server and his marijuana dealer wind up on the run from hitmen and a corrupt police officer after he witnesses his dealer's boss murder a competitor while trying to serve papers on him."
   },
   {
-   "id": "tt7975244",
-   "name": "Jumanji: The Next Level",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7975244.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7975244/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7975244/img",
+   "id": "tt11286314",
+   "name": "Don't Look Up",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11286314.jpg",
+   "background": "https://images.metahub.space/background/medium/tt11286314/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11286314/img",
+   "releaseInfo": "2021",
+   "runtime": "138 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Zombieland: Double Tap.\nTwo low-level astronomers must go on a giant media tour to warn humankind of an approaching comet that will destroy planet Earth."
+  },
+  {
+   "id": "tt8367814",
+   "name": "The Gentlemen",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8367814.jpg",
+   "background": "https://images.metahub.space/background/medium/tt8367814/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8367814/img",
+   "releaseInfo": "2020",
+   "runtime": "113 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to War Dogs.\nAn American expat tries to sell off his highly profitable marijuana empire in London, triggering plots, schemes, bribery and blackmail in an attempt to steal his domain out from under him."
+  },
+  {
+   "id": "tt3079380",
+   "name": "Spy",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3079380.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3079380/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3079380/img",
+   "releaseInfo": "2015",
+   "runtime": "120 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to 22 Jump Street.\nA desk-bound CIA analyst volunteers to go undercover to infiltrate the world of a deadly arms dealer and prevent diabolical global disaster."
+  },
+  {
+   "id": "tt2584384",
+   "name": "Jojo Rabbit",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2584384.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2584384/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2584384/img",
    "releaseInfo": "2019",
-   "runtime": "123 min",
-   "imdbRating": "6.6",
+   "runtime": "108 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "War"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Zombieland: Double Tap.\nA young German boy in the Hitler Youth, whose hero and imaginary friend is the country's dictator, is shocked to discover that his mother is hiding a Jewish girl in their home."
+  },
+  {
+   "id": "tt1637725",
+   "name": "Ted",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1637725.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1637725/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1637725/img",
+   "releaseInfo": "2012",
+   "runtime": "107 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Kick-Ass 2.\nA man whose childhood wish of bringing his teddy bear to life came true must now decide whether that friendship is more important to him than his girlfriend."
+  },
+  {
+   "id": "tt2283362",
+   "name": "Jumanji: Welcome to the Jungle",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2283362.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2283362/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2283362/img",
+   "releaseInfo": "2017",
+   "runtime": "119 min",
+   "imdbRating": "6.9",
    "genres": [
     "Action",
     "Adventure",
@@ -342,7 +226,126 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Similar to Zombieland: Double Tap.\nIn Jumanji: The Next Level, the gang is back but the game has changed. As they return to rescue one of their own, the players will have to brave parts unknown from arid deserts to snowy mountains, to escape the world's most danger..."
+   "description": "Similar to Zombieland: Double Tap.\nFour teenagers are sucked into a magical video game, and the only way they can escape is to work together to finish the game."
+  },
+  {
+   "id": "tt6334354",
+   "name": "The Suicide Squad",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6334354.jpg",
+   "background": "https://images.metahub.space/background/medium/tt6334354/img",
+   "logo": "https://images.metahub.space/logo/medium/tt6334354/img",
+   "releaseInfo": "2021",
+   "runtime": "132 min",
+   "imdbRating": "7.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Zombieland: Double Tap.\nSupervillains Harley Quinn, Bloodsport, Peacemaker, and a collection of nutty cons at Belle Reve prison join the super-secret, super-shady Task Force X as they are dropped off at the remote, enemy-infused island of Corto Maltese."
+  },
+  {
+   "id": "tt0356150",
+   "name": "EuroTrip",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0356150.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0356150/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0356150/img",
+   "releaseInfo": "2004",
+   "runtime": "92 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Project X.\nDumped by his girlfriend, a high school grad decides to embark on an overseas adventure in Europe with his friends."
+  },
+  {
+   "id": "tt0302886",
+   "name": "Old School",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0302886.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0302886/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0302886/img",
+   "releaseInfo": "2003",
+   "runtime": "92 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Superbad.\nThree friends attempt to recapture their glory days by opening up a fraternity near their alma mater."
+  },
+  {
+   "id": "tt1723121",
+   "name": "We're the Millers",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1723121.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1723121/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1723121/img",
+   "releaseInfo": "2013",
+   "runtime": "110 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to 22 Jump Street.\nA veteran pot dealer creates a fake family as part of his plan to move a huge shipment of weed into the U.S. from Mexico."
+  },
+  {
+   "id": "tt3416742",
+   "name": "What We Do in the Shadows",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3416742.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3416742/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3416742/img",
+   "releaseInfo": "2015",
+   "runtime": "86 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Horror",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Zombieland: Double Tap.\nViago, Deacon, and Vladislav are vampires who are struggling with the mundane aspects of modern life, like paying rent, keeping up with the chore wheel, trying to get into nightclubs, and overcoming flatmate conflicts."
+  },
+  {
+   "id": "tt0357413",
+   "name": "Anchorman: The Legend of Ron Burgundy",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0357413.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0357413/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0357413/img",
+   "releaseInfo": "2004",
+   "runtime": "95 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Superbad.\nIn the 1970s, an anchorman's stint as San Diego's top-rated newsreader is challenged when an ambitious newswoman becomes his co-anchor."
+  },
+  {
+   "id": "tt0247745",
+   "name": "Super Troopers",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0247745.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0247745/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0247745/img",
+   "releaseInfo": "2002",
+   "runtime": "100 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Similar to Superbad.\nFive Vermont state troopers, avid pranksters with a knack for screwing up, try to save their jobs and out-do the local police department by solving a crime."
   }
  ]
 }

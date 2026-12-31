@@ -20,8 +20,8 @@
  "i play rocky|2026": {
   "first": "2026-12-15"
  },
- "paper tiger|2026": {
-  "first": "2026-12-15"
+ "bad day|2026": {
+  "first": "2026-12-11"
  },
  "batman knightfall part 2 knightquest|2026": {
   "first": "2026-12-10"
@@ -29,14 +29,11 @@
  "how to rob a bank|2026": {
   "first": "2026-12-08"
  },
- "clayface|2026": {
-  "first": "2026-12-05"
- },
- "the man with the bag|2026": {
-  "first": "2026-12-02"
- },
  "la bola negra|2026": {
   "first": "2026-12-02"
+ },
+ "whalefall|2026": {
+  "first": "2026-12-01"
  },
  "street fighter|2026": {
   "first": "2026-11-26"
@@ -52,6 +49,9 @@
  },
  "heart of the beast|2026": {
   "first": "2026-11-05"
+ },
+ "avatar aang the last airbender|2026": {
+  "first": "2026-11-04"
  },
  "primetime|2026": {
   "first": "2026-11-03"
@@ -76,14 +76,6 @@
  },
  "imax": [
   [
-   "the odyssey",
-   2026
-  ],
-  [
-   "interstellar",
-   2014
-  ],
-  [
    "street fighter",
    2026
   ],
@@ -100,36 +92,128 @@
    2026
   ],
   [
-   "captain america civil war",
-   2016
-  ],
-  [
-   "sinners",
-   2025
+   "the odyssey",
+   2026
   ],
   [
    "avengers infinity war",
    2018
   ],
   [
-   "tenet",
-   2020
+   "star wars the mandalorian and grogu",
+   2026
   ],
   [
-   "guardians of the galaxy vol 3",
-   2023
+   "mission impossible fallout",
+   2018
+  ],
+  [
+   "black widow",
+   2021
+  ],
+  [
+   "dunkirk",
+   2017
+  ],
+  [
+   "avengers endgame",
+   2019
   ],
   [
    "guardians of the galaxy",
    2014
   ],
   [
+   "eternals",
+   2021
+  ],
+  [
+   "black panther",
+   2018
+  ],
+  [
+   "guardians of the galaxy vol 2",
+   2017
+  ],
+  [
+   "captain america civil war",
+   2016
+  ],
+  [
+   "the marvels",
+   2023
+  ],
+  [
    "the dark knight",
    2008
   ],
   [
-   "star wars the mandalorian and grogu",
-   2026
+   "the dark knight rises",
+   2012
+  ],
+  [
+   "the fantastic four first steps",
+   2025
+  ],
+  [
+   "lightyear",
+   2022
+  ],
+  [
+   "top gun maverick",
+   2022
+  ],
+  [
+   "wonder woman 1984",
+   2020
+  ],
+  [
+   "tenet",
+   2020
+  ],
+  [
+   "black panther wakanda forever",
+   2022
+  ],
+  [
+   "shang chi and the legend of the ten rings",
+   2021
+  ],
+  [
+   "doctor strange",
+   2016
+  ],
+  [
+   "aquaman",
+   2018
+  ],
+  [
+   "nope",
+   2022
+  ],
+  [
+   "interstellar",
+   2014
+  ],
+  [
+   "the hunger games catching fire",
+   2013
+  ],
+  [
+   "spider man no way home",
+   2021
+  ],
+  [
+   "spider man far from home",
+   2019
+  ],
+  [
+   "sinners",
+   2025
+  ],
+  [
+   "guardians of the galaxy vol 3",
+   2023
   ],
   [
    "first man",
@@ -140,10 +224,6 @@
    2013
   ],
   [
-   "mission impossible fallout",
-   2018
-  ],
-  [
    "tron legacy",
    2010
   ],
@@ -152,84 +232,28 @@
    2025
   ],
   [
-   "black widow",
-   2021
-  ],
-  [
    "batman v superman dawn of justice",
    2016
-  ],
-  [
-   "dunkirk",
-   2017
-  ],
-  [
-   "shang chi and the legend of the ten rings",
-   2021
-  ],
-  [
-   "aquaman",
-   2018
   ],
   [
    "transformers age of extinction",
    2014
   ],
   [
-   "the dark knight rises",
-   2012
-  ],
-  [
-   "top gun maverick",
-   2022
-  ],
-  [
    "mission impossible the final reckoning",
    2025
-  ],
-  [
-   "eternals",
-   2021
   ],
   [
    "iron man",
    2008
   ],
   [
-   "avengers endgame",
-   2019
-  ],
-  [
    "doctor strange in the multiverse of madness",
    2022
   ],
   [
-   "the marvels",
-   2023
-  ],
-  [
-   "the fantastic four first steps",
-   2025
-  ],
-  [
-   "guardians of the galaxy vol 2",
-   2017
-  ],
-  [
-   "black panther",
-   2018
-  ],
-  [
-   "the hunger games catching fire",
-   2013
-  ],
-  [
    "how to train your dragon",
    2025
-  ],
-  [
-   "wonder woman 1984",
-   2020
   ],
   [
    "a writers odyssey",
@@ -240,32 +264,8 @@
    2017
   ],
   [
-   "lightyear",
-   2022
-  ],
-  [
-   "black panther wakanda forever",
-   2022
-  ],
-  [
-   "doctor strange",
-   2016
-  ],
-  [
    "avatar the way of water",
    2022
-  ],
-  [
-   "nope",
-   2022
-  ],
-  [
-   "spider man no way home",
-   2021
-  ],
-  [
-   "spider man far from home",
-   2019
   ],
   [
    "captain america brave new world",
