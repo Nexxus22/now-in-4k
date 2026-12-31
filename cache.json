@@ -29,6 +29,9 @@
  "how to rob a bank|2026": {
   "first": "2026-12-08"
  },
+ "the man with the bag|2026": {
+  "first": "2026-12-02"
+ },
  "la bola negra|2026": {
   "first": "2026-12-02"
  },
@@ -37,6 +40,9 @@
  },
  "street fighter|2026": {
   "first": "2026-11-26"
+ },
+ "you can see everything|2026": {
+  "first": "2026-11-24"
  },
  "fjord|2026": {
   "first": "2026-11-24"
@@ -49,9 +55,6 @@
  },
  "heart of the beast|2026": {
   "first": "2026-11-05"
- },
- "avatar aang the last airbender|2026": {
-  "first": "2026-11-04"
  },
  "primetime|2026": {
   "first": "2026-11-03"
@@ -71,10 +74,15 @@
  "the cat in the hat|2026": {
   "first": "2026-12-21"
  },
- "wildwood|2026": {
-  "first": "2026-12-08"
- },
  "imax": [
+  [
+   "the odyssey",
+   2026
+  ],
+  [
+   "interstellar",
+   2014
+  ],
   [
    "street fighter",
    2026
@@ -92,12 +100,12 @@
    2026
   ],
   [
-   "the odyssey",
-   2026
-  ],
-  [
    "avengers infinity war",
    2018
+  ],
+  [
+   "top gun maverick",
+   2022
   ],
   [
    "star wars the mandalorian and grogu",
@@ -116,32 +124,40 @@
    2017
   ],
   [
-   "avengers endgame",
-   2019
-  ],
-  [
    "guardians of the galaxy",
    2014
+  ],
+  [
+   "avengers endgame",
+   2019
   ],
   [
    "eternals",
    2021
   ],
   [
-   "black panther",
-   2018
+   "captain america civil war",
+   2016
   ],
   [
    "guardians of the galaxy vol 2",
    2017
   ],
   [
-   "captain america civil war",
-   2016
+   "black panther",
+   2018
+  ],
+  [
+   "the hunger games catching fire",
+   2013
   ],
   [
    "the marvels",
    2023
+  ],
+  [
+   "a writers odyssey",
+   2021
   ],
   [
    "the dark knight",
@@ -157,10 +173,6 @@
   ],
   [
    "lightyear",
-   2022
-  ],
-  [
-   "top gun maverick",
    2022
   ],
   [
@@ -190,14 +202,6 @@
   [
    "nope",
    2022
-  ],
-  [
-   "interstellar",
-   2014
-  ],
-  [
-   "the hunger games catching fire",
-   2013
   ],
   [
    "spider man no way home",
@@ -254,10 +258,6 @@
   [
    "how to train your dragon",
    2025
-  ],
-  [
-   "a writers odyssey",
-   2021
   ],
   [
    "thor ragnarok",
