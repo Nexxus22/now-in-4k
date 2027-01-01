@@ -60,9 +60,9 @@ jobs:
         id: foryou
         run: python foryou.py
         continue-on-error: true
-      - name: TV Channels
-        id: channels
-        run: python channels.py
+      - name: Popular on Streaming
+        id: streaming
+        run: python streaming.py
         continue-on-error: true
       - name: In Season
         id: season

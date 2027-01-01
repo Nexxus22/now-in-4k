@@ -1,0 +1,348 @@
+{
+ "metas": [
+  {
+   "id": "tt10794054",
+   "name": "The Weight",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10794054.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10794054/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10794054/img",
+   "releaseInfo": "2020",
+   "runtime": "114 min",
+   "genres": [
+    "Action"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 1 movie on Paramount Plus in the US.\n\nDesperate to save what is left of his family, during the height of the Great Depression a battle-scarred veteran is hired to help smuggle a fortune in gold across 100 miles of impenetrable wilderness."
+  },
+  {
+   "id": "tt16358384",
+   "name": "Tulsa King",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16358384.jpg",
+   "background": "https://images.metahub.space/background/medium/tt16358384/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
+   "releaseInfo": "2022–",
+   "runtime": "40 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 1 show on Paramount Plus in the US.\n\nAfter being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma."
+  },
+  {
+   "id": "tt7526136",
+   "name": "Heart of the Beast",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7526136.jpg",
+   "background": "https://images.metahub.space/background/medium/tt7526136/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7526136/img",
+   "releaseInfo": "2026",
+   "runtime": "102 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 2 movie on Paramount Plus in the US.\n\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
+  },
+  {
+   "id": "tt0121955",
+   "name": "South Park",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0121955.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0121955/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0121955/img",
+   "releaseInfo": "1997–",
+   "runtime": "22 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 2 show on Paramount Plus in the US.\n\nThe misadventures of four foul-mouthed, dirty-minded, irreverent grade-schoolers who live in the quiet, dysfunctional mountain town of South Park, Colorado."
+  },
+  {
+   "id": "tt1756855",
+   "name": "Coyote vs. Acme",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1756855.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1756855/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1756855/img",
+   "releaseInfo": "2026",
+   "runtime": "103 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 3 movie on Paramount Plus in the US.\n\nAfter enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters."
+  },
+  {
+   "id": "tt0364845",
+   "name": "NCIS",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0364845.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0364845/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0364845/img",
+   "releaseInfo": "2003–",
+   "runtime": "45 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 3 show on Paramount Plus in the US.\n\nFollows the Major Case Response Team of the NCIS as they investigate criminal cases connected to the US Navy and Marines Corps personnel and their families."
+  },
+  {
+   "id": "tt34379051",
+   "name": "By Any Means",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34379051.jpg",
+   "background": "https://images.metahub.space/background/medium/tt34379051/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34379051/img",
+   "releaseInfo": "2026",
+   "runtime": "107 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 4 movie on Paramount Plus in the US.\n\nA notorious mafia hitman and a young Black FBI agent team up to investigate the murders of civil rights leaders in 1966 Mississippi."
+  },
+  {
+   "id": "tt37196475",
+   "name": "Frisco King",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37196475.jpg",
+   "background": "https://images.metahub.space/background/medium/tt37196475/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
+   "releaseInfo": "2027–",
+   "runtime": "40 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 4 show on Paramount Plus in the US.\n\nEx-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas."
+  },
+  {
+   "id": "tt24326458",
+   "name": "One Mile",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt24326458.jpg",
+   "background": "https://images.metahub.space/background/medium/tt24326458/img",
+   "logo": "https://images.metahub.space/logo/medium/tt24326458/img",
+   "releaseInfo": "2026",
+   "runtime": "90 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 5 movie on Paramount Plus in the US.\n\nAn ex-special forces operative goes off-the-grid when his daughter is kidnapped by a violent community. Alone and outnumbered, he's forced to use every skill he has to track them down, take them apart, and bring his daughter home."
+  },
+  {
+   "id": "tt0115167",
+   "name": "Everybody Loves Raymond",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0115167.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0115167/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0115167/img",
+   "releaseInfo": "1996–2005",
+   "runtime": "17S min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 5 show on Paramount Plus in the US.\n\nRay Barone, a successful sports writer and family man, deals with a resentful brother and meddling parents who happen to live across the street."
+  },
+  {
+   "id": "tt24326462",
+   "name": "One Mile: Chapter Two",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt24326462.jpg",
+   "background": "https://images.metahub.space/background/medium/tt24326462/img",
+   "logo": "https://images.metahub.space/logo/medium/tt24326462/img",
+   "releaseInfo": "2026",
+   "runtime": "84 min",
+   "genres": [
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 6 movie on Paramount Plus in the US.\n\nA former special forces operative is forced back onto a remote island when a violent, secretive community takes revenge by abducting his daughter, launching a relentless hunt against enemies prepared for his every move."
+  },
+  {
+   "id": "tt0452046",
+   "name": "Criminal Minds",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0452046.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0452046/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0452046/img",
+   "releaseInfo": "2005–",
+   "runtime": "46 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 6 show on Paramount Plus in the US.\n\nThe FBI's Behavioral Analysis Unit in Quantico helps police solve violent serial crimes using profiling. Team members analyze evidence and psychology to catch unknown subjects, but their demanding work affects personal lives."
+  },
+  {
+   "id": "tt2404311",
+   "name": "The Family",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2404311.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2404311/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2404311/img",
+   "releaseInfo": "2013",
+   "runtime": "111 min",
+   "imdbRating": "6.3",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 7 movie on Paramount Plus in the US.\n\nThe Manzoni family, a notorious Mafia clan, is relocated to Normandy, France, under the Witness Protection Program, where fitting in soon becomes challenging as their old habits die hard."
+  },
+  {
+   "id": "tt14186672",
+   "name": "Landman",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14186672.jpg",
+   "background": "https://images.metahub.space/background/medium/tt14186672/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14186672/img",
+   "releaseInfo": "2024–",
+   "runtime": "55 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Western"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 7 show on Paramount Plus in the US.\n\nA modern-day tale of fortune seeking in the world of West Texas oil rigs."
+  },
+  {
+   "id": "tt0064349",
+   "name": "Frosty the Snowman",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0064349.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0064349/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0064349/img",
+   "releaseInfo": "1969",
+   "runtime": "25 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Animation",
+    "Short",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 8 movie on Paramount Plus in the US.\n\nA living snowman and a little girl struggle to elude a greedy magician who is after the snowman's magic hat."
+  },
+  {
+   "id": "tt11379026",
+   "name": "Ghosts",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11379026.jpg",
+   "background": "https://images.metahub.space/background/medium/tt11379026/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11379026/img",
+   "releaseInfo": "2021–",
+   "runtime": "21 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 8 show on Paramount Plus in the US.\n\nA young couple, Sam and Jay, inherit a haunted mansion and, unaware of their invisible housemates, plan to turn it into a B&amp;B. Their lives become much more complicated after a fall causes Sam to see the ghosts. Based on the UK ser..."
+  },
+  {
+   "id": "tt0477348",
+   "name": "No Country for Old Men",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0477348.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0477348/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0477348/img",
+   "releaseInfo": "2007",
+   "runtime": "122 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 9 movie on Paramount Plus in the US.\n\nViolence and mayhem ensue after a hunter stumbles upon the aftermath of a drug deal gone wrong and over two million dollars in cash near the Rio Grande."
+  },
+  {
+   "id": "tt0206512",
+   "name": "SpongeBob SquarePants",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0206512.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0206512/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0206512/img",
+   "releaseInfo": "1999–",
+   "runtime": "10 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 9 show on Paramount Plus in the US.\n\nThe misadventures of a talking sea sponge who works at a fast food restaurant, attends a boating school, and lives in an underwater pineapple."
+  },
+  {
+   "id": "tt1907668",
+   "name": "Flight",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1907668.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1907668/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1907668/img",
+   "releaseInfo": "2012",
+   "runtime": "138 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 10 movie on Paramount Plus in the US.\n\nTroubling questions arise after airline pilot Whip Whitaker makes a miracle landing after a mid-air catastrophe."
+  },
+  {
+   "id": "tt13111078",
+   "name": "Lioness",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13111078.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13111078/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13111078/img",
+   "releaseInfo": "2023–",
+   "runtime": "49 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 10 show on Paramount Plus in the US.\n\nCIA operative Joe McNamara and her team attempt to balance their personal and professional lives as the tip of the spear in the agency's war on terror."
+  }
+ ]
+}

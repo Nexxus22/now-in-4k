@@ -1,6 +1,6 @@
 {
   "id": "community.now-in-4k",
-  "version": "1.12.0",
+  "version": "1.13.0",
   "name": "Now in 4K",
   "description": "Rows that keep themselves fresh: new movies in real 4K, picks by mood, finished shows, movie series that play one after another, and more.",
   "resources": [
@@ -159,9 +159,24 @@
       ]
     },
     {
-      "type": "series",
-      "id": "channels",
-      "name": "TV Channels"
+      "type": "all",
+      "id": "streaming",
+      "name": "Popular on Streaming",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Netflix",
+            "Prime Video",
+            "HBO Max",
+            "Disney Plus",
+            "Hulu",
+            "Apple TV",
+            "Paramount Plus",
+            "Peacock"
+          ]
+        }
+      ]
     },
     {
       "type": "movie",
