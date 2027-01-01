@@ -15,7 +15,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 29 · Dolby Vision · Atmos.\nWhen Henry Focker plans to marry his strong-willed life coach girlfriend Olivia, his father Greg grows suspicious despite the family's warm welcome. His attempts to unmask her spark a rivalry that throws a family weekend into chaos."
+   "description": "In 4K since Dec 29 · Dolby Vision.\nWhen Henry Focker plans to marry his strong-willed life coach girlfriend Olivia, his father Greg grows suspicious despite the family's warm welcome. His attempts to unmask her spark a rivalry that throws a family weekend into chaos."
   },
   {
    "id": "tt38773219",
@@ -105,23 +105,6 @@
    "description": "In 4K since Dec 23 · Dolby Vision · Atmos.\nShowcases more of Cliff Booth's backstory in his new role as a Hollywood fixer."
   },
   {
-   "id": "tt38058097",
-   "name": "Club Kid",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38058097.jpg",
-   "background": "https://images.metahub.space/background/medium/tt38058097/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38058097/img",
-   "releaseInfo": "2026",
-   "runtime": "122 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Dec 22 · HDR.\nA hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
-  },
-  {
    "id": "tt11995650",
    "name": "I Play Rocky",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11995650.jpg",
@@ -135,7 +118,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 15 · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
+   "description": "In 4K since Dec 15 · Dolby Vision · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
   },
   {
    "id": "tt38807532",
@@ -172,6 +155,24 @@
    "description": "In 4K since Dec 8 · Dolby Vision.\nBank robbers are posting their heists on social media, causing police to chase them."
   },
   {
+   "id": "tt34890576",
+   "name": "Clayface",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34890576.jpg",
+   "background": "https://images.metahub.space/background/medium/tt34890576/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34890576/img",
+   "releaseInfo": "2026",
+   "runtime": "109 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 5 · Dolby Vision.\nRising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity."
+  },
+  {
    "id": "tt35511966",
    "name": "La bola negra",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35511966.jpg",
@@ -188,6 +189,24 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Dec 2 · Atmos.\nExplores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance."
+  },
+  {
+   "id": "tt16995302",
+   "name": "The Man with the Bag",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16995302.jpg",
+   "background": "https://images.metahub.space/background/medium/tt16995302/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
+   "releaseInfo": "2026",
+   "runtime": "114 min",
+   "imdbRating": "5.8",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 2 · Atmos.\nWhen Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back."
   },
   {
    "id": "tt28535715",
@@ -221,6 +240,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Nov 26 · Dolby Vision.\nStreet Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction."
+  },
+  {
+   "id": "tt45368240",
+   "name": "You Can See Everything",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45368240.jpg",
+   "background": "https://images.metahub.space/background/medium/tt45368240/img",
+   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
+   "releaseInfo": "2026",
+   "runtime": "175 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Documentary",
+    "Biography"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Nov 24 · Dolby Vision · Atmos.\nThirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey."
   },
   {
    "id": "tt35410859",
@@ -309,23 +345,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Nov 5 · Dolby Vision.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
-  },
-  {
-   "id": "tt18259538",
-   "name": "Avatar Aang: The Last Airbender",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18259538.jpg",
-   "background": "https://images.metahub.space/background/medium/tt18259538/img",
-   "logo": "https://images.metahub.space/logo/medium/tt18259538/img",
-   "releaseInfo": "2026",
-   "runtime": "99 min",
-   "genres": [
-    "Animation",
-    "Action",
-    "Adventure"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Nov 4 · Dolby Vision · Atmos · 4K Blu-ray out.\nAvatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands."
   },
   {
    "id": "tt34206385",
