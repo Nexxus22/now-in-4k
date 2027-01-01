@@ -1,103 +1,104 @@
 {
  "metas": [
   {
-   "id": "tt28015403",
-   "name": "Heretic",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28015403.jpg",
-   "background": "https://images.metahub.space/background/medium/tt28015403/img",
-   "logo": "https://images.metahub.space/logo/medium/tt28015403/img",
-   "releaseInfo": "2024",
-   "runtime": "111 min",
-   "imdbRating": "7.0",
-   "genres": [
-    "Horror",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Lights off · 1h 51m · in 4K.\nTwo young Mormon women are drawn into a game of cat-and-mouse in the house of a strange man."
-  },
-  {
-   "id": "tt0084787",
-   "name": "The Thing",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0084787.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0084787/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0084787/img",
-   "releaseInfo": "1982",
-   "runtime": "109 min",
-   "imdbRating": "8.2",
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Older classic · 1h 49m · in 4K.\nA research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
-  },
-  {
-   "id": "tt5083738",
-   "name": "The Favourite",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5083738.jpg",
-   "background": "https://images.metahub.space/background/medium/tt5083738/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5083738/img",
-   "releaseInfo": "2018",
-   "runtime": "120 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Biography",
-    "Comedy",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Oscar winner · 2h 00m.\nIn early 18th-century England, the status quo at the court is upset when a new servant arrives and endears herself to a frail Queen Anne."
-  },
-  {
-   "id": "tt0372183",
-   "name": "The Bourne Supremacy",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0372183.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0372183/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0372183/img",
-   "releaseInfo": "2004",
-   "runtime": "108 min",
-   "imdbRating": "7.7",
-   "genres": [
-    "Action",
-    "Mystery",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Big and loud · 1h 48m · in 4K.\nWhen Jason Bourne is framed for a CIA operation gone awry, he is forced to resume his former life as a trained assassin to survive."
-  },
-  {
-   "id": "tt1865505",
-   "name": "Song of the Sea",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1865505.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1865505/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1865505/img",
-   "releaseInfo": "2015",
-   "runtime": "94 min",
-   "imdbRating": "8.0",
+   "id": "tt1049413",
+   "name": "Up",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1049413.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1049413/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1049413/img",
+   "releaseInfo": "2009",
+   "runtime": "96 min",
+   "imdbRating": "8.3",
    "genres": [
     "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Animated · 1h 36m.\nA grumpy old man turns his house into an airship using balloons and flies off to South America with a young stowaway."
+  },
+  {
+   "id": "tt0072684",
+   "name": "Barry Lyndon",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0072684.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0072684/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0072684/img",
+   "releaseInfo": "1975",
+   "runtime": "188 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "War"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Older classic · 3h 08m · in 4K.\nAn Irish rogue wins the heart of a rich widow and assumes her dead husband's aristocratic position in 18th-century England."
+  },
+  {
+   "id": "tt0172495",
+   "name": "Gladiator",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0172495.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0172495/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0172495/img",
+   "releaseInfo": "2000",
+   "runtime": "155 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Action",
     "Adventure",
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Animated · 1h 34m.\nBen, a young Irish boy and his little sister, Saoirse, a girl who can turn into a seal, go on an adventure to free the fairies and save the spirit world."
+   "description": "Big and loud · 2h 35m · in 4K.\nA former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery."
   },
   {
-   "id": "tt0250934",
-   "name": "61*",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0250934.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0250934/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0250934/img",
-   "releaseInfo": "2001",
-   "runtime": "129 min",
-   "imdbRating": "7.7",
+   "id": "tt1060277",
+   "name": "Cloverfield",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1060277.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1060277/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1060277/img",
+   "releaseInfo": "2008",
+   "runtime": "85 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Lights off · 1h 25m · in 4K.\nA group of friends venture deep into the streets of New York on a rescue mission during a rampaging monster attack."
+  },
+  {
+   "id": "tt4468740",
+   "name": "Paddington 2",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4468740.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4468740/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4468740/img",
+   "releaseInfo": "2018",
+   "runtime": "104 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Something funny · 1h 44m.\nPaddington, now happily settled with the Brown family and a popular member of the local community, picks up a series of odd jobs to buy the perfect present for his Aunt Lucy's 100th birthday, only for the gift to be stolen."
+  },
+  {
+   "id": "tt15398776",
+   "name": "Oppenheimer",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15398776.jpg",
+   "background": "https://images.metahub.space/background/medium/tt15398776/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15398776/img",
+   "releaseInfo": "2023",
+   "runtime": "181 min",
+   "imdbRating": "8.2",
    "genres": [
     "Biography",
     "Drama",
@@ -105,78 +106,78 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "True story · 2h 09m.\nRoger Maris and Mickey Mantle race to break Babe Ruth's single-season home run record."
+   "description": "True story · 3h 01m · in 4K.\nA dramatization of the life story of J. Robert Oppenheimer, the physicist who had a large hand in the development of the atomic bombs that brought an end to World War II."
   },
   {
-   "id": "tt0095631",
-   "name": "Midnight Run",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0095631.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0095631/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0095631/img",
-   "releaseInfo": "1988",
-   "runtime": "126 min",
-   "imdbRating": "7.5",
+   "id": "tt34890576",
+   "name": "Clayface",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34890576.jpg",
+   "background": "https://images.metahub.space/background/medium/tt34890576/img",
+   "logo": "https://images.metahub.space/logo/medium/tt34890576/img",
+   "releaseInfo": "2026",
+   "runtime": "109 min",
+   "imdbRating": "7.4",
    "genres": [
-    "Action",
-    "Comedy",
-    "Crime"
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Something funny · 2h 06m · in 4K.\nA bounty hunter pursues a former Mafia accountant who is also being chased by a rival bounty hunter, the F.B.I., and his old mob boss after jumping bail."
+   "description": "Bends your brain · 1h 49m · in 4K.\nRising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity."
   },
   {
-   "id": "tt1542344",
-   "name": "127 Hours",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1542344.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1542344/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1542344/img",
-   "releaseInfo": "2011",
-   "runtime": "94 min",
+   "id": "tt0082010",
+   "name": "An American Werewolf in London",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0082010.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0082010/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0082010/img",
+   "releaseInfo": "1981",
+   "runtime": "97 min",
    "imdbRating": "7.5",
    "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Short one, under 100 minutes · 1h 37m · in 4K.\nTwo American college students are on a walking tour of Britain when they are attacked by a werewolf whose existence is consistently denied by the locals."
+  },
+  {
+   "id": "tt0381061",
+   "name": "Casino Royale",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0381061.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0381061/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0381061/img",
+   "releaseInfo": "2006",
+   "runtime": "144 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "On the edge of your seat · 2h 24m · in 4K.\nAfter earning a licence to kill, secret agent James Bond sets out on his first mission as 007. Bond must defeat a private banker funding terrorists in a high-stakes game of poker at Casino Royale, in Montenegro."
+  },
+  {
+   "id": "tt1950186",
+   "name": "Ford v Ferrari",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1950186.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1950186/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1950186/img",
+   "releaseInfo": "2019",
+   "runtime": "153 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Action",
     "Biography",
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Short one, under 100 minutes · 1h 34m.\nA mountain climber becomes trapped under a boulder while canyoneering alone near Moab, Utah and resorts to desperate measures in order to survive."
-  },
-  {
-   "id": "tt2911666",
-   "name": "John Wick",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2911666.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2911666/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2911666/img",
-   "releaseInfo": "2014",
-   "runtime": "101 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Action",
-    "Crime",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "On the edge of your seat · 1h 41m · in 4K.\nJohn Wick is a former hitman grieving the loss of his true love. When his home is broken into, robbed, and his dog killed, he is forced to return to action to exact revenge."
-  },
-  {
-   "id": "tt0480249",
-   "name": "I Am Legend",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0480249.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0480249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0480249/img",
-   "releaseInfo": "2007",
-   "runtime": "101 min",
-   "imdbRating": "7.2",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Bends your brain · 1h 41m · in 4K.\nYears after a plague kills most of humanity and transforms the rest into monsters, the sole survivor in New York City struggles valiantly to find a cure."
+   "description": "Oscar winner · 2h 33m · in 4K.\nAmerican car designer Carroll Shelby and driver Ken Miles battle corporate interference and the laws of physics to build a revolutionary race car for Ford in order to defeat Ferrari at the 24 Hours of Le Mans in 1966."
   }
  ]
 }

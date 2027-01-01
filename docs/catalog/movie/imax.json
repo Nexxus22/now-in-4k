@@ -195,6 +195,22 @@
    "description": "IMAX version: taller picture, smaller black bars.\nAfter the crew of the Enterprise find an unstoppable force of terror from within their own organization, Captain Kirk leads a manhunt to a war-zone world to capture a one-man weapon of mass destruction."
   },
   {
+   "id": "tt31193180",
+   "name": "Sinners",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31193180.jpg",
+   "background": "https://images.metahub.space/background/medium/tt31193180/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31193180/img",
+   "releaseInfo": "2025",
+   "runtime": "138 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "IMAX version: taller picture, smaller black bars.\nTrying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back."
+  },
+  {
    "id": "tt1630029",
    "name": "Avatar: The Way of Water",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1630029.jpg",
@@ -211,22 +227,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "IMAX version: taller picture, smaller black bars.\nJake Sully lives with his newfound family formed on the extrasolar moon Pandora. Once a familiar threat returns to finish what was previously started, Jake must work with Neytiri and the army of the Na'vi race to protect their home."
-  },
-  {
-   "id": "tt31193180",
-   "name": "Sinners",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31193180.jpg",
-   "background": "https://images.metahub.space/background/medium/tt31193180/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31193180/img",
-   "releaseInfo": "2025",
-   "runtime": "138 min",
-   "imdbRating": "7.5",
-   "genres": [
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "IMAX version: taller picture, smaller black bars.\nTrying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back."
   },
   {
    "id": "tt1951264",

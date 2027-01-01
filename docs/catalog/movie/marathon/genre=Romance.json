@@ -1,6 +1,22 @@
 {
  "metas": [
   {
+   "id": "n4k-legally-blonde",
+   "name": "Legally Blonde",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-legally-blonde.jpg?v=66ab2cd7",
+   "background": "https://images.metahub.space/background/medium/tt0250494/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0250494/img",
+   "releaseInfo": "2001-2003",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 3h 11m in total. When one ends, the next one starts.\nLegally Blonde, Legally Blonde 2: Red, White & Blonde.",
+   "imdbRating": "5.7"
+  },
+  {
    "id": "n4k-before-sunrise",
    "name": "Before Sunrise",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-before-sunrise.jpg?v=a2759249",
@@ -16,22 +32,6 @@
    "posterShape": "poster",
    "description": "3 movies · 4h 50m in total. When one ends, the next one starts.\nBefore Sunrise, Before Sunset, Before Midnight.",
    "imdbRating": "8.0"
-  },
-  {
-   "id": "n4k-legally-blonde",
-   "name": "Legally Blonde",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-legally-blonde.jpg?v=66ab2cd7",
-   "background": "https://images.metahub.space/background/medium/tt0250494/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0250494/img",
-   "releaseInfo": "2001-2003",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 3h 11m in total. When one ends, the next one starts.\nLegally Blonde, Legally Blonde 2: Red, White & Blonde.",
-   "imdbRating": "5.7"
   },
   {
    "id": "n4k-the-twilight-saga",
