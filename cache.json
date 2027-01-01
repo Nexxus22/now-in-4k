@@ -17,6 +17,9 @@
  "the further mis adventures of cliff booth|2026": {
   "first": "2026-12-23"
  },
+ "club kid|2026": {
+  "first": "2026-12-22"
+ },
  "i play rocky|2026": {
   "first": "2026-12-15"
  },
@@ -26,13 +29,7 @@
  "how to rob a bank|2026": {
   "first": "2026-12-08"
  },
- "clayface|2026": {
-  "first": "2026-12-05"
- },
  "la bola negra|2026": {
-  "first": "2026-12-02"
- },
- "the man with the bag|2026": {
   "first": "2026-12-02"
  },
  "whalefall|2026": {
@@ -44,17 +41,20 @@
  "fjord|2026": {
   "first": "2026-11-24"
  },
+ "hope|2026": {
+  "first": "2026-11-12"
+ },
  "other mommy|2026": {
   "first": "2026-11-10"
- },
- "possible love|2026": {
-  "first": "2026-11-09"
  },
  "the odyssey|2026": {
   "first": "2026-11-07"
  },
  "heart of the beast|2026": {
   "first": "2026-11-05"
+ },
+ "avatar aang the last airbender|2026": {
+  "first": "2026-11-04"
  },
  "primetime|2026": {
   "first": "2026-11-03"
@@ -76,15 +76,7 @@
  },
  "imax": [
   [
-   "interstellar",
-   2014
-  ],
-  [
-   "street fighter",
-   2026
-  ],
-  [
-   "spider man brand new day",
+   "the odyssey",
    2026
   ],
   [
@@ -92,27 +84,31 @@
    2023
   ],
   [
+   "project hail mary",
+   2026
+  ],
+  [
+   "captain america civil war",
+   2016
+  ],
+  [
    "sinners",
    2025
   ],
   [
-   "the odyssey",
-   2026
+   "avengers infinity war",
+   2018
   ],
   [
    "tenet",
    2020
   ],
   [
-   "guardians of the galaxy vol 3",
-   2023
+   "the dark knight",
+   2008
   ],
   [
-   "guardians of the galaxy",
-   2014
-  ],
-  [
-   "project hail mary",
+   "spider man brand new day",
    2026
   ],
   [
@@ -124,36 +120,60 @@
    2018
   ],
   [
-   "mission impossible fallout",
-   2018
-  ],
-  [
    "star trek into darkness",
    2013
+  ],
+  [
+   "mission impossible fallout",
+   2018
   ],
   [
    "black widow",
    2021
   ],
   [
+   "black panther wakanda forever",
+   2022
+  ],
+  [
    "dunkirk",
    2017
+  ],
+  [
+   "shang chi and the legend of the ten rings",
+   2021
   ],
   [
    "aquaman",
    2018
   ],
   [
+   "guardians of the galaxy",
+   2014
+  ],
+  [
    "avengers endgame",
    2019
   ],
   [
-   "avengers infinity war",
-   2018
+   "interstellar",
+   2014
   ],
   [
-   "top gun maverick",
+   "iron man",
+   2008
+  ],
+  [
+   "doctor strange in the multiverse of madness",
    2022
+  ],
+  [
+   "spider man no way home",
+   2021
+  ],
+  [
+   "spider man far from home",
+   2019
   ],
   [
    "guardians of the galaxy vol 2",
@@ -164,24 +184,40 @@
    2018
   ],
   [
-   "the dark knight rises",
-   2012
-  ],
-  [
    "the hunger games catching fire",
    2013
   ],
   [
-   "captain america civil war",
-   2016
+   "the dark knight rises",
+   2012
+  ],
+  [
+   "street fighter",
+   2026
+  ],
+  [
+   "guardians of the galaxy vol 3",
+   2023
   ],
   [
    "the marvels",
    2023
   ],
   [
+   "top gun maverick",
+   2022
+  ],
+  [
    "captain america brave new world",
    2025
+  ],
+  [
+   "thor ragnarok",
+   2017
+  ],
+  [
+   "thor love and thunder",
+   2022
   ],
   [
    "nope",
@@ -196,36 +232,16 @@
    2021
   ],
   [
-   "lightyear",
-   2022
-  ],
-  [
-   "the dark knight",
-   2008
-  ],
-  [
-   "wonder woman 1984",
-   2020
-  ],
-  [
-   "black panther wakanda forever",
-   2022
-  ],
-  [
-   "shang chi and the legend of the ten rings",
-   2021
-  ],
-  [
    "doctor strange",
    2016
   ],
   [
-   "spider man far from home",
-   2019
+   "lightyear",
+   2022
   ],
   [
-   "spider man no way home",
-   2021
+   "wonder woman 1984",
+   2020
   ],
   [
    "tron legacy",
@@ -244,10 +260,6 @@
    2014
   ],
   [
-   "doctor strange in the multiverse of madness",
-   2022
-  ],
-  [
    "a writers odyssey",
    2021
   ],
@@ -256,16 +268,8 @@
    2025
   ],
   [
-   "iron man",
-   2008
-  ],
-  [
    "how to train your dragon",
    2025
-  ],
-  [
-   "thor ragnarok",
-   2017
   ],
   [
    "avatar the way of water",
@@ -274,10 +278,6 @@
   [
    "ant man and the wasp quantumania",
    2023
-  ],
-  [
-   "thor love and thunder",
-   2022
   ],
   [
    "tron ares",
