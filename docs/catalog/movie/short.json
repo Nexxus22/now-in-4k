@@ -1,0 +1,348 @@
+{
+ "metas": [
+  {
+   "id": "tt1542344",
+   "name": "127 Hours",
+   "poster": "https://images.metahub.space/poster/small/tt1542344/img",
+   "background": "https://images.metahub.space/background/medium/tt1542344/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1542344/img",
+   "releaseInfo": "2011",
+   "runtime": "94 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Biography",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "94 minutes.\nDirected by Danny Boyle.\nA mountain climber becomes trapped under a boulder while canyoneering alone near Moab, Utah and resorts to desperate measures in order to survive."
+  },
+  {
+   "id": "tt0116282",
+   "name": "Fargo",
+   "poster": "https://images.metahub.space/poster/small/tt0116282/img",
+   "background": "https://images.metahub.space/background/medium/tt0116282/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0116282/img",
+   "releaseInfo": "1996",
+   "runtime": "98 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "98 minutes.\nSimilar to No Country for Old Men.\nA car salesman's inept crime falls apart due to his and his henchmen's bungling and the persistent police work of a dogged detective."
+  },
+  {
+   "id": "tt0086979",
+   "name": "Blood Simple",
+   "poster": "https://images.metahub.space/poster/small/tt0086979/img",
+   "background": "https://images.metahub.space/background/medium/tt0086979/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0086979/img",
+   "releaseInfo": "1985",
+   "runtime": "97 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "97 minutes.\nDirected by Joel Coen.\nThe owner of a seedy small-town Texas bar discovers that one of his employees is having an affair with his wife. A chaotic chain of misunderstandings, lies, and mischief ensues after he devises a plot to have them murdered."
+  },
+  {
+   "id": "tt0365748",
+   "name": "Shaun of the Dead",
+   "poster": "https://images.metahub.space/poster/small/tt0365748/img",
+   "background": "https://images.metahub.space/background/medium/tt0365748/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0365748/img",
+   "releaseInfo": "2004",
+   "runtime": "99 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "99 minutes.\nSimilar to Zombieland.\nThe uneventful, aimless lives of a London electronics salesman and his layabout roommate are disrupted by the zombie apocalypse."
+  },
+  {
+   "id": "tt2359024",
+   "name": "Blue Ruin",
+   "poster": "https://images.metahub.space/poster/small/tt2359024/img",
+   "background": "https://images.metahub.space/background/medium/tt2359024/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2359024/img",
+   "releaseInfo": "2014",
+   "runtime": "90 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "90 minutes.\nSimilar to The Place Beyond the Pines.\nA mysterious outsider's quiet life is turned upside down when he returns to his childhood home to carry out an act of vengeance. Proving himself an amateur assassin, he winds up in a brutal fight to protect his estranged family."
+  },
+  {
+   "id": "tt0467406",
+   "name": "Juno",
+   "poster": "https://images.metahub.space/poster/small/tt0467406/img",
+   "background": "https://images.metahub.space/background/medium/tt0467406/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0467406/img",
+   "releaseInfo": "2007",
+   "runtime": "96 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "96 minutes.\nSimilar to Adventureland.\nFaced with an unplanned pregnancy, an offbeat young woman makes a selfless decision regarding the unborn child."
+  },
+  {
+   "id": "tt0163651",
+   "name": "American Pie",
+   "poster": "https://images.metahub.space/poster/small/tt0163651/img",
+   "background": "https://images.metahub.space/background/medium/tt0163651/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0163651/img",
+   "releaseInfo": "1999",
+   "runtime": "95 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "95 minutes.\nSimilar to Project X.\nFour teenage boys enter a pact to lose their virginity by prom night."
+  },
+  {
+   "id": "tt0123755",
+   "name": "Cube",
+   "poster": "https://images.metahub.space/poster/small/tt0123755/img",
+   "background": "https://images.metahub.space/background/medium/tt0123755/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0123755/img",
+   "releaseInfo": "1997",
+   "runtime": "90 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "90 minutes.\nSimilar to Gattaca.\nA group of strangers awaken to find themselves placed in a giant cube. Each one of them is gifted with a special skill and they must work together to escape an endless maze of deadly traps."
+  },
+  {
+   "id": "tt0088847",
+   "name": "The Breakfast Club",
+   "poster": "https://images.metahub.space/poster/small/tt0088847/img",
+   "background": "https://images.metahub.space/background/medium/tt0088847/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0088847/img",
+   "releaseInfo": "1985",
+   "runtime": "98 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "98 minutes.\nSimilar to Adventureland.\nFive high school students meet in Saturday detention and discover how they have a great deal more in common than they thought."
+  },
+  {
+   "id": "tt0083907",
+   "name": "The Evil Dead",
+   "poster": "https://images.metahub.space/poster/small/tt0083907/img",
+   "background": "https://images.metahub.space/background/medium/tt0083907/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0083907/img",
+   "releaseInfo": "1983",
+   "runtime": "85 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Horror"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "85 minutes.\nDirected by Sam Raimi.\nFive friends travel to a cabin in the woods, where they unknowingly release flesh-possessing demons."
+  },
+  {
+   "id": "tt0377092",
+   "name": "Mean Girls",
+   "poster": "https://images.metahub.space/poster/small/tt0377092/img",
+   "background": "https://images.metahub.space/background/medium/tt0377092/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0377092/img",
+   "releaseInfo": "2004",
+   "runtime": "97 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "97 minutes.\nSimilar to 21 Jump Street.\nCady Heron is a hit with The Plastics, the A-list girl clique at her new school, until she makes the mistake of falling for Aaron Samuels, the ex-boyfriend of alpha Plastic Regina George."
+  },
+  {
+   "id": "tt0357413",
+   "name": "Anchorman: The Legend of Ron Burgundy",
+   "poster": "https://images.metahub.space/poster/small/tt0357413/img",
+   "background": "https://images.metahub.space/background/medium/tt0357413/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0357413/img",
+   "releaseInfo": "2004",
+   "runtime": "95 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "95 minutes.\nSimilar to Superbad.\nIn the 1970s, an anchorman's stint as San Diego's top-rated newsreader is challenged when an ambitious newswoman becomes his co-anchor."
+  },
+  {
+   "id": "tt0838283",
+   "name": "Step Brothers",
+   "poster": "https://images.metahub.space/poster/small/tt0838283/img",
+   "background": "https://images.metahub.space/background/medium/tt0838283/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0838283/img",
+   "releaseInfo": "2008",
+   "runtime": "98 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "98 minutes.\nSimilar to 22 Jump Street.\nTwo aimless middle-aged losers still living at home are forced against their will to become roommates when their parents marry."
+  },
+  {
+   "id": "tt0887883",
+   "name": "Burn After Reading",
+   "poster": "https://images.metahub.space/poster/small/tt0887883/img",
+   "background": "https://images.metahub.space/background/medium/tt0887883/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0887883/img",
+   "releaseInfo": "2008",
+   "runtime": "96 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "96 minutes.\nDirected by Ethan Coen.\nA disc containing mysterious information from a CIA agent ends up in the hands of two unscrupulous and daft gym employees who attempt to sell it."
+  },
+  {
+   "id": "tt0356150",
+   "name": "EuroTrip",
+   "poster": "https://images.metahub.space/poster/small/tt0356150/img",
+   "background": "https://images.metahub.space/background/medium/tt0356150/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0356150/img",
+   "releaseInfo": "2004",
+   "runtime": "92 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "92 minutes.\nSimilar to Project X.\nDumped by his girlfriend, a high school grad decides to embark on an overseas adventure in Europe with his friends."
+  },
+  {
+   "id": "tt9484998",
+   "name": "Palm Springs",
+   "poster": "https://images.metahub.space/poster/small/tt9484998/img",
+   "background": "https://images.metahub.space/background/medium/tt9484998/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9484998/img",
+   "releaseInfo": "2020",
+   "runtime": "90 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "90 minutes.\nSimilar to Zombieland: Double Tap.\nNyles and Sarah find themselves stuck in a time loop and living the same day over and over again. They are drawn to each other, but certain revelations threaten their budding romance."
+  },
+  {
+   "id": "tt0390384",
+   "name": "Primer",
+   "poster": "https://images.metahub.space/poster/small/tt0390384/img",
+   "background": "https://images.metahub.space/background/medium/tt0390384/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0390384/img",
+   "releaseInfo": "2005",
+   "runtime": "77 min",
+   "imdbRating": "6.7",
+   "genres": [
+    "Drama",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "77 minutes.\nSimilar to Gattaca.\nFour friends/fledgling entrepreneurs, knowing that there's something bigger and more innovative than the different error-checking devices they've built, wrestle over their new invention."
+  },
+  {
+   "id": "tt1060277",
+   "name": "Cloverfield",
+   "poster": "https://images.metahub.space/poster/small/tt1060277/img",
+   "background": "https://images.metahub.space/background/medium/tt1060277/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1060277/img",
+   "releaseInfo": "2008",
+   "runtime": "85 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "85 minutes.\nDirected by Matt Reeves.\nA group of friends venture deep into the streets of New York on a rescue mission during a rampaging monster attack."
+  },
+  {
+   "id": "tt1022603",
+   "name": "500 Days of Summer",
+   "poster": "https://images.metahub.space/poster/small/tt1022603/img",
+   "background": "https://images.metahub.space/background/medium/tt1022603/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1022603/img",
+   "releaseInfo": "2009",
+   "runtime": "95 min",
+   "imdbRating": "7.6",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "95 minutes.\nSimilar to Drive.\nAfter being dumped by the girl he believes to be his soulmate, hopeless romantic Tom Hansen reflects on their relationship to try and figure out where things went wrong and how he can win her back."
+  },
+  {
+   "id": "tt0945513",
+   "name": "Source Code",
+   "poster": "https://images.metahub.space/poster/small/tt0945513/img",
+   "background": "https://images.metahub.space/background/medium/tt0945513/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0945513/img",
+   "releaseInfo": "2011",
+   "runtime": "93 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "93 minutes.\nSimilar to The Machinist.\nA soldier wakes up in someone else's body and discovers he's part of an experimental government program to find the bomber of a commuter train within 8 minutes."
+  }
+ ]
+}

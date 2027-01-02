@@ -1,6 +1,6 @@
 # Now in 4K
 
-Eleven Stremio rows that keep themselves fresh:
+Twelve Stremio rows that keep themselves fresh:
 
 - **Now in 4K:** popular new movies that just got a real 4K version, newest first.
 - **Tonight's Picks:** ten well-liked movies, one per mood, swapped every morning. Movies with a real 4K version go first.
@@ -10,6 +10,7 @@ Eleven Stremio rows that keep themselves fresh:
 - **Popular on Streaming:** the daily US Top 10 of eight streaming services, mixed into one row.
 - **Popular Movies in America** and **Popular Shows in America:** the Top 10 of all eight services added up, biggest first. Bigger services count more (rough estimates), and so do titles people look up a lot.
 - **Now in Theaters:** movies playing in US cinemas that are not out at home yet, biggest first.
+- **Under 100 Minutes:** good movies that fit a short evening, with the length on each one.
 - **IMAX:** movies whose IMAX version, with the taller picture, is out.
 - **Movie Series:** whole movie series on one page. When one movie ends, Stremio starts the next one.
 
