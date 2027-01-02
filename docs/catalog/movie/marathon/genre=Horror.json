@@ -509,6 +509,23 @@
    "imdbRating": "5.1"
   },
   {
+   "id": "n4k-frankenstein",
+   "name": "Frankenstein",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-frankenstein.jpg?v=a57fdce5",
+   "background": "https://images.metahub.space/background/medium/tt0021884/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0021884/img",
+   "releaseInfo": "1931-1974",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "9 movies · 11h 50m in total. When one ends, the next one starts.\nFrankenstein, Bride of Frankenstein, Son of Frankenstein, The Ghost of Frankenstein, Frankenstein Meets the Wolf Man, House of Frankenstein, House of Dracula, Abbott and Costello Meet Frankenstein, Young Frankenstein.",
+   "imdbRating": "6.9"
+  },
+  {
    "id": "n4k-insidious",
    "name": "Insidious",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-insidious.jpg?v=b4eddddb",
@@ -540,23 +557,6 @@
    "posterShape": "poster",
    "description": "6 movies · 10h 03m in total. When one ends, the next one starts.\nNight of the Living Dead, Dawn of the Dead, Day of the Dead, Land of the Dead, Diary of the Dead, Survival of the Dead.",
    "imdbRating": "6.5"
-  },
-  {
-   "id": "n4k-frankenstein",
-   "name": "Frankenstein",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-frankenstein.jpg?v=a57fdce5",
-   "background": "https://images.metahub.space/background/medium/tt0021884/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0021884/img",
-   "releaseInfo": "1931-1974",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "9 movies · 11h 50m in total. When one ends, the next one starts.\nFrankenstein, Bride of Frankenstein, Son of Frankenstein, The Ghost of Frankenstein, Frankenstein Meets the Wolf Man, House of Frankenstein, House of Dracula, Abbott and Costello Meet Frankenstein, Young Frankenstein.",
-   "imdbRating": "6.9"
   },
   {
    "id": "n4k-cube",
@@ -722,7 +722,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "9 movies · 13h 30m in total. When one ends, the next one starts.\nHorror of Dracula, The Brides of Dracula, Dracula: Prince of Darkness, Dracula Has Risen from the Grave, Taste the Blood of Dracula, Scars of Dracula, Dracula A.D. 1972, The Satanic Rites of Dracula, The Legend of the 7 Golden Vampires.",
+   "description": "9 movies · 13h 30m in total. When one ends, the next one starts.\nHorror of Dracula, The Brides of Dracula, Dracula: Prince of Darkness, Dracula Has Risen from the Grave, Scars of Dracula, Taste the Blood of Dracula, Dracula A.D. 1972, The Satanic Rites of Dracula, The Legend of the 7 Golden Vampires.",
    "imdbRating": "6.3"
   },
   {
@@ -1081,7 +1081,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "3 movies · 4h 57m in total. When one ends, the next one starts.\nGinger Snaps, Ginger Snaps II: Unleashed, Ginger Snaps Back: The Beginning.",
+   "description": "3 movies · 4h 57m in total. When one ends, the next one starts.\nGinger Snaps, Ginger Snaps Back: The Beginning, Ginger Snaps II: Unleashed.",
    "imdbRating": "6.3"
   },
   {

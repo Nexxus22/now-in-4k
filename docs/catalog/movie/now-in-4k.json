@@ -105,6 +105,24 @@
    "description": "In 4K since Dec 23 · Dolby Vision · Atmos.\nShowcases more of Cliff Booth's backstory in his new role as a Hollywood fixer."
   },
   {
+   "id": "tt18270542",
+   "name": "Ray Gunn",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18270542.jpg",
+   "background": "https://images.metahub.space/background/medium/tt18270542/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
+   "releaseInfo": "2026",
+   "runtime": "120 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 19 · Dolby Vision · Atmos.\nIn Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
+  },
+  {
    "id": "tt11995650",
    "name": "I Play Rocky",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11995650.jpg",
@@ -345,6 +363,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Nov 5 · Dolby Vision.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
+  },
+  {
+   "id": "tt18259538",
+   "name": "Avatar Aang: The Last Airbender",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18259538.jpg",
+   "background": "https://images.metahub.space/background/medium/tt18259538/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18259538/img",
+   "releaseInfo": "2026",
+   "runtime": "99 min",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Nov 4 · Dolby Vision · Atmos · 4K Blu-ray out.\nAvatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands."
   },
   {
    "id": "tt34206385",

@@ -28376,6 +28376,86 @@
 "Sci-Fi"
 ],
 "description": "In 2029, an Air Force astronaut crash-lands on a mysterious planet where evolved, talking apes dominate a race of primitive humans."
+},
+"tt8332922 A Quiet Place Part II 2020": {
+"id": "tt8332922",
+"name": "A Quiet Place Part II",
+"poster": "https://images.metahub.space/poster/small/tt8332922/img",
+"background": "https://images.metahub.space/background/medium/tt8332922/img",
+"logo": "https://images.metahub.space/logo/medium/tt8332922/img",
+"releaseInfo": "2021",
+"released": "2021-05-28T00:00:00.000Z",
+"runtime": "97 min",
+"imdbRating": "7.2",
+"genres": [
+"Drama",
+"Horror",
+"Sci-Fi"
+],
+"description": "Following the events at home, the Abbott family now face the terrors of the outside world. Forced to venture into the unknown, they realize the creatures that hunt by sound are not the only threats lurking beyond the sand path."
+},
+"tt36495786 A Quiet Place Part III 2027": {
+"id": "tt36495786",
+"name": "A Quiet Place Part III",
+"poster": "https://live.metahub.space/poster/small/tt36495786/img",
+"background": "https://live.metahub.space/background/medium/tt36495786/img",
+"logo": "https://live.metahub.space/logo/medium/tt36495786/img",
+"releaseInfo": "2027",
+"genres": [
+"Horror",
+"Science Fiction",
+"Thriller"
+],
+"description": "The third installment in the franchise. Plot TBA."
+},
+"tt1833846 Eating Out: The Open Weekend 2012": {
+"id": "tt1833846",
+"name": "Eating Out: The Open Weekend",
+"poster": "https://images.metahub.space/poster/small/tt1833846/img",
+"background": "https://images.metahub.space/background/medium/tt1833846/img",
+"logo": "https://images.metahub.space/logo/medium/tt1833846/img",
+"releaseInfo": "2011",
+"released": "2014-06-17T00:00:00.000Z",
+"runtime": "82 min",
+"imdbRating": "5.4",
+"genres": [
+"Comedy"
+],
+"description": "Zack is gaycationing in Palm Springs with new BF Benji who, to Zack's dismay, wants to try an open relationship. Adding confusion is Casey, Zack's ex, with Peter, his fake BF, plus Casey's fruity friend, Penny, and Zack's friend L..."
+},
+"tt0030196 Good Scouts 1938": {
+"id": "tt0030196",
+"name": "Good Scouts",
+"poster": "https://images.metahub.space/poster/small/tt0030196/img",
+"background": "https://images.metahub.space/background/medium/tt0030196/img",
+"logo": "https://images.metahub.space/logo/medium/tt0030196/img",
+"releaseInfo": "1938",
+"released": "1938-07-08T00:00:00.000Z",
+"runtime": "8 min",
+"imdbRating": "6.8",
+"genres": [
+"Animation",
+"Short",
+"Adventure"
+],
+"description": "Donald Duck is Scoutmaster of his nephews on a camping trip at Yellowstone National Park, but his lack of leadership skills results in the Scouts having to help the Scoutmaster out of one predicament after another."
+},
+"tt0030069 Donald's Golf Game 1938": {
+"id": "tt0030069",
+"name": "Donald's Golf Game",
+"poster": "https://images.metahub.space/poster/small/tt0030069/img",
+"background": "https://images.metahub.space/background/medium/tt0030069/img",
+"logo": "https://images.metahub.space/logo/medium/tt0030069/img",
+"releaseInfo": "1938",
+"released": "1938-11-04T00:00:00.000Z",
+"runtime": "8 min",
+"imdbRating": "6.6",
+"genres": [
+"Animation",
+"Short",
+"Comedy"
+],
+"description": "Donald is golfing, and his nephews are along to \"help.\" Between their noise and their practical jokes, Donald isn't having a lot of fun or success with his game."
 }
 },
 "out": [

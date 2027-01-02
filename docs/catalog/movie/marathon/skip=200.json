@@ -1,6 +1,23 @@
 {
  "metas": [
   {
+   "id": "n4k-stuart-little",
+   "name": "Stuart Little",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-stuart-little.jpg?v=f7cbadf8",
+   "background": "https://images.metahub.space/background/medium/tt0164912/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0164912/img",
+   "releaseInfo": "1999-2002",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "2 movies · 2h 42m in total. When one ends, the next one starts.\nStuart Little, Stuart Little 2.",
+   "imdbRating": "5.8"
+  },
+  {
    "id": "n4k-pitch-perfect",
    "name": "Pitch Perfect",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-pitch-perfect.jpg?v=e332ff34",
@@ -67,21 +84,6 @@
    "posterShape": "poster",
    "description": "12 movies · 18h 26m in total. When one ends, the next one starts.\nFriday the 13th, Friday the 13th: Part 2, Friday the 13th: Part 3, Friday the 13th: The Final Chapter, Friday the 13th: A New Beginning, Friday the 13th Part VI: Jason Lives, Friday the 13th: The New Blood, Friday the 13th Part VIII: Jason Takes Manhattan, Jason Goes to Hell: The Final Friday, Jason X, Freddy vs. Jason, Friday the 13th.",
    "imdbRating": "5.4"
-  },
-  {
-   "id": "n4k-american-pie",
-   "name": "American Pie",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-american-pie.jpg?v=830ad137",
-   "background": "https://images.metahub.space/background/medium/tt0163651/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0163651/img",
-   "releaseInfo": "1999-2020",
-   "genres": [
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "9 movies · 14h 50m in total. When one ends, the next one starts.\nAmerican Pie, American Pie 2, American Wedding, American Pie Presents: Band Camp, American Pie Presents: The Naked Mile, American Pie Presents: Beta House, American Pie Presents: The Book of Love, American Reunion, American Pie Presents: Girls' Rules.",
-   "imdbRating": "5.6"
   },
   {
    "id": "n4k-bridget-jones",
@@ -308,6 +310,23 @@
    "imdbRating": "5.1"
   },
   {
+   "id": "n4k-frankenstein",
+   "name": "Frankenstein",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-frankenstein.jpg?v=a57fdce5",
+   "background": "https://images.metahub.space/background/medium/tt0021884/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0021884/img",
+   "releaseInfo": "1931-1974",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "9 movies · 11h 50m in total. When one ends, the next one starts.\nFrankenstein, Bride of Frankenstein, Son of Frankenstein, The Ghost of Frankenstein, Frankenstein Meets the Wolf Man, House of Frankenstein, House of Dracula, Abbott and Costello Meet Frankenstein, Young Frankenstein.",
+   "imdbRating": "6.9"
+  },
+  {
    "id": "n4k-insidious",
    "name": "Insidious",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-insidious.jpg?v=b4eddddb",
@@ -341,23 +360,6 @@
    "imdbRating": "6.5"
   },
   {
-   "id": "n4k-frankenstein",
-   "name": "Frankenstein",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-frankenstein.jpg?v=a57fdce5",
-   "background": "https://images.metahub.space/background/medium/tt0021884/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0021884/img",
-   "releaseInfo": "1931-1974",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "9 movies · 11h 50m in total. When one ends, the next one starts.\nFrankenstein, Bride of Frankenstein, Son of Frankenstein, The Ghost of Frankenstein, Frankenstein Meets the Wolf Man, House of Frankenstein, House of Dracula, Abbott and Costello Meet Frankenstein, Young Frankenstein.",
-   "imdbRating": "6.9"
-  },
-  {
    "id": "n4k-a-cinderella-story",
    "name": "A Cinderella Story",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-a-cinderella-story.jpg?v=88eb6c33",
@@ -373,6 +375,23 @@
    "posterShape": "poster",
    "description": "4 movies · 6h 07m in total. When one ends, the next one starts.\nA Cinderella Story, Another Cinderella Story, A Cinderella Story: Once Upon a Song, A Cinderella Story: If the Shoe Fits.",
    "imdbRating": "5.9"
+  },
+  {
+   "id": "n4k-american-pie-spin-offs",
+   "name": "American Pie Spin-offs",
+   "poster": "https://images.metahub.space/poster/small/tt0436058/img",
+   "background": "https://images.metahub.space/background/medium/tt0436058/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0436058/img",
+   "releaseInfo": "2005-2009",
+   "genres": [
+    "Comedy",
+    "Music",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "4 movies · 6h 13m in total. When one ends, the next one starts.\nAmerican Pie Presents: Band Camp, American Pie Presents: The Naked Mile, American Pie Presents: Beta House, American Pie Presents: The Book of Love.",
+   "imdbRating": "5.1"
   },
   {
    "id": "n4k-cube",
@@ -909,7 +928,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "9 movies · 13h 30m in total. When one ends, the next one starts.\nHorror of Dracula, The Brides of Dracula, Dracula: Prince of Darkness, Dracula Has Risen from the Grave, Taste the Blood of Dracula, Scars of Dracula, Dracula A.D. 1972, The Satanic Rites of Dracula, The Legend of the 7 Golden Vampires.",
+   "description": "9 movies · 13h 30m in total. When one ends, the next one starts.\nHorror of Dracula, The Brides of Dracula, Dracula: Prince of Darkness, Dracula Has Risen from the Grave, Scars of Dracula, Taste the Blood of Dracula, Dracula A.D. 1972, The Satanic Rites of Dracula, The Legend of the 7 Golden Vampires.",
    "imdbRating": "6.3"
   },
   {
@@ -1643,23 +1662,6 @@
    "posterShape": "poster",
    "description": "5 movies · 7h 08m in total. When one ends, the next one starts.\nWinnie-the-Pooh: Blood and Honey, Winnie-the-Pooh: Blood and Honey 2, Peter Pan's Neverland Nightmare, Bambi: The Reckoning, Pinocchio: Unstrung.",
    "imdbRating": "4.5"
-  },
-  {
-   "id": "n4k-the-princess-switch",
-   "name": "The Princess Switch",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-the-princess-switch.jpg?v=5a0e8056",
-   "background": "https://images.metahub.space/background/medium/tt8954732/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8954732/img",
-   "releaseInfo": "2018-2020",
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Family"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "2 movies · 3h 18m in total. When one ends, the next one starts.\nThe Princess Switch, The Princess Switch: Switched Again.",
-   "imdbRating": "5.8"
   }
  ]
 }

@@ -35,6 +35,22 @@
    "imdbRating": "6.2"
   },
   {
+   "id": "n4k-home-alone",
+   "name": "Home Alone",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-home-alone.jpg?v=bd8a447a",
+   "background": "https://images.metahub.space/background/medium/tt0099785/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099785/img",
+   "releaseInfo": "1990-2012",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "5 movies · 8h 19m in total. When one ends, the next one starts.\nHome Alone, Home Alone 2: Lost in New York, Home Alone 3, Home Alone 4: Taking Back the House, Home Alone: The Holiday Heist.",
+   "imdbRating": "5.1"
+  },
+  {
    "id": "n4k-fantastic-beasts",
    "name": "Fantastic Beasts",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-fantastic-beasts.jpg?v=260ba56",
@@ -67,22 +83,6 @@
    "posterShape": "poster",
    "description": "2 movies · 4h 30m in total. When one ends, the next one starts.\nMary Poppins, Mary Poppins Returns.",
    "imdbRating": "7.2"
-  },
-  {
-   "id": "n4k-home-alone",
-   "name": "Home Alone",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-home-alone.jpg?v=bd8a447a",
-   "background": "https://images.metahub.space/background/medium/tt0099785/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0099785/img",
-   "releaseInfo": "1990-2012",
-   "genres": [
-    "Comedy",
-    "Family"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "5 movies · 8h 19m in total. When one ends, the next one starts.\nHome Alone, Home Alone 2: Lost in New York, Home Alone 3, Home Alone 4: Taking Back the House, Home Alone: The Holiday Heist.",
-   "imdbRating": "5.1"
   },
   {
    "id": "n4k-the-chronicles-of-narnia",
@@ -204,23 +204,6 @@
    "imdbRating": "5.8"
   },
   {
-   "id": "n4k-paddington",
-   "name": "Paddington",
-   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-paddington.jpg?v=21b24b99",
-   "background": "https://images.metahub.space/background/medium/tt1109624/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1109624/img",
-   "releaseInfo": "2015-2025",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Family"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "3 movies · 5h 05m in total. When one ends, the next one starts.\nPaddington, Paddington 2, Paddington in Peru.",
-   "imdbRating": "7.2"
-  },
-  {
    "id": "n4k-scooby-doo",
    "name": "Scooby-Doo",
    "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-scooby-doo.jpg?v=f18b75da",
@@ -236,6 +219,23 @@
    "posterShape": "poster",
    "description": "2 movies · 3h 00m in total. When one ends, the next one starts.\nScooby-Doo, Scooby-Doo 2: Monsters Unleashed.",
    "imdbRating": "5.4"
+  },
+  {
+   "id": "n4k-paddington",
+   "name": "Paddington",
+   "poster": "https://nexxus22.github.io/now-in-4k/posters/n4k-paddington.jpg?v=21b24b99",
+   "background": "https://images.metahub.space/background/medium/tt1109624/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1109624/img",
+   "releaseInfo": "2015-2025",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "3 movies · 5h 05m in total. When one ends, the next one starts.\nPaddington, Paddington 2, Paddington in Peru.",
+   "imdbRating": "7.2"
   },
   {
    "id": "n4k-stuart-little",
@@ -524,7 +524,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "20 movies · 26h 15m in total. When one ends, the next one starts.\nBarbie in the Nutcracker, Barbie as Rapunzel, Barbie of Swan Lake, Barbie: Fairytopia, Barbie as The Princess and the Pauper, Barbie and the Magic of Pegasus 3-D, Barbie Fairytopia: Mermaidia, Barbie Diaries, Barbie in the 12 Dancing Princesses, Barbie as the Island Princess, Barbie Mariposa and Her Butterfly Fairy Friends, Barbie in 'A Christmas Carol', Barbie and the Diamond Castle, Barbie Presents: Thumbelina, Barbie and the Three Musketeers, Barbie: A Fashion Fairytale, Barbie in a Mermaid Tale, Barbie: Princess Charm School, Barbie: A Fairy Secret, Barbie: The Princess & the Popstar.",
+   "description": "20 movies · 26h 15m in total. When one ends, the next one starts.\nBarbie in the Nutcracker, Barbie as Rapunzel, Barbie of Swan Lake, Barbie: Fairytopia, Barbie as The Princess and the Pauper, Barbie and the Magic of Pegasus 3-D, Barbie Fairytopia: Mermaidia, Barbie Diaries, Barbie in the 12 Dancing Princesses, Barbie as the Island Princess, Barbie in 'A Christmas Carol', Barbie and the Diamond Castle, Barbie Mariposa and Her Butterfly Fairy Friends, Barbie Presents: Thumbelina, Barbie and the Three Musketeers, Barbie: A Fashion Fairytale, Barbie in a Mermaid Tale, Barbie: A Fairy Secret, Barbie: Princess Charm School, Barbie: The Princess & the Popstar.",
    "imdbRating": "6.3"
   },
   {
