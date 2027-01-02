@@ -64,6 +64,10 @@ jobs:
         id: streaming
         run: python streaming.py
         continue-on-error: true
+      - name: Now in Theaters
+        id: theaters
+        run: python theaters.py
+        continue-on-error: true
       - name: In Season
         id: season
         run: python season.py

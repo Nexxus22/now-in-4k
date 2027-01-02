@@ -1,6 +1,6 @@
 # Now in 4K
 
-Eight Stremio rows that keep themselves fresh:
+Nine Stremio rows that keep themselves fresh:
 
 - **Now in 4K:** popular new movies that just got a real 4K version, newest first.
 - **Tonight's Picks:** ten well-liked movies, one per mood, swapped every morning. Movies with a real 4K version go first.
@@ -8,6 +8,7 @@ Eight Stremio rows that keep themselves fresh:
 - **Shows Off Your TV:** the movies named most often on "best looking 4K disc" lists.
 - **Crime & Thrillers:** well rated crime shows and movies taking turns, in a new order every day.
 - **Popular on Streaming:** the daily US Top 10 of eight streaming services, mixed into one row.
+- **Now in Theaters:** movies playing in US cinemas that are not out at home yet, biggest first.
 - **IMAX:** movies whose IMAX version, with the taller picture, is out.
 - **Movie Series:** whole movie series on one page. When one movie ends, Stremio starts the next one.
 
@@ -33,6 +34,7 @@ How it works:
 | `everything.py` | One big list for Discover, with movies and shows from every service |
 | `series_posters.py` | Series posters with average scores. IMDb from Cinemeta, the rest from Wikidata |
 | `streaming.py` | Popular on Streaming, from the Top 10 lists in the public [TOP X](https://topx.stremio-italia.eu) addon |
+| `theaters.py` | Now in Theaters, from Wikipedia's [lists of American films](https://en.wikipedia.org/wiki/List_of_American_films_of_2026) (CC BY-SA) |
 | `season.py` | In Season: one row that changes with the calendar, from `seasons.json` |
 | `mirrors.py` | Marvel rows from other public addons, so they can have rating posters |
 | `marathon.py` | Movie Series, from the series in `marathons.json` |
