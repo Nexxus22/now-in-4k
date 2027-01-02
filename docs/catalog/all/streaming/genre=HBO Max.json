@@ -54,20 +54,22 @@
    "description": "Number 2 movie on HBO Max in the US.\n\nHarry Potter lives his second year at Hogwarts with Ron and Hermione when a message on the wall announces that the legendary Chamber of Secrets has been opened. The trio soon realize that, to save the school, it will take a lot of..."
   },
   {
-   "id": "tt31938062",
-   "name": "The Pitt",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31938062.jpg",
-   "background": "https://images.metahub.space/background/medium/tt31938062/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31938062/img",
-   "releaseInfo": "2025–",
-   "runtime": "48 min",
-   "imdbRating": "8.9",
+   "id": "tt0304141",
+   "name": "Harry Potter and the Prisoner of Azkaban",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0304141.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0304141/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0304141/img",
+   "releaseInfo": "2004",
+   "runtime": "141 min",
+   "imdbRating": "7.9",
    "genres": [
-    "Drama"
+    "Adventure",
+    "Family",
+    "Fantasy"
    ],
-   "type": "series",
+   "type": "movie",
    "posterShape": "poster",
-   "description": "Number 2 show on HBO Max in the US.\n\nThe daily lives of healthcare professionals in a Pittsburgh hospital as they juggle personal crises, workplace politics, and the emotional toll of treating critically ill patients, revealing the resilience required in their noble ..."
+   "description": "Number 3 movie on HBO Max in the US.\n\nHarry Potter, Ron and Hermione return to Hogwarts School of Witchcraft and Wizardry for their third year of study, where they delve into the mystery surrounding an escaped prisoner who poses a dangerous threat to the young wizard."
   },
   {
    "id": "tt32588798",
@@ -85,58 +87,43 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 3 movie on HBO Max in the US.\n\nA multi-generational family of witches, cursed to be loveless for centuries, attempts to break the spell by confronting dark secrets and sacrificing for each other."
+   "description": "Number 4 movie on HBO Max in the US.\n\nA multi-generational family of witches, cursed to be loveless for centuries, attempts to break the spell by confronting dark secrets and sacrificing for each other."
   },
   {
-   "id": "tt4406178",
-   "name": "The Gilded Age",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4406178.jpg",
-   "background": "https://images.metahub.space/background/medium/tt4406178/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
-   "releaseInfo": "2022–",
-   "runtime": "55 min",
-   "imdbRating": "8.1",
+   "id": "tt1160419",
+   "name": "Dune",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1160419.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1160419/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1160419/img",
+   "releaseInfo": "2021",
+   "runtime": "155 min",
+   "imdbRating": "8.0",
    "genres": [
-    "Drama"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 3 show on HBO Max in the US.\n\nThe conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society."
-  },
-  {
-   "id": "tt0304141",
-   "name": "Harry Potter and the Prisoner of Azkaban",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0304141.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0304141/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0304141/img",
-   "releaseInfo": "2004",
-   "runtime": "141 min",
-   "imdbRating": "7.9",
-   "genres": [
+    "Action",
     "Adventure",
-    "Family",
-    "Fantasy"
+    "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 4 movie on HBO Max in the US.\n\nHarry Potter, Ron and Hermione return to Hogwarts School of Witchcraft and Wizardry for their third year of study, where they delve into the mystery surrounding an escaped prisoner who poses a dangerous threat to the young wizard."
+   "description": "Number 5 movie on HBO Max in the US.\n\nPaul Atreides arrives on Arrakis after his father accepts the stewardship of the dangerous planet. However, chaos ensues after a betrayal as forces clash to control melange, a precious resource."
   },
   {
-   "id": "tt0121955",
-   "name": "South Park",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0121955.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0121955/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0121955/img",
-   "releaseInfo": "1997–",
-   "runtime": "22 min",
-   "imdbRating": "8.7",
+   "id": "tt15239678",
+   "name": "Dune: Part Two",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15239678.jpg",
+   "background": "https://images.metahub.space/background/medium/tt15239678/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15239678/img",
+   "releaseInfo": "2024",
+   "runtime": "167 min",
+   "imdbRating": "8.4",
    "genres": [
-    "Animation",
-    "Comedy"
+    "Action",
+    "Adventure",
+    "Drama"
    ],
-   "type": "series",
+   "type": "movie",
    "posterShape": "poster",
-   "description": "Number 4 show on HBO Max in the US.\n\nThe misadventures of four foul-mouthed, dirty-minded, irreverent grade-schoolers who live in the quiet, dysfunctional mountain town of South Park, Colorado."
+   "description": "Number 6 movie on HBO Max in the US.\n\nPaul Atreides unites with the Fremen while on a warpath of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the universe, he endeavors to prevent a terrible fu..."
   },
   {
    "id": "tt0330373",
@@ -154,23 +141,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 5 movie on HBO Max in the US.\n\nHarry Potter finds himself competing in a hazardous tournament between rival schools of magic, but he is distracted by recurring nightmares."
-  },
-  {
-   "id": "tt4388486",
-   "name": "My Big Fat Fabulous Life",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4388486.jpg",
-   "background": "https://images.metahub.space/background/medium/tt4388486/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4388486/img",
-   "releaseInfo": "2015–",
-   "runtime": "36 min",
-   "imdbRating": "3.7",
-   "genres": [
-    "Reality-TV"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 6 show on HBO Max in the US.\n\nDancing her way through the haters, Whitney is embracing her body in a world that judges people by their size. She navigates both career challenges and relationship snafus with her vivacious personality."
+   "description": "Number 7 movie on HBO Max in the US.\n\nHarry Potter finds himself competing in a hazardous tournament between rival schools of magic, but he is distracted by recurring nightmares."
   },
   {
    "id": "tt0373889",
@@ -188,112 +159,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 6 movie on HBO Max in the US.\n\nWith their warning about Lord Voldemort's return scoffed at, Harry and Dumbledore are targeted by the Wizard authorities as an authoritarian bureaucrat slowly seizes power at Hogwarts."
-  },
-  {
-   "id": "tt3746948",
-   "name": "7 Little Johnstons",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3746948.jpg",
-   "background": "https://images.metahub.space/background/medium/tt3746948/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3746948/img",
-   "releaseInfo": "2013–",
-   "runtime": "60 min",
-   "imdbRating": "6.8",
-   "genres": [
-    "Reality-TV"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 7 show on HBO Max in the US.\n\nThe Johnstons are an average American family of seven pursuing the American dream. Dad Trent and mom Amber have five children under the age of 16, all with achondroplasia dwarfism."
-  },
-  {
-   "id": "tt0417741",
-   "name": "Harry Potter and the Half-Blood Prince",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0417741.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0417741/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0417741/img",
-   "releaseInfo": "2009",
-   "runtime": "153 min",
-   "imdbRating": "7.6",
-   "genres": [
-    "Adventure",
-    "Family",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 7 movie on HBO Max in the US.\n\nAs Harry Potter begins his sixth year at Hogwarts, he discovers an old book marked as \"the property of the Half-Blood Prince\" and begins to learn more about Lord Voldemort's dark past."
-  },
-  {
-   "id": "tt9170070",
-   "name": "90 Day Fiancé: The Other Way",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9170070.jpg",
-   "background": "https://images.metahub.space/background/medium/tt9170070/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9170070/img",
-   "releaseInfo": "2019–",
-   "runtime": "61 min",
-   "imdbRating": "6.7",
-   "genres": [
-    "Documentary",
-    "Reality-TV"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 8 show on HBO Max in the US.\n\nAmericans move to a foreign country all in the name of love. Will uprooting their lives in the United States pay off, or will they be packing up and moving back to America brokenhearted?"
-  },
-  {
-   "id": "tt0926084",
-   "name": "Harry Potter and the Deathly Hallows: Part 1",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0926084.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0926084/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0926084/img",
-   "releaseInfo": "2010",
-   "runtime": "146 min",
-   "imdbRating": "7.7",
-   "genres": [
-    "Adventure",
-    "Family",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 8 movie on HBO Max in the US.\n\nHarry Potter is tasked with the dangerous and seemingly impossible task of locating and destroying Voldemort's remaining Horcruxes. Harry must rely on Ron and Hermione more than ever, but dark forces threaten to tear them apart."
-  },
-  {
-   "id": "tt1201607",
-   "name": "Harry Potter and the Deathly Hallows: Part 2",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1201607.jpg",
-   "background": "https://images.metahub.space/background/medium/tt1201607/img",
-   "logo": "https://images.metahub.space/logo/medium/tt1201607/img",
-   "releaseInfo": "2011",
-   "runtime": "130 min",
-   "imdbRating": "8.1",
-   "genres": [
-    "Adventure",
-    "Family",
-    "Fantasy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 9 movie on HBO Max in the US.\n\nHarry, Ron and Hermione set out on a quest to eliminate the remaining horcruxes. On the other hand, the students and teachers must unite to defend Hogwarts against Lord Voldemort and his army."
-  },
-  {
-   "id": "tt27403986",
-   "name": "Juror #2",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27403986.jpg",
-   "background": "https://images.metahub.space/background/medium/tt27403986/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27403986/img",
-   "releaseInfo": "2024",
-   "runtime": "114 min",
-   "imdbRating": "7.0",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 10 movie on HBO Max in the US.\n\nWhile serving as a juror in a high-profile murder trial, a family man finds himself struggling with a serious moral dilemma, one he could use to sway the jury verdict and potentially convict or free the wrong killer."
+   "description": "Number 8 movie on HBO Max in the US.\n\nWith their warning about Lord Voldemort's return scoffed at, Harry and Dumbledore are targeted by the Wizard authorities as an authoritarian bureaucrat slowly seizes power at Hogwarts."
   }
  ]
 }

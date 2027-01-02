@@ -18,22 +18,94 @@
    "description": "Number 1 movie on Netflix in the US.\n\nA forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges."
   },
   {
-   "id": "tt8962124",
-   "name": "Emily in Paris",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8962124.jpg",
-   "background": "https://images.metahub.space/background/medium/tt8962124/img",
-   "logo": "https://images.metahub.space/logo/medium/tt8962124/img",
-   "releaseInfo": "2020–2026",
-   "runtime": "33 min",
-   "imdbRating": "6.8",
+   "id": "tt9813792",
+   "name": "From",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9813792.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9813792/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9813792/img",
+   "releaseInfo": "2022–",
+   "runtime": "51 min",
+   "imdbRating": "7.7",
    "genres": [
-    "Comedy",
     "Drama",
-    "Romance"
+    "Fantasy",
+    "Horror"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 1 show on Netflix in the US.\n\nA young American woman from the Midwest is hired by a marketing firm in Paris to provide them with an American perspective on things."
+   "description": "Number 1 show on Netflix in the US.\n\nA town with a hidden secret experiences strange occurrences that intensify at night. Mysterious forces disrupt everyday routines as residents try to preserve stability and community while attempting to comprehend their surroundings."
+  },
+  {
+   "id": "tt35511966",
+   "name": "La bola negra",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35511966.jpg",
+   "background": "https://images.metahub.space/background/medium/tt35511966/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35511966/img",
+   "releaseInfo": "2026",
+   "runtime": "159 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Drama",
+    "History",
+    "Musical"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 2 movie on Netflix in the US.\n\nExplores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance."
+  },
+  {
+   "id": "tt12324366",
+   "name": "Percy Jackson and the Olympians",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12324366.jpg",
+   "background": "https://images.metahub.space/background/medium/tt12324366/img",
+   "logo": "https://images.metahub.space/logo/medium/tt12324366/img",
+   "releaseInfo": "2023–",
+   "runtime": "41 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Family"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 2 show on Netflix in the US.\n\nDemigod Percy Jackson leads a quest across America to prevent a war among the Olympian gods."
+  },
+  {
+   "id": "tt2937898",
+   "name": "A Most Violent Year",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2937898.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2937898/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2937898/img",
+   "releaseInfo": "2015",
+   "runtime": "125 min",
+   "imdbRating": "6.9",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 3 movie on Netflix in the US.\n\nIn New York City 1981, an ambitious immigrant fights to protect his business and family during the most dangerous year in the city's history."
+  },
+  {
+   "id": "tt11041332",
+   "name": "Yellowjackets",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11041332.jpg",
+   "background": "https://images.metahub.space/background/medium/tt11041332/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11041332/img",
+   "releaseInfo": "2021–",
+   "runtime": "57 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 3 show on Netflix in the US.\n\nA wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness."
   },
   {
    "id": "tt36408401",
@@ -51,22 +123,24 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 2 movie on Netflix in the US.\n\nShowcases more of Cliff Booth's backstory in his new role as a Hollywood fixer."
+   "description": "Number 4 movie on Netflix in the US.\n\nShowcases more of Cliff Booth's backstory in his new role as a Hollywood fixer."
   },
   {
-   "id": "tt27999888",
-   "name": "Goliath",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27999888.jpg",
-   "background": "https://live.metahub.space/background/medium/tt27999888/img",
-   "logo": "https://live.metahub.space/logo/medium/tt27999888/img",
-   "releaseInfo": "2023–2023",
-   "imdbRating": "7.3",
+   "id": "tt8014982",
+   "name": "The Body",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8014982.jpg",
+   "background": "https://images.metahub.space/background/medium/tt8014982/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8014982/img",
+   "releaseInfo": "2026–",
+   "runtime": "55 min",
    "genres": [
-    "Documentary"
+    "Drama",
+    "Horror",
+    "Thriller"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 2 show on Netflix in the US.\n\nThree-part documentary series examining the historic life, career and impact of Wilt Chamberlain. One of the greatest and most misunderstood athletes of all time, Chamberlain changed the game of basketball, breaking records and racial barriers along the way while conforming to his own standards on and off the court. From his unparalleled athleticism to his pioneering achievements, Wilt Chamberlain was an icon who lived his life on an epic scale."
+   "description": "Number 4 show on Netflix in the US.\n\nA group of misbehaving Catholic school girls experience prophetic visions after a dance-team initiation goes wrong, triggering mass hysteria throughout their town."
   },
   {
    "id": "tt2709692",
@@ -84,124 +158,23 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 3 movie on Netflix in the US.\n\nA grumpy Grinch plots to ruin Christmas for the village of Whoville."
+   "description": "Number 5 movie on Netflix in the US.\n\nA grumpy Grinch plots to ruin Christmas for the village of Whoville."
   },
   {
-   "id": "tt43098190",
-   "name": "Raising the Cannons",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43098190.jpg",
-   "background": "https://live.metahub.space/background/medium/tt43098190/img",
-   "logo": "https://live.metahub.space/logo/medium/tt43098190/img",
+   "id": "tt36475261",
+   "name": "Pride and Prejudice",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36475261.jpg",
+   "background": "https://images.metahub.space/background/medium/tt36475261/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36475261/img",
    "releaseInfo": "2026–",
-   "imdbRating": "5.5",
-   "genres": [
-    "Reality"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 3 show on Netflix in the US.\n\nNick Cannon has spent decades entertaining the world. Now he’s letting cameras into the one role that matters most to him: fatherhood."
-  },
-  {
-   "id": "tt28650488",
-   "name": "The Super Mario Galaxy Movie",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28650488.jpg",
-   "background": "https://images.metahub.space/background/medium/tt28650488/img",
-   "logo": "https://images.metahub.space/logo/medium/tt28650488/img",
-   "releaseInfo": "2026",
-   "runtime": "98 min",
-   "imdbRating": "6.2",
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 4 movie on Netflix in the US.\n\nMario ventures into space, exploring cosmic worlds and tackling galactic challenges far from the familiar Mushroom Kingdom."
-  },
-  {
-   "id": "tt31614143",
-   "name": "The Murder of JonBenét Ramsey",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31614143.jpg",
-   "background": "https://images.metahub.space/background/medium/tt31614143/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31614143/img",
-   "releaseInfo": "2026–",
-   "runtime": "55 min",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 5 show on Netflix in the US.\n\nA wealthy couple's seemingly idyllic life crumbles when disaster strikes on Christmas 1996. The series examines their relationship, parenting, and the carefully constructed image of perfection they maintained before everything cha..."
-  },
-  {
-   "id": "tt38884617",
-   "name": "'Tis So Sweet",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38884617.jpg",
-   "background": "https://images.metahub.space/background/medium/tt38884617/img",
-   "logo": "https://images.metahub.space/logo/medium/tt38884617/img",
-   "releaseInfo": "2026",
-   "runtime": "99 min",
-   "genres": [
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 5 movie on Netflix in the US.\n\nA Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities."
-  },
-  {
-   "id": "tt23664162",
-   "name": "The Åre Murders",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt23664162.jpg",
-   "background": "https://images.metahub.space/background/medium/tt23664162/img",
-   "logo": "https://images.metahub.space/logo/medium/tt23664162/img",
-   "releaseInfo": "2025–",
-   "runtime": "41 min",
-   "imdbRating": "6.7",
-   "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 7 show on Netflix in the US.\n\nA Stockholm detective under internal investigation heads to a ski resort to unwind, until a young girl's disappearance compels her back to work."
-  },
-  {
-   "id": "tt37593192",
-   "name": "Bad Day",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37593192.jpg",
-   "background": "https://images.metahub.space/background/medium/tt37593192/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
-   "releaseInfo": "2026",
-   "runtime": "103 min",
-   "genres": [
-    "Action",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 6 movie on Netflix in the US.\n\nA single mother struggles to fulfill a small promise to her daughter during the most devastating day she's ever faced."
-  },
-  {
-   "id": "tt31038430",
-   "name": "The Hunting Wives",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31038430.jpg",
-   "background": "https://images.metahub.space/background/medium/tt31038430/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31038430/img",
-   "releaseInfo": "2025–",
-   "runtime": "53 min",
-   "imdbRating": "6.8",
+   "runtime": "54 min",
    "genres": [
     "Drama",
-    "Mystery",
-    "Thriller"
+    "Romance"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 9 show on Netflix in the US.\n\nSophie O'Neil moves to deep East Texas and succumbs to socialite Margo's charms. Her life is soon consumed by obsession, seduction, and murder."
+   "description": "Number 5 show on Netflix in the US.\n\nElizabeth Bennet and wealthy landowner Fitzwilliam Darcy navigate pride and prejudice as obstacles in their complex relationship before finding love and marriage."
   },
   {
    "id": "tt18270542",
@@ -219,58 +192,162 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 7 movie on Netflix in the US.\n\nIn Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
+   "description": "Number 6 movie on Netflix in the US.\n\nIn Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
   },
   {
-   "id": "tt21222462",
-   "name": "The Good Mother",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21222462.jpg",
-   "background": "https://images.metahub.space/background/medium/tt21222462/img",
-   "logo": "https://images.metahub.space/logo/medium/tt21222462/img",
-   "releaseInfo": "2024",
-   "runtime": "90 min",
-   "imdbRating": "4.7",
+   "id": "tt37433759",
+   "name": "Trinity",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37433759.jpg",
+   "background": "https://images.metahub.space/background/medium/tt37433759/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37433759/img",
+   "releaseInfo": "2026–",
+   "runtime": "37 min",
    "genres": [
-    "Crime",
     "Drama",
-    "Mystery"
+    "Thriller"
    ],
-   "type": "movie",
+   "type": "series",
    "posterShape": "poster",
-   "description": "Number 8 movie on Netflix in the US.\n\nAfter the murder of her estranged son, a journalist forms an unlikely alliance with his pregnant girlfriend to track down those responsible. Together, they confront a world of drugs and corruption in the underbelly of a small city."
+   "description": "Number 6 show on Netflix in the US.\n\nA dedicated Naval Officer's life takes an unexpected turn when her connection to the Secretary of Defense leads her into a web of political intrigue and potential conspiracy."
   },
   {
-   "id": "tt4481414",
-   "name": "Gifted",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4481414.jpg",
-   "background": "https://images.metahub.space/background/medium/tt4481414/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4481414/img",
-   "releaseInfo": "2017",
-   "runtime": "101 min",
-   "imdbRating": "7.6",
+   "id": "tt30180830",
+   "name": "Sasquatch Sunset",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30180830.jpg",
+   "background": "https://images.metahub.space/background/medium/tt30180830/img",
+   "logo": "https://images.metahub.space/logo/medium/tt30180830/img",
+   "releaseInfo": "2024",
+   "runtime": "89 min",
+   "imdbRating": "5.4",
    "genres": [
+    "Adventure",
+    "Comedy",
     "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 9 movie on Netflix in the US.\n\nFrank, a single man raising his child prodigy niece Mary, is drawn into a custody battle with his mother."
+   "description": "Number 7 movie on Netflix in the US.\n\nA year in the life of a unique family. It captures the daily life of the Sasquatch with a level of detail and rigor that is simply unforgettable."
   },
   {
-   "id": "tt20768712",
-   "name": "Book Club: The Next Chapter",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt20768712.jpg",
-   "background": "https://images.metahub.space/background/medium/tt20768712/img",
-   "logo": "https://images.metahub.space/logo/medium/tt20768712/img",
-   "releaseInfo": "2023",
-   "runtime": "108 min",
-   "imdbRating": "5.6",
+   "id": "tt27995113",
+   "name": "Black Doves",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27995113.jpg",
+   "background": "https://images.metahub.space/background/medium/tt27995113/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27995113/img",
+   "releaseInfo": "2024–",
+   "runtime": "53 min",
+   "imdbRating": "7.2",
    "genres": [
+    "Action",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 7 show on Netflix in the US.\n\nAfter her lover is murdered by members of London's underworld, a spy - who is publicly the wife of the British Defence Secretary - is protected by an old friend from their agency."
+  },
+  {
+   "id": "tt37287335",
+   "name": "Obsession",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37287335.jpg",
+   "background": "https://images.metahub.space/background/medium/tt37287335/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37287335/img",
+   "releaseInfo": "2026",
+   "runtime": "109 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 8 movie on Netflix in the US.\n\nAfter breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price."
+  },
+  {
+   "id": "tt31038430",
+   "name": "The Hunting Wives",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31038430.jpg",
+   "background": "https://images.metahub.space/background/medium/tt31038430/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31038430/img",
+   "releaseInfo": "2025–",
+   "runtime": "53 min",
+   "imdbRating": "6.8",
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 8 show on Netflix in the US.\n\nSophie O'Neil moves to deep East Texas and succumbs to socialite Margo's charms. Her life is soon consumed by obsession, seduction, and murder."
+  },
+  {
+   "id": "tt12003946",
+   "name": "Violent Night",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12003946.jpg",
+   "background": "https://images.metahub.space/background/medium/tt12003946/img",
+   "logo": "https://images.metahub.space/logo/medium/tt12003946/img",
+   "releaseInfo": "2022",
+   "runtime": "112 min",
+   "imdbRating": "6.7",
+   "genres": [
+    "Action",
     "Comedy",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 9 movie on Netflix in the US.\n\nWhen an elite team of mercenaries breaks into a family compound on Christmas Eve, a disgruntled Santa Claus must take them out to save both the hostages and his Holiday."
+  },
+  {
+   "id": "tt21097264",
+   "name": "East of Eden",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21097264.jpg",
+   "background": "https://images.metahub.space/background/medium/tt21097264/img",
+   "logo": "https://images.metahub.space/logo/medium/tt21097264/img",
+   "releaseInfo": "2026",
+   "runtime": "59 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 9 show on Netflix in the US.\n\nIn the farmlands of the Salinas Valley in California, successive generations of two families, the Trasks and the Hamiltons, are destined to reenact the fateful story of Cain and Abel."
+  },
+  {
+   "id": "tt37803364",
+   "name": "Possible Love",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37803364.jpg",
+   "background": "https://images.metahub.space/background/medium/tt37803364/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37803364/img",
+   "releaseInfo": "2026",
+   "runtime": "167 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
     "Romance"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 10 movie on Netflix in the US.\n\nFollows the new journey of four best friends as they take their book club to Italy for the fun girls trip they never had."
+   "description": "Number 10 movie on Netflix in the US.\n\nFour strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment."
+  },
+  {
+   "id": "tt36634761",
+   "name": "Unaccustomed Earth",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36634761.jpg",
+   "background": "https://images.metahub.space/background/medium/tt36634761/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36634761/img",
+   "releaseInfo": "2026–",
+   "runtime": "46 min",
+   "genres": [
+    "Drama",
+    "Family",
+    "Romance"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 10 show on Netflix in the US.\n\nIn an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions."
   }
  ]
 }

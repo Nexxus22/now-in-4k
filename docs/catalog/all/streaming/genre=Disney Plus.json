@@ -1,75 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt7975244",
-   "name": "Jumanji: The Next Level",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7975244.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7975244/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7975244/img",
-   "releaseInfo": "2019",
-   "runtime": "123 min",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 1 movie on Disney Plus in the US.\n\nIn Jumanji: The Next Level, the gang is back but the game has changed. As they return to rescue one of their own, the players will have to brave parts unknown from arid deserts to snowy mountains, to escape the world's most danger..."
-  },
-  {
-   "id": "tt50930548",
-   "name": "Animal Oddballs",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50930548.jpg",
-   "background": "https://live.metahub.space/background/medium/tt50930548/img",
-   "logo": "https://live.metahub.space/logo/medium/tt50930548/img",
-   "releaseInfo": "2026–2026",
-   "imdbRating": "7.5",
-   "genres": [
-    "Documentary"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 1 show on Disney Plus in the US.\n\nRyan Reynolds shines a spotlight on nature’s quirkiest creatures and their oddball behavior, proving there’s more than one way to thrive in the wild. From rock-sliding penguins to vegetarian spiders, these guys take a different path in life. Filled with humor, heart and surprising discoveries, these remarkable animals prove that in the wild, doing things differently can be a superpower."
-  },
-  {
-   "id": "tt2283362",
-   "name": "Jumanji: Welcome to the Jungle",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2283362.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2283362/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2283362/img",
-   "releaseInfo": "2017",
-   "runtime": "119 min",
-   "imdbRating": "6.9",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 2 movie on Disney Plus in the US.\n\nFour teenagers are sucked into a magical video game, and the only way they can escape is to work together to finish the game."
-  },
-  {
-   "id": "tt11691774",
-   "name": "Only Murders in the Building",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11691774.jpg",
-   "background": "https://images.metahub.space/background/medium/tt11691774/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
-   "releaseInfo": "2021–",
-   "runtime": "35 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 2 show on Disney Plus in the US.\n\nCharles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi..."
-  },
-  {
    "id": "tt0099785",
    "name": "Home Alone",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0099785.jpg",
@@ -84,43 +15,111 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 3 movie on Disney Plus in the US.\n\nAn eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve."
+   "description": "Number 1 movie on Disney Plus in the US.\n\nAn eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve."
   },
   {
-   "id": "tt12324366",
-   "name": "Percy Jackson and the Olympians",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12324366.jpg",
-   "background": "https://images.metahub.space/background/medium/tt12324366/img",
-   "logo": "https://images.metahub.space/logo/medium/tt12324366/img",
-   "releaseInfo": "2023–",
-   "runtime": "41 min",
-   "imdbRating": "7.0",
+   "id": "tt23112594",
+   "name": "VisionQuest",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt23112594.jpg",
+   "background": "https://images.metahub.space/background/medium/tt23112594/img",
+   "logo": "https://images.metahub.space/logo/medium/tt23112594/img",
+   "releaseInfo": "2026",
+   "runtime": "54 min",
+   "imdbRating": "7.8",
    "genres": [
-    "Action",
-    "Adventure",
-    "Family"
+    "Action"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 3 show on Disney Plus in the US.\n\nDemigod Percy Jackson leads a quest across America to prevent a war among the Olympian gods."
+   "description": "Number 1 show on Disney Plus in the US.\n\nVision is faced with many challenges while trying to regain his memory and humanity."
   },
   {
-   "id": "tt2294629",
-   "name": "Frozen",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2294629.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2294629/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2294629/img",
-   "releaseInfo": "2013",
-   "runtime": "102 min",
-   "imdbRating": "7.4",
+   "id": "tt0104940",
+   "name": "The Muppet Christmas Carol",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0104940.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0104940/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0104940/img",
+   "releaseInfo": "1992",
+   "runtime": "86 min",
+   "imdbRating": "7.8",
    "genres": [
-    "Animation",
-    "Adventure",
-    "Comedy"
+    "Comedy",
+    "Drama",
+    "Family"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 4 movie on Disney Plus in the US.\n\nFearless optimist Anna teams up with rugged mountain man Kristoff and his loyal reindeer Sven in an epic journey to find Anna's sister Elsa, whose icy powers have trapped the kingdom of Arendelle in eternal winter."
+   "description": "Number 2 movie on Disney Plus in the US.\n\nThe Muppets put their spin on the tale of an elder, Christmas-hating miser who is visited by spirits who foretell his future and share secrets from his past and present, which helps change his view on life."
+  },
+  {
+   "id": "tt0096697",
+   "name": "The Simpsons",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0096697.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0096697/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0096697/img",
+   "releaseInfo": "1989–",
+   "runtime": "24 min",
+   "imdbRating": "8.6",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 2 show on Disney Plus in the US.\n\nThe satiric half-hour adventures of a working-class family in the misfit city of Springfield."
+  },
+  {
+   "id": "tt0111070",
+   "name": "The Santa Clause",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0111070.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0111070/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0111070/img",
+   "releaseInfo": "1994",
+   "runtime": "97 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 3 movie on Disney Plus in the US.\n\nWhen a man inadvertently makes Santa fall off his roof on Christmas Eve, he finds himself magically recruited to take his place."
+  },
+  {
+   "id": "tt14452776",
+   "name": "The Bear",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14452776.jpg",
+   "background": "https://images.metahub.space/background/medium/tt14452776/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14452776/img",
+   "releaseInfo": "2022–2026",
+   "runtime": "35 min",
+   "imdbRating": "8.5",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 3 show on Disney Plus in the US.\n\nA young chef from the fine-dining world returns to Chicago to run his family's sandwich shop."
+  },
+  {
+   "id": "tt0116705",
+   "name": "Jingle All the Way",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0116705.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0116705/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0116705/img",
+   "releaseInfo": "1996",
+   "runtime": "89 min",
+   "imdbRating": "5.8",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 4 movie on Disney Plus in the US.\n\nA father vows to get his son a Turbo Man action figure for Christmas. However, every store is sold out, and he must travel all over town and compete with everybody else in order to find one."
   },
   {
    "id": "tt9140554",
@@ -141,40 +140,6 @@
    "description": "Number 4 show on Disney Plus in the US.\n\nThe mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”"
   },
   {
-   "id": "tt0848228",
-   "name": "The Avengers",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0848228.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0848228/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0848228/img",
-   "releaseInfo": "2012",
-   "runtime": "143 min",
-   "imdbRating": "8.0",
-   "genres": [
-    "Action",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 5 movie on Disney Plus in the US.\n\nEarth's mightiest heroes must come together and learn to fight as a team if they are going to stop the mischievous Loki and his alien army from enslaving humanity."
-  },
-  {
-   "id": "tt34902642",
-   "name": "Planet Weird",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34902642.jpg",
-   "background": "https://live.metahub.space/background/medium/tt34902642/img",
-   "logo": "https://live.metahub.space/logo/medium/tt34902642/img",
-   "releaseInfo": "2025–2025",
-   "runtime": "50 min",
-   "imdbRating": "6.8",
-   "genres": [
-    "Documentary",
-    "Family"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 5 show on Disney Plus in the US.\n\nLearn how bizarre behaviours and quirky characteristics get baked in and why these amazing adaptations help ensure the survival of animal superheroes."
-  },
-  {
    "id": "tt0104431",
    "name": "Home Alone 2: Lost in New York",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0104431.jpg",
@@ -190,129 +155,186 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 6 movie on Disney Plus in the US.\n\nKevin is separated from his family again when he accidentally boards a flight to New York City during a Christmas trip to Miami. However he crosses paths with the same burglars, who now plan to rob a toy store on Christmas Eve."
+   "description": "Number 5 movie on Disney Plus in the US.\n\nKevin is separated from his family again when he accidentally boards a flight to New York City during a Christmas trip to Miami. However he crosses paths with the same burglars, who now plan to rob a toy store on Christmas Eve."
   },
   {
-   "id": "tt23112594",
-   "name": "VisionQuest",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt23112594.jpg",
-   "background": "https://images.metahub.space/background/medium/tt23112594/img",
-   "logo": "https://images.metahub.space/logo/medium/tt23112594/img",
-   "releaseInfo": "2026",
-   "runtime": "54 min",
-   "imdbRating": "7.8",
+   "id": "tt17543592",
+   "name": "Will Trent",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt17543592.jpg",
+   "background": "https://images.metahub.space/background/medium/tt17543592/img",
+   "logo": "https://images.metahub.space/logo/medium/tt17543592/img",
+   "releaseInfo": "2023–",
+   "runtime": "43 min",
+   "imdbRating": "7.7",
    "genres": [
-    "Action"
+    "Crime",
+    "Drama"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 6 show on Disney Plus in the US.\n\nVision is faced with many challenges while trying to regain his memory and humanity."
+   "description": "Number 5 show on Disney Plus in the US.\n\nSpecial Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster-care system. Determined to make sure that nobody else feels as he did, he now has the highest clearance rate."
   },
   {
-   "id": "tt4154756",
-   "name": "Avengers: Infinity War",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4154756.jpg",
-   "background": "https://images.metahub.space/background/medium/tt4154756/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4154756/img",
-   "releaseInfo": "2018",
-   "runtime": "149 min",
+   "id": "tt0039628",
+   "name": "Miracle on 34th Street",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0039628.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0039628/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0039628/img",
+   "releaseInfo": "1947",
+   "runtime": "96 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 6 movie on Disney Plus in the US.\n\nAfter a divorced New York mother hires a nice old man to play Santa Claus at Macy's, she is startled by his claim to be the genuine article. When his sanity is questioned, a lawyer defends him in court by arguing that he's not mis..."
+  },
+  {
+   "id": "tt7235466",
+   "name": "9-1-1",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7235466.jpg",
+   "background": "https://images.metahub.space/background/medium/tt7235466/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7235466/img",
+   "releaseInfo": "2018–",
+   "runtime": "43 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 6 show on Disney Plus in the US.\n\nExplores the personal &amp; professional lives of Los Angeles first responders who are thrust into the most shocking and heart-stopping situations, day after day."
+  },
+  {
+   "id": "tt0114924",
+   "name": "While You Were Sleeping",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0114924.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0114924/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0114924/img",
+   "releaseInfo": "1995",
+   "runtime": "103 min",
+   "imdbRating": "6.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 7 movie on Disney Plus in the US.\n\nA subway clerk falls for a comatose man's brother."
+  },
+  {
+   "id": "tt9253284",
+   "name": "Andor",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9253284.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9253284/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9253284/img",
+   "releaseInfo": "2022–2025",
+   "runtime": "48 min",
+   "imdbRating": "8.6",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 7 show on Disney Plus in the US.\n\nIn an era filled with danger, deception, and intrigue, Cassian Andor embarks on a path that is destined to turn him into a Rebel hero."
+  },
+  {
+   "id": "tt0110527",
+   "name": "Miracle on 34th Street",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0110527.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0110527/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0110527/img",
+   "releaseInfo": "1994",
+   "runtime": "114 min",
+   "imdbRating": "6.7",
+   "genres": [
+    "Drama",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 8 movie on Disney Plus in the US.\n\nA lawyer and a little girl must prove that a man claiming to be Santa Claus is the real thing."
+  },
+  {
+   "id": "tt5675620",
+   "name": "The Punisher",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5675620.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5675620/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5675620/img",
+   "releaseInfo": "2017–2019",
+   "runtime": "52 min",
    "imdbRating": "8.4",
    "genres": [
     "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 7 movie on Disney Plus in the US.\n\nThe Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe."
-  },
-  {
-   "id": "tt39219780",
-   "name": "Crime in Progress",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39219780.jpg",
-   "background": "https://images.metahub.space/background/medium/tt39219780/img",
-   "logo": "https://images.metahub.space/logo/medium/tt39219780/img",
-   "releaseInfo": "2026–",
-   "runtime": "43 min",
-   "imdbRating": "8.6",
-   "genres": [
-    "Documentary",
     "Crime",
-    "Reality-TV"
+    "Drama"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 7 show on Disney Plus in the US.\n\nRaw police footage captures intense criminal investigations from start to finish, showing real split-second decisions and dramatic confrontations through body cams, dash cams, and surveillance video."
+   "description": "Number 8 show on Disney Plus in the US.\n\nAfter his revenge on those who murdered his family, aimless Marine veteran Frank Castle finds a new meaning in life as a vigilante known as \"The Punisher\"."
   },
   {
-   "id": "tt20969586",
-   "name": "Thunderbolts*",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt20969586.jpg",
-   "background": "https://images.metahub.space/background/medium/tt20969586/img",
-   "logo": "https://images.metahub.space/logo/medium/tt20969586/img",
-   "releaseInfo": "2025",
-   "runtime": "127 min",
-   "imdbRating": "7.1",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Crime"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 8 movie on Disney Plus in the US.\n\nAfter finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts."
-  },
-  {
-   "id": "tt14218830",
-   "name": "Abbott Elementary",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14218830.jpg",
-   "background": "https://images.metahub.space/background/medium/tt14218830/img",
-   "logo": "https://images.metahub.space/logo/medium/tt14218830/img",
-   "releaseInfo": "2021–",
-   "runtime": "21 min",
-   "imdbRating": "8.2",
-   "genres": [
-    "Comedy"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 8 show on Disney Plus in the US.\n\nA workplace comedy centered on a group of dedicated teachers - and an oblivious principal - in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life."
-  },
-  {
-   "id": "tt2395427",
-   "name": "Avengers: Age of Ultron",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2395427.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2395427/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2395427/img",
-   "releaseInfo": "2015",
-   "runtime": "141 min",
-   "imdbRating": "7.3",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Sci-Fi"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 9 movie on Disney Plus in the US.\n\nWhen Tony Stark and Bruce Banner try to jump-start a dormant peacekeeping program called Ultron, things go horribly wrong and it's up to Earth's mightiest heroes to stop the villainous Ultron from enacting his terrible plan."
-  },
-  {
-   "id": "tt26443597",
-   "name": "Zootopia 2",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26443597.jpg",
-   "background": "https://images.metahub.space/background/medium/tt26443597/img",
-   "logo": "https://images.metahub.space/logo/medium/tt26443597/img",
-   "releaseInfo": "2025",
-   "runtime": "108 min",
-   "imdbRating": "7.3",
+   "id": "tt0107688",
+   "name": "The Nightmare Before Christmas",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0107688.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0107688/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0107688/img",
+   "releaseInfo": "1993",
+   "runtime": "76 min",
+   "imdbRating": "7.9",
    "genres": [
     "Animation",
     "Adventure",
-    "Comedy"
+    "Family"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 10 movie on Disney Plus in the US.\n\nBrave rabbit cop Judy Hopps and her friend, the fox Nick Wilde, team up again to crack a new case, the most perilous and intricate of their careers."
+   "description": "Number 9 movie on Disney Plus in the US.\n\nJack Skellington, king of Halloween Town, discovers Christmas Town, but his attempts to bring Christmas to his home causes confusion."
+  },
+  {
+   "id": "tt3718778",
+   "name": "Over the Garden Wall",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3718778.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3718778/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3718778/img",
+   "releaseInfo": "2014",
+   "runtime": "11 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Short",
+    "Adventure"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 9 show on Disney Plus in the US.\n\nTwo brothers find themselves lost in a mysterious land and try to find their way home."
+  },
+  {
+   "id": "tt10676052",
+   "name": "The Fantastic Four: First Steps",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10676052.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10676052/img",
+   "logo": "https://images.metahub.space/logo/medium/tt10676052/img",
+   "releaseInfo": "2025",
+   "runtime": "115 min",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 10 movie on Disney Plus in the US.\n\nForced to balance their roles as heroes with the strength of their family bond, the Fantastic Four must defend Earth from a ravenous space god called Galactus and his enigmatic herald, the Silver Surfer."
   }
  ]
 }

@@ -1,22 +1,21 @@
 {
  "metas": [
   {
-   "id": "tt27706593",
-   "name": "The Rivals of Amziah King",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27706593.jpg",
-   "background": "https://images.metahub.space/background/medium/tt27706593/img",
-   "logo": "https://images.metahub.space/logo/medium/tt27706593/img",
-   "releaseInfo": "2026",
-   "runtime": "131 min",
-   "imdbRating": "7.3",
+   "id": "tt0095016",
+   "name": "Die Hard",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0095016.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0095016/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0095016/img",
+   "releaseInfo": "1988",
+   "runtime": "132 min",
+   "imdbRating": "8.2",
    "genres": [
-    "Crime",
-    "Drama",
+    "Action",
     "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 1 movie on Hulu in the US.\n\nAmziah King, beekeeper, musician, and anchor of his community, reunites with former foster daughter Kateri after many years apart, and fends off threats to his honey business."
+   "description": "Number 1 movie on Hulu in the US.\n\nA New York City cop tries to save his wife and several others taken hostage by terrorists during a Christmas party in a Los Angeles skyscraper."
   },
   {
    "id": "tt11691774",
@@ -37,73 +36,73 @@
    "description": "Number 1 show on Hulu in the US.\n\nCharles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi..."
   },
   {
-   "id": "tt36948232",
-   "name": "Just Play Dead",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36948232.jpg",
-   "background": "https://images.metahub.space/background/medium/tt36948232/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36948232/img",
-   "releaseInfo": "2026",
+   "id": "tt0097958",
+   "name": "National Lampoon's Christmas Vacation",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0097958.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0097958/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0097958/img",
+   "releaseInfo": "1989",
    "runtime": "97 min",
-   "imdbRating": "4.2",
+   "imdbRating": "7.5",
    "genres": [
-    "Crime",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 2 movie on Hulu in the US.\n\nA criminal plans to fake his death for insurance money while framing his wife's lover. His wife plots to kill him for real and take it all. Both race to outmaneuver each other in a deadly battle of wits."
-  },
-  {
-   "id": "tt0056758",
-   "name": "General Hospital",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0056758.jpg",
-   "background": "https://live.metahub.space/background/medium/tt0056758/img",
-   "logo": "https://live.metahub.space/logo/medium/tt0056758/img",
-   "releaseInfo": "1963–",
-   "runtime": "16S min",
-   "imdbRating": "6.7",
-   "genres": [
-    "Soap"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 2 show on Hulu in the US.\n\nFamilies, friends, enemies and lovers experience life-changing events in the large upstate New York city of Port Charles, which has a busy hospital, upscale hotel, cozy diner and dangerous waterfront frequented by the criminal underworld."
-  },
-  {
-   "id": "tt7975244",
-   "name": "Jumanji: The Next Level",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7975244.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7975244/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7975244/img",
-   "releaseInfo": "2019",
-   "runtime": "123 min",
-   "imdbRating": "6.6",
-   "genres": [
-    "Action",
-    "Adventure",
     "Comedy"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 3 movie on Hulu in the US.\n\nIn Jumanji: The Next Level, the gang is back but the game has changed. As they return to rescue one of their own, the players will have to brave parts unknown from arid deserts to snowy mountains, to escape the world's most danger..."
+   "description": "Number 2 movie on Hulu in the US.\n\nThe Griswold family's plans for a big family Christmas predictably turn into a big disaster."
   },
   {
-   "id": "tt0124932",
-   "name": "20/20",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0124932.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0124932/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0124932/img",
-   "releaseInfo": "1978–",
-   "runtime": "53 min",
-   "imdbRating": "6.8",
+   "id": "tt12324366",
+   "name": "Percy Jackson and the Olympians",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12324366.jpg",
+   "background": "https://images.metahub.space/background/medium/tt12324366/img",
+   "logo": "https://images.metahub.space/logo/medium/tt12324366/img",
+   "releaseInfo": "2023–",
+   "runtime": "41 min",
+   "imdbRating": "7.0",
    "genres": [
-    "Documentary",
-    "Crime",
-    "News"
+    "Action",
+    "Adventure",
+    "Family"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 3 show on Hulu in the US.\n\nABC's original hour-long news magazine."
+   "description": "Number 2 show on Hulu in the US.\n\nDemigod Percy Jackson leads a quest across America to prevent a war among the Olympian gods."
+  },
+  {
+   "id": "tt0457939",
+   "name": "The Holiday",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0457939.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0457939/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0457939/img",
+   "releaseInfo": "2006",
+   "runtime": "136 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 3 movie on Hulu in the US.\n\nAmanda lives in LA and is a movie trailer editor. Iris lives in Surrey and is a journalist. The two decide to swap houses for two weeks at Christmas - both trying to forget their troubled love lives, until love finds them anyway."
+  },
+  {
+   "id": "tt31289994",
+   "name": "The Lowdown",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31289994.jpg",
+   "background": "https://images.metahub.space/background/medium/tt31289994/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31289994/img",
+   "releaseInfo": "2025–",
+   "runtime": "51 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Biography",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 3 show on Hulu in the US.\n\nA determined bookstore owner in Tulsa moonlights as an investigative journalist, digging into local corruption. When his reporting uncovers sinister connections, he must protect both his family and the truth."
   },
   {
    "id": "tt21285562",
@@ -124,22 +123,89 @@
    "description": "Number 4 movie on Hulu in the US.\n\nIn a post-apocalyptic world, a virus wipes out humanity. Survivors face roaming scavengers called Reapers. Protagonist Hig, a pilot, survived the flu but lost his wife."
   },
   {
-   "id": "tt2250192",
-   "name": "Sword Art Online",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2250192.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2250192/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2250192/img",
-   "releaseInfo": "2012–2020",
-   "runtime": "25 min",
-   "imdbRating": "7.5",
+   "id": "tt36303968",
+   "name": "Furious",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36303968.jpg",
+   "background": "https://images.metahub.space/background/medium/tt36303968/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36303968/img",
+   "releaseInfo": "2026–",
+   "runtime": "53 min",
    "genres": [
-    "Animation",
-    "Action",
-    "Adventure"
+    "Crime",
+    "Drama",
+    "Thriller"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 4 show on Hulu in the US.\n\nIn the year 2022, thousands of people get trapped in a new virtual MMORPG and the lone wolf player, Kirito, works to escape."
+   "description": "Number 4 show on Hulu in the US.\n\nA determined FBI agent delves into a female killer's history while partnering with a seasoned investigator to track her down."
+  },
+  {
+   "id": "tt0085334",
+   "name": "A Christmas Story",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0085334.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0085334/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0085334/img",
+   "releaseInfo": "1983",
+   "runtime": "93 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 5 movie on Hulu in the US.\n\nIn the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift."
+  },
+  {
+   "id": "tt0112130",
+   "name": "Pride and Prejudice",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0112130.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0112130/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0112130/img",
+   "releaseInfo": "1995",
+   "runtime": "327 min",
+   "imdbRating": "8.8",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 5 show on Hulu in the US.\n\nWhile the arrival of wealthy gentlemen sends her marriage-minded mother into a frenzy, willful and opinionated Elizabeth Bennet matches wits with haughty Mr. Darcy."
+  },
+  {
+   "id": "tt0338348",
+   "name": "The Polar Express",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0338348.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0338348/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0338348/img",
+   "releaseInfo": "2004",
+   "runtime": "100 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 6 movie on Hulu in the US.\n\nOn Christmas Eve, a young boy embarks on a magical adventure to the North Pole on the Polar Express, while learning about friendship, bravery, and the spirit of Christmas."
+  },
+  {
+   "id": "tt14218830",
+   "name": "Abbott Elementary",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14218830.jpg",
+   "background": "https://images.metahub.space/background/medium/tt14218830/img",
+   "logo": "https://images.metahub.space/logo/medium/tt14218830/img",
+   "releaseInfo": "2021–",
+   "runtime": "21 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Comedy"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 6 show on Hulu in the US.\n\nA workplace comedy centered on a group of dedicated teachers - and an oblivious principal - in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life."
   },
   {
    "id": "tt31349844",
@@ -157,75 +223,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 5 movie on Hulu in the US.\n\nA former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl."
-  },
-  {
-   "id": "tt39602642",
-   "name": "The Golden Life",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39602642.jpg",
-   "background": "https://images.metahub.space/background/medium/tt39602642/img",
-   "logo": "https://images.metahub.space/logo/medium/tt39602642/img",
-   "releaseInfo": "2026–",
-   "runtime": "53 min",
-   "genres": [
-    "Reality-TV"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 5 show on Hulu in the US.\n\nFollows five New York friends starting fresh in Palm Beach, navigating dating, family, and career milestones while unresolved drama from their shared history looms."
-  },
-  {
-   "id": "tt31314296",
-   "name": "The Woman in the Yard",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31314296.jpg",
-   "background": "https://images.metahub.space/background/medium/tt31314296/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31314296/img",
-   "releaseInfo": "2025",
-   "runtime": "88 min",
-   "imdbRating": "5.0",
-   "genres": [
-    "Drama",
-    "Horror",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 6 movie on Hulu in the US.\n\nA mysterious woman repeatedly appears in a family's front yard, often delivering chilling warnings and unsettling messages, leaving them to question her identity, motives and the potential danger she might pose."
-  },
-  {
-   "id": "tt39219780",
-   "name": "Crime in Progress",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39219780.jpg",
-   "background": "https://images.metahub.space/background/medium/tt39219780/img",
-   "logo": "https://images.metahub.space/logo/medium/tt39219780/img",
-   "releaseInfo": "2026–",
-   "runtime": "43 min",
-   "imdbRating": "8.6",
-   "genres": [
-    "Documentary",
-    "Crime",
-    "Reality-TV"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 6 show on Hulu in the US.\n\nRaw police footage captures intense criminal investigations from start to finish, showing real split-second decisions and dramatic confrontations through body cams, dash cams, and surveillance video."
-  },
-  {
-   "id": "tt33612209",
-   "name": "The Devil Wears Prada 2",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33612209.jpg",
-   "background": "https://images.metahub.space/background/medium/tt33612209/img",
-   "logo": "https://images.metahub.space/logo/medium/tt33612209/img",
-   "releaseInfo": "2026",
-   "runtime": "119 min",
-   "imdbRating": "6.3",
-   "genres": [
-    "Comedy",
-    "Drama"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 7 movie on Hulu in the US.\n\nAndy Sachs reunites with Miranda Priestly as they navigate their careers amid the decline of traditional magazine publishing."
+   "description": "Number 7 movie on Hulu in the US.\n\nA former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl."
   },
   {
    "id": "tt36885662",
@@ -245,104 +243,94 @@
    "description": "Number 7 show on Hulu in the US.\n\nA brilliant surgeon leaves Boston to become a doctor in the small town where he spent childhood summers. Despite his medical skills, his rude manner alienates locals as he battles hidden phobias and struggles with personal connect..."
   },
   {
-   "id": "tt30827810",
-   "name": "I Love Boosters",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30827810.jpg",
-   "background": "https://images.metahub.space/background/medium/tt30827810/img",
-   "logo": "https://images.metahub.space/logo/medium/tt30827810/img",
-   "releaseInfo": "2026",
-   "runtime": "113 min",
-   "imdbRating": "6.6",
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Crime"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 8 movie on Hulu in the US.\n\nA group of shoplifters take aim at a cutthroat fashion maven by stealing her clothes and reselling them at a lower price, what they call \"fashion-forward philanthropy.\""
-  },
-  {
-   "id": "tt0184090",
-   "name": "ABC World News Tonight with David Muir",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0184090.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0184090/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0184090/img",
-   "releaseInfo": "1953–",
-   "runtime": "23 min",
-   "imdbRating": "5.8",
-   "genres": [
-    "News"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 8 show on Hulu in the US.\n\nFrom the 1950's to the 1990's, the three major television networks (ABC, CBS, NBC) were, for the most part, the only source for national and international news. In the fall of 1953, John Charles Daly began anchoring the then-15-mi..."
-  },
-  {
-   "id": "tt30691214",
-   "name": "Forbidden Fruits",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30691214.jpg",
-   "background": "https://images.metahub.space/background/medium/tt30691214/img",
-   "logo": "https://images.metahub.space/logo/medium/tt30691214/img",
-   "releaseInfo": "2026",
+   "id": "tt0356680",
+   "name": "The Family Stone",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0356680.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0356680/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0356680/img",
+   "releaseInfo": "2005",
    "runtime": "103 min",
-   "imdbRating": "5.2",
+   "imdbRating": "6.3",
    "genres": [
     "Comedy",
-    "Horror"
+    "Drama",
+    "Romance"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 9 movie on Hulu in the US.\n\nAt a mall store, Apple leads a secret witch cult with coworkers Cherry and Fig. New hire Pumpkin questions their sisterhood, forcing them to confront inner darkness or meet violent ends."
+   "description": "Number 8 movie on Hulu in the US.\n\nAn uptight businesswoman accompanies her boyfriend to his eccentric and outgoing family's annual Christmas celebration and finds that she's a fish out of water in their free-spirited way of life."
   },
   {
-   "id": "tt15791630",
-   "name": "The Kardashians",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15791630.jpg",
-   "background": "https://images.metahub.space/background/medium/tt15791630/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15791630/img",
-   "releaseInfo": "2022–",
-   "runtime": "47 min",
-   "imdbRating": "4.5",
+   "id": "tt39219780",
+   "name": "Crime in Progress",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39219780.jpg",
+   "background": "https://images.metahub.space/background/medium/tt39219780/img",
+   "logo": "https://images.metahub.space/logo/medium/tt39219780/img",
+   "releaseInfo": "2026–",
+   "runtime": "43 min",
+   "imdbRating": "8.6",
    "genres": [
+    "Documentary",
+    "Crime",
     "Reality-TV"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 9 show on Hulu in the US.\n\nFollow the Kardashian family as they celebrate new ventures and navigate through their new normal: motherhood, relationships, and career goals."
+   "description": "Number 9 show on Hulu in the US.\n\nRaw police footage captures intense criminal investigations from start to finish, showing real split-second decisions and dramatic confrontations through body cams, dash cams, and surveillance video."
   },
   {
-   "id": "tt5040012",
-   "name": "Nosferatu",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5040012.jpg",
-   "background": "https://images.metahub.space/background/medium/tt5040012/img",
-   "logo": "https://images.metahub.space/logo/medium/tt5040012/img",
-   "releaseInfo": "2024",
-   "runtime": "133 min",
-   "imdbRating": "7.1",
+   "id": "tt0116705",
+   "name": "Jingle All the Way",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0116705.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0116705/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0116705/img",
+   "releaseInfo": "1996",
+   "runtime": "89 min",
+   "imdbRating": "5.8",
    "genres": [
-    "Fantasy",
-    "Horror",
-    "Mystery"
+    "Adventure",
+    "Comedy",
+    "Family"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 10 movie on Hulu in the US.\n\nA gothic tale of obsession between a haunted young woman and the terrifying vampire infatuated with her, causing untold horror in its wake."
+   "description": "Number 9 movie on Hulu in the US.\n\nA father vows to get his son a Turbo Man action figure for Christmas. However, every store is sold out, and he must travel all over town and compete with everybody else in order to find one."
   },
   {
-   "id": "tt50930548",
-   "name": "Animal Oddballs",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50930548.jpg",
-   "background": "https://live.metahub.space/background/medium/tt50930548/img",
-   "logo": "https://live.metahub.space/logo/medium/tt50930548/img",
-   "releaseInfo": "2026–2026",
-   "imdbRating": "7.5",
+   "id": "tt0239195",
+   "name": "Survivor",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0239195.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0239195/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0239195/img",
+   "releaseInfo": "2000–",
+   "runtime": "50 min",
+   "imdbRating": "7.6",
    "genres": [
-    "Documentary"
+    "Adventure",
+    "Game-Show",
+    "Reality-TV"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 10 show on Hulu in the US.\n\nRyan Reynolds shines a spotlight on nature’s quirkiest creatures and their oddball behavior, proving there’s more than one way to thrive in the wild. From rock-sliding penguins to vegetarian spiders, these guys take a different path in life. Filled with humor, heart and surprising discoveries, these remarkable animals prove that in the wild, doing things differently can be a superpower."
+   "description": "Number 10 show on Hulu in the US.\n\nA reality show where a group of contestants are stranded in a remote location with little more than the clothes on their back. The lone survivor of this contest takes home a million dollars."
+  },
+  {
+   "id": "tt0064349",
+   "name": "Frosty the Snowman",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0064349.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0064349/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0064349/img",
+   "releaseInfo": "1969",
+   "runtime": "25 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Animation",
+    "Short",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 10 movie on Hulu in the US.\n\nA living snowman and a little girl struggle to elude a greedy magician who is after the snowman's magic hat."
   }
  ]
 }
