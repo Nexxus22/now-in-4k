@@ -53,18 +53,21 @@
    "description": "Number 1 movie on Prime Video in the US.\n\nLowen Ashleigh gets hired by Jeremy Crawford to ghostwrite novels for his bestselling author wife Verity, who's unable to finish after an accident. Lowen uncovers Verity's disturbing truths while residing at the Crawfords' home to..."
   },
   {
-   "id": "tt50930548",
-   "name": "Animal Oddballs",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50930548.jpg",
-   "background": "https://live.metahub.space/background/medium/tt50930548/img",
-   "logo": "https://live.metahub.space/logo/medium/tt50930548/img",
-   "releaseInfo": "2026–2026",
+   "id": "tt13918446",
+   "name": "Harry Potter",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13918446.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13918446/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13918446/img",
+   "releaseInfo": "2026–",
+   "runtime": "60 min",
    "genres": [
-    "Documentary"
+    "Adventure",
+    "Drama",
+    "Fantasy"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 1 show on Disney Plus in the US.\n\nRyan Reynolds shines a spotlight on nature’s quirkiest creatures and their oddball behavior, proving there’s more than one way to thrive in the wild. From rock-sliding penguins to vegetarian spiders, these guys take a different path in life. Filled with humor, heart and surprising discoveries, these remarkable animals prove that in the wild, doing things differently can be a superpower."
+   "description": "Number 1 show on HBO Max in the US.\n\nPlot unknown."
   },
   {
    "id": "tt0241527",
@@ -85,22 +88,19 @@
    "description": "Number 1 movie on HBO Max in the US.\n\nAn orphaned boy enrolls in a school of wizardry, where he learns the truth about himself, his family and the terrible evil that haunts the magical world."
   },
   {
-   "id": "tt11691774",
-   "name": "Only Murders in the Building",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11691774.jpg",
-   "background": "https://images.metahub.space/background/medium/tt11691774/img",
-   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
-   "releaseInfo": "2021–",
-   "runtime": "35 min",
-   "imdbRating": "8.0",
+   "id": "tt50930548",
+   "name": "Animal Oddballs",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50930548.jpg",
+   "background": "https://live.metahub.space/background/medium/tt50930548/img",
+   "logo": "https://live.metahub.space/logo/medium/tt50930548/img",
+   "releaseInfo": "2026–2026",
+   "imdbRating": "8.2",
    "genres": [
-    "Comedy",
-    "Crime",
-    "Drama"
+    "Documentary"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 1 show on Hulu in the US.\n\nCharles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi..."
+   "description": "Number 1 show on Disney Plus in the US.\n\nRyan Reynolds shines a spotlight on nature’s quirkiest creatures and their oddball behavior, proving there’s more than one way to thrive in the wild. From rock-sliding penguins to vegetarian spiders, these guys take a different path in life. Filled with humor, heart and surprising discoveries, these remarkable animals prove that in the wild, doing things differently can be a superpower."
   },
   {
    "id": "tt7975244",
@@ -121,21 +121,22 @@
    "description": "Number 1 movie on Disney Plus in the US.\n\nIn Jumanji: The Next Level, the gang is back but the game has changed. As they return to rescue one of their own, the players will have to brave parts unknown from arid deserts to snowy mountains, to escape the world's most danger..."
   },
   {
-   "id": "tt31710249",
-   "name": "Stick",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31710249.jpg",
-   "background": "https://images.metahub.space/background/medium/tt31710249/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
-   "releaseInfo": "2025–",
-   "runtime": "33 min",
-   "imdbRating": "7.2",
+   "id": "tt11691774",
+   "name": "Only Murders in the Building",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11691774.jpg",
+   "background": "https://images.metahub.space/background/medium/tt11691774/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
+   "releaseInfo": "2021–",
+   "runtime": "35 min",
+   "imdbRating": "8.0",
    "genres": [
     "Comedy",
-    "Sport"
+    "Crime",
+    "Drama"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 1 show on Apple TV in the US.\n\nAn over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success."
+   "description": "Number 1 show on Hulu in the US.\n\nCharles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi..."
   },
   {
    "id": "tt27706593",
@@ -156,22 +157,21 @@
    "description": "Number 1 movie on Hulu in the US.\n\nAmziah King, beekeeper, musician, and anchor of his community, reunites with former foster daughter Kateri after many years apart, and fends off threats to his honey business."
   },
   {
-   "id": "tt16358384",
-   "name": "Tulsa King",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16358384.jpg",
-   "background": "https://images.metahub.space/background/medium/tt16358384/img",
-   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
-   "releaseInfo": "2022–",
-   "runtime": "40 min",
-   "imdbRating": "7.9",
+   "id": "tt31710249",
+   "name": "Stick",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31710249.jpg",
+   "background": "https://images.metahub.space/background/medium/tt31710249/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31710249/img",
+   "releaseInfo": "2025–",
+   "runtime": "33 min",
+   "imdbRating": "7.2",
    "genres": [
-    "Action",
-    "Crime",
-    "Drama"
+    "Comedy",
+    "Sport"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 1 show on Paramount Plus in the US.\n\nAfter being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma."
+   "description": "Number 1 show on Apple TV in the US.\n\nAn over-the-hill ex-golfer, fired from his job, sees hope in coaching a troubled teen prodigy after his wife leaves him, staking his future on the youth's success."
   },
   {
    "id": "tt15553258",
@@ -192,19 +192,22 @@
    "description": "Number 1 movie on Apple TV in the US.\n\nAfter finding out her grandmother won’t be visiting for Christmas, Lucy decides to cheer herself up by throwing the ultimate New Year’s Eve party. Meanwhile, Charlie Brown tries to fulfill one of his resolutions before midnight."
   },
   {
-   "id": "tt27999888",
-   "name": "Goliath",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27999888.jpg",
-   "background": "https://live.metahub.space/background/medium/tt27999888/img",
-   "logo": "https://live.metahub.space/logo/medium/tt27999888/img",
-   "releaseInfo": "2023–2023",
-   "imdbRating": "7.3",
+   "id": "tt16358384",
+   "name": "Tulsa King",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16358384.jpg",
+   "background": "https://images.metahub.space/background/medium/tt16358384/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
+   "releaseInfo": "2022–",
+   "runtime": "40 min",
+   "imdbRating": "7.9",
    "genres": [
-    "Documentary"
+    "Action",
+    "Crime",
+    "Drama"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 2 show on Netflix in the US.\n\nThree-part documentary series examining the historic life, career and impact of Wilt Chamberlain. One of the greatest and most misunderstood athletes of all time, Chamberlain changed the game of basketball, breaking records and racial barriers along the way while conforming to his own standards on and off the court. From his unparalleled athleticism to his pioneering achievements, Wilt Chamberlain was an icon who lived his life on an epic scale."
+   "description": "Number 1 show on Paramount Plus in the US.\n\nAfter being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma."
   },
   {
    "id": "tt10794054",
@@ -222,21 +225,19 @@
    "description": "Number 1 movie on Paramount Plus in the US.\n\nDesperate to save what is left of his family, during the height of the Great Depression a battle-scarred veteran is hired to help smuggle a fortune in gold across 100 miles of impenetrable wilderness."
   },
   {
-   "id": "tt32810392",
-   "name": "One Night in Idaho: The College Murders",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32810392.jpg",
-   "background": "https://images.metahub.space/background/medium/tt32810392/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32810392/img",
-   "releaseInfo": "2025–2026",
-   "runtime": "44 min",
-   "imdbRating": "7.0",
+   "id": "tt27999888",
+   "name": "Goliath",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27999888.jpg",
+   "background": "https://live.metahub.space/background/medium/tt27999888/img",
+   "logo": "https://live.metahub.space/logo/medium/tt27999888/img",
+   "releaseInfo": "2023–2023",
+   "imdbRating": "7.3",
    "genres": [
-    "Documentary",
-    "Crime"
+    "Documentary"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 2 show on Prime Video in the US.\n\nFollow the 2022 University of Idaho murders, the investigation, and the upcoming trial of Bryan Kohberger. It will feature interviews with victims' families and provide an intimate portrayal of the victims' lives."
+   "description": "Number 2 show on Netflix in the US.\n\nThree-part documentary series examining the historic life, career and impact of Wilt Chamberlain. One of the greatest and most misunderstood athletes of all time, Chamberlain changed the game of basketball, breaking records and racial barriers along the way while conforming to his own standards on and off the court. From his unparalleled athleticism to his pioneering achievements, Wilt Chamberlain was an icon who lived his life on an epic scale."
   },
   {
    "id": "tt6467266",
@@ -257,20 +258,21 @@
    "description": "Number 1 movie on Peacock in the US.\n\nBuster Moon and his friends must persuade reclusive rock star Clay Calloway to join them for the opening of a new show."
   },
   {
-   "id": "tt31938062",
-   "name": "The Pitt",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31938062.jpg",
-   "background": "https://images.metahub.space/background/medium/tt31938062/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31938062/img",
-   "releaseInfo": "2025–",
-   "runtime": "48 min",
-   "imdbRating": "8.9",
+   "id": "tt32810392",
+   "name": "One Night in Idaho: The College Murders",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32810392.jpg",
+   "background": "https://images.metahub.space/background/medium/tt32810392/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32810392/img",
+   "releaseInfo": "2025–2026",
+   "runtime": "44 min",
+   "imdbRating": "7.0",
    "genres": [
-    "Drama"
+    "Documentary",
+    "Crime"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 2 show on HBO Max in the US.\n\nThe daily lives of healthcare professionals in a Pittsburgh hospital as they juggle personal crises, workplace politics, and the emotional toll of treating critically ill patients, revealing the resilience required in their noble ..."
+   "description": "Number 2 show on Prime Video in the US.\n\nFollow the 2022 University of Idaho murders, the investigation, and the upcoming trial of Bryan Kohberger. It will feature interviews with victims' families and provide an intimate portrayal of the victims' lives."
   },
   {
    "id": "tt36408401",
@@ -291,22 +293,20 @@
    "description": "Number 2 movie on Netflix in the US.\n\nShowcases more of Cliff Booth's backstory in his new role as a Hollywood fixer."
   },
   {
-   "id": "tt15203646",
-   "name": "Bad Monkey",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15203646.jpg",
-   "background": "https://images.metahub.space/background/medium/tt15203646/img",
-   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
-   "releaseInfo": "2024–",
-   "runtime": "47 min",
-   "imdbRating": "7.4",
+   "id": "tt31938062",
+   "name": "The Pitt",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31938062.jpg",
+   "background": "https://images.metahub.space/background/medium/tt31938062/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31938062/img",
+   "releaseInfo": "2025–",
+   "runtime": "48 min",
+   "imdbRating": "8.9",
    "genres": [
-    "Comedy",
-    "Crime",
     "Drama"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 2 show on Apple TV in the US.\n\nA detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey."
+   "description": "Number 2 show on HBO Max in the US.\n\nThe daily lives of healthcare professionals in a Pittsburgh hospital as they juggle personal crises, workplace politics, and the emotional toll of treating critically ill patients, revealing the resilience required in their noble ..."
   },
   {
    "id": "tt35856037",
@@ -326,21 +326,22 @@
    "description": "Number 2 movie on Prime Video in the US.\n\nFollows Latif, a devoutly religious hitman, who embarks on a desperate journey across Houston to protect his children after his wife dies, confronting forces closing in and beliefs threatening to unravel."
   },
   {
-   "id": "tt0121955",
-   "name": "South Park",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0121955.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0121955/img",
-   "logo": "https://images.metahub.space/logo/medium/tt0121955/img",
-   "releaseInfo": "1997–",
-   "runtime": "22 min",
-   "imdbRating": "8.7",
+   "id": "tt15203646",
+   "name": "Bad Monkey",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15203646.jpg",
+   "background": "https://images.metahub.space/background/medium/tt15203646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
+   "releaseInfo": "2024–",
+   "runtime": "47 min",
+   "imdbRating": "7.4",
    "genres": [
-    "Animation",
-    "Comedy"
+    "Comedy",
+    "Crime",
+    "Drama"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 2 show on Paramount Plus in the US.\n\nThe misadventures of four foul-mouthed, dirty-minded, irreverent grade-schoolers who live in the quiet, dysfunctional mountain town of South Park, Colorado."
+   "description": "Number 2 show on Apple TV in the US.\n\nA detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey."
   },
   {
    "id": "tt36948232",
@@ -358,6 +359,40 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "Number 2 movie on Hulu in the US.\n\nA criminal plans to fake his death for insurance money while framing his wife's lover. His wife plots to kill him for real and take it all. Both race to outmaneuver each other in a deadly battle of wits."
+  },
+  {
+   "id": "tt0121955",
+   "name": "South Park",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0121955.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0121955/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0121955/img",
+   "releaseInfo": "1997–",
+   "runtime": "22 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 2 show on Paramount Plus in the US.\n\nThe misadventures of four foul-mouthed, dirty-minded, irreverent grade-schoolers who live in the quiet, dysfunctional mountain town of South Park, Colorado."
+  },
+  {
+   "id": "tt32213169",
+   "name": "Way of the Warrior Kid",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32213169.jpg",
+   "background": "https://images.metahub.space/background/medium/tt32213169/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32213169/img",
+   "releaseInfo": "2026",
+   "runtime": "107 min",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 2 movie on Apple TV in the US.\n\nA self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer."
   },
   {
    "id": "tt7631058",
@@ -378,21 +413,22 @@
    "description": "Number 3 show on Prime Video in the US.\n\nEpic drama set thousands of years before the events of J.R.R. Tolkien's 'The Hobbit' and 'The Lord of the Rings' follows an ensemble cast of characters, both familiar and new, as they confront the long-feared re-emergence of evil ..."
   },
   {
-   "id": "tt32213169",
-   "name": "Way of the Warrior Kid",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32213169.jpg",
-   "background": "https://images.metahub.space/background/medium/tt32213169/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32213169/img",
+   "id": "tt7526136",
+   "name": "Heart of the Beast",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7526136.jpg",
+   "background": "https://images.metahub.space/background/medium/tt7526136/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7526136/img",
    "releaseInfo": "2026",
-   "runtime": "107 min",
+   "runtime": "102 min",
+   "imdbRating": "7.1",
    "genres": [
     "Action",
     "Adventure",
-    "Comedy"
+    "Drama"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 2 movie on Apple TV in the US.\n\nA self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer."
+   "description": "Number 2 movie on Paramount Plus in the US.\n\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
   },
   {
    "id": "tt4406178",
@@ -411,22 +447,20 @@
    "description": "Number 3 show on HBO Max in the US.\n\nThe conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society."
   },
   {
-   "id": "tt7526136",
-   "name": "Heart of the Beast",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7526136.jpg",
-   "background": "https://images.metahub.space/background/medium/tt7526136/img",
-   "logo": "https://images.metahub.space/logo/medium/tt7526136/img",
+   "id": "tt33305867",
+   "name": "Spa Weekend",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33305867.jpg",
+   "background": "https://images.metahub.space/background/medium/tt33305867/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33305867/img",
    "releaseInfo": "2026",
-   "runtime": "102 min",
-   "imdbRating": "7.1",
+   "runtime": "97 min",
+   "imdbRating": "5.4",
    "genres": [
-    "Action",
-    "Adventure",
-    "Drama"
+    "Comedy"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 2 movie on Paramount Plus in the US.\n\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
+   "description": "Number 2 movie on Peacock in the US.\n\nThree friends go on a spa weekend that descends into chaos when their trainwreck friend joins, leading to hilarious consequences."
   },
   {
    "id": "tt12324366",
@@ -447,20 +481,22 @@
    "description": "Number 3 show on Disney Plus in the US.\n\nDemigod Percy Jackson leads a quest across America to prevent a war among the Olympian gods."
   },
   {
-   "id": "tt33305867",
-   "name": "Spa Weekend",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33305867.jpg",
-   "background": "https://images.metahub.space/background/medium/tt33305867/img",
-   "logo": "https://images.metahub.space/logo/medium/tt33305867/img",
-   "releaseInfo": "2026",
-   "runtime": "97 min",
-   "imdbRating": "5.4",
+   "id": "tt2709692",
+   "name": "The Grinch",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2709692.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2709692/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2709692/img",
+   "releaseInfo": "2018",
+   "runtime": "85 min",
+   "imdbRating": "6.4",
    "genres": [
-    "Comedy"
+    "Animation",
+    "Comedy",
+    "Family"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 2 movie on Peacock in the US.\n\nThree friends go on a spa weekend that descends into chaos when their trainwreck friend joins, leading to hilarious consequences."
+   "description": "Number 3 movie on Netflix in the US.\n\nA grumpy Grinch plots to ruin Christmas for the village of Whoville."
   },
   {
    "id": "tt26598805",
@@ -480,22 +516,21 @@
    "description": "Number 3 show on Apple TV in the US.\n\nEx-soldier Jonah Lynn leaves Philadelphia for a quiet life. When serial killer Jurek Walter threatens his new home and family, Jonah must protect them, even as he sends his FBI agent daughter Saga to track the killer's last victim."
   },
   {
-   "id": "tt2709692",
-   "name": "The Grinch",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2709692.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2709692/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2709692/img",
-   "releaseInfo": "2018",
-   "runtime": "85 min",
-   "imdbRating": "6.4",
+   "id": "tt32357218",
+   "name": "Shelter",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32357218.jpg",
+   "background": "https://images.metahub.space/background/medium/tt32357218/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32357218/img",
+   "releaseInfo": "2026",
+   "runtime": "107 min",
+   "imdbRating": "6.1",
    "genres": [
-    "Animation",
-    "Comedy",
-    "Family"
+    "Action",
+    "Thriller"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "Number 3 movie on Netflix in the US.\n\nA grumpy Grinch plots to ruin Christmas for the village of Whoville."
+   "description": "Number 3 movie on Prime Video in the US.\n\nA reclusive former government assassin finds his forced isolation shattered when a stranded supply girl triggers a lethal tracking system, forcing him to defend her against his old handler's relentless execution squads."
   },
   {
    "id": "tt0364845",
@@ -516,39 +551,6 @@
    "description": "Number 3 show on Paramount Plus in the US.\n\nFollows the Major Case Response Team of the NCIS as they investigate criminal cases connected to the US Navy and Marines Corps personnel and their families."
   },
   {
-   "id": "tt32357218",
-   "name": "Shelter",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32357218.jpg",
-   "background": "https://images.metahub.space/background/medium/tt32357218/img",
-   "logo": "https://images.metahub.space/logo/medium/tt32357218/img",
-   "releaseInfo": "2026",
-   "runtime": "107 min",
-   "imdbRating": "6.1",
-   "genres": [
-    "Action",
-    "Thriller"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "Number 3 movie on Prime Video in the US.\n\nA reclusive former government assassin finds his forced isolation shattered when a stranded supply girl triggers a lethal tracking system, forcing him to defend her against his old handler's relentless execution squads."
-  },
-  {
-   "id": "tt36881756",
-   "name": "Ted: The Animated Series",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36881756.jpg",
-   "background": "https://images.metahub.space/background/medium/tt36881756/img",
-   "logo": "https://images.metahub.space/logo/medium/tt36881756/img",
-   "releaseInfo": "2026–",
-   "runtime": "23 min",
-   "genres": [
-    "Animation",
-    "Comedy"
-   ],
-   "type": "series",
-   "posterShape": "poster",
-   "description": "Number 3 show on Peacock in the US."
-  },
-  {
    "id": "tt32588798",
    "name": "Practical Magic 2",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32588798.jpg",
@@ -567,21 +569,20 @@
    "description": "Number 3 movie on HBO Max in the US.\n\nA multi-generational family of witches, cursed to be loveless for centuries, attempts to break the spell by confronting dark secrets and sacrificing for each other."
   },
   {
-   "id": "tt31614143",
-   "name": "The Murder of JonBenét Ramsey",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31614143.jpg",
-   "background": "https://images.metahub.space/background/medium/tt31614143/img",
-   "logo": "https://images.metahub.space/logo/medium/tt31614143/img",
+   "id": "tt36881756",
+   "name": "Ted: The Animated Series",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36881756.jpg",
+   "background": "https://images.metahub.space/background/medium/tt36881756/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36881756/img",
    "releaseInfo": "2026–",
-   "runtime": "55 min",
+   "runtime": "23 min",
    "genres": [
-    "Crime",
-    "Drama",
-    "Mystery"
+    "Animation",
+    "Comedy"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 5 show on Netflix in the US.\n\nA wealthy couple's seemingly idyllic life crumbles when disaster strikes on Christmas 1996. The series examines their relationship, parenting, and the carefully constructed image of perfection they maintained before everything cha..."
+   "description": "Number 3 show on Peacock in the US."
   },
   {
    "id": "tt0099785",
@@ -601,22 +602,21 @@
    "description": "Number 3 movie on Disney Plus in the US.\n\nAn eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve."
   },
   {
-   "id": "tt9288030",
-   "name": "Reacher",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9288030.jpg",
-   "background": "https://images.metahub.space/background/medium/tt9288030/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9288030/img",
-   "releaseInfo": "2022–",
-   "runtime": "49 min",
-   "imdbRating": "8.0",
+   "id": "tt31614143",
+   "name": "The Murder of JonBenét Ramsey",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31614143.jpg",
+   "background": "https://images.metahub.space/background/medium/tt31614143/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31614143/img",
+   "releaseInfo": "2026–",
+   "runtime": "55 min",
    "genres": [
-    "Action",
     "Crime",
-    "Drama"
+    "Drama",
+    "Mystery"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 4 show on Prime Video in the US.\n\nItinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child."
+   "description": "Number 5 show on Netflix in the US.\n\nA wealthy couple's seemingly idyllic life crumbles when disaster strikes on Christmas 1996. The series examines their relationship, parenting, and the carefully constructed image of perfection they maintained before everything cha..."
   },
   {
    "id": "tt28014327",
@@ -637,22 +637,22 @@
    "description": "Number 3 movie on Apple TV in the US.\n\nLieutenant Troy Brennan's reconnaissance mission over Soviet territory goes awry, forcing him to crash-land and survive in Russian wilderness while evading capture or rescue."
   },
   {
-   "id": "tt9140554",
-   "name": "Loki",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9140554.jpg",
-   "background": "https://images.metahub.space/background/medium/tt9140554/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9140554/img",
-   "releaseInfo": "2021–2023",
+   "id": "tt9288030",
+   "name": "Reacher",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9288030.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9288030/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9288030/img",
+   "releaseInfo": "2022–",
    "runtime": "49 min",
-   "imdbRating": "8.2",
+   "imdbRating": "8.0",
    "genres": [
     "Action",
-    "Adventure",
-    "Fantasy"
+    "Crime",
+    "Drama"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 4 show on Disney Plus in the US.\n\nThe mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”"
+   "description": "Number 4 show on Prime Video in the US.\n\nItinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child."
   },
   {
    "id": "tt1756855",
@@ -673,22 +673,22 @@
    "description": "Number 3 movie on Paramount Plus in the US.\n\nAfter enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters."
   },
   {
-   "id": "tt2250192",
-   "name": "Sword Art Online",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2250192.jpg",
-   "background": "https://images.metahub.space/background/medium/tt2250192/img",
-   "logo": "https://images.metahub.space/logo/medium/tt2250192/img",
-   "releaseInfo": "2012–2020",
-   "runtime": "25 min",
-   "imdbRating": "7.5",
+   "id": "tt9140554",
+   "name": "Loki",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9140554.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9140554/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9140554/img",
+   "releaseInfo": "2021–2023",
+   "runtime": "49 min",
+   "imdbRating": "8.2",
    "genres": [
-    "Animation",
     "Action",
-    "Adventure"
+    "Adventure",
+    "Fantasy"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 4 show on Hulu in the US.\n\nIn the year 2022, thousands of people get trapped in a new virtual MMORPG and the lone wolf player, Kirito, works to escape."
+   "description": "Number 4 show on Disney Plus in the US.\n\nThe mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”"
   },
   {
    "id": "tt31036941",
@@ -709,20 +709,22 @@
    "description": "Number 3 movie on Peacock in the US.\n\nFive years post-Jurassic World: Dominion (2022), an expedition braves isolated equatorial regions to extract DNA from three massive prehistoric creatures for a groundbreaking medical breakthrough."
   },
   {
-   "id": "tt52101992",
-   "name": "Timberlake",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52101992.jpg",
-   "background": "https://images.metahub.space/background/medium/tt52101992/img",
-   "logo": "https://images.metahub.space/logo/medium/tt52101992/img",
-   "releaseInfo": "2026–",
-   "runtime": "61 min",
+   "id": "tt2250192",
+   "name": "Sword Art Online",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2250192.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2250192/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2250192/img",
+   "releaseInfo": "2012–2020",
+   "runtime": "25 min",
+   "imdbRating": "7.5",
    "genres": [
-    "Documentary",
-    "Biography"
+    "Animation",
+    "Action",
+    "Adventure"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 4 show on Apple TV in the US.\n\nFour-part documentary series exploring the personal and professional life of Justin Timberlake, featuring archival footage and interviews with Timberlake, Jessica Biel, and others."
+   "description": "Number 4 show on Hulu in the US.\n\nIn the year 2022, thousands of people get trapped in a new virtual MMORPG and the lone wolf player, Kirito, works to escape."
   },
   {
    "id": "tt28650488",
@@ -743,20 +745,20 @@
    "description": "Number 4 movie on Netflix in the US.\n\nMario ventures into space, exploring cosmic worlds and tackling galactic challenges far from the familiar Mushroom Kingdom."
   },
   {
-   "id": "tt37196475",
-   "name": "Frisco King",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37196475.jpg",
-   "background": "https://images.metahub.space/background/medium/tt37196475/img",
-   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
-   "releaseInfo": "2027–",
-   "runtime": "40 min",
+   "id": "tt52101992",
+   "name": "Timberlake",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52101992.jpg",
+   "background": "https://images.metahub.space/background/medium/tt52101992/img",
+   "logo": "https://images.metahub.space/logo/medium/tt52101992/img",
+   "releaseInfo": "2026–",
+   "runtime": "61 min",
    "genres": [
-    "Crime",
-    "Drama"
+    "Documentary",
+    "Biography"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 4 show on Paramount Plus in the US.\n\nEx-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas."
+   "description": "Number 4 show on Apple TV in the US.\n\nFour-part documentary series exploring the personal and professional life of Justin Timberlake, featuring archival footage and interviews with Timberlake, Jessica Biel, and others."
   },
   {
    "id": "tt16995302",
@@ -777,22 +779,20 @@
    "description": "Number 4 movie on Prime Video in the US.\n\nWhen Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back."
   },
   {
-   "id": "tt23664162",
-   "name": "The Åre Murders",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt23664162.jpg",
-   "background": "https://images.metahub.space/background/medium/tt23664162/img",
-   "logo": "https://images.metahub.space/logo/medium/tt23664162/img",
-   "releaseInfo": "2025–",
-   "runtime": "41 min",
-   "imdbRating": "6.7",
+   "id": "tt37196475",
+   "name": "Frisco King",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37196475.jpg",
+   "background": "https://images.metahub.space/background/medium/tt37196475/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
+   "releaseInfo": "2027–",
+   "runtime": "40 min",
    "genres": [
     "Crime",
-    "Drama",
-    "Mystery"
+    "Drama"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 7 show on Netflix in the US.\n\nA Stockholm detective under internal investigation heads to a ski resort to unwind, until a young girl's disappearance compels her back to work."
+   "description": "Number 4 show on Paramount Plus in the US.\n\nEx-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas."
   },
   {
    "id": "tt2294629",
@@ -813,22 +813,22 @@
    "description": "Number 4 movie on Disney Plus in the US.\n\nFearless optimist Anna teams up with rugged mountain man Kristoff and his loyal reindeer Sven in an epic journey to find Anna's sister Elsa, whose icy powers have trapped the kingdom of Arendelle in eternal winter."
   },
   {
-   "id": "tt33546863",
-   "name": "Off Campus",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33546863.jpg",
-   "background": "https://images.metahub.space/background/medium/tt33546863/img",
-   "logo": "https://images.metahub.space/logo/medium/tt33546863/img",
-   "releaseInfo": "2026–",
-   "runtime": "52 min",
-   "imdbRating": "7.8",
+   "id": "tt23664162",
+   "name": "The Åre Murders",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt23664162.jpg",
+   "background": "https://images.metahub.space/background/medium/tt23664162/img",
+   "logo": "https://images.metahub.space/logo/medium/tt23664162/img",
+   "releaseInfo": "2025–",
+   "runtime": "41 min",
+   "imdbRating": "6.7",
    "genres": [
+    "Crime",
     "Drama",
-    "Romance",
-    "Sport"
+    "Mystery"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 5 show on Prime Video in the US.\n\nA college-set romantic drama chronicling the unexpected love story between a music student and the university's star hockey player, exploring themes of love and the complexities of adulthood through deep friendships and enduring b..."
+   "description": "Number 7 show on Netflix in the US.\n\nA Stockholm detective under internal investigation heads to a ski resort to unwind, until a young girl's disappearance compels her back to work."
   },
   {
    "id": "tt21285562",
@@ -849,21 +849,22 @@
    "description": "Number 4 movie on Hulu in the US.\n\nIn a post-apocalyptic world, a virus wipes out humanity. Survivors face roaming scavengers called Reapers. Protagonist Hig, a pilot, survived the flu but lost his wife."
   },
   {
-   "id": "tt34902642",
-   "name": "Planet Weird",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34902642.jpg",
-   "background": "https://live.metahub.space/background/medium/tt34902642/img",
-   "logo": "https://live.metahub.space/logo/medium/tt34902642/img",
-   "releaseInfo": "2025–2025",
-   "runtime": "50 min",
-   "imdbRating": "6.8",
+   "id": "tt33546863",
+   "name": "Off Campus",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33546863.jpg",
+   "background": "https://images.metahub.space/background/medium/tt33546863/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33546863/img",
+   "releaseInfo": "2026–",
+   "runtime": "52 min",
+   "imdbRating": "7.8",
    "genres": [
-    "Documentary",
-    "Family"
+    "Drama",
+    "Romance",
+    "Sport"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 5 show on Disney Plus in the US.\n\nLearn how bizarre behaviours and quirky characteristics get baked in and why these amazing adaptations help ensure the survival of animal superheroes."
+   "description": "Number 5 show on Prime Video in the US.\n\nA college-set romantic drama chronicling the unexpected love story between a music student and the university's star hockey player, exploring themes of love and the complexities of adulthood through deep friendships and enduring b..."
   }
  ]
 }

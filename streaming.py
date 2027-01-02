@@ -43,7 +43,7 @@ def details(a):
 
 
 def family(name):
-    """Harry Potter 1 to 8 all chart at once. Their shared first two words let the row show just one."""
+    """Harry Potter 1 to 8 all chart at once. Their shared first two words let the row show just one movie (and one show)."""
     words = re.sub(r"[^a-z0-9 ]", "", re.sub(r"^(the|a|an) ", "", name.lower().split(":")[0])).split()
     return " ".join(words[:2]) if len(words) > 2 else " ".join(w for w in words if not w.isdigit())
 
@@ -65,8 +65,8 @@ def main():
         for kind in ("movie", "series"):
             for service in SERVICES:
                 top = tops[service, kind]
-                if rank < len(top) and top[rank]["id"] not in NOT_THESE and top[rank]["id"] not in seen and family(top[rank]["name"]) not in seen and not NOT_A_NIGHT_IN & set(top[rank].get("genres") or []):
-                    seen |= {top[rank]["id"], family(top[rank]["name"])}
+                if rank < len(top) and top[rank]["id"] not in NOT_THESE and top[rank]["id"] not in seen and (kind, family(top[rank]["name"])) not in seen and not NOT_A_NIGHT_IN & set(top[rank].get("genres") or []):
+                    seen |= {top[rank]["id"], (kind, family(top[rank]["name"]))}
                     mixed.append(top[rank])
     films, shows = ([m for m in mixed if m["type"] == k] for k in ("movie", "series"))
     mixed = [m for pair in zip_longest(films, shows) for m in pair if m][:MOST]
