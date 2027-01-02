@@ -193,7 +193,7 @@
    "logo": "https://live.metahub.space/logo/medium/tt34718200/img",
    "releaseInfo": "2026",
    "runtime": "105 min",
-   "imdbRating": "7.8",
+   "imdbRating": "7.7",
    "genres": [
     "Music",
     "Comedy",
@@ -228,7 +228,6 @@
    "logo": "https://live.metahub.space/logo/medium/tt30093348/img",
    "releaseInfo": "2026",
    "runtime": "125 min",
-   "imdbRating": "7.8",
    "genres": [
     "Drama"
    ],
@@ -244,14 +243,14 @@
    "logo": "https://live.metahub.space/logo/medium/tt37171180/img",
    "releaseInfo": "2026",
    "runtime": "141 min",
-   "imdbRating": "7.3",
+   "imdbRating": "7.2",
    "genres": [
     "Drama",
     "Comedy"
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In theaters since Dec 25.\nThe story of Ilya Sutskever, who confounded OpenAi alongside Sam Altman in 2015. The film traces Sutskever's career, from his initial meeting with Ai pioneer Geoffrey Hinton to his leading role in the 5 day ouster of Altman as CEO."
+   "description": "In theaters since Dec 25.\nIn November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
   }
  ]
 }
