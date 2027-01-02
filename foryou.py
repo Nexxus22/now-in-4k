@@ -7,7 +7,7 @@ import json
 from build import HERE, OUT, daily_shuffle
 
 ROWS = [("foryou", "movie", 25), ("shows", "series", 25), ("reddit", "movie", 25), ("similar", "movie", 20), ("funny", "movie", 20), ("mind", "movie", 20),
-        ("different", "movie", 20)]  # "similar" is the dark one, "different" is by director
+        ("different", "movie", 20), ("scifi", "movie", 20)]  # "similar" is the dark one, "different" is by director
 PLACE = {"reddit": "gems"}  # shown where the hidden gems used to be, so Home keeps its order
 
 

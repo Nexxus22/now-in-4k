@@ -1,6 +1,6 @@
 {
   "id": "community.now-in-4k",
-  "version": "1.13.0",
+  "version": "1.14.0",
   "name": "Now in 4K",
   "description": "Rows that keep themselves fresh: new movies in real 4K, picks by mood, finished shows, movie series that play one after another, and more.",
   "resources": [
@@ -207,6 +207,11 @@
       "type": "movie",
       "id": "marvel-classic",
       "name": "Marvel: Before the MCU"
+    },
+    {
+      "type": "movie",
+      "id": "scifi",
+      "name": "Sci-Fi For You"
     }
   ]
 }
