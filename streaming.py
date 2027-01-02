@@ -2,8 +2,10 @@
 
 The Top 10 lists come from the public TOP X addon (https://topx.stremio-italia.eu). Names and details come from Cinemeta.
 The row itself mixes the services. The genre box shows one service's own Top 10, untouched.
+Popular Movies and Popular Shows add all the services up: a high spot on a big service counts most, and so does being looked up a lot.
 """
 import json
+import math
 import re
 import shutil
 import sys
@@ -16,6 +18,10 @@ TOP = "https://topx.stremio-italia.eu/catalog/{1}/tx.us.{0}.{1}.json"
 # "+" is trouble in web addresses, so the names are written out.
 SERVICES = {"Netflix": "netflix", "Prime Video": "amazon-prime", "HBO Max": "hbo-max", "Disney Plus": "disney", "Hulu": "hulu",
             "Apple TV": "apple-tv", "Paramount Plus": "paramount-plus", "Peacock": "peacock"}
+# Rough US audience size next to Netflix. These are estimates, not measured numbers.
+SIZE = {"Netflix": 1, "Prime Video": .8, "Disney Plus": .6, "Hulu": .55, "HBO Max": .55, "Paramount Plus": .45, "Peacock": .4, "Apple TV": .3}
+LENGTH = 20     # titles in Popular Movies and in Popular Shows
+KNOWN = 0.3     # below this Cinemeta popularity almost nobody is looking it up
 DEPTH = 5       # how far down each Top 10 the mixed row goes
 MOST = 50
 FEWEST = 20     # fewer than this means the source broke, so keep the old list
@@ -46,6 +52,26 @@ def family(name):
     """Harry Potter 1 to 8 all chart at once. Their shared first two words let the row show just one movie (and one show)."""
     words = re.sub(r"[^a-z0-9 ]", "", re.sub(r"^(the|a|an) ", "", name.lower().split(":")[0])).split()
     return " ".join(words[:2]) if len(words) > 2 else " ".join(w for w in words if not w.isdigit())
+
+
+def popular(kind, tops, known):
+    """Every service's Top 10 added up into one list, biggest first, one title per franchise."""
+    points, best = {}, {}
+    for service in SERVICES:
+        for m in tops[service, kind]:
+            rank = int(re.match(r"Number (\d+)", m["description"])[1])
+            points[m["id"]] = points.get(m["id"], 0) + SIZE[service] * (11 - rank) / 10
+            if m["id"] not in best or rank < best[m["id"]][0]:
+                best[m["id"]] = rank, m
+    fame = {i: float(known[i].get("popularity") or 0) for i in points}
+    row, seen = [], set()
+    for i in sorted(points, key=lambda i: points[i] * (1 + math.log1p(fame[i])), reverse=True):
+        m = best[i][1]
+        if fame[i] < KNOWN or i in NOT_THESE or family(m["name"]) in seen or NOT_A_NIGHT_IN & set(m.get("genres") or []):
+            continue
+        seen.add(family(m["name"]))
+        row.append(m)
+    return row[:LENGTH]
 
 
 def main():
@@ -82,6 +108,12 @@ def main():
         both = [m for pair in zip_longest(tops[service, "movie"], tops[service, "series"]) for m in pair if m]
         if both or not (folder / f"genre={service}.json").exists():
             save(folder / f"genre={service}.json", both)
+    for kind, name in (("movie", "popular-movies"), ("series", "popular-shows")):
+        best = popular(kind, tops, known)
+        if len(best) >= LENGTH // 2:
+            (OUT / "catalog" / kind).mkdir(parents=True, exist_ok=True)
+            save(OUT / f"catalog/{kind}/{name}.json", best)
+        print(name, len(best), [m["name"] for m in best])
     print("Popular on Streaming:", len(mixed), [m["name"] for m in mixed])
     print({s: len(tops[s, "movie"]) + len(tops[s, "series"]) for s in SERVICES})
 

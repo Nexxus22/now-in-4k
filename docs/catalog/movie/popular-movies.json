@@ -1,0 +1,353 @@
+{
+ "metas": [
+  {
+   "id": "tt22084616",
+   "name": "Spider-Man: Brand New Day",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt22084616.jpg",
+   "background": "https://images.metahub.space/background/medium/tt22084616/img",
+   "logo": "https://images.metahub.space/logo/medium/tt22084616/img",
+   "releaseInfo": "2026",
+   "runtime": "145 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 1 movie on Netflix in the US.\n\nA forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges."
+  },
+  {
+   "id": "tt36408401",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36408401.jpg",
+   "background": "https://images.metahub.space/background/medium/tt36408401/img",
+   "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
+   "releaseInfo": "2026",
+   "runtime": "143 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 2 movie on Netflix in the US.\n\nShowcases more of Cliff Booth's backstory in his new role as a Hollywood fixer."
+  },
+  {
+   "id": "tt7975244",
+   "name": "Jumanji: The Next Level",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7975244.jpg",
+   "background": "https://images.metahub.space/background/medium/tt7975244/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7975244/img",
+   "releaseInfo": "2019",
+   "runtime": "123 min",
+   "imdbRating": "6.6",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 1 movie on Disney Plus in the US.\n\nIn Jumanji: The Next Level, the gang is back but the game has changed. As they return to rescue one of their own, the players will have to brave parts unknown from arid deserts to snowy mountains, to escape the world's most danger..."
+  },
+  {
+   "id": "tt0241527",
+   "name": "Harry Potter and the Sorcerer's Stone",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0241527.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0241527/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0241527/img",
+   "releaseInfo": "2001",
+   "runtime": "152 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 1 movie on HBO Max in the US.\n\nAn orphaned boy enrolls in a school of wizardry, where he learns the truth about himself, his family and the terrible evil that haunts the magical world."
+  },
+  {
+   "id": "tt2709692",
+   "name": "The Grinch",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2709692.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2709692/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2709692/img",
+   "releaseInfo": "2018",
+   "runtime": "85 min",
+   "imdbRating": "6.4",
+   "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 3 movie on Netflix in the US.\n\nA grumpy Grinch plots to ruin Christmas for the village of Whoville."
+  },
+  {
+   "id": "tt32261958",
+   "name": "Verity",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32261958.jpg",
+   "background": "https://images.metahub.space/background/medium/tt32261958/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32261958/img",
+   "releaseInfo": "2026",
+   "runtime": "117 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 1 movie on Prime Video in the US.\n\nLowen Ashleigh gets hired by Jeremy Crawford to ghostwrite novels for his bestselling author wife Verity, who's unable to finish after an accident. Lowen uncovers Verity's disturbing truths while residing at the Crawfords' home to..."
+  },
+  {
+   "id": "tt0099785",
+   "name": "Home Alone",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0099785.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0099785/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0099785/img",
+   "releaseInfo": "1990",
+   "runtime": "103 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 3 movie on Disney Plus in the US.\n\nAn eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve."
+  },
+  {
+   "id": "tt38884617",
+   "name": "'Tis So Sweet",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38884617.jpg",
+   "background": "https://images.metahub.space/background/medium/tt38884617/img",
+   "logo": "https://images.metahub.space/logo/medium/tt38884617/img",
+   "releaseInfo": "2026",
+   "runtime": "99 min",
+   "genres": [
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 5 movie on Netflix in the US.\n\nA Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities."
+  },
+  {
+   "id": "tt28650488",
+   "name": "The Super Mario Galaxy Movie",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28650488.jpg",
+   "background": "https://images.metahub.space/background/medium/tt28650488/img",
+   "logo": "https://images.metahub.space/logo/medium/tt28650488/img",
+   "releaseInfo": "2026",
+   "runtime": "98 min",
+   "imdbRating": "6.2",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 4 movie on Netflix in the US.\n\nMario ventures into space, exploring cosmic worlds and tackling galactic challenges far from the familiar Mushroom Kingdom."
+  },
+  {
+   "id": "tt18270542",
+   "name": "Ray Gunn",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18270542.jpg",
+   "background": "https://images.metahub.space/background/medium/tt18270542/img",
+   "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
+   "releaseInfo": "2026",
+   "runtime": "120 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 7 movie on Netflix in the US.\n\nIn Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
+  },
+  {
+   "id": "tt35856037",
+   "name": "Your Mother Your Mother Your Mother",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35856037.jpg",
+   "background": "https://images.metahub.space/background/medium/tt35856037/img",
+   "logo": "https://images.metahub.space/logo/medium/tt35856037/img",
+   "releaseInfo": "2026",
+   "runtime": "112 min",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 2 movie on Prime Video in the US.\n\nFollows Latif, a devoutly religious hitman, who embarks on a desperate journey across Houston to protect his children after his wife dies, confronting forces closing in and beliefs threatening to unravel."
+  },
+  {
+   "id": "tt12042730",
+   "name": "Project Hail Mary",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12042730.jpg",
+   "background": "https://images.metahub.space/background/medium/tt12042730/img",
+   "logo": "https://images.metahub.space/logo/medium/tt12042730/img",
+   "releaseInfo": "2026",
+   "runtime": "157 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 6 movie on Prime Video in the US.\n\nA science teacher wakes up alone on a spaceship. As his memory returns, he uncovers a mission to stop a mysterious substance killing Earth's sun, and realizes that an unexpected friendship may be the key."
+  },
+  {
+   "id": "tt16995302",
+   "name": "The Man with the Bag",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16995302.jpg",
+   "background": "https://images.metahub.space/background/medium/tt16995302/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16995302/img",
+   "releaseInfo": "2026",
+   "runtime": "114 min",
+   "imdbRating": "5.8",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 4 movie on Prime Video in the US.\n\nWhen Santa's magic bag is stolen, he turns to his naughty list to find Vance, a former thief, to help him get it back."
+  },
+  {
+   "id": "tt32357218",
+   "name": "Shelter",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32357218.jpg",
+   "background": "https://images.metahub.space/background/medium/tt32357218/img",
+   "logo": "https://images.metahub.space/logo/medium/tt32357218/img",
+   "releaseInfo": "2026",
+   "runtime": "107 min",
+   "imdbRating": "6.1",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 3 movie on Prime Video in the US.\n\nA reclusive former government assassin finds his forced isolation shattered when a stranded supply girl triggers a lethal tracking system, forcing him to defend her against his old handler's relentless execution squads."
+  },
+  {
+   "id": "tt37593192",
+   "name": "Bad Day",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37593192.jpg",
+   "background": "https://images.metahub.space/background/medium/tt37593192/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37593192/img",
+   "releaseInfo": "2026",
+   "runtime": "103 min",
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 6 movie on Netflix in the US.\n\nA single mother struggles to fulfill a small promise to her daughter during the most devastating day she's ever faced."
+  },
+  {
+   "id": "tt7526136",
+   "name": "Heart of the Beast",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7526136.jpg",
+   "background": "https://images.metahub.space/background/medium/tt7526136/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7526136/img",
+   "releaseInfo": "2026",
+   "runtime": "102 min",
+   "imdbRating": "7.1",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 2 movie on Paramount Plus in the US.\n\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
+  },
+  {
+   "id": "tt0848228",
+   "name": "The Avengers",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0848228.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0848228/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0848228/img",
+   "releaseInfo": "2012",
+   "runtime": "143 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Sci-Fi"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 5 movie on Disney Plus in the US.\n\nEarth's mightiest heroes must come together and learn to fight as a team if they are going to stop the mischievous Loki and his alien army from enslaving humanity."
+  },
+  {
+   "id": "tt27706593",
+   "name": "The Rivals of Amziah King",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27706593.jpg",
+   "background": "https://images.metahub.space/background/medium/tt27706593/img",
+   "logo": "https://images.metahub.space/logo/medium/tt27706593/img",
+   "releaseInfo": "2026",
+   "runtime": "131 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 1 movie on Hulu in the US.\n\nAmziah King, beekeeper, musician, and anchor of his community, reunites with former foster daughter Kateri after many years apart, and fends off threats to his honey business."
+  },
+  {
+   "id": "tt2294629",
+   "name": "Frozen",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2294629.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2294629/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2294629/img",
+   "releaseInfo": "2013",
+   "runtime": "102 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 4 movie on Disney Plus in the US.\n\nFearless optimist Anna teams up with rugged mountain man Kristoff and his loyal reindeer Sven in an epic journey to find Anna's sister Elsa, whose icy powers have trapped the kingdom of Arendelle in eternal winter."
+  },
+  {
+   "id": "tt1756855",
+   "name": "Coyote vs. Acme",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1756855.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1756855/img",
+   "logo": "https://images.metahub.space/logo/medium/tt1756855/img",
+   "releaseInfo": "2026",
+   "runtime": "103 min",
+   "imdbRating": "7.3",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Comedy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "Number 3 movie on Paramount Plus in the US.\n\nAfter enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters."
+  }
+ ]
+}

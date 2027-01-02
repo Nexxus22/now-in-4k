@@ -48,7 +48,7 @@ def releases(year):
 
 def at_home():
     ids = set()
-    for name in ("movie/now-in-4k", "all/streaming"):
+    for name in ("movie/now-in-4k", "all/streaming", "movie/popular-movies"):
         f = OUT / f"catalog/{name}.json"
         if f.exists():
             ids |= {m["id"] for m in json.loads(f.read_text("utf8"))["metas"]}

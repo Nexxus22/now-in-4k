@@ -1,0 +1,355 @@
+{
+ "metas": [
+  {
+   "id": "tt11691774",
+   "name": "Only Murders in the Building",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11691774.jpg",
+   "background": "https://images.metahub.space/background/medium/tt11691774/img",
+   "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
+   "releaseInfo": "2021–",
+   "runtime": "35 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 1 show on Hulu in the US.\n\nCharles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi..."
+  },
+  {
+   "id": "tt8962124",
+   "name": "Emily in Paris",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8962124.jpg",
+   "background": "https://images.metahub.space/background/medium/tt8962124/img",
+   "logo": "https://images.metahub.space/logo/medium/tt8962124/img",
+   "releaseInfo": "2020–2026",
+   "runtime": "33 min",
+   "imdbRating": "6.8",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 1 show on Netflix in the US.\n\nA young American woman from the Midwest is hired by a marketing firm in Paris to provide them with an American perspective on things."
+  },
+  {
+   "id": "tt13918446",
+   "name": "Harry Potter",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13918446.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13918446/img",
+   "logo": "https://images.metahub.space/logo/medium/tt13918446/img",
+   "releaseInfo": "2026–",
+   "runtime": "60 min",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 1 show on HBO Max in the US.\n\nPlot unknown."
+  },
+  {
+   "id": "tt0121955",
+   "name": "South Park",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0121955.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0121955/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0121955/img",
+   "releaseInfo": "1997–",
+   "runtime": "22 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 2 show on Paramount Plus in the US.\n\nThe misadventures of four foul-mouthed, dirty-minded, irreverent grade-schoolers who live in the quiet, dysfunctional mountain town of South Park, Colorado."
+  },
+  {
+   "id": "tt7631058",
+   "name": "The Lord of the Rings: The Rings of Power",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7631058.jpg",
+   "background": "https://images.metahub.space/background/medium/tt7631058/img",
+   "logo": "https://images.metahub.space/logo/medium/tt7631058/img",
+   "releaseInfo": "2022–",
+   "runtime": "67 min",
+   "imdbRating": "6.8",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 3 show on Prime Video in the US.\n\nEpic drama set thousands of years before the events of J.R.R. Tolkien's 'The Hobbit' and 'The Lord of the Rings' follows an ensemble cast of characters, both familiar and new, as they confront the long-feared re-emergence of evil ..."
+  },
+  {
+   "id": "tt9288030",
+   "name": "Reacher",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9288030.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9288030/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9288030/img",
+   "releaseInfo": "2022–",
+   "runtime": "49 min",
+   "imdbRating": "8.0",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 4 show on Prime Video in the US.\n\nItinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child."
+  },
+  {
+   "id": "tt16358384",
+   "name": "Tulsa King",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16358384.jpg",
+   "background": "https://images.metahub.space/background/medium/tt16358384/img",
+   "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
+   "releaseInfo": "2022–",
+   "runtime": "40 min",
+   "imdbRating": "7.9",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 1 show on Paramount Plus in the US.\n\nAfter being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma."
+  },
+  {
+   "id": "tt31938062",
+   "name": "The Pitt",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31938062.jpg",
+   "background": "https://images.metahub.space/background/medium/tt31938062/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31938062/img",
+   "releaseInfo": "2025–",
+   "runtime": "48 min",
+   "imdbRating": "8.9",
+   "genres": [
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 2 show on HBO Max in the US.\n\nThe daily lives of healthcare professionals in a Pittsburgh hospital as they juggle personal crises, workplace politics, and the emotional toll of treating critically ill patients, revealing the resilience required in their noble ..."
+  },
+  {
+   "id": "tt0364845",
+   "name": "NCIS",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0364845.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0364845/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0364845/img",
+   "releaseInfo": "2003–",
+   "runtime": "45 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 3 show on Paramount Plus in the US.\n\nFollows the Major Case Response Team of the NCIS as they investigate criminal cases connected to the US Navy and Marines Corps personnel and their families."
+  },
+  {
+   "id": "tt4406178",
+   "name": "The Gilded Age",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4406178.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4406178/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
+   "releaseInfo": "2022–",
+   "runtime": "55 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 3 show on HBO Max in the US.\n\nThe conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society."
+  },
+  {
+   "id": "tt12324366",
+   "name": "Percy Jackson and the Olympians",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12324366.jpg",
+   "background": "https://images.metahub.space/background/medium/tt12324366/img",
+   "logo": "https://images.metahub.space/logo/medium/tt12324366/img",
+   "releaseInfo": "2023–",
+   "runtime": "41 min",
+   "imdbRating": "7.0",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Family"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 3 show on Disney Plus in the US.\n\nDemigod Percy Jackson leads a quest across America to prevent a war among the Olympian gods."
+  },
+  {
+   "id": "tt9140554",
+   "name": "Loki",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9140554.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9140554/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9140554/img",
+   "releaseInfo": "2021–2023",
+   "runtime": "49 min",
+   "imdbRating": "8.2",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 4 show on Disney Plus in the US.\n\nThe mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”"
+  },
+  {
+   "id": "tt33546863",
+   "name": "Off Campus",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33546863.jpg",
+   "background": "https://images.metahub.space/background/medium/tt33546863/img",
+   "logo": "https://images.metahub.space/logo/medium/tt33546863/img",
+   "releaseInfo": "2026–",
+   "runtime": "52 min",
+   "imdbRating": "7.8",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Sport"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 5 show on Prime Video in the US.\n\nA college-set romantic drama chronicling the unexpected love story between a music student and the university's star hockey player, exploring themes of love and the complexities of adulthood through deep friendships and enduring b..."
+  },
+  {
+   "id": "tt5622316",
+   "name": "The Chosen",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5622316.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5622316/img",
+   "logo": "https://images.metahub.space/logo/medium/tt5622316/img",
+   "releaseInfo": "2017–",
+   "runtime": "58 min",
+   "imdbRating": "9.1",
+   "genres": [
+    "Biography",
+    "Drama",
+    "History"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 6 show on Prime Video in the US.\n\nThe Chosen is a historical drama based on the life of Jesus and those who knew him. Set against the backdrop of Roman oppression in first-century Israel, the series shares an authentic look at Jesus' revolutionary life and teachings."
+  },
+  {
+   "id": "tt31614143",
+   "name": "The Murder of JonBenét Ramsey",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31614143.jpg",
+   "background": "https://images.metahub.space/background/medium/tt31614143/img",
+   "logo": "https://images.metahub.space/logo/medium/tt31614143/img",
+   "releaseInfo": "2026–",
+   "runtime": "55 min",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 5 show on Netflix in the US.\n\nA wealthy couple's seemingly idyllic life crumbles when disaster strikes on Christmas 1996. The series examines their relationship, parenting, and the carefully constructed image of perfection they maintained before everything cha..."
+  },
+  {
+   "id": "tt2250192",
+   "name": "Sword Art Online",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2250192.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2250192/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2250192/img",
+   "releaseInfo": "2012–2020",
+   "runtime": "25 min",
+   "imdbRating": "7.5",
+   "genres": [
+    "Animation",
+    "Action",
+    "Adventure"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 4 show on Hulu in the US.\n\nIn the year 2022, thousands of people get trapped in a new virtual MMORPG and the lone wolf player, Kirito, works to escape."
+  },
+  {
+   "id": "tt15203646",
+   "name": "Bad Monkey",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15203646.jpg",
+   "background": "https://images.metahub.space/background/medium/tt15203646/img",
+   "logo": "https://images.metahub.space/logo/medium/tt15203646/img",
+   "releaseInfo": "2024–",
+   "runtime": "47 min",
+   "imdbRating": "7.4",
+   "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 2 show on Apple TV in the US.\n\nA detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey."
+  },
+  {
+   "id": "tt23664162",
+   "name": "The Åre Murders",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt23664162.jpg",
+   "background": "https://images.metahub.space/background/medium/tt23664162/img",
+   "logo": "https://images.metahub.space/logo/medium/tt23664162/img",
+   "releaseInfo": "2025–",
+   "runtime": "41 min",
+   "imdbRating": "6.7",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 7 show on Netflix in the US.\n\nA Stockholm detective under internal investigation heads to a ski resort to unwind, until a young girl's disappearance compels her back to work."
+  },
+  {
+   "id": "tt37196475",
+   "name": "Frisco King",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37196475.jpg",
+   "background": "https://images.metahub.space/background/medium/tt37196475/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
+   "releaseInfo": "2027–",
+   "runtime": "40 min",
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 4 show on Paramount Plus in the US.\n\nEx-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas."
+  },
+  {
+   "id": "tt0452046",
+   "name": "Criminal Minds",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0452046.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0452046/img",
+   "logo": "https://images.metahub.space/logo/medium/tt0452046/img",
+   "releaseInfo": "2005–",
+   "runtime": "46 min",
+   "imdbRating": "8.1",
+   "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 6 show on Paramount Plus in the US.\n\nThe FBI's Behavioral Analysis Unit in Quantico helps police solve violent serial crimes using profiling. Team members analyze evidence and psychology to catch unknown subjects, but their demanding work affects personal lives."
+  }
+ ]
+}
