@@ -15,7 +15,9 @@ WIKI = "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_American_fi
 DAYS = 45              # about how long a movie stays in cinemas
 MIN_POPULARITY = 0.4   # hides movies nobody has heard of
 BIG = re.compile(r"paramount pictures|universal pictures|columbia pictures|warner bros|walt disney|marvel|pixar|20th century", re.I)  # always shown
+KNOWN = re.compile(r"a24|neon|focus features|searchlight|lionsgate|sony pictures", re.I)  # shown if well rated
 GOOD = 6.5             # a movie with no popularity score yet needs at least this IMDb rating
+SKIP = {"Clarissa"}    # listed for December 18, 2026 but really opens in January
 MAX_ITEMS = 25
 STREAMING = re.compile(r"netflix|amazon|apple (tv|original|studios)|prime video|hulu|peacock|disney\+|paramount\+|hbo max|tubi|shudder|roku", re.I)
 MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()  # three letters, because the lists have typos ("Decmber")
@@ -59,7 +61,7 @@ def main():
     new = {}
     for year in sorted({start.year, today.year}):
         for day, title, studios in releases(year):
-            if start <= day <= today and not STREAMING.search(studios):
+            if start <= day <= today and title not in SKIP and not STREAMING.search(studios):
                 new.setdefault(title, (day, studios))
 
     def look(a):
@@ -75,7 +77,7 @@ def main():
     home = at_home()
     movies = {m["id"]: (m, day) for (_, (day, studios)), m in found if m and m.get("poster") and m["id"] not in home
               and ((m.get("popularity") or 0) >= MIN_POPULARITY or BIG.search(studios)
-                   or (m.get("popularity") is None and rating(m) >= GOOD))}
+                   or (m.get("popularity") is None and KNOWN.search(studios) and rating(m) >= GOOD))}
     best = sorted(movies.values(), key=lambda x: x[0].get("popularity") or 0, reverse=True)[:MAX_ITEMS]
     for m, day in best:
         print(day, m["id"], m["name"], round(m.get("popularity") or 0, 2))
