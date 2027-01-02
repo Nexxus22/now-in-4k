@@ -136,7 +136,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 15 · Dolby Vision · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
+   "description": "In 4K since Dec 15 · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
   },
   {
    "id": "tt38807532",
@@ -260,23 +260,6 @@
    "description": "In 4K since Nov 26 · Dolby Vision.\nStreet Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction."
   },
   {
-   "id": "tt45368240",
-   "name": "You Can See Everything",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45368240.jpg",
-   "background": "https://images.metahub.space/background/medium/tt45368240/img",
-   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
-   "releaseInfo": "2026",
-   "runtime": "175 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Documentary",
-    "Biography"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Nov 24 · Dolby Vision · Atmos.\nThirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey."
-  },
-  {
    "id": "tt35410859",
    "name": "Fjord",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35410859.jpg",
@@ -345,6 +328,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Nov 7 · Dolby Vision · 4K Blu-ray out.\nAfter the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way."
+  },
+  {
+   "id": "tt37803364",
+   "name": "Possible Love",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37803364.jpg",
+   "background": "https://images.metahub.space/background/medium/tt37803364/img",
+   "logo": "https://images.metahub.space/logo/medium/tt37803364/img",
+   "releaseInfo": "2026",
+   "runtime": "167 min",
+   "imdbRating": "7.7",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Nov 7 · HDR · Atmos.\nFour strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment."
   },
   {
    "id": "tt7526136",
