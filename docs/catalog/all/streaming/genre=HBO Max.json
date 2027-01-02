@@ -157,20 +157,18 @@
    "description": "Number 5 movie on HBO Max in the US.\n\nHarry Potter finds himself competing in a hazardous tournament between rival schools of magic, but he is distracted by recurring nightmares."
   },
   {
-   "id": "tt4388486",
-   "name": "My Big Fat Fabulous Life",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4388486.jpg",
-   "background": "https://images.metahub.space/background/medium/tt4388486/img",
-   "logo": "https://images.metahub.space/logo/medium/tt4388486/img",
-   "releaseInfo": "2015–",
-   "runtime": "36 min",
-   "imdbRating": "3.7",
+   "id": "tt50614217",
+   "name": "Fixer Upper: Chip Bought a Mansion",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50614217.jpg",
+   "background": "https://live.metahub.space/background/medium/tt50614217/img",
+   "logo": "https://live.metahub.space/logo/medium/tt50614217/img",
+   "releaseInfo": "2026–",
    "genres": [
-    "Reality-TV"
+    "Reality"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 6 show on HBO Max in the US.\n\nDancing her way through the haters, Whitney is embracing her body in a world that judges people by their size. She navigates both career challenges and relationship snafus with her vivacious personality."
+   "description": "Number 5 show on HBO Max in the US.\n\nRenovating a massive estate, which Joanna describes as a setting straight out of Beauty and the Beast."
   },
   {
    "id": "tt0373889",
@@ -191,20 +189,20 @@
    "description": "Number 6 movie on HBO Max in the US.\n\nWith their warning about Lord Voldemort's return scoffed at, Harry and Dumbledore are targeted by the Wizard authorities as an authoritarian bureaucrat slowly seizes power at Hogwarts."
   },
   {
-   "id": "tt3746948",
-   "name": "7 Little Johnstons",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3746948.jpg",
-   "background": "https://images.metahub.space/background/medium/tt3746948/img",
-   "logo": "https://images.metahub.space/logo/medium/tt3746948/img",
-   "releaseInfo": "2013–",
-   "runtime": "60 min",
-   "imdbRating": "6.8",
+   "id": "tt4388486",
+   "name": "My Big Fat Fabulous Life",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4388486.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4388486/img",
+   "logo": "https://images.metahub.space/logo/medium/tt4388486/img",
+   "releaseInfo": "2015–",
+   "runtime": "36 min",
+   "imdbRating": "3.7",
    "genres": [
     "Reality-TV"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 7 show on HBO Max in the US.\n\nThe Johnstons are an average American family of seven pursuing the American dream. Dad Trent and mom Amber have five children under the age of 16, all with achondroplasia dwarfism."
+   "description": "Number 6 show on HBO Max in the US.\n\nDancing her way through the haters, Whitney is embracing her body in a world that judges people by their size. She navigates both career challenges and relationship snafus with her vivacious personality."
   },
   {
    "id": "tt0417741",
@@ -225,21 +223,20 @@
    "description": "Number 7 movie on HBO Max in the US.\n\nAs Harry Potter begins his sixth year at Hogwarts, he discovers an old book marked as \"the property of the Half-Blood Prince\" and begins to learn more about Lord Voldemort's dark past."
   },
   {
-   "id": "tt9170070",
-   "name": "90 Day Fiancé: The Other Way",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9170070.jpg",
-   "background": "https://images.metahub.space/background/medium/tt9170070/img",
-   "logo": "https://images.metahub.space/logo/medium/tt9170070/img",
-   "releaseInfo": "2019–",
-   "runtime": "61 min",
-   "imdbRating": "6.7",
+   "id": "tt3746948",
+   "name": "7 Little Johnstons",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3746948.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3746948/img",
+   "logo": "https://images.metahub.space/logo/medium/tt3746948/img",
+   "releaseInfo": "2013–",
+   "runtime": "60 min",
+   "imdbRating": "6.8",
    "genres": [
-    "Documentary",
     "Reality-TV"
    ],
    "type": "series",
    "posterShape": "poster",
-   "description": "Number 8 show on HBO Max in the US.\n\nAmericans move to a foreign country all in the name of love. Will uprooting their lives in the United States pay off, or will they be packing up and moving back to America brokenhearted?"
+   "description": "Number 7 show on HBO Max in the US.\n\nThe Johnstons are an average American family of seven pursuing the American dream. Dad Trent and mom Amber have five children under the age of 16, all with achondroplasia dwarfism."
   },
   {
    "id": "tt0926084",
@@ -258,6 +255,23 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "Number 8 movie on HBO Max in the US.\n\nHarry Potter is tasked with the dangerous and seemingly impossible task of locating and destroying Voldemort's remaining Horcruxes. Harry must rely on Ron and Hermione more than ever, but dark forces threaten to tear them apart."
+  },
+  {
+   "id": "tt9170070",
+   "name": "90 Day Fiancé: The Other Way",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9170070.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9170070/img",
+   "logo": "https://images.metahub.space/logo/medium/tt9170070/img",
+   "releaseInfo": "2019–",
+   "runtime": "61 min",
+   "imdbRating": "6.7",
+   "genres": [
+    "Documentary",
+    "Reality-TV"
+   ],
+   "type": "series",
+   "posterShape": "poster",
+   "description": "Number 8 show on HBO Max in the US.\n\nAmericans move to a foreign country all in the name of love. Will uprooting their lives in the United States pay off, or will they be packing up and moving back to America brokenhearted?"
   },
   {
    "id": "tt1201607",
