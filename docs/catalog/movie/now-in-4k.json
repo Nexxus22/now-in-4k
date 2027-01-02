@@ -118,7 +118,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Dec 15 · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
+   "description": "In 4K since Dec 15 · Dolby Vision · Atmos.\nA failing actor writes the ultimate underdog story and must fight for his chance to play the role of a lifetime - Rocky Balboa."
   },
   {
    "id": "tt38807532",
@@ -173,23 +173,6 @@
    "description": "In 4K since Dec 2 · Atmos.\nExplores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance."
   },
   {
-   "id": "tt28535715",
-   "name": "Whalefall",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28535715.jpg",
-   "background": "https://images.metahub.space/background/medium/tt28535715/img",
-   "logo": "https://images.metahub.space/logo/medium/tt28535715/img",
-   "releaseInfo": "2026",
-   "runtime": "106 min",
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Horror"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Nov 30 · Dolby Vision.\nFollows a scuba diver who, while looking for his father's remains, is swallowed by an 80-foot, 60-ton sperm whale and has just one hour to get out before his oxygen runs out."
-  },
-  {
    "id": "tt27419420",
    "name": "Street Fighter",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27419420.jpg",
@@ -204,23 +187,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Nov 26 · Dolby Vision.\nStreet Fighters Ryu and Ken reunite when Chun-Li recruits them for the World Warrior Tournament. As they face a hidden conspiracy, they must confront each other and their past-or face destruction."
-  },
-  {
-   "id": "tt45368240",
-   "name": "You Can See Everything",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45368240.jpg",
-   "background": "https://images.metahub.space/background/medium/tt45368240/img",
-   "logo": "https://images.metahub.space/logo/medium/tt45368240/img",
-   "releaseInfo": "2026",
-   "runtime": "175 min",
-   "imdbRating": "7.9",
-   "genres": [
-    "Documentary",
-    "Biography"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Nov 24 · Dolby Vision · Atmos.\nThirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey."
   },
   {
    "id": "tt35410859",
@@ -307,7 +273,7 @@
    ],
    "type": "movie",
    "posterShape": "poster",
-   "description": "In 4K since Nov 7 · HDR · Atmos.\nFour strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment."
+   "description": "In 4K since Nov 7 · HDR.\nFour strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment."
   },
   {
    "id": "tt7526136",
@@ -326,23 +292,6 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Nov 5 · Dolby Vision.\nAfter a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
-  },
-  {
-   "id": "tt18259538",
-   "name": "Avatar Aang: The Last Airbender",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18259538.jpg",
-   "background": "https://images.metahub.space/background/medium/tt18259538/img",
-   "logo": "https://images.metahub.space/logo/medium/tt18259538/img",
-   "releaseInfo": "2026",
-   "runtime": "99 min",
-   "genres": [
-    "Animation",
-    "Action",
-    "Adventure"
-   ],
-   "type": "movie",
-   "posterShape": "poster",
-   "description": "In 4K since Nov 4 · Dolby Vision · Atmos · 4K Blu-ray out.\nAvatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands."
   },
   {
    "id": "tt34206385",
@@ -449,6 +398,24 @@
    "type": "movie",
    "posterShape": "poster",
    "description": "In 4K since Dec 21 · Dolby Vision.\nMeet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme."
+  },
+  {
+   "id": "tt2056785",
+   "name": "Wildwood",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2056785.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2056785/img",
+   "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
+   "releaseInfo": "2026",
+   "runtime": "132 min",
+   "imdbRating": "8.7",
+   "genres": [
+    "Animation",
+    "Adventure",
+    "Fantasy"
+   ],
+   "type": "movie",
+   "posterShape": "poster",
+   "description": "In 4K since Dec 10 · Dolby Vision · Atmos.\nThe adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother."
   }
  ]
 }
